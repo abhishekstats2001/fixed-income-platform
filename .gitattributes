@@ -1,0 +1,2 @@
+# Preserve the archived public response byte-for-byte on every platform.
+data/examples/*.xml -text

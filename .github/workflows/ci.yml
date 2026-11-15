@@ -30,3 +30,27 @@ jobs:
       - run: python -m pip install -r requirements-lock.txt
       - run: python -m pip install --no-build-isolation --no-deps -e .
       - run: python -m pytest -q
+  compose-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      POSTGRES_PASSWORD: isolated_compose_ci_only
+      FI_TEST_DATABASE_URL: postgresql+psycopg://fi_user:isolated_compose_ci_only@localhost:5432/fi_platform
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Start the supplied Compose service
+        run: |
+          docker compose config --quiet
+          docker compose up -d --wait --wait-timeout 90
+      - name: Install project and test dependencies
+        run: |
+          python -m pip install -r requirements-lock.txt
+          python -m pip install --no-build-isolation --no-deps -e .
+      - name: Verify ingestion, replay and SQL on Compose PostgreSQL
+        run: python -m pytest -q -m postgres
+      - name: Stop disposable Compose service
+        if: always()
+        run: docker compose down --volumes

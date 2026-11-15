@@ -23,7 +23,7 @@ def main() -> None:
     if target.exists():
         raise FileExistsError(f"Release staging directory already exists: {target}")
     target.mkdir(parents=True)
-    filenames = ["README.md", "pyproject.toml", "requirements-lock.txt", ".gitignore", ".env.example", "compose.yaml"]
+    filenames = ["README.md", "pyproject.toml", "requirements-lock.txt", ".gitignore", ".gitattributes", ".env.example", "compose.yaml"]
     directories = ["src", "tests", "config", "sql", "docs", "scripts", ".github", "data/examples"]
     files = [root / name for name in filenames]
     for directory in directories:

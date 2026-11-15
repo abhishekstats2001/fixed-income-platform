@@ -13,9 +13,16 @@ auction instrument checked against published figures and QuantLib. Four dates
 fail all research selection gates; those results are retained for review.
 
 Start with [the completion report](docs/completion_2026-11-15.md). Evidence and
-PNG/PDF study charts are in `artifacts/completion/`. Docker execution and hosted
-GitHub CI remain environment/account-dependent; neither is claimed as passed.
+PNG/PDF study charts are in `artifacts/completion/` in the full local release.
+Hosted GitHub CI passed all 111 tests on 15 November 2026. The workflow also
+includes a job exercising the supplied Docker Compose service; see
+[GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
 The full pricing/risk/ML/credit/dashboard platform is still future module work.
+
+The Git checkout contains source, tests, documentation and one public XML sample.
+Historical databases and generated study artifacts are included in the saved
+OneDrive release, not committed to Git. The local daily task runs at 13:00 IST;
+GitHub Actions runs tests on pushes and pull requests.
 
 ## Earlier release: 0.3.0 — M2 research yield curves
 

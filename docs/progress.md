@@ -13,7 +13,7 @@ withdrawn; work is tracked through demonstrable module outputs, not that estimat
 | M1 cross-source coverage/value audit | 40,010 usable values match FRED; independent QuantLib calendar matches all 4,001 usable dates; no formal Treasury certification claimed |
 | M1 temporal checks across years | Implemented; reference gaps reset comparisons/streaks |
 | M1 HTTP failure auditing | Implemented via durable per-attempt JSON receipts before HTTP starts |
-| M1 scheduling/database migrations/performance | Populated v1-to-v2 upgrade verified; four SQL queries and actual query plans executed; daily 07:00 IST Windows task registered and first run successful |
+| M1 scheduling/database migrations/performance | Populated v1-to-v2 upgrade verified; four SQL queries and actual query plans executed; daily Windows task verified and subsequently rescheduled to 13:00 IST |
 | M1 live publication freshness | 2,180 current-year values loaded; expected/latest date 2026-11-13; no missing due dates |
 | M2 yield curves | First research implementation complete: four methods, synthetic par bootstrap, curve outputs and three-date comparisons |
 | M2 further validation | Completed 65-date study, held-out 5Y, three-regime quote/settings sensitivity, explicit selection gates, one actual auction and QuantLib benchmark; flagged models remain review-required |
@@ -29,11 +29,10 @@ withdrawn; work is tracked through demonstrable module outputs, not that estimat
 
 See `artifacts/completion/` and `docs/completion_2026-11-15.md` for current
 evidence: 111 tests passed, zero skipped. Prior reports remain historical evidence.
-CI configuration is supplied but has not been
-published or run on GitHub because no account is authenticated and no repository
-is configured. Docker/WSL is not installed, so container execution remains
-unverified. This release completes local M1/M2 follow-up work; it is not the
-completed ten-module platform.
+Hosted CI passed 111 tests on 15 November 2026 in the private GitHub repository.
+The workflow also includes a separate Docker Compose integration job; current
+run status is linked in `docs/github_setup_2026-11-15.md`. Docker/WSL remains
+uninstalled locally. This is not the completed ten-module platform.
 
 M1 infrastructure gaps do not block the pure numerical M2 calculations. The
 database service supplies versioned inputs; numerical functions have no database

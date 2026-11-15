@@ -1,5 +1,10 @@
 # M1/M2 pending-work completion report
 
+Later same-day update: the Windows task is now scheduled for **13:00 IST**.
+GitHub account/repository setup is complete and hosted CI passed 111 tests.
+See [the GitHub setup record](github_setup_2026-11-15.md). The schedule and
+external blockers recorded below describe the earlier verification snapshot.
+
 Release 0.4.0, verified locally on 15 November 2026. This report supersedes the
 pending-work lists in earlier milestone reports. Scope is the follow-up work on
 the existing data and curve modules, not the entire ten-module platform.
