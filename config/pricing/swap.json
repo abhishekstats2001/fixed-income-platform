@@ -1,0 +1,10 @@
+{
+  "kind": "swap",
+  "instrument": {"effective": "2025-01-06", "maturity": "2030-01-06", "notional": 1000000,
+                 "fixed_rate": 0.04, "fixed_months": 12, "floating_months": 3,
+                 "calendar": "target", "roll": "modified_following",
+                 "fixed_day_count": "30E/360", "floating_day_count": "ACT/360",
+                 "fixing_lag": 2, "pay_fixed": true, "spread": 0.001},
+  "discount_curve": {"kind": "flat", "reference_date": "2025-01-02", "rate": 0.035},
+  "projection_curve": {"kind": "flat", "reference_date": "2025-01-02", "rate": 0.045}
+}

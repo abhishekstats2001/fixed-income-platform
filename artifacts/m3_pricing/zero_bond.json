@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "module": "M3",
+  "kind": "bond",
+  "input": {
+    "kind": "bond",
+    "instrument": {
+      "type": "zero",
+      "issue": "2025-01-15",
+      "maturity": "2030-01-15",
+      "face": 1000000
+    },
+    "settlement": "2025-03-20",
+    "discount_curve": {
+      "kind": "flat",
+      "reference_date": "2025-03-17",
+      "rate": 0.04
+    },
+    "yield_quote": 0.042
+  },
+  "discount_provenance": {
+    "kind": "synthetic_flat",
+    "rate": 0.04,
+    "time_basis": "ACT/365F"
+  },
+  "result": {
+    "curve_price": {
+      "settlement": "2025-03-20",
+      "dirty": 824402.9180142025,
+      "accrued": 0.0,
+      "clean": 824402.9180142025,
+      "dirty_per_100": 82.44029180142024,
+      "clean_per_100": 82.44029180142024
+    },
+    "cashflows": [
+      {
+        "payment": "2030-01-15",
+        "amount": 1000000,
+        "kind": "principal",
+        "accrual_start": null,
+        "accrual_end": null,
+        "accrual_fraction": 0.0
+      }
+    ],
+    "yield_convention": {
+      "frequency": 2,
+      "basis": "ACT/365F",
+      "compounding": "periodic"
+    },
+    "curve_implied_ytm": 0.04040268005350777,
+    "yield_quote_price": {
+      "settlement": "2025-03-20",
+      "dirty": 818197.8138251221,
+      "accrued": 0.0,
+      "clean": 818197.8138251221,
+      "dirty_per_100": 81.81978138251222,
+      "clean_per_100": 81.81978138251222
+    },
+    "recovered_quote_yield": 0.04199999999999994
+  },
+  "live_pricing_approved": false
+}

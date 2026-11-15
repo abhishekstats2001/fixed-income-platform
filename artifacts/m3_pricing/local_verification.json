@@ -1,0 +1,23 @@
+{
+  "verified_at_utc": "2026-11-15T14:03:19.292000+00:00",
+  "tests": 185,
+  "errors": 0,
+  "failures": 0,
+  "skipped": 0,
+  "m3_added_test_cases": 74,
+  "bond_benchmarks": 7,
+  "swap_benchmarks": 3,
+  "m3_notebook": {
+    "code_cells": 10,
+    "embedded_plots": 4,
+    "errors": 0
+  },
+  "m2_regression": {
+    "code_cells": 16,
+    "embedded_plots": 7,
+    "errors": 0,
+    "note": "Fresh temporary execution; canonical M1/M2 saved outputs remain historical evidence."
+  },
+  "archived_inputs_unchanged": true,
+  "pricing_cli_swap_executed": true
+}

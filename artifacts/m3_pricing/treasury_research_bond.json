@@ -1,0 +1,149 @@
+{
+  "status": "completed",
+  "module": "M3",
+  "kind": "bond",
+  "input": {
+    "kind": "bond",
+    "instrument": {
+      "type": "fixed",
+      "schedule": {
+        "start": "2025-11-30",
+        "end": "2030-11-30",
+        "months": 6,
+        "calendar": "us_government_bond",
+        "payment_roll": "following",
+        "end_of_month": true
+      },
+      "coupon": 0.035,
+      "face": 1000000,
+      "day_count": "ACT/ACT-ICMA"
+    },
+    "settlement": "2026-01-02",
+    "discount_curve": {
+      "kind": "m2_study",
+      "report": "../../artifacts/completion/curves/2025-12-31.json"
+    }
+  },
+  "discount_provenance": {
+    "kind": "m2_study",
+    "method": "ns",
+    "source_report_sha256": "9eef8f60bd8900b11dd9a0060366b9d04f2707a9147aa5ef59ec6b3b8828b3e6",
+    "dataset_id": "4315ec17009d3c852855a5fbb0937a67ccaf8fe60e545ab5591c735541d3897a",
+    "raw_sha256": "fbf12e16acfdab17077d827bf9efd8e426861e9e6da60570eb67456b4a1299f7",
+    "research_decision": {
+      "status": "research_eligible",
+      "reasons": [],
+      "stability_tested_on_this_date": true,
+      "live_pricing_approved": false
+    },
+    "time_basis": "ACT/365F mapped to synthetic M2 year fractions",
+    "live_pricing_approved": false
+  },
+  "result": {
+    "curve_price": {
+      "settlement": "2026-01-02",
+      "dirty": 993776.5331794363,
+      "accrued": 3173.076923076923,
+      "clean": 990603.4562563595,
+      "dirty_per_100": 99.37765331794364,
+      "clean_per_100": 99.06034562563595
+    },
+    "cashflows": [
+      {
+        "payment": "2026-06-01",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2025-11-30",
+        "accrual_end": "2026-05-31",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2026-11-30",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2026-05-31",
+        "accrual_end": "2026-11-30",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2027-06-01",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2026-11-30",
+        "accrual_end": "2027-05-31",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2027-11-30",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2027-05-31",
+        "accrual_end": "2027-11-30",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2028-05-31",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2027-11-30",
+        "accrual_end": "2028-05-31",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2028-11-30",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2028-05-31",
+        "accrual_end": "2028-11-30",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2029-05-31",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2028-11-30",
+        "accrual_end": "2029-05-31",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2029-11-30",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2029-05-31",
+        "accrual_end": "2029-11-30",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2030-05-31",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2029-11-30",
+        "accrual_end": "2030-05-31",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2030-12-02",
+        "amount": 17500.0,
+        "kind": "coupon",
+        "accrual_start": "2030-05-31",
+        "accrual_end": "2030-11-30",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2030-12-02",
+        "amount": 1000000,
+        "kind": "principal",
+        "accrual_start": null,
+        "accrual_end": null,
+        "accrual_fraction": 0.0
+      }
+    ],
+    "yield_convention": {
+      "frequency": 2,
+      "basis": "ACT/365F",
+      "compounding": "periodic"
+    },
+    "curve_implied_ytm": 0.03704438906751644
+  },
+  "live_pricing_approved": false
+}

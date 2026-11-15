@@ -2,6 +2,15 @@
 
 ## Start here: visible results and Jupyter walkthrough
 
+**M3 pricing is now implemented.** Open the new
+[bond and swap notebook](notebooks/02_M3_Pricing_Walkthrough.ipynb), or its
+[HTML reading copy](notebooks/02_M3_Pricing_Walkthrough.html), for dated cash flows,
+clean/dirty prices, accrued interest, YTM and fixed/floating swaps. It contains
+10 executed code cells and four figures. Read the
+[M3 methodology and acceptance checklist](docs/m3_pricing.md) for conventions,
+benchmarks and scope. Seven bond cases and three swap cases match QuantLib
+within the predeclared tolerances. JSON requests are in `config/pricing/`.
+
 Open [the executed notebook](notebooks/01_M1_M2_Interactive_Walkthrough.ipynb)
 to see saved tables and seven figures immediately. It imports the tested project
 engine, loads the database read-only and lets you change the date and quote shock.
@@ -12,7 +21,22 @@ for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.
 
-## Current status: M1/M2 research milestones closed
+## Release 0.5.0: M1–M3 research milestones delivered
+
+M3 adds its own dated PV, clean/dirty decomposition, bracketed YTM solver and
+basic term-rate swap formulas. QuantLib supplies financial dates/day counts and
+separate benchmark pricing engines. Single/dual curves, historical fixings and
+short/long bond stubs are covered. M2's rejected research curves remain blocked
+by the pricing-request bridge. Next milestone: M4 interest-rate risk.
+
+**185 tests passed, zero skipped**, including actual PostgreSQL. Both notebooks
+passed fresh-kernel execution. See [the M3 verification record](docs/verification_m3_2026-11-15.md).
+
+```powershell
+.\.venv\Scripts\python.exe -m fi_platform price --request config/pricing/fixed_bond.json --output artifacts/my_bond_report.json
+```
+
+## Earlier milestone: M1/M2 research closure
 
 Read the [M1/M2 acceptance checklist and closure report](docs/m1_m2_closure_2026-11-15.md)
 for the current status. Controlled PostgreSQL UPDATE/DELETE/subquery exercises
@@ -43,7 +67,8 @@ PNG/PDF study charts are in `artifacts/completion/` in the full local release.
 Hosted GitHub CI passed all 111 tests on 15 November 2026. The workflow also
 includes a job exercising the supplied Docker Compose service; see
 [GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
-The full pricing/risk/ML/credit/dashboard platform is still future module work.
+General bond/basic swap pricing is now delivered in M3. Risk, ML, credit,
+dashboard and API integration remain future module work.
 
 The Git checkout now also contains the historical databases, archived public
 data, generated study artifacts and portable project PostgreSQL dumps.
@@ -86,7 +111,7 @@ For a single date, use a selected history report from
 .\.venv\Scripts\python.exe -m fi_platform --data-dir data/history curve-report --history-report PATH_FROM_REPLAY_VERIFICATION --date 2025-12-31 --output artifacts/my_single_date
 ```
 
-The output directory must be new or empty. Pricing, rate-risk, VaR, ML, credit,
+The output directory must be new or empty. Rate-risk, VaR, ML, credit,
 dashboard and API remain future work. PostgreSQL integration is verified;
 the numerical layer does not depend on which supported database supplied inputs.
 

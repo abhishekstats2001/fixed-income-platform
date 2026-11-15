@@ -20,7 +20,7 @@ from fi_platform.reporting import export_dataset
 
 
 def parser() -> argparse.ArgumentParser:
-    app = argparse.ArgumentParser(description="Treasury public-data engine (M1 increment)")
+    app = argparse.ArgumentParser(description="Public Treasury data, research curves and dated fixed-income pricing")
     app.add_argument("--database-url", default=None, help="Prefer FI_DATABASE_URL env var for credentials; default SQLite demo")
     app.add_argument("--data-dir", type=Path, default=Path("data"))
     app.add_argument("--rules", type=Path, help="QualityRules JSON; built-in defaults if omitted")
@@ -28,6 +28,9 @@ def parser() -> argparse.ArgumentParser:
     commands = app.add_subparsers(dest="command", required=True)
     commands.add_parser("init-db", help="Apply ordered schema migrations, preserving existing observations")
     commands.add_parser("migrate", help="Apply ordered forward-only schema migrations")
+    pricing = commands.add_parser("price", help="Price a dated bond or fixed/floating swap from an explicit JSON request")
+    pricing.add_argument("--request", type=Path, required=True)
+    pricing.add_argument("--output", type=Path, required=True)
     fetch = commands.add_parser("fetch", help="Fetch and ingest one annual Treasury XML feed")
     fetch.add_argument("--year", type=int, required=True)
     history = commands.add_parser("backfill", help="Download a year range with resumable, checksum-verified annual cache")
@@ -71,6 +74,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     engine = None
     try:
+        if args.command == "price":
+            from fi_platform.pricing.service import run_request
+            result = run_request(args.request,args.output)
+            print(json.dumps(result,indent=2,default=str))
+            return 0
         args.data_dir.mkdir(parents=True, exist_ok=True)
         url = args.database_url or os.environ.get("FI_DATABASE_URL")
         if not url:

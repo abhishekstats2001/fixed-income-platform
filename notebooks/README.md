@@ -1,5 +1,12 @@
 # Jupyter walkthrough — start here
 
+**M3 pricing:** open `02_M3_Pricing_Walkthrough.ipynb` (or the matching `.html`).
+Ten code cells and four plots show actual-date bond cash flows, clean/dirty
+prices, accrued interest, YTM round trips, the M2 research-curve bridge and basic
+fixed/floating swaps. Edit its coupon/yield/curve/swap controls and Run All.
+See [M3 conventions and reproduction](../docs/m3_pricing.md). Use the same kernel
+and dependency setup below. The first M1/M2 notebook remains an earlier walkthrough.
+
 **Pehle results dekho:** open `01_M1_M2_Interactive_Walkthrough.ipynb` in VS Code or
 JupyterLab. All 16 code cells have been executed; tables and seven figures are saved.
 Without Jupyter, open `01_M1_M2_Interactive_Walkthrough.html` in a browser. The HTML

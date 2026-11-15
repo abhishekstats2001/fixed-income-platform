@@ -18,10 +18,12 @@ def main():
     root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser()
     parser.add_argument('--output-dir', type=Path, default=root/'notebooks')
+    parser.add_argument('--notebook', default='01_M1_M2_Interactive_Walkthrough.ipynb')
+    parser.add_argument('--minimum-plots', type=int, default=7)
     parser.add_argument('--date', help='Optional override for a fresh execution; source notebook unchanged unless output-dir is notebooks')
     parser.add_argument('--shock-bps', type=float)
     args = parser.parse_args()
-    source = root/'notebooks/01_M1_M2_Interactive_Walkthrough.ipynb'
+    source = root/'notebooks'/args.notebook
     notebook = nbformat.read(source, as_version=4)
     for cell in notebook.cells:
         if cell.cell_type == 'code':
@@ -54,7 +56,7 @@ def main():
     assert all(c.execution_count is not None for c in code)
     assert not any(o.output_type == 'error' for c in code for o in c.outputs)
     images = sum('image/png' in o.get('data', {}) for c in code for o in c.outputs)
-    assert images >= 7, 'Expected visible plots in the executed walkthrough'
+    assert images >= args.minimum_plots, 'Expected visible plots in the executed walkthrough'
     after = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in immutable_inputs}
     assert before == after, 'Notebook must leave the archived inputs unchanged'
     # Execution timestamps and machine-specific kernel paths are not needed in saved cells.
@@ -77,7 +79,8 @@ def main():
                'input_sha256': before, 'date_override': args.date, 'shock_bps_override': args.shock_bps,
                'notebook': nb_path.name, 'notebook_sha256': hashlib.sha256(nb_path.read_bytes()).hexdigest(),
                'html': html_path.name, 'html_sha256': hashlib.sha256(html_path.read_bytes()).hexdigest()}
-    (output/'execution_receipt.json').write_text(json.dumps(receipt, indent=2), encoding='utf-8')
+    receipt_name = 'execution_receipt.json' if source.name.startswith('01_') else source.stem+'_execution_receipt.json'
+    (output/receipt_name).write_text(json.dumps(receipt, indent=2), encoding='utf-8')
     print(json.dumps(receipt, indent=2))
 
 

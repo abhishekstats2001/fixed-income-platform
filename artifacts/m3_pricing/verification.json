@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-15T13:56:31.142702+00:00",
+  "package_version": "0.5.0",
+  "python": "3.12.15",
+  "quantlib": "1.44",
+  "tolerances": {
+    "bond_price_per_100": 1e-09,
+    "swap_currency_per_1m_notional": 1e-07,
+    "yield_absolute": 1e-10
+  },
+  "bond_benchmarks": [
+    {
+      "case": "regular",
+      "curve_clean": 103.03646104803006,
+      "quantlib_curve_clean": 103.03646104803002,
+      "curve_error_per_100": 4.263256414560601e-14,
+      "yield_price_error_per_100": 7.105427357601002e-14,
+      "recovered_yield": 0.047000000000000146,
+      "accrued": 1.471153846153846
+    },
+    {
+      "case": "short_first",
+      "curve_clean": 103.03933740680623,
+      "quantlib_curve_clean": 103.0393374068062,
+      "curve_error_per_100": 2.842170943040401e-14,
+      "yield_price_error_per_100": 1.2789769243681803e-13,
+      "recovered_yield": 0.04699999999999989,
+      "accrued": 0.9340659340659341
+    },
+    {
+      "case": "long_first",
+      "curve_clean": 102.99949575456128,
+      "quantlib_curve_clean": 102.99949575456128,
+      "curve_error_per_100": 0.0,
+      "yield_price_error_per_100": 9.947598300641403e-14,
+      "recovered_yield": 0.04699999999999993,
+      "accrued": 1.471153846153846
+    },
+    {
+      "case": "short_last",
+      "curve_clean": 102.95121471028685,
+      "quantlib_curve_clean": 102.95121471028685,
+      "curve_error_per_100": 0.0,
+      "yield_price_error_per_100": 8.526512829121202e-14,
+      "recovered_yield": 0.04700000000000007,
+      "accrued": 1.471153846153846
+    },
+    {
+      "case": "long_last",
+      "curve_clean": 103.0046803753939,
+      "quantlib_curve_clean": 103.00468037539387,
+      "curve_error_per_100": 2.842170943040401e-14,
+      "yield_price_error_per_100": 9.947598300641403e-14,
+      "recovered_yield": 0.04699999999999997,
+      "accrued": 1.471153846153846
+    },
+    {
+      "case": "leap_eom",
+      "curve_clean": 102.51519310471213,
+      "quantlib_curve_clean": 102.51519310471214,
+      "curve_error_per_100": -1.4210854715202004e-14,
+      "yield_price_error_per_100": 1.4210854715202004e-13,
+      "recovered_yield": 0.04699999999999633,
+      "accrued": 0.9354619565217391
+    },
+    {
+      "case": "dated_M2_Treasury_research",
+      "curve_clean": 99.06034562563595,
+      "quantlib_curve_clean": 99.06034562563603,
+      "curve_error_per_100": -8.526512829121202e-14,
+      "yield_price_error_per_100": null,
+      "recovered_yield": null,
+      "accrued": 0.3173076923076923
+    }
+  ],
+  "swap_benchmarks": [
+    {
+      "projection_rate": 0.035,
+      "own_npv": -15024.328185418592,
+      "quantlib_npv": -15024.328185418795,
+      "error": 2.0372681319713593e-10,
+      "fair_rate": 0.03666681256909965,
+      "npv_at_fair_rate": 0.0
+    },
+    {
+      "projection_rate": 0.045,
+      "own_npv": 31132.552011271415,
+      "quantlib_npv": 31132.55201127089,
+      "error": 5.238689482212067e-10,
+      "fair_rate": 0.046906840011424464,
+      "npv_at_fair_rate": 0.0
+    },
+    {
+      "projection_rate": -0.005,
+      "own_npv": -198500.89581542887,
+      "quantlib_npv": -198500.89581542904,
+      "error": 1.7462298274040222e-10,
+      "fair_rate": -0.0040379551610556265,
+      "npv_at_fair_rate": 0.0
+    }
+  ],
+  "archived_database_unchanged": true,
+  "database_sha256": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+  "input_labels": "Synthetic instruments/rates except the explicitly identified archived M2 Treasury curve inputs.",
+  "independence": "Own PV/YTM/swap formulas compared with QuantLib pricing engines; date/day-count library is shared and separately checked with hand fixtures.",
+  "script_sha256": "69ef3aa71766b4397be35cfbc3653b9ba27be7fa7632b2108dafb4860a996398",
+  "limitations": [
+    "Plain bullet fixed/zero bonds and basic term-rate fixed/floating swaps.",
+    "Coupon day count and YTM clock are separate; default YTM ACT/365F is not the Treasury auction yield convention.",
+    "No ex-coupon entitlement, optionality, default, amortization, overnight compounding or market OIS calibration.",
+    "M2 Treasury-derived pricing is explicitly research-only, not live approval."
+  ]
+}

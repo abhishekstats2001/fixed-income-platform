@@ -1,0 +1,7 @@
+{
+  "kind": "bond",
+  "instrument": {"type": "zero", "issue": "2025-01-15", "maturity": "2030-01-15", "face": 1000000},
+  "settlement": "2025-03-20",
+  "discount_curve": {"kind": "flat", "reference_date": "2025-03-17", "rate": 0.04},
+  "yield_quote": 0.042
+}

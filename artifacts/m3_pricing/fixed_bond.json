@@ -1,0 +1,154 @@
+{
+  "status": "completed",
+  "module": "M3",
+  "kind": "bond",
+  "input": {
+    "kind": "bond",
+    "instrument": {
+      "type": "fixed",
+      "schedule": {
+        "start": "2025-01-15",
+        "end": "2030-01-15",
+        "months": 6,
+        "calendar": "us_government_bond",
+        "payment_roll": "following"
+      },
+      "coupon": 0.045,
+      "face": 1000000,
+      "day_count": "ACT/ACT-ICMA"
+    },
+    "settlement": "2025-03-20",
+    "discount_curve": {
+      "kind": "flat",
+      "reference_date": "2025-03-17",
+      "rate": 0.04
+    },
+    "yield_quote": 0.042,
+    "yield_convention": {
+      "frequency": 2,
+      "basis": "ACT/365F",
+      "compounding": "periodic"
+    }
+  },
+  "discount_provenance": {
+    "kind": "synthetic_flat",
+    "rate": 0.04,
+    "time_basis": "ACT/365F"
+  },
+  "result": {
+    "curve_price": {
+      "settlement": "2025-03-20",
+      "dirty": 1027712.7351253578,
+      "accrued": 7955.8011049723755,
+      "clean": 1019756.9340203854,
+      "dirty_per_100": 102.77127351253577,
+      "clean_per_100": 101.97569340203853
+    },
+    "cashflows": [
+      {
+        "payment": "2025-07-15",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2025-01-15",
+        "accrual_end": "2025-07-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2026-01-15",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2025-07-15",
+        "accrual_end": "2026-01-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2026-07-15",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2026-01-15",
+        "accrual_end": "2026-07-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2027-01-15",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2026-07-15",
+        "accrual_end": "2027-01-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2027-07-15",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2027-01-15",
+        "accrual_end": "2027-07-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2028-01-18",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2027-07-15",
+        "accrual_end": "2028-01-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2028-07-17",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2028-01-15",
+        "accrual_end": "2028-07-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2029-01-16",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2028-07-15",
+        "accrual_end": "2029-01-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2029-07-16",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2029-01-15",
+        "accrual_end": "2029-07-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2030-01-15",
+        "amount": 22500.0,
+        "kind": "coupon",
+        "accrual_start": "2029-07-15",
+        "accrual_end": "2030-01-15",
+        "accrual_fraction": 0.5
+      },
+      {
+        "payment": "2030-01-15",
+        "amount": 1000000,
+        "kind": "principal",
+        "accrual_start": null,
+        "accrual_end": null,
+        "accrual_fraction": 0.0
+      }
+    ],
+    "yield_convention": {
+      "frequency": 2,
+      "basis": "ACT/365F",
+      "compounding": "periodic"
+    },
+    "curve_implied_ytm": 0.0404026800535114,
+    "yield_quote_price": {
+      "settlement": "2025-03-20",
+      "dirty": 1020716.4647856993,
+      "accrued": 7955.8011049723755,
+      "clean": 1012760.6636807269,
+      "dirty_per_100": 102.07164647856992,
+      "clean_per_100": 101.27606636807269
+    },
+    "recovered_quote_yield": 0.04199999999999991
+  },
+  "live_pricing_approved": false
+}

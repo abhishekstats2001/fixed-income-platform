@@ -7,6 +7,10 @@ withdrawn; work is tracked through demonstrable module outputs, not that estimat
 [acceptance checklist and findings disposition](m1_m2_closure_2026-11-15.md).
 The final SQL exercises and four-date findings investigations are complete.
 
+**M3 pricing complete:** see [the pricing acceptance checklist](m3_pricing.md).
+Release 0.5.0 includes dated bonds, clean/dirty/accrued values, YTM, basic swaps,
+JSON CLI requests, seven bond/three swap benchmarks and an executed M3 notebook.
+
 | Area | Status |
 |---|---|
 | Phase 1 plan | Reviewed; user authorised implementation |
@@ -24,7 +28,8 @@ The final SQL exercises and four-date findings investigations are complete.
 | M1 SQL coverage closure | Controlled INSERT/UPDATE/DELETE, correlated subqueries, savepoint/outer rollback verified on PostgreSQL; all 40,020 archived observations unchanged |
 | M2 findings closure | All four unselected dates freshly investigated with bumps, alternative starts and grid checks; retain rejection under unchanged gates; detailed dispositions delivered |
 | M1/M2 Jupyter walkthrough | Executed notebook with 16 code cells, seven figures, editable date/shock controls and an HTML reading copy; default and March 2020 stress runs verified |
-| M3 pricing | Regular-note benchmark foundation added; general pricing module not yet implemented |
+| M3 pricing | Complete for plain fixed/zero bullet bonds and basic term-rate swaps; schedules/stubs, YTM, single/dual curves, historical fixings and M2 research integration verified |
+| M3 presentation | Ten executed notebook code cells, four figures, HTML, JSON examples, CSV cash flows and benchmark report |
 | M4 interest-rate risk | Not started |
 | M5 market risk | Not started |
 | M6 statistics/time series | Not started |
@@ -34,14 +39,15 @@ The final SQL exercises and four-date findings investigations are complete.
 | M10 credit extension (original module 10) | Not started |
 | API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
 
-See `artifacts/completion/` and `docs/completion_2026-11-15.md` for current
-evidence: 111 tests passed, zero skipped. Prior reports remain historical evidence.
-Hosted CI passed 111 tests on 15 November 2026 in the private GitHub repository.
+Current M3 evidence is in `artifacts/m3_pricing/` and `docs/m3_pricing.md`.
+The local full suite passes 185 tests with zero skipped; both notebooks execute
+successfully in fresh kernels. See `docs/verification_m3_2026-11-15.md`.
+The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.
 The workflow also includes a separate Docker Compose integration job; current
 run status is linked in `docs/github_setup_2026-11-15.md`. Docker/WSL remains
 uninstalled locally. This is not the completed ten-module platform.
 
-M1 infrastructure gaps do not block the pure numerical M2 calculations. The
+The data and numerical layers remain separate. The
 database service supplies versioned inputs; numerical functions have no database
 or dashboard dependency. The completed core algorithms do not establish suitability
 for live trading, regulatory use or actual security valuation.
