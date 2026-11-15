@@ -54,3 +54,15 @@ jobs:
       - name: Stop disposable Compose service
         if: always()
         run: docker compose down --volumes
+  notebook-walkthrough:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install notebook environment
+        run: python -m pip install -r requirements-notebooks-lock.txt
+      - name: Execute walkthrough in a fresh kernel
+        run: python scripts/execute_walkthrough.py --output-dir .tmp/notebook-ci

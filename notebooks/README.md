@@ -1,0 +1,87 @@
+# Jupyter walkthrough — start here
+
+**Pehle results dekho:** open `01_M1_M2_Interactive_Walkthrough.ipynb` in VS Code or
+JupyterLab. All 16 code cells have been executed; tables and seven figures are saved.
+Without Jupyter, open `01_M1_M2_Interactive_Walkthrough.html` in a browser. The HTML
+contains the tables and embedded images; it is a reading copy, not an execution UI.
+
+## Isi laptop par
+
+The project Python environment has the notebook dependencies installed. Select
+the **Fixed Income Platform (Python 3.12)** kernel, or select this interpreter:
+
+`C:\Users\Akumar\source\git-practice\fixed-income-platform\.venv\Scripts\python.exe`
+
+In VS Code, use **Select Kernel** at the notebook's top right. If that environment
+does not appear immediately, reload the notebook window and select the interpreter
+directly. Use **Shift+Enter** for one cell, or **Restart Kernel → Run All** to run
+the notebook from a clean state.
+
+The `.ipynb` must stay inside the extracted project folder for recalculation.
+The delivered notebook package includes its `src/`, `data/` and `artifacts/`.
+Saved outputs remain readable even when a kernel is unavailable. If using only a
+copied notebook with a different working directory, set `PROJECT_ROOT` in its
+first code cell to the complete project directory.
+
+## Controls
+
+Edit the parameter cell near the top, then Run All:
+
+```python
+SELECTED_DATE = '2025-12-31'  # Also try 2020-03-16 or 2022-12-30
+SHOCK_BPS = 25.0            # +25bp = +0.25 percentage point
+SHOCK_TENOR_YEARS = None    # None: parallel shock; 10.0: 10Y quote only
+```
+
+Use a published day from 2010–2025. Holidays and unavailable dates are rejected
+with an explanation. The real-auction section remains on its explicitly stated
+2025 benchmark. Archived 65-date decisions are labeled as saved evidence, while
+the selected-date fit, held-out 5Y test and shock scenario are recalculated.
+
+The seven figure outputs show historical rates, selected inputs, the four curve
+methods, held-out quote errors, shock effects, historical study results and
+solver-start sensitivity. Tables show raw rates, quality findings, model
+parameters, fit errors, discount factors, hypothetical present values and the
+actual Treasury auction quote comparison with QuantLib.
+
+## New machine / fresh clone
+
+Use Python 3.12 and a virtual environment. From the project root:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-notebooks-lock.txt
+.\.venv\Scripts\python.exe -m ipykernel install --user --name fi-platform --display-name "Fixed Income Platform (Python 3.12)"
+.\.venv\Scripts\python.exe -m jupyterlab notebooks/01_M1_M2_Interactive_Walkthrough.ipynb
+```
+
+On Linux/macOS use `.venv/bin/python` in place of the Windows interpreter path.
+The notebook adds the extracted project's `src/` to its import path. It can run
+without an editable install, PostgreSQL service or an internet data download.
+Installing dependencies still needs package access unless they are already cached.
+
+The core application's `requirements-lock.txt` is unchanged. The separate notebook
+lock adds the interactive/execution packages, with platform markers for Windows
+and Linux-specific dependencies.
+
+## Reproduce the executed notebook and HTML
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py
+```
+
+This restarts a fresh kernel using that interpreter, runs the notebook top to
+bottom and replaces its saved outputs/HTML only after a successful execution.
+It leaves historical input files unchanged and records their hashes, the executed
+cell count, plot count and output hashes in `execution_receipt.json`.
+
+For a separate scenario without overwriting the default notebook:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py --date 2020-03-16 --shock-bps -25 --output-dir .tmp/walkthrough_stress
+```
+
+Notebook calculations do not start ingestion, write to the history database,
+modify the 13:00 IST schedule or push anything to GitHub. This walkthrough closes
+the M1/M2 presentation gap; the broader pricing/risk/ML/credit modules remain
+separate future milestones.

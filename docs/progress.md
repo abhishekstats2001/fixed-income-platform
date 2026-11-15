@@ -17,6 +17,7 @@ withdrawn; work is tracked through demonstrable module outputs, not that estimat
 | M1 live publication freshness | 2,180 current-year values loaded; expected/latest date 2026-11-13; no missing due dates |
 | M2 yield curves | First research implementation complete: four methods, synthetic par bootstrap, curve outputs and three-date comparisons |
 | M2 further validation | Completed 65-date study, held-out 5Y, three-regime quote/settings sensitivity, explicit selection gates, one actual auction and QuantLib benchmark; flagged models remain review-required |
+| M1/M2 Jupyter walkthrough | Executed notebook with 16 code cells, seven figures, editable date/shock controls and an HTML reading copy; default and March 2020 stress runs verified |
 | M3 pricing | Regular-note benchmark foundation added; general pricing module not yet implemented |
 | M4 interest-rate risk | Not started |
 | M5 market risk | Not started |

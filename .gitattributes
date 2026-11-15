@@ -4,3 +4,4 @@ data/examples/*.xml -text
 data/** -text
 artifacts/** -text
 docs/deliveries/** -text
+notebooks/** -text

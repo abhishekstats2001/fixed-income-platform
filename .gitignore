@@ -6,6 +6,8 @@ __pycache__/
 pytest-cache-files-*/
 .test-tmp/
 .mplconfig/
+.ipynb_checkpoints/
+.jupyter-runtime/
 *.egg-info/
 .env
 # Project data and evidence snapshots are intentionally versioned.

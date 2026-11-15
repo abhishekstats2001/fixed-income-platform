@@ -1,5 +1,17 @@
 # Fixed Income Quantitative Risk & Model Validation Platform
 
+## Start here: visible results and Jupyter walkthrough
+
+Open [the executed notebook](notebooks/01_M1_M2_Interactive_Walkthrough.ipynb)
+to see saved tables and seven figures immediately. It imports the tested project
+engine, loads the database read-only and lets you change the date and quote shock.
+The matching [HTML reading copy](notebooks/01_M1_M2_Interactive_Walkthrough.html)
+includes embedded plots and does not need a running kernel (download it to view
+locally; GitHub displays HTML source). See [the notebook guide](notebooks/README.md)
+for kernel selection, dependencies, rerunning cells and examples.
+
+Notebook execution is additionally checked on GitHub in a fresh kernel.
+
 ## Current release: 0.4.0 — M1/M2 pending-work verification
 
 **111 tests passed, none skipped**, including real PostgreSQL. Sixteen selected
