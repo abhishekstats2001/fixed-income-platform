@@ -1,0 +1,269 @@
+{
+  "report_id": "e85b5801-8ad6-464b-8d0a-39321fbe77ef",
+  "start_year": 2010,
+  "end_year": 2025,
+  "started_at_utc": "2026-11-14T22:24:35.639936+00:00",
+  "status": "complete",
+  "years": [
+    {
+      "year": 2010,
+      "from_cache": true,
+      "run_id": "90b8543b-158f-4595-bddc-1340904db0a2",
+      "dataset_id": "87a4e426429f3a88525e1bbdafca0d826ac436ee4076c11433ea3ac8253980df",
+      "status": "replayed",
+      "source_rows": 252,
+      "observations": 2520,
+      "valid_observations": 2510,
+      "start_date": "2010-01-04",
+      "end_date": "2010-12-31",
+      "findings": {
+        "empty_curve_row": 1,
+        "missing_value": 10,
+        "stale_candidate": 22
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2011,
+      "from_cache": true,
+      "run_id": "79e788df-806a-441e-a7ec-3896d2d973bd",
+      "dataset_id": "6ead1c09e98f1e8f9c1d7f33f5918a7c642b2c65a671223d17b891d6a55f141f",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2011-01-03",
+      "end_date": "2011-12-30",
+      "findings": {
+        "stale_candidate": 16
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2012,
+      "from_cache": true,
+      "run_id": "bca4edcb-491b-44aa-ac03-2e7adaafcf93",
+      "dataset_id": "dcaa6ea04186a88b0a75ad8ed7d39c0db3151a7df33534c426ca4285e4abfd3e",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2012-01-03",
+      "end_date": "2012-12-31",
+      "findings": {
+        "stale_candidate": 33
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2013,
+      "from_cache": true,
+      "run_id": "592324e6-f895-4614-8fbb-251999c6f592",
+      "dataset_id": "fbab36bbfdb43ce7ff7f8328ee9228a2ec067cacea29d3e66809e749a4247104",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2013-01-02",
+      "end_date": "2013-12-31",
+      "findings": {
+        "stale_candidate": 39
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2014,
+      "from_cache": true,
+      "run_id": "d4984799-4b19-427d-a03a-d8e301ccb7e3",
+      "dataset_id": "3a017a171cc8a6e98f3b0c996cd1ad117c943dd34b680785403d9f6383186fdc",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2014-01-02",
+      "end_date": "2014-12-31",
+      "findings": {
+        "stale_candidate": 28
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2015,
+      "from_cache": true,
+      "run_id": "85b77a13-402d-4eba-a974-35806f655c5f",
+      "dataset_id": "298ef4bfa48ce4dec3321575c29b933a6f6af3501206ad1047a991cf9a022555",
+      "status": "replayed",
+      "source_rows": 251,
+      "observations": 2510,
+      "valid_observations": 2510,
+      "start_date": "2015-01-02",
+      "end_date": "2015-12-31",
+      "findings": {
+        "stale_candidate": 13
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2016,
+      "from_cache": true,
+      "run_id": "8ed05f81-f331-46d0-a7ee-fbdf3c7c337a",
+      "dataset_id": "6bcd65398dc2bba3fe7243f017ab8e62cf9b3af9a265c63d471072bd2e0854d6",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2016-01-04",
+      "end_date": "2016-12-30",
+      "findings": {
+        "stale_candidate": 5
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2017,
+      "from_cache": true,
+      "run_id": "be683716-4a85-4d06-9b36-8359721a7f04",
+      "dataset_id": "27428489629655124f3685883c126ff0e421dfd029868ded14b00937881ea856",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2017-01-03",
+      "end_date": "2017-12-29",
+      "findings": {
+        "stale_candidate": 1
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2018,
+      "from_cache": true,
+      "run_id": "0bd4d2dd-5614-4819-a513-b2b330004478",
+      "dataset_id": "5cd758447383aff5f91e04df7165541c4ad7f6a754f922d34d1685a854dfb737",
+      "status": "replayed",
+      "source_rows": 249,
+      "observations": 2490,
+      "valid_observations": 2490,
+      "start_date": "2018-01-02",
+      "end_date": "2018-12-31",
+      "findings": {
+        "stale_candidate": 3
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2019,
+      "from_cache": true,
+      "run_id": "9615cb52-c8ed-4a51-8b99-5325c956ad1b",
+      "dataset_id": "b1b32d458af0b96b3f83fb87291048804a8e911f5c6015972eeee35988a281db",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2019-01-02",
+      "end_date": "2019-12-31",
+      "findings": {
+        "stale_candidate": 2
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2020,
+      "from_cache": true,
+      "run_id": "7072d9d5-d3dc-40e9-af4c-b09cb1229ced",
+      "dataset_id": "69132c07c35a911c1d3fcae9be90d46a82770556c51557fca26fa92971488413",
+      "status": "replayed",
+      "source_rows": 251,
+      "observations": 2510,
+      "valid_observations": 2510,
+      "start_date": "2020-01-02",
+      "end_date": "2020-12-31",
+      "findings": {
+        "stale_candidate": 22
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2021,
+      "from_cache": true,
+      "run_id": "65a8f5ee-1ef5-45cf-bbc1-82b0538be074",
+      "dataset_id": "3567a7e0a529c1c075cba8e95436dd59d5a7f7f37fc988781dd12817add589e9",
+      "status": "replayed",
+      "source_rows": 251,
+      "observations": 2510,
+      "valid_observations": 2510,
+      "start_date": "2021-01-04",
+      "end_date": "2021-12-31",
+      "findings": {
+        "stale_candidate": 39
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2022,
+      "from_cache": true,
+      "run_id": "3f602f42-d0c4-4a84-8f04-9c0db07eeff9",
+      "dataset_id": "6a28fdb7d15c7905c64855d1ecc2b869b35cb62f9c75fae7594a16071b0a0776",
+      "status": "replayed",
+      "source_rows": 249,
+      "observations": 2490,
+      "valid_observations": 2490,
+      "start_date": "2022-01-03",
+      "end_date": "2022-12-30",
+      "findings": {},
+      "synthetic": false
+    },
+    {
+      "year": 2023,
+      "from_cache": true,
+      "run_id": "d4a2a3e9-adc0-4384-87e4-eafb0296fe0c",
+      "dataset_id": "a5615df53a624d225c9644a4c3383675f6bbc687a2b84fc03b7ec41846a69277",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2023-01-03",
+      "end_date": "2023-12-29",
+      "findings": {
+        "stale_candidate": 1,
+        "large_change": 2
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2024,
+      "from_cache": true,
+      "run_id": "11fbad94-993f-4591-89ac-7bf4289956dd",
+      "dataset_id": "ac5a1326208da3266369f5f1d27a70595e21f0300b1823599ebe6e5f934b999f",
+      "status": "replayed",
+      "source_rows": 250,
+      "observations": 2500,
+      "valid_observations": 2500,
+      "start_date": "2024-01-02",
+      "end_date": "2024-12-31",
+      "findings": {
+        "stale_candidate": 5
+      },
+      "synthetic": false
+    },
+    {
+      "year": 2025,
+      "from_cache": true,
+      "run_id": "b800ea42-ba50-41ae-9f28-9a6df4ee139d",
+      "dataset_id": "4315ec17009d3c852855a5fbb0937a67ccaf8fe60e545ab5591c735541d3897a",
+      "status": "replayed",
+      "source_rows": 249,
+      "observations": 2490,
+      "valid_observations": 2490,
+      "start_date": "2025-01-02",
+      "end_date": "2025-12-31",
+      "findings": {
+        "stale_candidate": 2
+      },
+      "synthetic": false
+    }
+  ],
+  "report_path": "C:\\Users\\Akumar\\source\\git-practice\\fixed-income-platform\\data\\history\\history_reports\\e85b5801-8ad6-464b-8d0a-39321fbe77ef.json",
+  "finished_at_utc": "2026-11-14T22:24:36.823817+00:00",
+  "observations_in_selected_versions": 40020
+}

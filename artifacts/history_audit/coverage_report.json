@@ -1,0 +1,169 @@
+{
+  "generated_at_utc": "2026-11-14T22:24:37.993416+00:00",
+  "history_report_id": "e85b5801-8ad6-464b-8d0a-39321fbe77ef",
+  "start_year": 2010,
+  "end_year": 2025,
+  "selected_dataset_ids": [
+    "87a4e426429f3a88525e1bbdafca0d826ac436ee4076c11433ea3ac8253980df",
+    "6ead1c09e98f1e8f9c1d7f33f5918a7c642b2c65a671223d17b891d6a55f141f",
+    "dcaa6ea04186a88b0a75ad8ed7d39c0db3151a7df33534c426ca4285e4abfd3e",
+    "fbab36bbfdb43ce7ff7f8328ee9228a2ec067cacea29d3e66809e749a4247104",
+    "3a017a171cc8a6e98f3b0c996cd1ad117c943dd34b680785403d9f6383186fdc",
+    "298ef4bfa48ce4dec3321575c29b933a6f6af3501206ad1047a991cf9a022555",
+    "6bcd65398dc2bba3fe7243f017ab8e62cf9b3af9a265c63d471072bd2e0854d6",
+    "27428489629655124f3685883c126ff0e421dfd029868ded14b00937881ea856",
+    "5cd758447383aff5f91e04df7165541c4ad7f6a754f922d34d1685a854dfb737",
+    "b1b32d458af0b96b3f83fb87291048804a8e911f5c6015972eeee35988a281db",
+    "69132c07c35a911c1d3fcae9be90d46a82770556c51557fca26fa92971488413",
+    "3567a7e0a529c1c075cba8e95436dd59d5a7f7f37fc988781dd12817add589e9",
+    "6a28fdb7d15c7905c64855d1ecc2b869b35cb62f9c75fae7594a16071b0a0776",
+    "a5615df53a624d225c9644a4c3383675f6bbc687a2b84fc03b7ec41846a69277",
+    "ac5a1326208da3266369f5f1d27a70595e21f0300b1823599ebe6e5f934b999f",
+    "4315ec17009d3c852855a5fbb0937a67ccaf8fe60e545ab5591c735541d3897a"
+  ],
+  "reference_sha256": "dcb031808e3b28d7202e3e56b38798d7a6a9d89baba9752038a00de7fe75840d",
+  "reference_source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO,DGS6MO,DGS1,DGS2,DGS3,DGS5,DGS7,DGS10,DGS20,DGS30&cosd=2010-01-01&coed=2025-12-31",
+  "reference_retrieved_at_utc": "2026-11-14T22:16:04.298625+00:00",
+  "observations": 40020,
+  "comparable_pairs": 40010,
+  "max_absolute_difference_bps": 0.0,
+  "value_mismatches": 0,
+  "missing_or_unusable_treasury": 0,
+  "missing_reference": 0,
+  "missing_reference_observed_dates": [],
+  "latest_treasury_date": "2025-12-31",
+  "latest_reference_date": "2025-12-31",
+  "annual_coverage": [
+    {
+      "year": 2010,
+      "dates": 252,
+      "observations": 2520,
+      "usable": 2510,
+      "reference_observed_dates": 251
+    },
+    {
+      "year": 2011,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2012,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2013,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2014,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2015,
+      "dates": 251,
+      "observations": 2510,
+      "usable": 2510,
+      "reference_observed_dates": 251
+    },
+    {
+      "year": 2016,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2017,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2018,
+      "dates": 249,
+      "observations": 2490,
+      "usable": 2490,
+      "reference_observed_dates": 249
+    },
+    {
+      "year": 2019,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2020,
+      "dates": 251,
+      "observations": 2510,
+      "usable": 2510,
+      "reference_observed_dates": 251
+    },
+    {
+      "year": 2021,
+      "dates": 251,
+      "observations": 2510,
+      "usable": 2510,
+      "reference_observed_dates": 251
+    },
+    {
+      "year": 2022,
+      "dates": 249,
+      "observations": 2490,
+      "usable": 2490,
+      "reference_observed_dates": 249
+    },
+    {
+      "year": 2023,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2024,
+      "dates": 250,
+      "observations": 2500,
+      "usable": 2500,
+      "reference_observed_dates": 250
+    },
+    {
+      "year": 2025,
+      "dates": 249,
+      "observations": 2490,
+      "usable": 2490,
+      "reference_observed_dates": 249
+    }
+  ],
+  "temporal_findings": {
+    "stale_candidate": 233,
+    "large_change": 2
+  },
+  "cross_year_findings": 3,
+  "rules": {
+    "min_rate": -0.05,
+    "max_rate": 0.3,
+    "stale_run_length": 5,
+    "jump_bps": 50.0
+  },
+  "numeric_tolerance_bps": 1e-06,
+  "status": "consistent_with_reference",
+  "limitations": [
+    "FRED and Treasury share underlying sources; this is not independent economic validation.",
+    "FRED observed dates are a coverage reference, not a certified publication calendar; dates absent from both sources are not detected.",
+    "Revised present-day histories do not reconstruct point-in-time historical vintages.",
+    "Repeated values and large moves are review candidates, not confirmed market-data errors."
+  ]
+}

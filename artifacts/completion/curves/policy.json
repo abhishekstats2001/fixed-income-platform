@@ -1,0 +1,14 @@
+{
+  "version": "research-v1",
+  "max_in_sample_error_bps": 15.0,
+  "max_held_out_error_bps": 25.0,
+  "max_adjacent_forward_change_bps": 25.0,
+  "max_zero_change_for_1bp_quote_bump_bps": 10.0,
+  "max_zero_change_solver_settings_bps": 1.0,
+  "preference_order": [
+    "ns",
+    "nss",
+    "linear",
+    "cubic"
+  ]
+}

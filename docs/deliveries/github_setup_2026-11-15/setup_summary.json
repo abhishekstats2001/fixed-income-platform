@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/abhishekstats2001/fixed-income-platform",
+  "visibility": "private",
+  "branch": "main",
+  "commit": "884c377d0d7385604f482bb3106101dcd0e6ddc2",
+  "workflow_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43707350637",
+  "workflow_conclusion": "success",
+  "jobs": {
+    "compose-smoke": "success",
+    "test": "success"
+  },
+  "full_suite": {
+    "passed": 111,
+    "skipped": 0
+  },
+  "compose_integration_subset": {
+    "passed": 1,
+    "deselected": 110
+  },
+  "daily_ingestion_time": "13:00 IST Monday-Sunday, local Windows task",
+  "docker_verification": "Supplied compose.yaml executed on hosted Ubuntu; Docker not installed locally",
+  "source_zip_sha256": "6d7336c95eafb4f38976dcaa069663433d5f73ac6151ec6fafe38498512865e3",
+  "cloud_sync_verified": false
+}

@@ -1,0 +1,59 @@
+{
+  "verified_at_utc": "2026-11-13T09:19:30.089537+00:00",
+  "python": "3.12.15",
+  "backend": "SQLite",
+  "first_run": {
+    "run_id": "4017c012-d122-4120-bc7b-35c4f9e6be4f",
+    "dataset_id": "a0070459e706247d821481eecd37333d96fa43c1b2a13abb535c1437e4b7e02c",
+    "status": "completed",
+    "source_rows": 249,
+    "observations": 2490,
+    "valid_observations": 2490,
+    "start_date": "2025-01-02",
+    "end_date": "2025-12-31",
+    "findings": {
+      "stale_candidate": 2
+    },
+    "synthetic": false
+  },
+  "replay": {
+    "run_id": "a99188af-f8ca-4def-90e7-44404aee7dbd",
+    "dataset_id": "a0070459e706247d821481eecd37333d96fa43c1b2a13abb535c1437e4b7e02c",
+    "status": "replayed",
+    "source_rows": 249,
+    "observations": 2490,
+    "valid_observations": 2490,
+    "start_date": "2025-01-02",
+    "end_date": "2025-12-31",
+    "findings": {
+      "stale_candidate": 2
+    },
+    "synthetic": false
+  },
+  "database_summary": {
+    "counts": {
+      "dataset_versions": 1,
+      "observations": 2490,
+      "quality_findings": 2,
+      "ingestion_runs": 2
+    },
+    "datasets": [
+      {
+        "dataset_id": "a0070459e706247d821481eecd37333d96fa43c1b2a13abb535c1437e4b7e02c",
+        "expected_year": 2025,
+        "is_synthetic": false,
+        "retrieved_at": "2026-11-13 09:19:29.878500"
+      }
+    ]
+  },
+  "replay_preserved_observation_count": true,
+  "exports": {
+    "observations_csv": "artifacts\\demo_1b67386c\\exports\\a0070459e706247d821481eecd37333d96fa43c1b2a13abb535c1437e4b7e02c_observations.csv",
+    "findings_csv": "artifacts\\demo_1b67386c\\exports\\a0070459e706247d821481eecd37333d96fa43c1b2a13abb535c1437e4b7e02c_findings.csv"
+  },
+  "limitations": [
+    "PostgreSQL integration has not been executed locally.",
+    "No verified full-year publication calendar was supplied; full-date coverage is not certified.",
+    "Repeated-value flags are review candidates, not confirmed stale market data."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "calendar": "QuantLib-1.44-US-GovernmentBond",
+  "expected_dates": 4001,
+  "usable_observed_dates": 4001,
+  "missing": [],
+  "unexpected": [],
+  "status": "matched",
+  "independent_of_observed_dates": true,
+  "treasury_certified_calendar": false,
+  "source": "https://github.com/lballabio/QuantLib/blob/master/ql/time/calendars/unitedstates.cpp",
+  "current_schedule_reference": "https://www.sifma.org/resources/general/holiday-schedule",
+  "note": "QuantLib government-bond rules include historical exceptional closures. Early closes still count as publication days. Future unexpected closures require calendar review."
+}

@@ -1,2 +1,6 @@
 # Preserve the archived public response byte-for-byte on every platform.
 data/examples/*.xml -text
+# Evidence checksums refer to original bytes, including JSON/CSV/XML receipts.
+data/** -text
+artifacts/** -text
+docs/deliveries/** -text

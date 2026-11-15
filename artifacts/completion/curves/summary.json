@@ -1,0 +1,93 @@
+{
+  "created_at": "2026-11-15T10:32:36.718070+00:00",
+  "dates": 65,
+  "quarter_ends": 64,
+  "stress_dates": [
+    "2020-03-16",
+    "2022-12-30",
+    "2025-12-31"
+  ],
+  "policy": {
+    "version": "research-v1",
+    "max_in_sample_error_bps": 15.0,
+    "max_held_out_error_bps": 25.0,
+    "max_adjacent_forward_change_bps": 25.0,
+    "max_zero_change_for_1bp_quote_bump_bps": 10.0,
+    "max_zero_change_solver_settings_bps": 1.0,
+    "preference_order": [
+      "ns",
+      "nss",
+      "linear",
+      "cubic"
+    ]
+  },
+  "metrics": {
+    "linear": {
+      "held_out_5y_rmse_bps": 6.897602705065228,
+      "held_out_5y_max_abs_bps": 14.500000000000103,
+      "decision_counts": {
+        "review_required": 62,
+        "research_eligible": 3
+      },
+      "review_reasons": {
+        "forward_roughness": 62
+      }
+    },
+    "cubic": {
+      "held_out_5y_rmse_bps": 6.897602705065228,
+      "held_out_5y_max_abs_bps": 14.500000000000103,
+      "decision_counts": {
+        "research_eligible": 58,
+        "review_required": 7
+      },
+      "review_reasons": {
+        "forward_roughness": 7
+      }
+    },
+    "ns": {
+      "held_out_5y_rmse_bps": 4.094755810706609,
+      "held_out_5y_max_abs_bps": 11.520552414408524,
+      "decision_counts": {
+        "research_eligible": 40,
+        "review_required": 25
+      },
+      "review_reasons": {
+        "negative_forward_needs_contextual_review": 9,
+        "weak_parameter_identification": 14,
+        "in_sample_error_above_limit": 5,
+        "parameter_bound": 1,
+        "forward_roughness": 2
+      }
+    },
+    "nss": {
+      "held_out_5y_rmse_bps": 3.2769703601651603,
+      "held_out_5y_max_abs_bps": 10.24839583469439,
+      "decision_counts": {
+        "research_eligible": 29,
+        "review_required": 36
+      },
+      "review_reasons": {
+        "weak_parameter_identification": 16,
+        "negative_forward_needs_contextual_review": 14,
+        "parameter_bound": 13,
+        "forward_roughness": 2,
+        "solver_settings_sensitivity": 2,
+        "in_sample_error_above_limit": 2
+      }
+    }
+  },
+  "selection_counts": {
+    "ns": 40,
+    "cubic": 13,
+    "nss": 7,
+    "none": 4,
+    "linear": 1
+  },
+  "scope": "64 quarter ends plus March 2020 stress; cross-sectional held-out 5Y, not future-return forecasting",
+  "limitations": [
+    "Sparse quotes and synthetic coupon assumptions remain.",
+    "Sensitivity sampled on three regimes, not every historical day.",
+    "Policy thresholds are declared research tolerances, not regulatory standards.",
+    "No live-pricing approval."
+  ]
+}

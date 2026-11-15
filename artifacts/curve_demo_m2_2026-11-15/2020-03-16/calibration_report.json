@@ -1,0 +1,237 @@
+{
+  "created_at_utc": "2026-11-14T22:38:08.029172+00:00",
+  "package_version": "0.3.0",
+  "environment": {
+    "python": "3.12.15",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "date": "2020-03-16",
+    "dataset_id": "69132c07c35a911c1d3fcae9be90d46a82770556c51557fca26fa92971488413",
+    "raw_sha256": "0497f6bb8cb7b2b79cf4b33db2cf5baa10936ab16813cd2c98649ccf0f2f0315",
+    "history_report_id": "e85b5801-8ad6-464b-8d0a-39321fbe77ef",
+    "times": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      7.0,
+      10.0,
+      20.0,
+      30.0
+    ],
+    "par_rates": [
+      0.0024,
+      0.0029,
+      0.0029,
+      0.0036,
+      0.0043,
+      0.0049,
+      0.0067,
+      0.0073,
+      0.011,
+      0.0134
+    ],
+    "input_quality_findings": []
+  },
+  "conventions": {
+    "instrument_type": "synthetic unit-par fixed-coupon instruments; not observed security prices",
+    "input_rates": "decimal annual Treasury par quotes used as idealised par coupon rates",
+    "time_basis": "idealised year fractions = tenor_months / 12; no actual settlement/calendar",
+    "coupon_schedule": "semiannual with final stub; <=6M is one simple-accrual payment",
+    "bootstrap_gap_fill": "linear interpolation of par quotes onto semiannual maturities",
+    "interpolation_variable": "continuous zero rates derived from bootstrapped discount factors",
+    "short_end_interpolation": "flat zero rate from t=0 to the first 3M node",
+    "cubic_boundary": "natural spline; second derivative zero at first/last positive nodes",
+    "zero_compounding": "continuous",
+    "spot_display_compounding": "nominal semiannual",
+    "forward_compounding": "continuous, finite 3M interval",
+    "extrapolation": "disabled after final supplied maturity",
+    "parametric_objective": "equal-weight original par-quote residuals in basis points"
+  },
+  "methods": {
+    "ns": {
+      "family": "ns",
+      "objective": "equal-weight par-quote residuals in basis points",
+      "parameters": [
+        0.025249010862497857,
+        -0.022846473702619944,
+        -3.940468956567562e-08,
+        18.53183839768108
+      ],
+      "parameter_order": [
+        "beta0",
+        "beta1",
+        "beta2",
+        "tau1"
+      ],
+      "rmse_bps": 2.243347485873569,
+      "max_abs_error_bps": 4.94459884900874,
+      "successful_starts": 5,
+      "total_starts": 5,
+      "successful_start_rmse_bps": [
+        2.2433474860360754,
+        2.2433474863396405,
+        2.2433474860711353,
+        2.2433474858816433,
+        2.243347485873569
+      ],
+      "best_nfev": 26,
+      "solver_message": "`xtol` termination condition is satisfied.",
+      "parameter_at_bound": false,
+      "jacobian_condition_number": 6745149209.896852,
+      "weak_identification_warning": true,
+      "bounds_lower": [
+        -0.1,
+        -0.5,
+        -0.5,
+        0.05
+      ],
+      "bounds_upper": [
+        0.3,
+        0.5,
+        0.5,
+        40
+      ],
+      "global_optimum_guaranteed": false,
+      "discount_at_zero": 1.0,
+      "min_discount": 0.6583831634243315,
+      "max_discount": 1.0,
+      "all_sampled_discounts_positive": true,
+      "minimum_sampled_forward_cc": 0.0024179404915543497,
+      "maximum_sampled_forward_cc": 0.020719388606528288,
+      "negative_forward_intervals": 0,
+      "minimum_forward_within_quote_support_cc": 0.0027238697016567443,
+      "maximum_adjacent_forward_change_bps": 0.3077897290032711,
+      "diagnostic_grid_intervals": 1200,
+      "arbitrage_free_certified": false,
+      "review_flags": [
+        "poorly_conditioned_parameter_fit"
+      ]
+    },
+    "nss": {
+      "family": "nss",
+      "objective": "equal-weight par-quote residuals in basis points",
+      "parameters": [
+        0.0023164527212166277,
+        -0.07468577102626883,
+        0.07693168546245757,
+        0.04992777922569809,
+        0.050000000000003826,
+        39.99999999999999
+      ],
+      "parameter_order": [
+        "beta0",
+        "beta1",
+        "beta2",
+        "beta3",
+        "tau1",
+        "tau2"
+      ],
+      "rmse_bps": 2.1804272934653484,
+      "max_abs_error_bps": 4.930354700579311,
+      "successful_starts": 8,
+      "total_starts": 8,
+      "successful_start_rmse_bps": [
+        2.204488002673805,
+        2.2044880026745597,
+        2.204488002784537,
+        2.214400776283867,
+        2.2144002447829263,
+        2.214400552241306,
+        2.1804272934653484,
+        2.21440080520481
+      ],
+      "best_nfev": 44,
+      "solver_message": "`ftol` termination condition is satisfied.",
+      "parameter_at_bound": true,
+      "jacobian_condition_number": 319970.61499260244,
+      "weak_identification_warning": false,
+      "bounds_lower": [
+        -0.1,
+        -0.5,
+        -0.5,
+        -0.5,
+        0.05,
+        0.05
+      ],
+      "bounds_upper": [
+        0.3,
+        0.5,
+        0.5,
+        0.5,
+        40,
+        40
+      ],
+      "global_optimum_guaranteed": false,
+      "discount_at_zero": 1.0,
+      "min_discount": 0.6597976121362908,
+      "max_discount": 1.001227465979292,
+      "all_sampled_discounts_positive": true,
+      "minimum_sampled_forward_cc": -0.04256198034051332,
+      "maximum_sampled_forward_cc": 0.02000276800390502,
+      "negative_forward_intervals": 2,
+      "minimum_forward_within_quote_support_cc": 0.002948805876305403,
+      "maximum_adjacent_forward_change_bps": 360.55430328108133,
+      "diagnostic_grid_intervals": 1200,
+      "arbitrage_free_certified": false,
+      "review_flags": [
+        "calibrated_parameter_at_bound",
+        "negative_implied_forwards_require_contextual_review_not_automatic_arbitrage_failure"
+      ]
+    },
+    "linear": {
+      "method": "linear",
+      "rmse_bps": 6.047306125269793e-13,
+      "max_abs_error_bps": 1.3053794156725473e-12,
+      "bootstrap_nodes": 61,
+      "note": "In-sample node repricing follows construction; this is not evidence of superior out-of-sample accuracy.",
+      "discount_at_zero": 1.0,
+      "min_discount": 0.6570868546594065,
+      "max_discount": 1.0,
+      "all_sampled_discounts_positive": true,
+      "minimum_sampled_forward_cc": 0.002399280287866954,
+      "maximum_sampled_forward_cc": 0.02263676237104568,
+      "negative_forward_intervals": 0,
+      "minimum_forward_within_quote_support_cc": 0.0028978995302051678,
+      "maximum_adjacent_forward_change_bps": 49.894295818496204,
+      "diagnostic_grid_intervals": 1200,
+      "arbitrage_free_certified": false,
+      "review_flags": []
+    },
+    "cubic": {
+      "method": "cubic",
+      "rmse_bps": 6.047306125269793e-13,
+      "max_abs_error_bps": 1.3053794156725473e-12,
+      "bootstrap_nodes": 61,
+      "note": "In-sample node repricing follows construction; this is not evidence of superior out-of-sample accuracy.",
+      "discount_at_zero": 1.0,
+      "min_discount": 0.6570868546594065,
+      "max_discount": 1.0,
+      "all_sampled_discounts_positive": true,
+      "minimum_sampled_forward_cc": 0.002399280287866954,
+      "maximum_sampled_forward_cc": 0.022647979509750237,
+      "negative_forward_intervals": 0,
+      "minimum_forward_within_quote_support_cc": 0.002598208558746594,
+      "maximum_adjacent_forward_change_bps": 6.571740568849277,
+      "diagnostic_grid_intervals": 1200,
+      "arbitrage_free_certified": false,
+      "review_flags": []
+    }
+  },
+  "status": "completed_with_review_flags",
+  "approved_for_live_pricing": false,
+  "methodology_version": "synthetic-par-curves-v1",
+  "input_hash": "e828243e55bf5c4c4ac61cf74accc0cb2dffd77963e31d378cf4d803685dada8",
+  "limitations": [
+    "Published Treasury par yields are not individual-security prices or OIS quotes.",
+    "Synthetic coupon schedules omit actual settlement/day-count/business-day conventions.",
+    "Linear/cubic methods depend on interpolated par quotes at unobserved semiannual maturities.",
+    "NS/NSS calibration is bounded multistart local optimisation; parameters may be weakly identified.",
+    "Positive discount factors and in-sample fit do not certify absence of arbitrage.",
+    "No out-of-sample superiority or agreement with an actual OIS/swap curve is claimed."
+  ]
+}

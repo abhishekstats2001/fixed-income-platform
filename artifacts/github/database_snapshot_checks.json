@@ -1,0 +1,22 @@
+[
+  {
+    "path": "data/demo.db",
+    "quick_check": "ok"
+  },
+  {
+    "path": "data/history/demo.db",
+    "quick_check": "ok"
+  },
+  {
+    "path": "data/operations/monitor.db",
+    "quick_check": "ok"
+  },
+  {
+    "path": "artifacts/demo_1b67386c/demo.db",
+    "quick_check": "ok"
+  },
+  {
+    "path": "artifacts/live_fetch/demo.db",
+    "quick_check": "ok"
+  }
+]

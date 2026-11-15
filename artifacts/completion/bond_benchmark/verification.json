@@ -1,0 +1,93 @@
+{
+  "cusip": "91282CPL9",
+  "source_url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20251124_3.pdf",
+  "source_sha256": "93e0e509c41b4365fc9498024394e3f727e372e96cf06bcff60dc8e0522396a9",
+  "quantlib_version": "1.44",
+  "dated_date": "2025-11-30",
+  "settlement": "2025-12-01",
+  "maturity": "2027-11-30",
+  "coupon": 0.03375,
+  "auction_yield": 0.03489,
+  "published_clean_per_100": 99.781736,
+  "published_accrued_per_1000": 0.09272,
+  "own_quote_price": {
+    "clean": 99.7817361713186,
+    "dirty": 99.79100814934057,
+    "accrued": 0.009271978021978022,
+    "coupon_dates": [
+      "2026-05-31",
+      "2026-11-30",
+      "2027-05-31",
+      "2027-11-30"
+    ],
+    "first_period": "treasury_simple",
+    "convention": "Actual/Actual coupon-period accrual; nominal semiannual YTM; unadjusted coupon dates for quoted yield"
+  },
+  "quantlib_compound_clean": 99.78181725712595,
+  "own_compound_clean": 99.78181725712598,
+  "quantlib_accrued": 0.009271978021985205,
+  "status": "passed",
+  "fractional_period_note": "Treasury auction uses simple first-fraction discounting; QuantLib Compounded uses fractional powers. Matched under their respective conventions.",
+  "dated_curve_prices": {
+    "linear": {
+      "clean": 99.84510118785819,
+      "quantlib_clean": 99.84510118785816,
+      "library_error": 2.842170943040401e-14,
+      "difference_from_auction_price": 0.06336518785819578
+    },
+    "cubic": {
+      "clean": 99.84784690198947,
+      "quantlib_clean": 99.84784690198946,
+      "library_error": 1.4210854715202004e-14,
+      "difference_from_auction_price": 0.06611090198947522
+    },
+    "ns": {
+      "clean": 99.81793008155259,
+      "quantlib_clean": 99.81793008155255,
+      "library_error": 4.263256414560601e-14,
+      "difference_from_auction_price": 0.03619408155259407
+    },
+    "nss": {
+      "clean": 99.83017945037716,
+      "quantlib_clean": 99.83017945037713,
+      "library_error": 2.842170943040401e-14,
+      "difference_from_auction_price": 0.0484434503771638
+    }
+  },
+  "curve_input": {
+    "date": "2025-11-24",
+    "dataset_id": "4315ec17009d3c852855a5fbb0937a67ccaf8fe60e545ab5591c735541d3897a",
+    "raw_sha256": "fbf12e16acfdab17077d827bf9efd8e426861e9e6da60570eb67456b4a1299f7",
+    "history_report_id": "e85b5801-8ad6-464b-8d0a-39321fbe77ef",
+    "times": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      7.0,
+      10.0,
+      20.0,
+      30.0
+    ],
+    "par_rates": [
+      0.0391,
+      0.0376,
+      0.0361,
+      0.0346,
+      0.0349,
+      0.0361,
+      0.038,
+      0.0404,
+      0.0464,
+      0.0468
+    ],
+    "input_quality_findings": []
+  },
+  "scope": "One real auction instrument; quote formula and four dated-curve valuations independently checked.",
+  "limitations": [
+    "Auction yield and closing par curves are different observations; residuals are not required to vanish.",
+    "No OIS/swap calibration or general odd-coupon/security master implementation is claimed."
+  ]
+}

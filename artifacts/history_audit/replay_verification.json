@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-11-14T22:24:38.454032+00:00",
+  "before": {
+    "dataset_versions": 31,
+    "observations": 77520,
+    "quality_findings": 455,
+    "ingestion_runs": 32
+  },
+  "after": {
+    "dataset_versions": 31,
+    "observations": 77520,
+    "quality_findings": 455,
+    "ingestion_runs": 48
+  },
+  "all_years_replayed_from_cache": true,
+  "history_report": "data\\history\\history_reports\\e85b5801-8ad6-464b-8d0a-39321fbe77ef.json",
+  "selected_observations": 40020,
+  "matched_reference_values": 40010,
+  "reference_status": "consistent_with_reference"
+}

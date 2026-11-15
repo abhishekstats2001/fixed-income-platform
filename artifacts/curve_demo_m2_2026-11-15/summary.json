@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "date": "2020-03-16",
+      "output": "artifacts\\curve_demo_m2_2026-11-15\\2020-03-16",
+      "dataset_id": "69132c07c35a911c1d3fcae9be90d46a82770556c51557fca26fa92971488413",
+      "rmse_bps": {
+        "ns": 2.243347485873569,
+        "nss": 2.1804272934653484,
+        "linear": 6.047306125269793e-13,
+        "cubic": 6.047306125269793e-13
+      },
+      "status": "completed_with_review_flags",
+      "review_flags": {
+        "ns": [
+          "poorly_conditioned_parameter_fit"
+        ],
+        "nss": [
+          "calibrated_parameter_at_bound",
+          "negative_implied_forwards_require_contextual_review_not_automatic_arbitrage_failure"
+        ]
+      }
+    },
+    {
+      "date": "2022-12-30",
+      "output": "artifacts\\curve_demo_m2_2026-11-15\\2022-12-30",
+      "dataset_id": "6a28fdb7d15c7905c64855d1ecc2b869b35cb62f9c75fae7594a16071b0a0776",
+      "rmse_bps": {
+        "ns": 8.335231904573012,
+        "nss": 5.1493545924339115,
+        "linear": 7.473417450352272e-13,
+        "cubic": 7.473417450352272e-13
+      },
+      "status": "completed",
+      "review_flags": {}
+    },
+    {
+      "date": "2025-12-31",
+      "output": "artifacts\\curve_demo_m2_2026-11-15\\2025-12-31",
+      "dataset_id": "4315ec17009d3c852855a5fbb0937a67ccaf8fe60e545ab5591c735541d3897a",
+      "rmse_bps": {
+        "ns": 3.7722986367575495,
+        "nss": 2.8238097886336977,
+        "linear": 1.5936813088446094e-12,
+        "cubic": 1.5936813088446094e-12
+      },
+      "status": "completed_with_review_flags",
+      "review_flags": {
+        "nss": [
+          "poorly_conditioned_parameter_fit"
+        ]
+      }
+    }
+  ],
+  "selection": "Three preselected illustrative dates; not a full-history performance study",
+  "units": "Fit errors in basis points; all curve CSV rates are decimals",
+  "synthetic_conventions": true
+}

@@ -19,9 +19,12 @@ includes a job exercising the supplied Docker Compose service; see
 [GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
 The full pricing/risk/ML/credit/dashboard platform is still future module work.
 
-The Git checkout contains source, tests, documentation and one public XML sample.
-Historical databases and generated study artifacts are included in the saved
-OneDrive release, not committed to Git. The local daily task runs at 13:00 IST;
+The Git checkout now also contains the historical databases, archived public
+data, generated study artifacts and portable project PostgreSQL dumps.
+Earlier delivery ZIPs are attached to the
+[project archive release](https://github.com/abhishekstats2001/fixed-income-platform/releases/tag/project-archive-2026-11-15).
+See [the archive inventory](docs/project_archive_2026-11-15.md) for coverage.
+The local daily task runs at 13:00 IST;
 GitHub Actions runs tests on pushes and pull requests.
 
 ## Earlier release: 0.3.0 — M2 research yield curves

@@ -1,0 +1,10 @@
+{
+  "attempt_id": "70c98942-b84e-48ac-b63b-4f92e9a7cf7d",
+  "year": 2025,
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025",
+  "started_at_utc": "2026-11-14T22:17:45.054386+00:00",
+  "status": "downloaded",
+  "raw_sha256": "fbf12e16acfdab17077d827bf9efd8e426861e9e6da60570eb67456b4a1299f7",
+  "bytes": 345104,
+  "finished_at_utc": "2026-11-14T22:17:45.806322+00:00"
+}

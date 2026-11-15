@@ -1,0 +1,22 @@
+[
+  {
+    "file": "Fixed_Income_Platform_GitHub_2026-11-15.zip",
+    "sha256": "6d7336c95eafb4f38976dcaa069663433d5f73ac6151ec6fafe38498512865e3"
+  },
+  {
+    "file": "github_run.json",
+    "sha256": "9d21c159c8fcf77126e36973d1656cd6b62a8c14e217d0099f2c9def3fd35529"
+  },
+  {
+    "file": "GitHub_Setup_2026-11-15.md",
+    "sha256": "1c875f753cf591175b7231324a575abf96deba8dce924a67c2a3300c180f4d95"
+  },
+  {
+    "file": "setup_summary.json",
+    "sha256": "df6743725e23b247fbd85e2afbb774cfc971230f456364e392880c062ecf5cfc"
+  },
+  {
+    "file": "test_summary.txt",
+    "sha256": "09f0f29b8821e8759c58b211e4acef47f9c09d823a110d84fd77f299d5a1aef7"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "attempt_id": "4c25b92e-f200-4752-8007-743407941090",
+  "year": 2013,
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2013",
+  "started_at_utc": "2026-11-14T22:17:33.980389+00:00",
+  "status": "downloaded",
+  "raw_sha256": "3dc3d9f1d21da64640a6940d19bad4313da172496bb58fa9768b0ac9f27a9d48",
+  "bytes": 347673,
+  "finished_at_utc": "2026-11-14T22:17:34.718567+00:00"
+}

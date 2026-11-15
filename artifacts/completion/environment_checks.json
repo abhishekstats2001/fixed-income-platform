@@ -1,0 +1,7 @@
+{
+  "checked_on": "2026-11-15",
+  "github": {"status": "blocked", "evidence": "gh auth status: not logged into any GitHub hosts; git remote -v: no remote", "published": false},
+  "docker": {"status": "blocked", "evidence": "Docker command and Docker Desktop executable absent; wsl --status: Windows Subsystem for Linux is not installed", "container_execution_verified": false},
+  "postgres": {"status": "verified", "backend": "native Windows PostgreSQL 17.12", "bind": "127.0.0.1:55432", "password_in_release": false},
+  "approval_rejection": false
+}

@@ -1,0 +1,5 @@
+{
+  "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO,DGS6MO,DGS1,DGS2,DGS3,DGS5,DGS7,DGS10,DGS20,DGS30&cosd=2010-01-01&coed=2025-12-31",
+  "retrieved_at_utc": "2026-11-14T22:16:04.298625+00:00",
+  "sha256": "dcb031808e3b28d7202e3e56b38798d7a6a9d89baba9752038a00de7fe75840d"
+}

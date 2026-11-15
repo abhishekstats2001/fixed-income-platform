@@ -1,5 +1,10 @@
 # GitHub setup — 15 November 2026
 
+Later same-day update: the user requested the remaining project deliverables
+on GitHub. Historical data and evidence are now versioned, and earlier ZIPs are
+release assets. See [the archive inventory](project_archive_2026-11-15.md).
+The source-only delivery descriptions below record the initial setup snapshot.
+
 Private repository: https://github.com/abhishekstats2001/fixed-income-platform
 
 Default branch: `main`. This project has its own Git repository inside

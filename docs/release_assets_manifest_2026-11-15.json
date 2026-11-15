@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Fixed_Income_Platform_GitHub_2026-11-15.zip",
+    "bytes": 118987,
+    "sha256": "6d7336c95eafb4f38976dcaa069663433d5f73ac6151ec6fafe38498512865e3"
+  },
+  {
+    "name": "Fixed_Income_Platform_GitHub_Setup_2026-11-15.zip",
+    "bytes": 110537,
+    "sha256": "d4916664b79572fdc0c3c3eaa7998eb4779ee4d99a69493ee254579c3476e83b"
+  },
+  {
+    "name": "Fixed_Income_Platform_M1_2026-11-13.zip",
+    "bytes": 247959,
+    "sha256": "27d711a2a04d86f002462b4c7cd4453b9ce59a8573d9fdc55d894634c50cf141"
+  },
+  {
+    "name": "Fixed_Income_Platform_M1_2026-11-15.zip",
+    "bytes": 3374027,
+    "sha256": "bf6bcf61c89dd19ba053f4ee529a2ddda2e53b7ad65c9150e1b8d0995fdb0d39"
+  },
+  {
+    "name": "Fixed_Income_Platform_M1_M2_Validated_2026-11-15.zip",
+    "bytes": 5095938,
+    "sha256": "da3ae0361460b06629536e1dadc2d6e1e268bde26501e4f9f8dc6260950c2ec8"
+  },
+  {
+    "name": "Fixed_Income_Platform_M2_2026-11-15.zip",
+    "bytes": 4287914,
+    "sha256": "bb5065a8f5ebc6a5628489fa5344d94322beb0245a6472f5ce6098349f451ccf"
+  }
+]

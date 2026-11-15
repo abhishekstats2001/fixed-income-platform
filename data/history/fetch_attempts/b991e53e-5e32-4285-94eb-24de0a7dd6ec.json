@@ -1,0 +1,10 @@
+{
+  "attempt_id": "b991e53e-5e32-4285-94eb-24de0a7dd6ec",
+  "year": 2010,
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2010",
+  "started_at_utc": "2026-11-14T22:20:33.448332+00:00",
+  "status": "downloaded",
+  "raw_sha256": "3ee9172e2d6942f0dc4656927c918d359644c61c7f8f1cb1a55610c6a45e31af",
+  "bytes": 349887,
+  "finished_at_utc": "2026-11-14T22:20:34.324135+00:00"
+}

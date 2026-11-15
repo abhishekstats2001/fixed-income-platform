@@ -1,0 +1,450 @@
+{
+  "date": "2020-03-16",
+  "inputs": {
+    "date": "2020-03-16",
+    "dataset_id": "69132c07c35a911c1d3fcae9be90d46a82770556c51557fca26fa92971488413",
+    "raw_sha256": "0497f6bb8cb7b2b79cf4b33db2cf5baa10936ab16813cd2c98649ccf0f2f0315",
+    "history_report_id": "e85b5801-8ad6-464b-8d0a-39321fbe77ef",
+    "times": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      7.0,
+      10.0,
+      20.0,
+      30.0
+    ],
+    "par_rates": [
+      0.0024,
+      0.0029,
+      0.0029,
+      0.0036,
+      0.0043,
+      0.0049,
+      0.0067,
+      0.0073,
+      0.011,
+      0.0134
+    ],
+    "input_quality_findings": []
+  },
+  "in_sample": {
+    "ns": {
+      "family": "ns",
+      "objective": "equal-weight par-quote residuals in basis points",
+      "parameters": [
+        0.025249010862497857,
+        -0.022846473702619944,
+        -3.940468956567562e-08,
+        18.53183839768108
+      ],
+      "parameter_order": [
+        "beta0",
+        "beta1",
+        "beta2",
+        "tau1"
+      ],
+      "rmse_bps": 2.243347485873569,
+      "max_abs_error_bps": 4.94459884900874,
+      "successful_starts": 5,
+      "total_starts": 5,
+      "successful_start_rmse_bps": [
+        2.2433474860360754,
+        2.2433474863396405,
+        2.2433474860711353,
+        2.2433474858816433,
+        2.243347485873569
+      ],
+      "best_nfev": 26,
+      "solver_message": "`xtol` termination condition is satisfied.",
+      "parameter_at_bound": false,
+      "jacobian_condition_number": 6745149209.896852,
+      "weak_identification_warning": true,
+      "bounds_lower": [
+        -0.1,
+        -0.5,
+        -0.5,
+        0.05
+      ],
+      "bounds_upper": [
+        0.3,
+        0.5,
+        0.5,
+        40
+      ],
+      "global_optimum_guaranteed": false,
+      "discount_at_zero": 1.0,
+      "min_discount": 0.6583831634243315,
+      "max_discount": 1.0,
+      "all_sampled_discounts_positive": true,
+      "minimum_sampled_forward_cc": 0.0024179404915543497,
+      "maximum_sampled_forward_cc": 0.020719388606528288,
+      "negative_forward_intervals": 0,
+      "minimum_forward_within_quote_support_cc": 0.0027238697016567443,
+      "maximum_adjacent_forward_change_bps": 0.3077897290032711,
+      "diagnostic_grid_intervals": 1200,
+      "arbitrage_free_certified": false,
+      "review_flags": [
+        "poorly_conditioned_parameter_fit"
+      ]
+    },
+    "nss": {
+      "family": "nss",
+      "objective": "equal-weight par-quote residuals in basis points",
+      "parameters": [
+        0.0023164527212166277,
+        -0.07468577102626883,
+        0.07693168546245757,
+        0.04992777922569809,
+        0.050000000000003826,
+        39.99999999999999
+      ],
+      "parameter_order": [
+        "beta0",
+        "beta1",
+        "beta2",
+        "beta3",
+        "tau1",
+        "tau2"
+      ],
+      "rmse_bps": 2.1804272934653484,
+      "max_abs_error_bps": 4.930354700579311,
+      "successful_starts": 8,
+      "total_starts": 8,
+      "successful_start_rmse_bps": [
+        2.204488002673805,
+        2.2044880026745597,
+        2.204488002784537,
+        2.214400776283867,
+        2.2144002447829263,
+        2.214400552241306,
+        2.1804272934653484,
+        2.21440080520481
+      ],
+      "best_nfev": 44,
+      "solver_message": "`ftol` termination condition is satisfied.",
+      "parameter_at_bound": true,
+      "jacobian_condition_number": 319970.61499260244,
+      "weak_identification_warning": false,
+      "bounds_lower": [
+        -0.1,
+        -0.5,
+        -0.5,
+        -0.5,
+        0.05,
+        0.05
+      ],
+      "bounds_upper": [
+        0.3,
+        0.5,
+        0.5,
+        0.5,
+        40,
+        40
+      ],
+      "global_optimum_guaranteed": false,
+      "discount_at_zero": 1.0,
+      "min_discount": 0.6597976121362908,
+      "max_discount": 1.001227465979292,
+      "all_sampled_discounts_positive": true,
+      "minimum_sampled_forward_cc": -0.04256198034051332,
+      "maximum_sampled_forward_cc": 0.02000276800390502,
+      "negative_forward_intervals": 2,
+      "minimum_forward_within_quote_support_cc": 0.002948805876305403,
+      "maximum_adjacent_forward_change_bps": 360.55430328108133,
+      "diagnostic_grid_intervals": 1200,
+      "arbitrage_free_certified": false,
+      "review_flags": [
+        "calibrated_parameter_at_bound",
+        "negative_implied_forwards_require_contextual_review_not_automatic_arbitrage_failure"
+      ]
+    },
+    "linear": {
+      "method": "linear",
+      "rmse_bps": 6.047306125269793e-13,
+      "max_abs_error_bps": 1.3053794156725473e-12,
+      "bootstrap_nodes": 61,
+      "note": "In-sample node repricing follows construction; this is not evidence of superior out-of-sample accuracy.",
+      "discount_at_zero": 1.0,
+      "min_discount": 0.6570868546594065,
+      "max_discount": 1.0,
+      "all_sampled_discounts_positive": true,
+      "minimum_sampled_forward_cc": 0.002399280287866954,
+      "maximum_sampled_forward_cc": 0.02263676237104568,
+      "negative_forward_intervals": 0,
+      "minimum_forward_within_quote_support_cc": 0.0028978995302051678,
+      "maximum_adjacent_forward_change_bps": 49.894295818496204,
+      "diagnostic_grid_intervals": 1200,
+      "arbitrage_free_certified": false,
+      "review_flags": []
+    },
+    "cubic": {
+      "method": "cubic",
+      "rmse_bps": 6.047306125269793e-13,
+      "max_abs_error_bps": 1.3053794156725473e-12,
+      "bootstrap_nodes": 61,
+      "note": "In-sample node repricing follows construction; this is not evidence of superior out-of-sample accuracy.",
+      "discount_at_zero": 1.0,
+      "min_discount": 0.6570868546594065,
+      "max_discount": 1.0,
+      "all_sampled_discounts_positive": true,
+      "minimum_sampled_forward_cc": 0.002399280287866954,
+      "maximum_sampled_forward_cc": 0.022647979509750237,
+      "negative_forward_intervals": 0,
+      "minimum_forward_within_quote_support_cc": 0.002598208558746594,
+      "maximum_adjacent_forward_change_bps": 6.571740568849277,
+      "diagnostic_grid_intervals": 1200,
+      "arbitrage_free_certified": false,
+      "review_flags": []
+    }
+  },
+  "held_out_5y_error_bps": {
+    "linear": 6.000000000000111,
+    "cubic": 6.000000000000111,
+    "ns": 3.9058144523263123,
+    "nss": 6.76300093474246
+  },
+  "sensitivity": {
+    "linear": {
+      "quote_zero_change_bps": 1.0461034772209916,
+      "settings_zero_change_bps": 0.0
+    },
+    "cubic": {
+      "quote_zero_change_bps": 1.0461034772209916,
+      "settings_zero_change_bps": 0.0
+    },
+    "ns": {
+      "quote_zero_change_bps": 1.0426311819638698,
+      "settings_zero_change_bps": 1.1521654290358452e-06
+    },
+    "nss": {
+      "quote_zero_change_bps": 2.1656571949955907,
+      "settings_zero_change_bps": 1.6481256555413506
+    }
+  },
+  "experiments": [
+    {
+      "method": "linear",
+      "experiment": "parallel_-1bp",
+      "max_zero_change_bps": 1.0460751588131125
+    },
+    {
+      "method": "cubic",
+      "experiment": "parallel_-1bp",
+      "max_zero_change_bps": 1.0460751588130952
+    },
+    {
+      "method": "ns",
+      "experiment": "parallel_-1bp",
+      "max_zero_change_bps": 1.0426078455380572,
+      "parameter_changes": [
+        -0.0001238150000399882,
+        2.3888559292643136e-05,
+        1.401431078529341e-07,
+        -0.02096855062405467
+      ]
+    },
+    {
+      "method": "nss",
+      "experiment": "parallel_-1bp",
+      "max_zero_change_bps": 1.034263251148953,
+      "parameter_changes": [
+        -9.873619056308385e-05,
+        0.00017615018681348127,
+        -0.00018827832473275463,
+        -2.02034516954136e-05,
+        -3.816391647148976e-15,
+        0.0
+      ]
+    },
+    {
+      "method": "linear",
+      "experiment": "parallel_+1bp",
+      "max_zero_change_bps": 1.0461034772209916
+    },
+    {
+      "method": "cubic",
+      "experiment": "parallel_+1bp",
+      "max_zero_change_bps": 1.0461034772209916
+    },
+    {
+      "method": "ns",
+      "experiment": "parallel_+1bp",
+      "max_zero_change_bps": 1.0426311819638698,
+      "parameter_changes": [
+        0.00012390009546042052,
+        -2.397757811079329e-05,
+        5.9969936285523444e-09,
+        0.02117434201993973
+      ]
+    },
+    {
+      "method": "nss",
+      "experiment": "parallel_+1bp",
+      "max_zero_change_bps": 1.0342435329558677,
+      "parameter_changes": [
+        9.873081659304362e-05,
+        -0.0001755711046345365,
+        0.0001876956927740342,
+        2.0218195995708177e-05,
+        1.854627562636324e-13,
+        0.0
+      ]
+    },
+    {
+      "method": "linear",
+      "experiment": "10y_-1bp",
+      "max_zero_change_bps": 1.0297758505235788
+    },
+    {
+      "method": "cubic",
+      "experiment": "10y_-1bp",
+      "max_zero_change_bps": 1.0297758505235788
+    },
+    {
+      "method": "ns",
+      "experiment": "10y_-1bp",
+      "max_zero_change_bps": 0.3685783915343202,
+      "parameter_changes": [
+        0.000540757102017831,
+        -0.0005286318392084231,
+        -1.0478419802483151e-07,
+        0.7239904402894126
+      ]
+    },
+    {
+      "method": "nss",
+      "experiment": "10y_-1bp",
+      "max_zero_change_bps": 2.1656571949955907,
+      "parameter_changes": [
+        0.020273190938347924,
+        0.05449617503578735,
+        -0.08491345396586257,
+        -0.08116883499827246,
+        2.0935004485192796,
+        -33.25863424317156
+      ]
+    },
+    {
+      "method": "linear",
+      "experiment": "10y_+1bp",
+      "max_zero_change_bps": 1.0305070611854334
+    },
+    {
+      "method": "cubic",
+      "experiment": "10y_+1bp",
+      "max_zero_change_bps": 1.0305070611854334
+    },
+    {
+      "method": "ns",
+      "experiment": "10y_+1bp",
+      "max_zero_change_bps": 0.36728676274100713,
+      "parameter_changes": [
+        -0.0005015505369732366,
+        0.0004893333458542148,
+        8.51862979519901e-08,
+        -0.6735176192141665
+      ]
+    },
+    {
+      "method": "nss",
+      "experiment": "10y_+1bp",
+      "max_zero_change_bps": 0.1612406861449013,
+      "parameter_changes": [
+        1.7627953125739886e-05,
+        0.00440519189044819,
+        -0.004651387141923938,
+        -4.924770290078151e-06,
+        1.0672018824209317e-14,
+        0.0
+      ]
+    },
+    {
+      "method": "ns",
+      "experiment": "tau_starts_x0.5_max_nfev3000",
+      "max_zero_change_bps": 1.1521654290358452e-06,
+      "parameter_changes": [
+        1.967019602755471e-09,
+        -1.9022352304443046e-09,
+        1.6081299031004187e-07,
+        0.00013292571832224098
+      ]
+    },
+    {
+      "method": "ns",
+      "experiment": "tau_starts_x2.0_max_nfev3000",
+      "max_zero_change_bps": 9.638280971946411e-07,
+      "parameter_changes": [
+        1.2839314125767665e-09,
+        -1.2516120639904926e-09,
+        -2.948603477654071e-08,
+        -2.236844342107247e-05
+      ]
+    },
+    {
+      "method": "nss",
+      "experiment": "tau_starts_x0.5_max_nfev3000",
+      "max_zero_change_bps": 1.6481256555413506,
+      "parameter_changes": [
+        0.02074679232935998,
+        0.054016285780667916,
+        -0.08460749027647611,
+        -0.08003720019643089,
+        2.432142061747166,
+        -32.67711945854049
+      ]
+    },
+    {
+      "method": "nss",
+      "experiment": "tau_starts_x2.0_max_nfev3000",
+      "max_zero_change_bps": 5.815585079477215e-07,
+      "parameter_changes": [
+        3.3767985369720366e-11,
+        2.614314235926951e-08,
+        -2.706277053843298e-08,
+        -1.9260988637359588e-10,
+        -3.816391647148976e-15,
+        0.0
+      ]
+    }
+  ],
+  "decisions": {
+    "linear": {
+      "status": "review_required",
+      "reasons": [
+        "forward_roughness"
+      ],
+      "stability_tested_on_this_date": true,
+      "live_pricing_approved": false
+    },
+    "cubic": {
+      "status": "research_eligible",
+      "reasons": [],
+      "stability_tested_on_this_date": true,
+      "live_pricing_approved": false
+    },
+    "ns": {
+      "status": "review_required",
+      "reasons": [
+        "weak_parameter_identification"
+      ],
+      "stability_tested_on_this_date": true,
+      "live_pricing_approved": false
+    },
+    "nss": {
+      "status": "review_required",
+      "reasons": [
+        "parameter_bound",
+        "negative_forward_needs_contextual_review",
+        "forward_roughness",
+        "solver_settings_sensitivity"
+      ],
+      "stability_tested_on_this_date": true,
+      "live_pricing_approved": false
+    }
+  },
+  "selected_research_method": "cubic"
+}

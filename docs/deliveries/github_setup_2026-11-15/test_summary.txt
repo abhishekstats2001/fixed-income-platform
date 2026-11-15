@@ -1,0 +1,2 @@
+﻿compose-smoke	Verify ingestion, replay and SQL on Compose PostgreSQL	2026-11-15T11:07:57.0656834Z 1 passed, 110 deselected in 1.33s
+test	Run python -m pytest -q	2026-11-15T11:07:56.6365287Z 111 passed in 1.91s

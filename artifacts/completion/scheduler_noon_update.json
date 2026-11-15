@@ -1,0 +1,10 @@
+﻿{
+    "task_name":  "FixedIncomePlatform-DailyTreasury",
+    "daily_time":  "12:00 IST",
+    "previous_daily_time":  "07:00 IST",
+    "next_run":  "2026-11-16T12:00:00.0000000+05:30",
+    "start_when_available":  true,
+    "logon_type":  "Interactive",
+    "requirements":  "User logged on, machine available, internet access. Missed starts may be delayed by Windows Task Scheduler.",
+    "checked_at":  "2026-11-15T16:21:01.9502220+05:30"
+}

@@ -1,6 +1,5 @@
 .venv/
 .runtime/
-data/operations/
 .tmp/
 __pycache__/
 .pytest_cache/
@@ -9,11 +8,9 @@ pytest-cache-files-*/
 .mplconfig/
 *.egg-info/
 .env
-data/downloads/
-data/raw/
-data/history/
-data/reference/
-data/manifests/
-data/*.db
-artifacts/
+# Project data and evidence snapshots are intentionally versioned.
+# Temporary database journals and local runtime stay machine-specific.
+*.db-journal
+*.db-wal
+*.db-shm
 dist/
