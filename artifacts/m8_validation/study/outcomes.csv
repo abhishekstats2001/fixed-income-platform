@@ -1,0 +1,5 @@
+model_id,category,metric,test_score,baseline_score,worse_than_baseline
+M7-MEAN-LGB7,mean,rmse_bp,5.426541983343896,5.338257579770384,True
+M7-MEAN-OLS,mean,rmse_bp,5.324693212991333,5.338257579770384,False
+M7-DIRECTION-LOGIT,direction,log_loss,0.6942044971420094,0.6903577068986502,True
+M7-VARIANCE-OLS,variance,qlike,4.358669909923287,4.327103650720661,True

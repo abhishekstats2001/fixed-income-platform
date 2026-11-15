@@ -1,5 +1,18 @@
 # Jupyter walkthrough — start here
 
+**M8 model validation:** open `07_M8_Model_Validation_Walkthrough.ipynb` or its
+`.html` reading copy. Eleven code cells and nine figures cover numerical checks,
+performance/quarterly backtests, residuals, sensitivity, data drift, conditional
+calibration shifts, shadow parameters and findings. Editable controls are
+`PSI_THRESHOLD`, `CONDITIONAL_SHIFT_THRESHOLD`, `WINDOW_OBSERVATIONS` and
+`MINIMUM_OBSERVATIONS`. Run All recomputes the historical review.
+Read [M8 methodology](../docs/m8_model_validation.md): technical code separation
+is not organizational independence, and passing checks do not grant live approval.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py --notebook 07_M8_Model_Validation_Walkthrough.ipynb --minimum-plots 9 --output-dir .tmp/new-m8-notebook
+```
+
 **M7 machine learning:** open `06_M7_Machine_Learning_Walkthrough.ipynb` or its
 `.html` reading copy. Twelve code cells and ten figures cover forecast model
 comparisons, classification, variance, annual stability, PCA, K-Means states,
@@ -143,4 +156,4 @@ Notebook calculations do not start ingestion, write to the history database,
 modify the 13:00 IST schedule or push anything to GitHub. This walkthrough closes
 the M1/M2 presentation gap. M3 pricing and M4 rate risk now have separate
 walkthroughs, M5 adds market risk, M6 statistics/time series and M7 machine
-learning. Broader validation, credit and application modules remain future work.
+learning. M8 adds validation/monitoring. Exceptions, credit and application integration remain future work.

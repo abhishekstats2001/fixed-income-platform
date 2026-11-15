@@ -1,0 +1,18 @@
+{
+  "executed_at_utc": "2026-11-15T19:20:51.466612+00:00",
+  "code_cells": 11,
+  "embedded_plots": 9,
+  "errors": 0,
+  "fresh_kernel": true,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data\\history\\demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts\\history_audit\\history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5"
+  },
+  "date_override": null,
+  "shock_bps_override": null,
+  "notebook": "07_M8_Model_Validation_Walkthrough.ipynb",
+  "notebook_sha256": "cd240a92205f0db53128c74da36b1f9ffd808a71264ccbe64c4423bc35d340fb",
+  "html": "07_M8_Model_Validation_Walkthrough.html",
+  "html_sha256": "97d993886ce447da756c00ee1c34cf22449639236acca5abf62cc1b3ab82445f"
+}

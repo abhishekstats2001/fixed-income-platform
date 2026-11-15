@@ -28,7 +28,14 @@ M7 is now delivered below.
 **M7 machine learning complete:** release 0.9.0 covers all nine requested algorithm
 families, three forecast targets, anomaly probes, PCA, statistical states,
 SHAP/importance/PDP and stability checks. See [M7 methodology](m7_machine_learning.md).
-M8 model development, validation and monitoring is the next milestone.
+M8 is now delivered below.
+
+**M8 model development/validation/monitoring complete:** release 0.10.0 provides
+four model cards, separate QR/Newton/tree references, numerical and leakage checks,
+sensitivities, residual/backtest evidence and as-of monitoring. See
+[M8 methodology](m8_model_validation.md). Eleven findings remain research
+restrictions; organizational independence and live approval are not claimed.
+M9 market-data exceptions is the next milestone.
 
 | Area | Status |
 |---|---|
@@ -58,17 +65,19 @@ M8 model development, validation and monitoring is the next milestone.
 | M6 presentation | Twelve executed code cells, eight figures, HTML, 17 candidate series, 4,250 validation and 8,483 held-out test forecast rows |
 | M7 machine learning | Complete within research scope: linear/logistic, trees, Random Forest, XGBoost, LightGBM, K-Means, PCA, Isolation Forest; chronological comparison, labelled synthetic probes, stability and explainability |
 | M7 presentation | Twelve executed code cells, ten figures, HTML, 33 candidate series, 8,250 validation/16,467 test forecasts and 18 detector/scenario comparisons |
-| M8 validation/monitoring framework | Data-engine tests exist; full model-validation workflow pending |
+| M8 validation/monitoring framework | Complete research framework: development cards, separate technical references, numerical/leakage checks, 48 sensitivities, 32 quarterly results, 96 model/month monitoring records and findings |
+| M8 presentation | Eleven executed code cells, nine figures, HTML, populated validation report, reusable template, JSON/CSV evidence; no organizational independence or live signoff claimed |
 | M9 exception workflow | Initial quality findings exist; investigation UI/history pending |
 | M10 credit extension (original module 10) | Not started |
 | API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
 
-Current M7 evidence is in `artifacts/m7_ml/` and `docs/m7_machine_learning.md`.
-The full local suite passes 362 tests, zero skipped (48 new M7 cases), with
-94 numerical checks. The M7 notebook has 12 code cells and ten figures; CI
-checks all six notebooks. See `docs/verification_m7_2026-11-16.md`. Weak forecast
-performance and anomaly-detection failures are documented findings; they are
-not hidden or treated as evidence of live suitability. Earlier evidence remains.
+Current M8 evidence is in `artifacts/m8_validation/` and `docs/m8_model_validation.md`.
+The cumulative suite passes 389 tests, zero skipped (27 new M8 cases), with
+15 numerical comparisons and six acceptance controls. The M8 notebook has
+11 code cells and nine figures; CI checks all seven notebooks. See
+`docs/verification_m8_2026-11-16.md`. Four initial monthly outcome windows are
+explicitly insufficient-data, and eleven research restrictions remain recorded.
+Earlier milestone outputs and limitations are preserved.
 Cloud setup, data recovery and cutover evidence are documented in
 `docs/cloud_daily_ingestion.md` and `artifacts/cloud_automation/`.
 The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.

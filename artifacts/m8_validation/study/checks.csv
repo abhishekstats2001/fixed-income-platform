@@ -1,0 +1,16 @@
+model_id,check,error,tolerance,status
+framework,separate_feature_builder,5.639932965095795e-14,1e-08,pass
+framework,separate_target_builder,0.0,1e-08,pass
+framework,forecast_chronology,0.0,0,pass
+M7-MEAN-LGB7,development_reproduction,0.0,1e-05,pass
+M7-MEAN-LGB7,independent_prediction,0.0,1e-05,pass
+M7-MEAN-LGB7,independent_loss,0.0,1e-08,pass
+M7-MEAN-OLS,development_reproduction,0.0,1e-05,pass
+M7-MEAN-OLS,independent_prediction,4.718447854656915e-15,1e-05,pass
+M7-MEAN-OLS,independent_loss,0.0,1e-08,pass
+M7-DIRECTION-LOGIT,development_reproduction,0.0,1e-05,pass
+M7-DIRECTION-LOGIT,independent_prediction,2.9657315492315206e-10,1e-05,pass
+M7-DIRECTION-LOGIT,independent_loss,0.0,1e-08,pass
+M7-VARIANCE-OLS,development_reproduction,0.0,1e-05,pass
+M7-VARIANCE-OLS,independent_prediction,1.7763568394002505e-13,1e-05,pass
+M7-VARIANCE-OLS,independent_loss,0.0,1e-08,pass
