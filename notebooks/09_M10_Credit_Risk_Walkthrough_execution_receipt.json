@@ -1,0 +1,19 @@
+{
+  "executed_at_utc": "2026-11-15T20:13:52.488883+00:00",
+  "code_cells": 14,
+  "embedded_plots": 10,
+  "errors": 0,
+  "fresh_kernel": true,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data\\history\\demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts\\history_audit\\history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5",
+    "data\\credit\\synthetic_loans.csv": "b5d6b3de1593df115ada6ec76c978130d757e55aa5fbaddb6abd3d63a2733251"
+  },
+  "date_override": null,
+  "shock_bps_override": null,
+  "notebook": "09_M10_Credit_Risk_Walkthrough.ipynb",
+  "notebook_sha256": "c1bfbcf7dbc78da4259e6e8f70a7596c5445609355a58e0ca23747a4b8296de8",
+  "html": "09_M10_Credit_Risk_Walkthrough.html",
+  "html_sha256": "15011f8504169ebdca73168d15ccad69be2ac0996441b3a541f171e987832ed1"
+}

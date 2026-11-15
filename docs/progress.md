@@ -42,7 +42,14 @@ required rule families, configurable policies, causal baselines, explicit calend
 controlled fixtures and a transactional SQLite/PostgreSQL investigation ledger.
 The study has 478 open historical candidates and 49 labelled synthetic cases;
 a synthetic resolve/reopen example produces six linked history events. Read
-[M9 methodology](m9_exception_monitoring.md). M10 credit is the next original module.
+[M9 methodology](m9_exception_monitoring.md). M10 is now delivered below.
+
+**M10 credit research complete:** release 0.12.0 supplies PD, pooled LGD/CCF,
+EAD, expected loss, an additive logistic scorecard, classification, rating
+migration, ROC-AUC/Gini/KS, calibration and mature-outcome monthly backtests.
+All credit data is explicitly synthetic. See [M10 methodology](m10_credit_risk.md).
+All ten original modules have research implementations; unified application/API
+integration is the next phase.
 
 | Area | Status |
 |---|---|
@@ -76,23 +83,24 @@ a synthetic resolve/reopen example produces six linked history events. Read
 | M8 presentation | Eleven executed code cells, nine figures, HTML, populated validation report, reusable template, JSON/CSV evidence; no organizational independence or live signoff claimed |
 | M9 exception workflow | Complete: eight rule families, ten controlled scenarios, 478 open historical flags, persistent versioned ledger, investigation history and read-only filterable HTML desk |
 | M9 presentation | Twelve executed code cells, eight figures, HTML, policy sensitivity, CSV/JSON evidence and SQLite ledger; CLI updates with fresh snapshot export |
-| M10 credit extension (original module 10) | Not started |
+| M10 credit extension (original module 10) | Complete research extension: PD/LGD/EAD/EL, logistic scorecard, classification, migration, discrimination, calibration and 24 monthly backtests on synthetic data |
+| M10 presentation | Fourteen executed code cells, ten figures, HTML, portable scorecard/bin points, validation report and full CSV/JSON evidence; no lending approval |
 | API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
 
-Current M9 evidence is in `artifacts/m9_exceptions/` and `docs/m9_exception_monitoring.md`.
-The cumulative suite passes 433 tests, zero skipped (44 new M9 cases), including
-actual PostgreSQL rollback/replay and stale-version checks. All ten synthetic
-acceptance targets are detected. The M9 notebook has 12 code cells and eight
-figures; CI checks all eight notebooks. See `docs/verification_m9_2026-11-16.md`.
-Historical cases remain open; synthetic reviews are not actual institutional
-investigations. M9 is batch/replay, not a newly deployed live notification service.
-Earlier milestone outputs and limitations are preserved, including M8 findings.
+Current M10 evidence is in `artifacts/m10_credit/` and `docs/m10_credit_risk.md`.
+The cumulative suite passes 481 tests, zero skipped (48 new M10 cases), including
+the earlier actual PostgreSQL checks. Eight credit numerical checks, three
+immature-outcome negative controls and synthetic generator reproduction pass.
+The M10 notebook has 14 code cells and ten figures; CI checks all nine notebooks.
+Five credit findings retain scope restrictions and held-out calibration/loss gaps.
+See `docs/verification_m10_2026-11-16.md`. Earlier milestone outputs and
+limitations remain preserved, including M8 findings and open M9 public cases.
 Cloud setup, data recovery and cutover evidence are documented in
 `docs/cloud_daily_ingestion.md` and `artifacts/cloud_automation/`.
 The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.
 The workflow also includes a separate Docker Compose integration job; current
 run status is linked in `docs/github_setup_2026-11-15.md`. Docker/WSL remains
-uninstalled locally. This is not the completed ten-module platform.
+uninstalled locally. All ten research modules are implemented; the unified application/API and final integration phase are not yet complete.
 
 The data and numerical layers remain separate. The
 database service supplies versioned inputs; numerical functions have no database

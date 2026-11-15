@@ -36,6 +36,8 @@ def main():
                 if args.shock_bps is not None:
                     cell.source += '\nSHOCK_BPS = ' + repr(args.shock_bps)
     immutable_inputs = [root/'data/history/demo.db', root/'artifacts/history_audit/history_observations.csv']
+    if source.name == '09_M10_Credit_Risk_Walkthrough.ipynb':
+        immutable_inputs.append(root/'data/credit/synthetic_loans.csv')
     before = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in immutable_inputs}
     os.environ.setdefault('MPLCONFIGDIR', str(root/'.mplconfig'))
     os.environ.setdefault('JUPYTER_RUNTIME_DIR', str(root/'.jupyter-runtime'))

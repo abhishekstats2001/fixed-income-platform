@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fi-platform"
-version = "0.11.0"
-description = "Public Treasury data, research curves and dated bond/swap pricing"
+version = "0.12.0"
+description = "Public Treasury data, fixed-income analytics, model validation and synthetic credit research"
 requires-python = ">=3.12"
 dependencies = ["SQLAlchemy>=2.0,<2.1", "psycopg[binary]>=3.2,<4", "requests>=2.32,<3", "defusedxml>=0.7,<1", "numpy>=2,<3", "scipy>=1.15,<2", "matplotlib>=3.9,<4", "QuantLib>=1.38,<2", "tzdata>=2025.1", "pandas>=2.2,<4", "statsmodels>=0.15,<0.16", "arch>=8,<9", "scikit-learn>=1.9,<2", "xgboost>=3.4,<4", "lightgbm>=4.7,<5"]
 

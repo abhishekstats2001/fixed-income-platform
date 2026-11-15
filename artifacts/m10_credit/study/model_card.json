@@ -1,0 +1,38 @@
+{
+  "purpose": "12-month synthetic borrower default prediction and nominal expected-loss research",
+  "features": [
+    "debt_to_income",
+    "utilization",
+    "annual_income",
+    "delinquencies",
+    "credit_age_years"
+  ],
+  "target": "Bernoulli default within exactly twelve months; generated, not observed real loans",
+  "method": "Training-only quantile WoE bins and L2 logistic regression; held-out monotone sigmoid calibration",
+  "missing_values": "Separate smoothed missing bin per feature; no outcome-informed imputation",
+  "class_imbalance": "No resampling or balanced class weights; prevalence, PR average precision, confusion rates and calibration reported",
+  "selection": "C minimizes validation log loss; binary threshold maximizes validation F1 on fixed 0.01-0.50 grid",
+  "splits": {
+    "train": [
+      "2016-01-01",
+      "2019-12-31"
+    ],
+    "validation": [
+      "2021-01-01",
+      "2021-12-31"
+    ],
+    "test": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "fit_date": "2020-12-31",
+    "freeze_date": "2022-12-31",
+    "evaluation_date": "2025-12-31"
+  },
+  "currency": "USD",
+  "horizon_months": 12,
+  "discounting": "none; nominal one-year loss, zero recovery costs",
+  "integration": "Platform CLI and shared JSON/CSV reporting; no mixing with Treasury market-risk P&L",
+  "independence": "Separate numerical references are technical checks by the same project, not organizationally independent validation",
+  "live_lending_approved": false
+}

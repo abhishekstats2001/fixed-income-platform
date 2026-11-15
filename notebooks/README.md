@@ -1,5 +1,21 @@
 # Jupyter walkthrough — start here
 
+**M10 credit research:** open `09_M10_Credit_Risk_Walkthrough.ipynb` or its HTML
+reading copy. Fourteen executed code cells and ten figures cover ROC/PR,
+calibration, score distributions/confusion matrix, exact feature points, PD bands,
+monthly defaults/losses, migration and sensitivity. Every borrower/outcome is
+synthetic. Editable controls select a borrower and the training bin count.
+
+Read [M10 methodology](../docs/m10_credit_risk.md) for formulas, maturity gaps,
+class imbalance, findings and operating instructions. JSON scorecards and all
+predictions are saved under `artifacts/m10_credit/study/`. The notebook recomputes
+the study and verifies that the synthetic CSV and Treasury archives stay unchanged.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py --notebook 09_M10_Credit_Risk_Walkthrough.ipynb --minimum-plots 10 --output-dir .tmp/new-m10-notebook
+```
+
+
 **M9 market-data exceptions:** open `08_M9_Exception_Monitoring_Walkthrough.ipynb`
 or its HTML reading copy. Twelve code cells and eight figures show historical
 rule counts, yearly patterns, moves, z/robust scores, repeated quotes, slope,
@@ -173,4 +189,4 @@ Notebook calculations do not start ingestion, write to the history database,
 modify the 13:00 IST schedule or push anything to GitHub. This walkthrough closes
 the M1/M2 presentation gap. M3 pricing and M4 rate risk now have separate
 walkthroughs, M5 adds market risk, M6 statistics/time series and M7 machine
-learning. M8 adds validation/monitoring and M9 adds exception investigations. Credit and final application integration remain future work.
+learning. M8 adds validation/monitoring and M9 adds exception investigations. M10 adds synthetic credit research. Final application/API integration remains future work.

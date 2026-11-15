@@ -1,0 +1,36 @@
+{
+  "data": {
+    "csv": "../../data/credit/synthetic_loans.csv",
+    "sha256": "b5d6b3de1593df115ada6ec76c978130d757e55aa5fbaddb6abd3d63a2733251"
+  },
+  "splits": {
+    "train": [
+      "2016-01-01",
+      "2019-12-31"
+    ],
+    "validation": [
+      "2021-01-01",
+      "2021-12-31"
+    ],
+    "test": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "fit_date": "2020-12-31",
+    "freeze_date": "2022-12-31",
+    "evaluation_date": "2025-12-31"
+  },
+  "scorecard": {
+    "bins": 6,
+    "smoothing": 0.5,
+    "candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "base_score": 600.0,
+    "base_good_bad_odds": 50.0,
+    "points_to_double_odds": 20.0
+  },
+  "migration_smoothing": 0.5
+}

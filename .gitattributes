@@ -7,3 +7,6 @@ docs/deliveries/** -text
 notebooks/** -text
 # M9 request provenance hashes the exact configuration bytes.
 config/exceptions/** -text
+
+# Preserve M10 request bytes for provenance.
+config/credit/** -text

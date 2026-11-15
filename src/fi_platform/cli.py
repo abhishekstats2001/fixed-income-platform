@@ -37,6 +37,9 @@ def parser() -> argparse.ArgumentParser:
     market = commands.add_parser("market-risk", help="M5 VaR/ES, stress and rolling backtest study")
     market.add_argument("--request", type=Path, required=True)
     market.add_argument("--output", type=Path, required=True, help="New output directory")
+    credit = commands.add_parser("credit", help="M10 synthetic credit scorecard, PD/LGD/EAD, expected loss and migration")
+    credit.add_argument("--request", type=Path, required=True)
+    credit.add_argument("--output", type=Path, required=True, help="New output directory")
     exceptions = commands.add_parser("exceptions", help="M9 market-data exception study and investigation desk")
     exceptions.add_argument("--request", type=Path, required=True)
     exceptions.add_argument("--output", type=Path, required=True)
@@ -103,6 +106,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     engine = None
     try:
+        if args.command == "credit":
+            from fi_platform.credit.service import run_request
+            result = run_request(args.request,args.output)
+            print(json.dumps({'status':result['status'],'module':'M10','source_kind':'synthetic','split_counts':result['split_counts'],'report':str(args.output/'report.json')}))
+            return 0
         if args.command == "exceptions":
             from fi_platform.exceptions.service import run_request
             result = run_request(args.request,args.output)

@@ -2,14 +2,22 @@
 
 ## Start here: visible results and Jupyter walkthrough
 
-**M9 market-data exceptions and investigation workflow is complete within the documented research scope.**
-Open the [M9 notebook](notebooks/08_M9_Exception_Monitoring_Walkthrough.ipynb) or
-[HTML reading copy](notebooks/08_M9_Exception_Monitoring_Walkthrough.html): eight
-rule families, configurable thresholds, historical flags, controlled synthetic
-examples and an investigation lifecycle. Twelve code cells and eight figures are
-executed. The [read-only exception desk](artifacts/m9_exceptions/study/desk/exception_desk.html)
-lets you filter cases and inspect evidence/history after downloading it locally.
-Read [M9 methodology and review commands](docs/m9_exception_monitoring.md).
+**M10 credit-risk research is complete. All ten original research modules are implemented; final application/API integration remains.**
+Open the [M10 notebook](notebooks/09_M10_Credit_Risk_Walkthrough.ipynb) or
+[HTML reading copy](notebooks/09_M10_Credit_Risk_Walkthrough.html): PD/LGD/EAD,
+expected loss, an additive logistic scorecard, classification, ROC/PR/calibration,
+monthly backtests and rating migration. Fourteen code cells and ten figures are
+executed. **Every credit borrower, rating and outcome is synthetic.** Read
+[M10 methodology](docs/m10_credit_risk.md) and the
+[populated validation report](artifacts/m10_credit/study/validation_report.md).
+No actual lending suitability or live approval is claimed.
+
+The [M9 notebook](notebooks/08_M9_Exception_Monitoring_Walkthrough.ipynb) and
+[HTML](notebooks/08_M9_Exception_Monitoring_Walkthrough.html) retain configurable
+exception rules and investigation examples. Its
+[read-only desk](artifacts/m9_exceptions/study/desk/exception_desk.html) provides
+case filters and histories; [review instructions](docs/m9_exception_monitoring.md)
+explain persistent ledger updates and fresh exports.
 
 The [M8 notebook](notebooks/07_M8_Model_Validation_Walkthrough.ipynb) and
 [HTML](notebooks/07_M8_Model_Validation_Walkthrough.html) retain model records,
@@ -51,30 +59,33 @@ for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.
 
-## Release 0.11.0: M1-M9 research milestones delivered
+## Release 0.12.0: M1-M10 research milestones delivered
 
-M9 adds causal rules for yield moves, conventional/robust scores, slope, missing
-observations, repeated quotes, duplicates and maturity inconsistencies. Historical
-replay produces **478 review candidates**, all open; ten labelled synthetic
-scenarios detect their expected targets. The transactional SQLite/PostgreSQL
-ledger preserves immutable evidence, optimistic versions and append-only events.
-It contains 527 cases and 532 events, including a synthetic resolve/reopen demo.
+M10 uses 17,280 labelled synthetic borrower cohorts with explicit twelve-month
+outcome maturity: 7,680 training, 1,920 validation and 3,840 test rows, with 3,840
+gap rows excluded. Training-only WoE bins and logistic coefficients, validation
+calibration/threshold selection, pooled LGD/CCF and annual migration remain frozen
+for the test. Models and exact bin points are portable JSON/CSV artifacts.
 
-The full local suite passes **433 tests, zero skipped**, including **44 new M9
-tests**. The historical database and CSV remain unchanged. Hosted CI checks all
-eight notebooks, M3-M9 benchmarks, PostgreSQL and Compose. See the
-[M9 verification record](docs/verification_m9_2026-11-16.md).
-Next milestone: M10 credit analytics; final application/API integration also remains.
+Held-out ROC-AUC is 0.724917, Gini 0.449835 and KS 0.345925. Expected loss is
+USD 2.699m versus USD 3.014m realized synthetic loss; mean PD 6.774% versus 7.682%
+observed defaults. These errors remain documented, alongside 24 monthly backtests,
+six sensitivity scenarios and 108 Markov projection entries. They are research
+results on generated data, not actual loan performance.
+
+The cumulative local suite passes **481 tests, zero skipped**, including **48 new
+M10 tests**. Eight numerical checks and three immature-outcome controls pass.
+Hosted CI checks all nine notebooks, M3-M10 benchmarks, PostgreSQL and Compose.
+See [M10 verification](docs/verification_m10_2026-11-16.md).
 
 ```powershell
-.\.venv\Scripts\python.exe -m fi_platform exceptions --request config/exceptions/study.json --output .tmp/my_m9_study
+.\.venv\Scripts\python.exe -m fi_platform credit --request config/credit/study.json --output .tmp/my_credit_study
 ```
 
-Alerts are not confirmed errors; repeated quotes can be genuine and normalized
-history cannot reconstruct duplicates already collapsed upstream. The desk is a
-read-only export: use the documented review CLI on a working copy and re-export.
-M9 is an explicit batch workflow; the existing daily ingestion below is unchanged.
-Earlier [M8 evidence](docs/verification_m8_2026-11-16.md) remains preserved.
+The next phase is the original unified Streamlit/FastAPI application integration,
+end-to-end deployment validation and final platform documentation. There is no
+invented eleventh research module. Daily Treasury ingestion remains unchanged.
+Earlier [M9 evidence](docs/verification_m9_2026-11-16.md) and limitations are preserved.
 
 ## Daily cloud ingestion — laptop not required
 
@@ -122,7 +133,7 @@ Hosted GitHub CI passed all 111 tests on 15 November 2026. The workflow also
 includes a job exercising the supplied Docker Compose service; see
 [GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
 Pricing, rate risk, market-risk, time-series and ML research are delivered in M3-M7.
-M8 validation/monitoring and M9 exceptions are delivered; credit, final dashboard and API remain future work.
+M8 validation/monitoring, M9 exceptions and M10 synthetic credit are delivered; final dashboard/API integration remains.
 
 The Git checkout now also contains the historical databases, archived public
 data, generated study artifacts and portable project PostgreSQL dumps.
@@ -166,7 +177,7 @@ For a single date, use a selected history report from
 ```
 
 The output directory must be new or empty. Rate risk, VaR and time series are
-delivered in M4-M6; M7 ML is also delivered. M8 validation and M9 exception investigations are delivered; credit, final dashboard and API remain future work. PostgreSQL integration is verified;
+delivered in M4-M6; M7 ML is also delivered. M8 validation, M9 exception investigations and M10 synthetic credit are delivered; final dashboard/API integration remains. PostgreSQL integration is verified;
 the numerical layer does not depend on which supported database supplied inputs.
 
 ## Data-engine release: 0.2.0 — 15 November 2026
