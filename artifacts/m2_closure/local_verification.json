@@ -1,0 +1,22 @@
+{
+  "verified_at_utc": "2026-11-15T13:29:26.018932+00:00",
+  "tests": 111,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "test_evidence": "artifacts/completion/test-results.xml",
+  "sql_archive_rows_unchanged": 40020,
+  "sql_checks": "passed",
+  "reviewed_rejected_dates": [
+    "2015-12-31",
+    "2022-06-30",
+    "2022-09-30",
+    "2022-12-30"
+  ],
+  "original_policy_and_input_provenance_verified": true,
+  "fresh_notebook_code_cells": 16,
+  "embedded_plots": 7,
+  "notebook_errors": 0,
+  "archived_inputs_unchanged": true,
+  "sandbox_note": "Initial sandbox temp/ACL permission failures resolved by authorized normal Windows execution."
+}

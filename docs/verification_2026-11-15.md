@@ -1,5 +1,10 @@
 # M1 history verification — 15 November 2026
 
+> Historical execution record. Its test counts and pending items describe that
+> increment, not the current project status. See the
+> [M1/M2 closure checklist](m1_m2_closure_2026-11-15.md) for the final
+> SQL coverage, hosted verification and curve findings dispositions.
+
 Release 0.2.0; Python 3.12.15 on Windows; SQLite local execution.
 User-facing date follows Asia/Calcutta; raw receipts and run records use UTC.
 

@@ -1,0 +1,36 @@
+{
+  "policy": {
+    "version": "research-v1",
+    "max_in_sample_error_bps": 15.0,
+    "max_held_out_error_bps": 25.0,
+    "max_adjacent_forward_change_bps": 25.0,
+    "max_zero_change_for_1bp_quote_bump_bps": 10.0,
+    "max_zero_change_solver_settings_bps": 1.0,
+    "preference_order": [
+      "ns",
+      "nss",
+      "linear",
+      "cubic"
+    ]
+  },
+  "python": "3.12.15",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "dates_reviewed": 4,
+  "dispositions": {
+    "2015-12-31": "retain_rejection_no_automatic_fallback",
+    "2022-06-30": "retain_rejection_no_automatic_fallback",
+    "2022-09-30": "retain_rejection_no_automatic_fallback",
+    "2022-12-30": "retain_rejection_no_automatic_fallback"
+  },
+  "all_dates_remain_unselected": true,
+  "thresholds_relaxed": false,
+  "independent_validation_claimed": false,
+  "limitations": [
+    "Same developer and numerical engine; not organizationally independent validation.",
+    "Grid roughness is resolution-dependent; original 1200-interval policy remains unchanged.",
+    "Four rejected dates investigated, not exhaustive daily parameter sensitivity.",
+    "Disposition closes the research investigation, not the underlying model limitations."
+  ],
+  "script_sha256": "f2f1f8579041892b5da8685bb2c4b1c82e3893a4db335d1bd56f06b443ce3c21"
+}

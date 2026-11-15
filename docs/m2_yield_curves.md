@@ -173,11 +173,16 @@ numerical-library versions, conventions and review flags. The package's release
 manifest fingerprints the source files. Existing output directories are not
 silently overwritten.
 
-## Remaining work
+## M2 closure and retained limitations
 
-Before a curve is used for actual securities: implement actual financial dates
-and conventions in the pricing engine, validate against matched benchmark
-instruments/libraries, study held-out maturities and multiple market periods,
-test parameter/bump stability and define a documented selection/approval policy.
-Suitable actual instrument quotes would be needed for a market bootstrap.
-Treasury data alone do not supply a market OIS discount/projection system.
+The subsequent 65-date study, held-out 5Y validation, quote/solver sensitivity,
+research selection policy and one dated Treasury/QuantLib instrument benchmark
+are complete. Follow-up investigation of all four unselected dates is complete
+with rejection retained. See [the current closure report](m1_m2_closure_2026-11-15.md)
+for measured reasons, including the cubic short-end join and additional NSS
+sensitivity findings. No gate was relaxed to manufacture approval.
+
+General actual-security schedules and pricing belong to M3. Suitable traded
+instrument quotes would be needed for a market bootstrap; Treasury par data alone
+do not provide a market OIS discount/projection system. These are documented
+boundaries of the delivered M2 research study, not claims of live suitability.

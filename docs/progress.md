@@ -3,6 +3,10 @@
 All ten original modules remain in scope. The earlier 11-21 month estimate was
 withdrawn; work is tracked through demonstrable module outputs, not that estimate.
 
+**M1/M2 research milestone closure:** see the authoritative
+[acceptance checklist and findings disposition](m1_m2_closure_2026-11-15.md).
+The final SQL exercises and four-date findings investigations are complete.
+
 | Area | Status |
 |---|---|
 | Phase 1 plan | Reviewed; user authorised implementation |
@@ -17,6 +21,8 @@ withdrawn; work is tracked through demonstrable module outputs, not that estimat
 | M1 live publication freshness | 2,180 current-year values loaded; expected/latest date 2026-11-13; no missing due dates |
 | M2 yield curves | First research implementation complete: four methods, synthetic par bootstrap, curve outputs and three-date comparisons |
 | M2 further validation | Completed 65-date study, held-out 5Y, three-regime quote/settings sensitivity, explicit selection gates, one actual auction and QuantLib benchmark; flagged models remain review-required |
+| M1 SQL coverage closure | Controlled INSERT/UPDATE/DELETE, correlated subqueries, savepoint/outer rollback verified on PostgreSQL; all 40,020 archived observations unchanged |
+| M2 findings closure | All four unselected dates freshly investigated with bumps, alternative starts and grid checks; retain rejection under unchanged gates; detailed dispositions delivered |
 | M1/M2 Jupyter walkthrough | Executed notebook with 16 code cells, seven figures, editable date/shock controls and an HTML reading copy; default and March 2020 stress runs verified |
 | M3 pricing | Regular-note benchmark foundation added; general pricing module not yet implemented |
 | M4 interest-rate risk | Not started |

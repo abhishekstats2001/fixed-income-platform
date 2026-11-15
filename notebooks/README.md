@@ -5,6 +5,10 @@ JupyterLab. All 16 code cells have been executed; tables and seven figures are s
 Without Jupyter, open `01_M1_M2_Interactive_Walkthrough.html` in a browser. The HTML
 contains the tables and embedded images; it is a reading copy, not an execution UI.
 
+The latest notebook includes the [M1/M2 closure status](../docs/m1_m2_closure_2026-11-15.md).
+Its original 65-date tables remain labelled historical study evidence; the
+four-date follow-up review is separately linked, with all four rejections retained.
+
 ## Isi laptop par
 
 The project Python environment has the notebook dependencies installed. Select

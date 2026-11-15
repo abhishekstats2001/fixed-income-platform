@@ -96,7 +96,7 @@ files; it deliberately does not download missing data.
 - `reference_observed_dates/`: date lists, explicitly not a certified calendar.
 - `replay_verification.json`: before/after database counts and replay evidence.
 
-Remaining infrastructure work: running PostgreSQL integration, schema migrations,
-query-plan analysis and scheduled execution. Backfill and reference agreement do
-not substitute for those checks. Bond pricing and curve construction are still
-future modules.
+Subsequent work verified PostgreSQL integration, schema migrations, query plans
+and scheduled execution separately from this backfill. M2 research curves are
+also delivered. See [the current M1/M2 closure report](m1_m2_closure_2026-11-15.md)
+for the complete evidence mapping; general pricing remains M3 work.

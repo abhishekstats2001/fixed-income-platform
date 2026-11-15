@@ -1,5 +1,10 @@
 # M1/M2 pending-work completion report
 
+> Historical execution record. Its test counts and pending items describe that
+> increment, not the current project status. See the
+> [M1/M2 closure checklist](m1_m2_closure_2026-11-15.md) for the final
+> SQL coverage, hosted verification and curve findings dispositions.
+
 Later same-day update: the Windows task is now scheduled for **13:00 IST**.
 GitHub account/repository setup is complete and hosted CI passed 111 tests.
 See [the GitHub setup record](github_setup_2026-11-15.md). The schedule and

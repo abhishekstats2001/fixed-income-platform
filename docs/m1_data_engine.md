@@ -98,8 +98,8 @@ return errors but may not have a DB run record. The raw archive/DB are not one
 atomic cross-system transaction.
 
 The initial ingestion command assumes one writer. Unique keys prevent duplicate
-data, but parallel conflicting imports may fail and need retry. No ingestion
-scheduler or distributed locking is claimed.
+data, but parallel conflicting imports may fail and need retry. The later daily scheduler is documented in the closure report;
+distributed ingestion locking is not claimed.
 
 ## Validation and edge cases
 
@@ -114,18 +114,19 @@ SQLite tests verify the common pipeline but cannot establish PostgreSQL driver
 and server behaviour. A dedicated opt-in PostgreSQL test and CI service are
 provided. They must execute before PostgreSQL integration is called verified.
 
-## Remaining M1 work
+## M1 closure status
 
-- Execute the PostgreSQL integration suite on a running server; verify migrations
-  and query performance there. Current `init-db` creates absent tables only.
-- Audit and version a trusted Treasury publication calendar and historical tenor
-  availability. Do not certify calendar completeness from the 249 returned dates.
-- Historical 2010-2025 ingestion and FRED consistency checks are now implemented;
-  see the 15 November verification report. Certified calendar coverage remains open.
-- Combined-history temporal checks and HTTP failure audit records are implemented.
-  Live source-age monitoring and scheduling remain pending.
-- Add measured SQL query-plan exercises and controlled UPDATE/DELETE lessons on
-  disposable data, preserving the real research archive.
+PostgreSQL integration, populated migrations, measured query plans, independent
+QuantLib calendar audit, 2010–2025 backfill/FRED comparison, temporal checks,
+HTTP failure auditing and daily publication freshness are verified. The daily
+Windows task runs at 13:00 IST Monday–Sunday when the logged-in laptop is available.
+Controlled INSERT/UPDATE/DELETE and correlated subquery exercises now run on a
+temporary synthetic table, with rollback and archived-observation digest checks.
+See [the current requirement checklist](m1_m2_closure_2026-11-15.md).
+
+The calendar is an explicitly reviewed research calendar, not formal Treasury
+certification. Raw observations remain immutable; examples of SQL mutation do
+not change the historical source archive.
 
 ## How this connects to the next module
 

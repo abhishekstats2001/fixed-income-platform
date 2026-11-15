@@ -1,5 +1,10 @@
 # M2 verification — 15 November 2026
 
+> Historical execution record. Its test counts and pending items describe that
+> increment, not the current project status. See the
+> [M1/M2 closure checklist](m1_m2_closure_2026-11-15.md) for the final
+> SQL coverage, hosted verification and curve findings dispositions.
+
 Version 0.3.0. Numerical execution: Python 3.12.15, NumPy 2.5.4, SciPy 1.18.1,
 Matplotlib 3.11.2. Historical inputs come from the previously audited local SQLite
 database; no employer/client data is used.

@@ -1,0 +1,17 @@
+date,method,max_quote_error_bp,held_out_5y_error_bp,roughness_bp,worst_jump_years,quote_sensitivity_bp,solver_sensitivity_bp,reasons,disposition
+2015-12-31,linear,6.765421556309548e-13,-5.999999999999998,78.36884724242668,7.0,1.0984334997599445,0.0,forward_roughness,retain_rejection_no_automatic_fallback
+2015-12-31,cubic,6.765421556309548e-13,-5.999999999999998,41.31573257724492,0.25,1.0984334997599445,0.0,forward_roughness,retain_rejection_no_automatic_fallback
+2015-12-31,ns,12.338695331584788,0.35597125786754336,2.601156403069047,0.025,1.0317583258184424,5.8916044959334e-06,weak_parameter_identification,retain_rejection_no_automatic_fallback
+2015-12-31,nss,9.995170928021913,3.5857194442606364,2.9376693295744674,0.025,1.077711984534477,0.0001584315892366739,weak_parameter_identification,retain_rejection_no_automatic_fallback
+2022-06-30,linear,3.226585665316861e-12,0.49999999999987554,185.2654979020357,20.0,1.100214373404504,0.0,forward_roughness,retain_rejection_no_automatic_fallback
+2022-06-30,cubic,3.226585665316861e-12,0.49999999999987554,97.6057872191768,0.25,1.100214373404504,0.0,forward_roughness,retain_rejection_no_automatic_fallback
+2022-06-30,ns,26.430127280425744,6.620698655751996,983.3493930262116,0.025,0.9957355919635452,6.09590281031025e-06,in_sample_error_above_limit|parameter_bound|negative_forward_needs_contextual_review|forward_roughness,retain_rejection_no_automatic_fallback
+2022-06-30,nss,17.991880865062466,-2.940273681558969,459.30616096410597,0.025,0.9961170447193857,1.933246653040843e-06,in_sample_error_above_limit|parameter_bound|negative_forward_needs_contextual_review|forward_roughness,retain_rejection_no_automatic_fallback
+2022-09-30,linear,4.5102810375396984e-12,5.000000000000074,165.58000855822908,20.0,1.1220351859411726,0.0,forward_roughness,retain_rejection_no_automatic_fallback
+2022-09-30,cubic,4.5102810375396984e-12,5.000000000000074,72.10681106675978,0.25,1.1220351859411726,0.0,forward_roughness,retain_rejection_no_automatic_fallback
+2022-09-30,ns,18.1753093501745,-1.4802880057532275,14.97297311553486,0.025,0.9913530302533419,4.0587000912917226e-05,in_sample_error_above_limit,retain_rejection_no_automatic_fallback
+2022-09-30,nss,18.826498164390067,-6.1733590673093,7.159343111638739,0.025,20.29396414465784,20.52444031146891,in_sample_error_above_limit|quote_sensitivity_above_limit|solver_settings_sensitivity,retain_rejection_no_automatic_fallback
+2022-12-30,linear,1.8041124150158794e-12,10.000000000000425,132.92624220417048,20.0,1.126497272432303,0.0,forward_roughness,retain_rejection_no_automatic_fallback
+2022-12-30,cubic,1.8041124150158794e-12,10.000000000000425,40.042531863330524,0.25,1.126497272432303,0.0,forward_roughness,retain_rejection_no_automatic_fallback
+2022-12-30,ns,19.296671276671297,11.520552414408524,34.49036211889675,0.025,0.9889030155225964,2.897533879497871e-05,in_sample_error_above_limit|forward_roughness,retain_rejection_no_automatic_fallback
+2022-12-30,nss,9.48227588067209,-3.3641250189183487,13.482137666809487,0.025,0.9886265457503124,7.67663614383858,solver_settings_sensitivity,retain_rejection_no_automatic_fallback

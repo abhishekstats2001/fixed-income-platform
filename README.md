@@ -12,7 +12,20 @@ for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.
 
-## Current release: 0.4.0 — M1/M2 pending-work verification
+## Current status: M1/M2 research milestones closed
+
+Read the [M1/M2 acceptance checklist and closure report](docs/m1_m2_closure_2026-11-15.md)
+for the current status. Controlled PostgreSQL UPDATE/DELETE/subquery exercises
+are verified with archive preservation and rollback checks. All four unselected
+curve dates have a detailed follow-up review and final research disposition:
+**retain rejection**, with unchanged thresholds and no automatic fallback.
+The additional September 2022 NSS sensitivity findings are explicitly recorded.
+
+Future completed project work is to be published to the user's private GitHub
+repository, with final local deliveries also saved in the designated OneDrive
+folder. Credentials and machine-local runtimes remain excluded; see `AGENTS.md`.
+
+## Release 0.4.0 — M1/M2 verification evidence
 
 **111 tests passed, none skipped**, including real PostgreSQL. Sixteen selected
 annual datasets (40,020 observations) match SQLite exactly on PostgreSQL 17.12.
@@ -22,7 +35,8 @@ task, publication freshness and an independent calendar audit are now verified.
 M2 validation now covers 65 dates across 2010–2025, held-out 5Y quotes, quote and
 solver perturbations, explicit research acceptance gates, and a real Treasury
 auction instrument checked against published figures and QuantLib. Four dates
-fail all research selection gates; those results are retained for review.
+fail all research selection gates; their follow-up investigations are now closed
+with rejection retained, as explained in the closure report.
 
 Start with [the completion report](docs/completion_2026-11-15.md). Evidence and
 PNG/PDF study charts are in `artifacts/completion/` in the full local release.
@@ -73,7 +87,7 @@ For a single date, use a selected history report from
 ```
 
 The output directory must be new or empty. Pricing, rate-risk, VaR, ML, credit,
-dashboard and API remain future work. PostgreSQL integration remains pending;
+dashboard and API remain future work. PostgreSQL integration is verified;
 the numerical layer does not depend on which supported database supplied inputs.
 
 ## Data-engine release: 0.2.0 — 15 November 2026
@@ -131,9 +145,8 @@ describe data-engine behaviour; the M2 section above describes the new curves.
 - Two repeated-value sequences are flagged for investigation. They are not
   confirmed data errors.
 - Replaying the exact dataset preserves observation counts and logs another run.
-- Tests and real-data demonstration use SQLite locally. PostgreSQL DDL, driver,
-  Compose configuration and an opt-in integration test are provided; a local
-  PostgreSQL server was not available, so that integration is not yet verified.
+- This historical increment tested SQLite locally. Subsequent PostgreSQL,
+  migration and Compose verification is recorded in the current closure report.
 - Passing numeric checks does not establish full publication-date coverage.
 
 ## Quick start (PowerShell, Python 3.12)
@@ -203,7 +216,8 @@ Do not commit credentials. The database port is bound to localhost.
 For the optional PostgreSQL integration test, point `FI_TEST_DATABASE_URL` at a
 disposable PostgreSQL database, then run `python -m pytest -q -m postgres`.
 The test removes only its own synthetic records. CI config supplies a disposable
-service, but the GitHub workflow has not yet been run or published.
+service. Hosted CI also executes the controlled SQL lesson and a separate
+Docker Compose integration job; see the current closure and GitHub records.
 
 ## How the data flows
 

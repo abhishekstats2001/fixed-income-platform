@@ -1,5 +1,10 @@
 # Verification record — 13 November 2026
 
+> Historical execution record. Its test counts and pending items describe that
+> increment, not the current project status. See the
+> [M1/M2 closure checklist](m1_m2_closure_2026-11-15.md) for the final
+> SQL coverage, hosted verification and curve findings dispositions.
+
 Environment: Python 3.12.15 on Windows; SQLAlchemy 2.0.57; SQLite local storage.
 Exact installed dependency versions are recorded in `requirements-lock.txt`.
 

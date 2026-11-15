@@ -1,5 +1,5 @@
 {
-  "executed_at_utc": "2026-11-15T13:00:42.813836+00:00",
+  "executed_at_utc": "2026-11-15T13:28:17.910577+00:00",
   "code_cells": 16,
   "embedded_plots": 7,
   "errors": 0,
@@ -12,7 +12,7 @@
   "date_override": null,
   "shock_bps_override": null,
   "notebook": "01_M1_M2_Interactive_Walkthrough.ipynb",
-  "notebook_sha256": "dea6d2127ed36ba4f7c5ab3ddcb448791e1befe10dbad05b23a2b574ca610c63",
+  "notebook_sha256": "388d254902ac94212aa4bc5036853912ddc1e477b8c242865629f59e991a9cbd",
   "html": "01_M1_M2_Interactive_Walkthrough.html",
-  "html_sha256": "5f733100c06342b8b870d2de09be8f3b3fb18a6e5220c6c3ab6af352957d531d"
+  "html_sha256": "b5e2b9441d289921e829b893935e19e45ad80cc1b59a8eeced112874301b8a70"
 }
