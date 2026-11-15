@@ -38,6 +38,8 @@ jobs:
         run: python scripts/verify_risk.py --output .tmp/m4-benchmarks
       - name: Verify M5 market-risk benchmarks and backtest
         run: python scripts/verify_market_risk.py --output .tmp/m5-benchmarks
+      - name: Verify M6 statistics and forecasting benchmarks
+        run: python scripts/verify_statistics.py --output .tmp/m6-benchmarks
   compose-smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -80,3 +82,5 @@ jobs:
         run: python scripts/execute_walkthrough.py --notebook 03_M4_Interest_Rate_Risk_Walkthrough.ipynb --minimum-plots 5 --output-dir .tmp/notebook-m4-ci
       - name: Execute M5 market-risk walkthrough in a fresh kernel
         run: python scripts/execute_walkthrough.py --notebook 04_M5_Market_Risk_Walkthrough.ipynb --minimum-plots 6 --output-dir .tmp/notebook-m5-ci
+      - name: Execute M6 statistics walkthrough in a fresh kernel
+        run: python scripts/execute_walkthrough.py --notebook 05_M6_Statistics_Time_Series_Walkthrough.ipynb --minimum-plots 8 --output-dir .tmp/notebook-m6-ci

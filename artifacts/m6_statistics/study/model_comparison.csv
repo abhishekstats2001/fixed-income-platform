@@ -1,0 +1,35 @@
+stage,category,model,observations,mae_bp,rmse_bp,bias_bp,r2_vs_zero_change,direction_accuracy,prediction_interval_95_coverage,mean_interval_width_bp,log_loss,brier_score,accuracy,roc_auc,target,probability_clipping,qlike,mse_squared_change_proxy_bp4,mean_forecast_variance_bp2,mean_squared_change_bp2,interpretation
+validation,mean,zero_change,250,6.056,7.460831052905569,9.947598300641403e-17,0.0,0.508,0.78,19.74733786095114,,,,,,,,,,,
+validation,mean,training_mean,250,6.0563092302565815,7.460856085511711,0.019326891036321413,-6.710418172017896e-06,0.492,0.78,19.747192534986173,,,,,,,,,,,
+validation,mean,last_change,250,8.691999999999997,10.896421430910243,0.0039999999999998865,-1.1330123598735273,0.464,0.768,27.914024281389835,,,,,,,,,,,
+validation,mean,linear_regression,250,6.04751401580102,7.449513536106659,0.09037201128942621,0.00303154777528869,0.54,0.82,19.874900982955026,,,,,,,,,,,
+validation,mean,AR1,250,6.057189160897459,7.461782105614967,0.01929912349048847,-0.0002549617647980007,0.48,0.78,19.74679339677727,,,,,,,,,,,
+validation,mean,AR5,250,6.060553842082485,7.460279733671903,0.019362605076585153,0.00014778484054844832,0.476,0.808,19.73805080450986,,,,,,,,,,,
+validation,mean,MA1,250,6.057204767958028,7.461797379100555,0.019299304516710875,-0.0002590566030451491,0.48,0.78,19.747094988914643,,,,,,,,,,,
+validation,mean,MA2,250,6.0585637068300375,7.453398654833686,0.020558226773173302,0.0019913856733868585,0.524,0.796,19.741727593992014,,,,,,,,,,,
+validation,mean,ARIMA111,250,6.050641177192145,7.453551375611577,0.016251745986821234,0.001950486690118658,0.5,0.792,19.74246504288021,,,,,,,,,,,
+validation,direction,training_up_rate,250,,,,,,,,0.6973064075917784,0.2520656948627921,0.508,0.5,next yield change > 0; zero changes belong to not-up class,machine epsilon for log score only,,,,,
+validation,direction,logistic_regression,250,,,,,,,,0.6915006221388175,0.24919386268730895,0.48,0.5369054477946354,next yield change > 0; zero changes belong to not-up class,machine epsilon for log score only,,,,,
+validation,variance,constant_variance,250,,,,,,,,,,,,,,5.42726876520135,6055.8683456331055,25.37820726424525,55.66400000000001,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+validation,variance,rolling20,250,,,,,,,,,,,,,,5.080221413422348,5467.686810000012,55.77260000000002,55.66400000000001,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+validation,variance,rolling60,250,,,,,,,,,,,,,,5.042441212886506,5284.430537777787,56.17746666666669,55.66400000000001,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+validation,variance,EWMA094,250,,,,,,,,,,,,,,5.0471780286489585,5276.954809914524,55.986784063096636,55.66400000000001,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+validation,variance,GARCH11_normal,250,,,,,,,,,,,,,,5.060098643221869,5269.431664564276,48.69709454446988,55.66400000000001,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+validation,variance,GARCH11_t,250,,,,,,,,,,,,,,5.05677774499713,5263.251964492056,49.47775632642319,55.66400000000001,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+test,mean,zero_change,499,4.212424849699399,5.338257579770384,-0.06012024048096181,0.0,0.5390781563126252,0.9478957915831663,20.633559185624758,,,,,,,,,,,
+test,mean,training_mean,499,4.2138192102445435,5.338086464943513,-0.04227957607001127,6.410784111476886e-05,0.46092184368737477,0.9478957915831663,20.63344067007784,,,,,,,,,,,
+test,mean,last_change,499,5.747494989979962,7.355828738685107,1.8155150062006569e-16,-0.8987341772151893,0.5190380761523046,0.9619238476953907,29.318421441190004,,,,,,,,,,,
+test,mean,linear_regression,499,4.210139101857822,5.324693212991333,-0.2700055448387383,0.005075488858966026,0.5270541082164328,0.9458917835671342,20.680313359499866,,,,,,,,,,,
+test,mean,AR1,499,4.2188671508789914,5.340626833360396,-0.042655677257749734,-0.0008878475127520602,0.48096192384769537,0.9478957915831663,20.632270787290963,,,,,,,,,,,
+test,mean,AR5,499,4.218734779710658,5.32872581280627,-0.044795516464461914,0.0035679271979008886,0.503006012024048,0.9478957915831663,20.62257422278414,,,,,,,,,,,
+test,mean,MA1,499,4.219244123255157,5.340759532096589,-0.04269320467716586,-0.0009375863193110678,0.48096192384769537,0.9478957915831663,20.632592474082575,,,,,,,,,,,
+test,mean,MA2,499,4.215018708239323,5.3261426841442265,-0.044250715993971915,0.004533744722948874,0.5410821643286573,0.9478957915831663,20.6240208448702,,,,,,,,,,,
+test,mean,ARIMA111,499,4.22400040654663,5.336987150535449,-0.04673575118386238,0.00047591486320242016,0.48897795591182364,0.9478957915831663,20.626010110812704,,,,,,,,,,,
+test,direction,training_up_rate,499,,,,,,,,0.6903577068986502,0.24860564632828575,0.5390781563126252,0.5,next yield change > 0; zero changes belong to not-up class,machine epsilon for log score only,,,,,
+test,direction,logistic_regression,499,,,,,,,,0.6942044971435491,0.2505074927846348,0.5350701402805611,0.46652658800711166,next yield change > 0; zero changes belong to not-up class,machine epsilon for log score only,,,,,
+test,variance,constant_variance,499,,,,,,,,,,,,,,4.350197350234685,2035.5992684963053,27.707167025530605,28.49699398797596,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+test,variance,rolling20,499,,,,,,,,,,,,,,4.378445130972641,2131.8546242485018,29.209919839679362,28.49699398797596,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+test,variance,rolling60,499,,,,,,,,,,,,,,4.327103650720661,2043.3530577822355,31.40364061456246,28.49699398797596,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+test,variance,EWMA094,499,,,,,,,,,,,,,,4.329782317838945,2040.0056431172904,29.88973907751411,28.49699398797596,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+test,variance,GARCH11_normal,499,,,,,,,,,,,,,,4.325247257571358,2020.8818773361074,29.283458445621957,28.49699398797596,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."
+test,variance,GARCH11_t,499,,,,,,,,,,,,,,4.325272838036413,2023.1571201090576,29.52722036693385,28.49699398797596,"Squared daily change is a noisy zero-mean variance proxy, not observed latent volatility. Lower QLIKE is better on identical observations."

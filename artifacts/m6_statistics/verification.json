@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-15T18:30:50.200740+00:00",
+  "package_version": "0.8.0",
+  "python": "3.12.15",
+  "statsmodels": "0.15.0",
+  "arch": "8.0.0",
+  "tolerances": {
+    "unit_root_statistic_absolute": 1e-07,
+    "ols_coefficient_absolute": 1e-09,
+    "hac_covariance_absolute": 1e-08,
+    "logit_score_absolute": 1e-06,
+    "forecast_prefix_absolute": 1e-09,
+    "garch_variance_relative": 1e-10,
+    "score_reconciliation_absolute": 1e-10
+  },
+  "numerical_benchmarks": 19,
+  "splits": {
+    "train": {
+      "start": "2011-01-03",
+      "end": "2022-12-30",
+      "targets": 3001
+    },
+    "validation": {
+      "start": "2023-01-03",
+      "end": "2023-12-29",
+      "targets": 250
+    },
+    "test": {
+      "start": "2024-01-02",
+      "end": "2025-12-31",
+      "targets": 499
+    }
+  },
+  "selection": {
+    "mean": {
+      "selected_model": "linear_regression",
+      "selection_metric": "rmse_bp",
+      "validation_score": 7.449513536106659,
+      "tie_break": "lexicographic model name",
+      "selection_date": "2023-12-29"
+    },
+    "direction": {
+      "selected_model": "logistic_regression",
+      "selection_metric": "log_loss",
+      "validation_score": 0.6915006221388175,
+      "tie_break": "lexicographic model name",
+      "selection_date": "2023-12-29"
+    },
+    "variance": {
+      "selected_model": "rolling60",
+      "selection_metric": "qlike",
+      "validation_score": 5.042441212886506,
+      "tie_break": "lexicographic model name",
+      "selection_date": "2023-12-29"
+    }
+  },
+  "heldout_findings": {
+    "selected_models": [
+      {
+        "category": "mean",
+        "selected_model": "linear_regression",
+        "selection_metric": "rmse_bp",
+        "validation_score": 7.449513536106659,
+        "tie_break": "lexicographic model name",
+        "selection_date": "2023-12-29",
+        "status": "evaluated",
+        "test_score": 5.324693212991333,
+        "baseline_model": "zero_change",
+        "baseline_test_score": 5.338257579770384,
+        "improves_baseline_on_test": true
+      },
+      {
+        "category": "direction",
+        "selected_model": "logistic_regression",
+        "selection_metric": "log_loss",
+        "validation_score": 0.6915006221388175,
+        "tie_break": "lexicographic model name",
+        "selection_date": "2023-12-29",
+        "status": "evaluated",
+        "test_score": 0.6942044971435491,
+        "baseline_model": "training_up_rate",
+        "baseline_test_score": 0.6903577068986502,
+        "improves_baseline_on_test": false
+      },
+      {
+        "category": "variance",
+        "selected_model": "rolling60",
+        "selection_metric": "qlike",
+        "validation_score": 5.042441212886506,
+        "tie_break": "lexicographic model name",
+        "selection_date": "2023-12-29",
+        "status": "evaluated",
+        "test_score": 4.327103650720661,
+        "baseline_model": "constant_variance",
+        "baseline_test_score": 4.350197350234685,
+        "improves_baseline_on_test": true
+      }
+    ],
+    "mean_model_squared_error_improvement_hac": {
+      "null": "population mean = 0",
+      "mean": 0.14463617549999538,
+      "hac_standard_error": 0.12007029936404216,
+      "z_statistic": 1.2045957765248152,
+      "p_value": 0.22835938796160804,
+      "confidence_interval_95": [
+        -0.0906972868664698,
+        0.37996963786646054
+      ],
+      "hac_lags": 5,
+      "interpretation": "Asymptotic Newey-West inference; stationarity/dependence assumptions and multiple testing matter."
+    },
+    "interpretation": "Selection frozen before test. Test model rankings are descriptive; no retuning or claim of tradable alpha. Positive loss difference favors the selected mean model."
+  },
+  "candidate_series_per_stage": 17,
+  "validation_forecast_rows": 4250,
+  "test_forecast_rows": 8483,
+  "all_fits_converged": true,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data/history/demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts/history_audit/history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5"
+  },
+  "script_sha256": "49e8f7195b94caf3b94726c2172ddee00182ac541653427e8276db2139d09e19",
+  "independence": "ADF/KPSS compared with arch unitroot implementations; OLS/HAC formulas and logistic score checked directly; ARIMA prefix invariance; own GARCH recursion checked against arch forecasts. Statistical estimators use audited libraries rather than duplicated black-box claims.",
+  "limitations": [
+    "Observed publication intervals can span weekends/holidays; no fixed-calendar-day horizon claim.",
+    "Selected archived vintages are not point-in-time revision history; chronological splits do not remove revision bias.",
+    "One tenor/one-step targets; results do not establish causality, trading profitability or universal stationarity.",
+    "ARIMA/linear prediction intervals assume model innovation behavior and omit full model-selection/parameter uncertainty.",
+    "GARCH uses zero-mean normal or standardized Student-t innovations; regime breaks can invalidate estimates.",
+    "Squared daily change is a noisy volatility proxy; diagnostics are exploratory and p-values are not multiple-testing adjusted.",
+    "Annualized rolling volatility uses sqrt(252) only as an explicit display convention, not a multi-day forecast."
+  ]
+}

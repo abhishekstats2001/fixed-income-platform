@@ -1,4 +1,4 @@
-# Progress — 15 November 2026
+# Progress — 16 November 2026
 
 All ten original modules remain in scope. The earlier 11-21 month estimate was
 withdrawn; work is tracked through demonstrable module outputs, not that estimate.
@@ -18,7 +18,12 @@ shock repricing. M5 is now delivered below.
 **M5 market risk complete:** release 0.7.0 adds three VaR methods, ES, stress
 replay, portfolio contributions and rolling backtests. See [the M5 methodology](m5_market_risk.md).
 The default study is explicitly frozen-date risk-only P&L with Treasury proxy
-shocks. M6 is the next milestone.
+shocks.
+
+**M6 statistics/time series complete:** release 0.8.0 adds all original statistical
+requirements, three explicit targets, validation-only model selection and
+held-out forecasts. See [the M6 acceptance checklist](m6_statistics_time_series.md).
+M7 machine learning is the next milestone.
 
 | Area | Status |
 |---|---|
@@ -44,17 +49,20 @@ shocks. M6 is the next milestone.
 | M4 presentation | Ten executed notebook code cells, five figures, HTML, three JSON request/report examples and convergence CSV |
 | M5 market risk | Complete within documented research scope: Historical/Parametric/MC VaR, ES, aggregation, 8 stresses, 248 rolling forecast dates, coverage/exception analysis and model comparison |
 | M5 presentation | Eleven executed notebook code cells, six figures, HTML, reproducible JSON/CSV forecasts, distributions, backtests and benchmark evidence |
-| M6 statistics/time series | Not started |
+| M6 statistics/time series | Complete: descriptive/covariance/correlation analysis, linear/logistic regression, tests/intervals, stationarity/ADF/KPSS, ACF/PACF, AR/MA/ARIMA/GARCH, rolling volatility and chronological forecast evaluation |
+| M6 presentation | Twelve executed code cells, eight figures, HTML, 17 candidate series, 4,250 validation and 8,483 held-out test forecast rows |
 | M7 machine learning | Not started |
 | M8 validation/monitoring framework | Data-engine tests exist; full model-validation workflow pending |
 | M9 exception workflow | Initial quality findings exist; investigation UI/history pending |
 | M10 credit extension (original module 10) | Not started |
 | API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
 
-Current M5 evidence is in `artifacts/m5_market_risk/` and `docs/m5_market_risk.md`.
-The full local suite passes 286 tests with zero skipped. The M5 notebook executes
-11 code cells and six figures in a fresh kernel; CI verifies all four notebooks.
-See `docs/verification_m5_2026-11-15.md`. Earlier milestone evidence is retained.
+Current M6 evidence is in `artifacts/m6_statistics/` and
+`docs/m6_statistics_time_series.md`. The full local suite passes 314 tests with
+zero skipped (28 new M6 cases); 19 numerical benchmarks also pass. The M6
+notebook executes 12 code cells and eight figures in a fresh kernel; CI verifies
+all five notebooks. See `docs/verification_m6_2026-11-16.md`. Earlier milestone
+evidence, including negative results and research limitations, is retained.
 Cloud setup, data recovery and cutover evidence are documented in
 `docs/cloud_daily_ingestion.md` and `artifacts/cloud_automation/`.
 The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.

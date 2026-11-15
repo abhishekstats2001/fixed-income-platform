@@ -2,12 +2,18 @@
 
 ## Start here: visible results and Jupyter walkthrough
 
-**M5 market risk is complete within the documented research scope.** Open the
-[market-risk notebook](notebooks/04_M5_Market_Risk_Walkthrough.ipynb) or its
-[HTML reading copy](notebooks/04_M5_Market_Risk_Walkthrough.html): Historical,
-Parametric and Monte Carlo VaR/ES, stress scenarios, portfolio risk contributions,
-rolling forecasts and exceptions. It has 11 executed code cells and six figures.
-Read the [M5 assumptions and acceptance checklist](docs/m5_market_risk.md).
+**M6 statistics and time series is complete within the documented research scope.**
+Open the [M6 notebook](notebooks/05_M6_Statistics_Time_Series_Walkthrough.ipynb)
+or its [HTML reading copy](notebooks/05_M6_Statistics_Time_Series_Walkthrough.html):
+descriptive statistics, correlation/covariance, regression, hypothesis tests,
+stationarity, ADF/KPSS, ACF/PACF, AR/MA/ARIMA, GARCH and held-out forecasts.
+It has 12 executed code cells and eight figures. Read the
+[M6 methodology and acceptance checklist](docs/m6_statistics_time_series.md).
+
+The [M5 market-risk notebook](notebooks/04_M5_Market_Risk_Walkthrough.ipynb)
+and [HTML](notebooks/04_M5_Market_Risk_Walkthrough.html) remain available, with
+Historical/Parametric/Monte Carlo VaR and ES, stress and rolling backtests.
+Its [assumptions](docs/m5_market_risk.md) remain applicable.
 
 The [M4 rate-risk notebook](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.ipynb)
 and [HTML](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.html) cover duration,
@@ -28,25 +34,29 @@ for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.
 
-## Release 0.7.0: M1-M5 research milestones delivered
+## Release 0.8.0: M1-M6 research milestones delivered
 
-M5 adds a full-repricing scenario engine, three VaR methods, Expected Shortfall,
-portfolio contributions, historical/hypothetical stress and rolling backtests.
-The default study uses explicit Treasury-par-to-zero proxy shocks on synthetic
-base curves and a frozen-date USD portfolio. It is risk-only hypothetical P&L,
-with no carry/aging, market swap-basis calibration or regulatory approval.
+M6 adds three explicit next-observation targets for observed 10Y Treasury par
+yields: change in bp, probability of an increase and conditional variance.
+Training is 2011-2022, validation 2023, and final test 2024-2025 (499 targets).
+Validation-only model selection and causal forecast updates prevent use of
+future outcomes within the study; archived vintages still have revision limits.
 
-The full local suite passes **286 tests, zero skipped**, including 41 M5 cases.
-Numerical evidence includes 207 scenario/position comparisons, 12 exact-tail
-Monte Carlo sampling cases and a published coverage-statistic benchmark.
-The rolling study has 248 dates and 1,488 method/confidence rows. Hosted CI checks
-all four notebooks, M3/M4/M5 benchmarks, PostgreSQL and Docker Compose.
-See the [M5 verification record](docs/verification_m5_2026-11-15.md).
-Next milestone: M6 statistics and time-series models.
+The full local suite passes **314 tests, zero skipped**, including 28 new M6
+cases. Nineteen numerical checks pass, and 17 candidate series produce 4,250
+validation plus 8,483 test forecast rows. The linear model improves RMSE only
+slightly without convincing statistical evidence; logistic regression performs
+worse than its baseline. These findings are retained without test-set retuning.
+Hosted CI checks all five notebooks, M3-M6 benchmarks, PostgreSQL and Compose.
+See the [M6 verification record](docs/verification_m6_2026-11-16.md).
+Next milestone: M7 machine learning. Full original scope remains in place.
 
 ```powershell
-.\.venv\Scripts\python.exe -m fi_platform market-risk --request config/market_risk/study.json --output .tmp/my_market_risk_study
+.\.venv\Scripts\python.exe -m fi_platform statistics --request config/timeseries/study.json --output .tmp/my_m6_study
 ```
+
+M5 market-risk results and their frozen-date hypothetical-P&L limitations remain
+in [the M5 verification record](docs/verification_m5_2026-11-15.md).
 
 ## Daily cloud ingestion — laptop not required
 
@@ -93,7 +103,7 @@ PNG/PDF study charts are in `artifacts/completion/` in the full local release.
 Hosted GitHub CI passed all 111 tests on 15 November 2026. The workflow also
 includes a job exercising the supplied Docker Compose service; see
 [GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
-Pricing, rate risk and market-risk research are delivered in M3-M5. Time series, ML, credit,
+Pricing, rate risk, market-risk and time-series research are delivered in M3-M6. ML, credit,
 dashboard and API integration remain future module work.
 
 The Git checkout now also contains the historical databases, archived public
@@ -137,8 +147,8 @@ For a single date, use a selected history report from
 .\.venv\Scripts\python.exe -m fi_platform --data-dir data/history curve-report --history-report PATH_FROM_REPLAY_VERIFICATION --date 2025-12-31 --output artifacts/my_single_date
 ```
 
-The output directory must be new or empty. Rate-risk, VaR, ML, credit,
-dashboard and API remain future work. PostgreSQL integration is verified;
+The output directory must be new or empty. Rate risk, VaR and time series are
+delivered in M4-M6; ML, credit, dashboard and API remain future work. PostgreSQL integration is verified;
 the numerical layer does not depend on which supported database supplied inputs.
 
 ## Data-engine release: 0.2.0 — 15 November 2026

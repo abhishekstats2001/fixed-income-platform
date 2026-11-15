@@ -1,5 +1,17 @@
 # Jupyter walkthrough — start here
 
+**M6 statistics/time series:** open `05_M6_Statistics_Time_Series_Walkthrough.ipynb`
+or its `.html` reading copy. Twelve code cells and eight figures show yield
+levels/changes, correlation, ACF/PACF, regression intervals, held-out RMSE,
+probability calibration, rolling volatility and GARCH forecasts. Edit
+`STUDY_START`, `TRAIN_END`, `VALIDATION_END` and `TEST_END`, then Run All.
+Keep chronological partitions and valid source coverage. Read the
+[M6 methodology](../docs/m6_statistics_time_series.md) before interpreting scores.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py --notebook 05_M6_Statistics_Time_Series_Walkthrough.ipynb --minimum-plots 8 --output-dir .tmp/new-m6-notebook
+```
+
 **M5 market risk:** open `04_M5_Market_Risk_Walkthrough.ipynb` or its `.html`.
 Eleven code cells and six figures show VaR/ES comparisons, loss distributions,
 portfolio ES contributions, stress losses, rolling forecasts/exceptions and
@@ -94,8 +106,8 @@ The notebook adds the extracted project's `src/` to its import path. It can run
 without an editable install, PostgreSQL service or an internet data download.
 Installing dependencies still needs package access unless they are already cached.
 
-The core application's `requirements-lock.txt` is unchanged. The separate notebook
-lock adds the interactive/execution packages, with platform markers for Windows
+Both lockfiles now include the M6 statistical dependencies. The notebook
+lock additionally includes the interactive/execution packages, with platform markers for Windows
 and Linux-specific dependencies.
 
 ## Reproduce the executed notebook and HTML
@@ -118,5 +130,5 @@ For a separate scenario without overwriting the default notebook:
 Notebook calculations do not start ingestion, write to the history database,
 modify the 13:00 IST schedule or push anything to GitHub. This walkthrough closes
 the M1/M2 presentation gap. M3 pricing and M4 rate risk now have separate
-walkthroughs, and M5 now adds market risk. Time series, ML, credit and application
-modules remain future work.
+walkthroughs, M5 adds market risk, and M6 adds statistics/time series. ML, credit
+and application modules remain future work.
