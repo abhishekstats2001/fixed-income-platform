@@ -1,0 +1,6 @@
+{
+  "min_rate": -0.05,
+  "max_rate": 0.30,
+  "stale_run_length": 5,
+  "jump_bps": 50.0
+}

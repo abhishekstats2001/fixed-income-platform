@@ -1,0 +1,125 @@
+"""CLI usable online or offline, with explicit source and synthetic labels."""
+
+import argparse
+from datetime import date
+import json
+import logging
+import os
+from pathlib import Path
+
+import requests
+from sqlalchemy import create_mock_engine
+from sqlalchemy.exc import SQLAlchemyError
+
+from fi_platform.database import initialise, make_engine, metadata
+from fi_platform.coverage import audit_history
+from fi_platform.domain import QualityRules
+from fi_platform.history import backfill, fetch_recorded
+from fi_platform.pipeline import ingest, summary
+from fi_platform.reporting import export_dataset
+
+
+def parser() -> argparse.ArgumentParser:
+    app = argparse.ArgumentParser(description="Treasury public-data engine (M1 increment)")
+    app.add_argument("--database-url", default=None, help="Prefer FI_DATABASE_URL env var for credentials; default SQLite demo")
+    app.add_argument("--data-dir", type=Path, default=Path("data"))
+    app.add_argument("--rules", type=Path, help="QualityRules JSON; built-in defaults if omitted")
+    app.add_argument("--calendar", type=Path, help="JSON list of explicitly expected publication dates; no weekday/holiday guessing")
+    commands = app.add_subparsers(dest="command", required=True)
+    commands.add_parser("init-db", help="Apply ordered schema migrations, preserving existing observations")
+    commands.add_parser("migrate", help="Apply ordered forward-only schema migrations")
+    fetch = commands.add_parser("fetch", help="Fetch and ingest one annual Treasury XML feed")
+    fetch.add_argument("--year", type=int, required=True)
+    history = commands.add_parser("backfill", help="Download a year range with resumable, checksum-verified annual cache")
+    history.add_argument("--start-year", type=int, required=True)
+    history.add_argument("--end-year", type=int, required=True)
+    history.add_argument("--refresh", action="store_true", help="Download a fresh vintage rather than use cached bytes")
+    audit = commands.add_parser("audit-history", help="Compare one selected vintage per year with a verified FRED CSV receipt")
+    audit.add_argument("--history-report", type=Path, required=True)
+    audit.add_argument("--reference-csv", type=Path, required=True)
+    audit.add_argument("--reference-manifest", type=Path, required=True)
+    audit.add_argument("--output", type=Path, default=Path("artifacts/history_audit"))
+    curves = commands.add_parser("curve-report", help="Build four research curves for an explicitly selected history date")
+    curves.add_argument("--history-report", type=Path, required=True)
+    curves.add_argument("--date", type=date.fromisoformat, required=True)
+    curves.add_argument("--output", type=Path, required=True, help="New/empty output directory")
+    load = commands.add_parser("ingest", help="Ingest an existing Treasury-shaped XML file")
+    load.add_argument("--file", type=Path, required=True)
+    load.add_argument("--source-url", required=True, help="Original source URL, or synthetic://... for fixtures")
+    load.add_argument("--year", type=int)
+    load.add_argument("--synthetic", action="store_true")
+    commands.add_parser("summary")
+    export = commands.add_parser("export")
+    export.add_argument("--dataset-id", required=True)
+    export.add_argument("--output", type=Path, default=Path("artifacts/exports"))
+    commands.add_parser("schema", help="Print PostgreSQL DDL without connecting to a server")
+    return app
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = parser().parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    if args.command == "schema":
+        def emit(sql, *multiparams, **params):
+            print(str(sql.compile(dialect=mock.dialect)).strip() + ";\n")
+        mock = create_mock_engine("postgresql+psycopg://", emit)
+        metadata.create_all(mock, checkfirst=False)
+        from fi_platform.migrations import versions, monitor_runs
+        versions.create(mock, checkfirst=False)
+        monitor_runs.create(mock, checkfirst=False)
+        print("CREATE INDEX ix_observations_dataset_date ON observations (dataset_id, observed_on);")
+        return 0
+    engine = None
+    try:
+        args.data_dir.mkdir(parents=True, exist_ok=True)
+        url = args.database_url or os.environ.get("FI_DATABASE_URL")
+        if not url:
+            url = "sqlite:///" + (args.data_dir / "demo.db").resolve().as_posix()
+            logging.info("Using local SQLite demo database; PostgreSQL selected via FI_DATABASE_URL")
+        engine = make_engine(url)
+        initialise(engine)
+        if args.command == "curve-report":
+            from fi_platform.curves.service import run_comparison
+            result = run_comparison(engine, args.history_report, args.date, args.output)
+        elif args.command == "audit-history":
+            rules = QualityRules(**json.loads(args.rules.read_text(encoding="utf-8"))) if args.rules else QualityRules()
+            result = audit_history(engine, args.history_report, args.reference_csv, args.reference_manifest, args.output, rules)
+        elif args.command == "backfill":
+            if args.calendar:
+                raise ValueError("Backfill does not use one shared calendar; run the history coverage audit separately")
+            rules = QualityRules(**json.loads(args.rules.read_text(encoding="utf-8"))) if args.rules else QualityRules()
+            result = backfill(engine, args.data_dir, args.start_year, args.end_year, rules, args.refresh)
+        elif args.command in {"fetch", "ingest"}:
+            rules = QualityRules(**json.loads(args.rules.read_text(encoding="utf-8"))) if args.rules else QualityRules()
+            expected_dates = None
+            if args.calendar:
+                calendar = json.loads(args.calendar.read_text(encoding="utf-8"))
+                if not isinstance(calendar, list):
+                    raise ValueError("Calendar must be a JSON list of ISO dates")
+                expected_dates = {date.fromisoformat(day) for day in calendar}
+            if args.command == "fetch":
+                payload, origin = fetch_recorded(args.year, args.data_dir)
+                synthetic = False
+            else:
+                payload, origin, synthetic = args.file.read_bytes(), args.source_url, args.synthetic
+                if origin.startswith("synthetic:") and not synthetic:
+                    raise ValueError("A synthetic source requires --synthetic")
+            result = ingest(engine, payload, origin, args.data_dir, rules, args.year, synthetic, expected_dates)
+        elif args.command == "summary":
+            result = summary(engine)
+        elif args.command == "export":
+            result = export_dataset(engine, args.dataset_id, args.output)
+        else:
+            result = {"status": "database_initialised", "backend": engine.dialect.name}
+        print(json.dumps(result, indent=2, default=str))
+        return 1 if result.get("status") in {"partial_failure", "review_required"} else 0
+    except (SQLAlchemyError, requests.RequestException) as exc:
+        # Do not print database credentials, SQL parameters, or connection URLs.
+        logging.error("%s: database/network operation failed. Check service availability and configuration.", type(exc).__name__)
+        return 1
+    except (ValueError, TypeError, OSError) as exc:
+        logging.error("%s: %s", type(exc).__name__, exc)
+        return 1
+    finally:
+        if engine is not None:
+            engine.dispose()

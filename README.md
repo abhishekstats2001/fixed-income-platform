@@ -1,0 +1,223 @@
+# Fixed Income Quantitative Risk & Model Validation Platform
+
+## Current release: 0.4.0 — M1/M2 pending-work verification
+
+**111 tests passed, none skipped**, including real PostgreSQL. Sixteen selected
+annual datasets (40,020 observations) match SQLite exactly on PostgreSQL 17.12.
+Ordered schema migrations, measured query plans, a registered daily ingestion
+task, publication freshness and an independent calendar audit are now verified.
+
+M2 validation now covers 65 dates across 2010–2025, held-out 5Y quotes, quote and
+solver perturbations, explicit research acceptance gates, and a real Treasury
+auction instrument checked against published figures and QuantLib. Four dates
+fail all research selection gates; those results are retained for review.
+
+Start with [the completion report](docs/completion_2026-11-15.md). Evidence and
+PNG/PDF study charts are in `artifacts/completion/`. Docker execution and hosted
+GitHub CI remain environment/account-dependent; neither is claimed as passed.
+The full pricing/risk/ML/credit/dashboard platform is still future module work.
+
+## Earlier release: 0.3.0 — M2 research yield curves
+
+Four curve methods now run on explicitly selected historical Treasury datasets:
+linear and natural-cubic interpolation of bootstrapped continuous zero rates,
+Nelson-Siegel, and Nelson-Siegel-Svensson. Outputs include discount factors,
+continuous zero rates, equivalent semiannual spot rates, par yields, three-month
+forward rates, quote-fit errors and calibration diagnostics.
+
+These are research curves built with **synthetic coupon conventions**. They are
+not market-calibrated OIS curves. Release 0.4.0 adds one separate actual-security
+benchmark; the original three-date reports below retain their original scope.
+Some historical parametric fits have review flags; none is approved for live use.
+Read [M2 mathematical methodology](docs/m2_yield_curves.md) and
+[M2 verification](docs/verification_m2_2026-11-15.md) before interpreting results.
+
+After installing dependencies and the package using the quick-start commands,
+reproduce the three-date comparison with a new output folder:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/run_curve_demo.py --output artifacts/my_curve_run
+```
+
+The supplied results are in `artifacts/curve_demo_m2_2026-11-15/`. Each date has
+PNG/PDF charts, curve-node CSV, quote-repricing CSV and a JSON report containing
+source IDs, assumptions, parameters, solver status and review flags.
+
+For a single date, use a selected history report from
+`artifacts/history_audit/replay_verification.json`:
+
+```powershell
+.\.venv\Scripts\python.exe -m fi_platform --data-dir data/history curve-report --history-report PATH_FROM_REPLAY_VERIFICATION --date 2025-12-31 --output artifacts/my_single_date
+```
+
+The output directory must be new or empty. Pricing, rate-risk, VaR, ML, credit,
+dashboard and API remain future work. PostgreSQL integration remains pending;
+the numerical layer does not depend on which supported database supplied inputs.
+
+## Data-engine release: 0.2.0 — 15 November 2026
+
+M1 now supports resumable 2010-2025 backfill, audited HTTP failures, verified raw
+cache replay, explicit selection of one dataset version per year, FRED coverage
+and value comparison, and temporal checks across year boundaries.
+
+- 40,020 selected records: 40,010 usable yields plus ten preserved NULLs from one
+  empty dated source row (11 October 2010).
+- All 40,010 usable yields matched the corresponding FRED values in this audit.
+  No usable reference observation was missing from the selected Treasury data.
+- 62 tests passed, one PostgreSQL test skipped. PostgreSQL/Docker are still not
+  installed locally; server integration and hosted CI remain unverified.
+- This is a cross-source consistency audit, not independent economic validation
+  or certification of a complete publication calendar.
+
+The source histories share underlying data and may be revised. See
+[history verification](docs/verification_2026-11-15.md) for exact counts and limits.
+
+After the installation steps below, reproduce the included history offline:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/verify_history.py
+```
+
+Download/replay the history, or explicitly request a refreshed vintage:
+
+```powershell
+.\.venv\Scripts\python.exe -m fi_platform --data-dir data/history backfill --start-year 2010 --end-year 2025
+# Add --refresh to deliberately download a new vintage instead of reusing cache.
+```
+
+Use the returned history-report path to run the audit:
+
+```powershell
+.\.venv\Scripts\python.exe -m fi_platform --data-dir data/history audit-history --history-report PATH_FROM_BACKFILL --reference-csv data/reference/fred_2010_2025.csv --reference-manifest data/reference/fred_2010_2025.json --output artifacts/history_audit
+```
+
+Exit code is nonzero for an incomplete backfill or audit discrepancies.
+`--refresh` refreshes Treasury data only; the FRED reference file and its checksum
+receipt must be refreshed together for a new cross-source vintage comparison.
+See [history design and use](docs/history_backfill.md).
+
+The first working increment downloads or imports public U.S. Treasury par-yield
+XML, validates observations, stores versioned results and exports quality reports.
+All ten modules from the master specification remain in scope. The sections below
+describe data-engine behaviour; the M2 section above describes the new curves.
+
+## Verified result (13 November 2026)
+
+- The included 2025 source file contains 249 dated rows.
+- Ten selected maturities produce 2,490 normalised observations.
+- All 2,490 selected values pass the configured numeric/missing-value checks.
+- Two repeated-value sequences are flagged for investigation. They are not
+  confirmed data errors.
+- Replaying the exact dataset preserves observation counts and logs another run.
+- Tests and real-data demonstration use SQLite locally. PostgreSQL DDL, driver,
+  Compose configuration and an opt-in integration test are provided; a local
+  PostgreSQL server was not available, so that integration is not yet verified.
+- Passing numeric checks does not establish full publication-date coverage.
+
+## Quick start (PowerShell, Python 3.12)
+
+Run these commands from this project's folder, after extracting the archive.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
+.\.venv\Scripts\python.exe -m pip install --no-build-isolation --no-deps -e .
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe scripts/run_demo.py
+```
+
+The offline demo needs no account, API key or network download. It creates a new
+SQLite database, ingests the included real source file twice, asserts replay
+behaviour and writes CSV exports plus `verification.json` in `artifacts/demo_*`.
+Synthetic fixtures are generated separately by tests and never combined with the
+real demonstration dataset.
+
+On Linux/macOS, replace `.venv\Scripts\python.exe` with `.venv/bin/python`.
+Pinned dependencies record the tested environment; installation on other
+platforms still needs verification. No package wheel or virtual environment is
+included in the release archive.
+
+## Use the CLI
+
+Online ingestion of a single year:
+
+```powershell
+.\.venv\Scripts\python.exe -m fi_platform --rules config/quality.json fetch --year 2025
+```
+
+Offline ingestion of the included source:
+
+```powershell
+.\.venv\Scripts\python.exe -m fi_platform ingest --file data/examples/treasury_2025.xml --year 2025 --source-url "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025"
+.\.venv\Scripts\python.exe -m fi_platform summary
+.\.venv\Scripts\python.exe -m fi_platform export --dataset-id DATASET_ID_FROM_INGEST_OUTPUT --output artifacts/exports
+```
+
+Global arguments (`--data-dir`, `--rules`, `--calendar`, `--database-url`) precede
+the command. Default storage is `data/demo.db` (SQLite). The CLI returns nonzero
+on rejected documents or connection errors. It does not silently switch a failed
+PostgreSQL connection to SQLite.
+
+Use `--synthetic` and a `synthetic://...` origin when importing artificial test
+data. The caller is responsible for honest source labelling for arbitrary files.
+
+## PostgreSQL
+
+With Docker installed, choose a local development password, start PostgreSQL and
+set the connection string in the shell. The password placeholders below must be
+replaced; URL-encode special characters in connection strings.
+
+```powershell
+$env:POSTGRES_PASSWORD = 'YOUR_LOCAL_DEVELOPMENT_PASSWORD'
+docker compose up -d
+$env:FI_DATABASE_URL = 'postgresql+psycopg://fi_user:YOUR_LOCAL_DEVELOPMENT_PASSWORD@localhost:5432/fi_platform'
+.\.venv\Scripts\python.exe -m fi_platform init-db
+```
+
+Run the same ingestion commands. `.env.example` is documentation; the Python CLI
+does not load it automatically. Docker Compose uses its own environment rules.
+Do not commit credentials. The database port is bound to localhost.
+
+For the optional PostgreSQL integration test, point `FI_TEST_DATABASE_URL` at a
+disposable PostgreSQL database, then run `python -m pytest -q -m postgres`.
+The test removes only its own synthetic records. CI config supplies a disposable
+service, but the GitHub workflow has not yet been run or published.
+
+## How the data flows
+
+```text
+Annual Treasury XML or an offline file
+  -> immutable raw bytes + SHA-256 + per-run manifest
+  -> XML schema checks and normalisation
+  -> quality findings and quarantined invalid values
+  -> transactional database insert / idempotent replay
+  -> dataset-specific CSV exports and run evidence
+```
+
+`4.36` in the source means `4.36%`, stored as `0.0436`. A change from `0.0436`
+to `0.0437` is one basis point: `(0.0437 - 0.0436) * 10,000 = 1`.
+These are annual par-yield quotes. No zero-curve construction or discounting is
+performed here.
+
+Tenors selected: 3M, 6M, 1Y, 2Y, 3Y, 5Y, 7Y, 10Y, 20Y, 30Y.
+Other source fields remain available in the unmodified XML.
+
+## Project files
+
+| Location | Purpose |
+|---|---|
+| `src/fi_platform/treasury.py` | HTTP source adapter, parser, quality checks |
+| `src/fi_platform/domain.py` | Typed observations, findings and rule configuration |
+| `src/fi_platform/database.py` | Shared SQLAlchemy schema and database connection |
+| `src/fi_platform/pipeline.py` | Version identity, transactions, raw archive and audit runs |
+| `src/fi_platform/reporting.py` | CSV exports scoped to one dataset version |
+| `src/fi_platform/cli.py` | Repeatable commands |
+| `config/quality.json` | Configurable rate, jump and repeated-value thresholds |
+| `sql/schema.sql` | PostgreSQL DDL generated from the same schema |
+| `sql/analysis.sql` | Coverage, changes, findings and trailing-window queries |
+| `data/examples/` | Real public source file and provenance note |
+| `tests/` | Synthetic parser, transaction, CLI and optional PostgreSQL tests |
+| `docs/` | Data dictionary, methodology, limitations and progress |
+
+See [M1 methodology and limitations](docs/m1_data_engine.md) before interpreting
+the results. See [progress](docs/progress.md) for the remaining work.
