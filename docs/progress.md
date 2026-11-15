@@ -23,7 +23,12 @@ shocks.
 **M6 statistics/time series complete:** release 0.8.0 adds all original statistical
 requirements, three explicit targets, validation-only model selection and
 held-out forecasts. See [the M6 acceptance checklist](m6_statistics_time_series.md).
-M7 machine learning is the next milestone.
+M7 is now delivered below.
+
+**M7 machine learning complete:** release 0.9.0 covers all nine requested algorithm
+families, three forecast targets, anomaly probes, PCA, statistical states,
+SHAP/importance/PDP and stability checks. See [M7 methodology](m7_machine_learning.md).
+M8 model development, validation and monitoring is the next milestone.
 
 | Area | Status |
 |---|---|
@@ -51,18 +56,19 @@ M7 machine learning is the next milestone.
 | M5 presentation | Eleven executed notebook code cells, six figures, HTML, reproducible JSON/CSV forecasts, distributions, backtests and benchmark evidence |
 | M6 statistics/time series | Complete: descriptive/covariance/correlation analysis, linear/logistic regression, tests/intervals, stationarity/ADF/KPSS, ACF/PACF, AR/MA/ARIMA/GARCH, rolling volatility and chronological forecast evaluation |
 | M6 presentation | Twelve executed code cells, eight figures, HTML, 17 candidate series, 4,250 validation and 8,483 held-out test forecast rows |
-| M7 machine learning | Not started |
+| M7 machine learning | Complete within research scope: linear/logistic, trees, Random Forest, XGBoost, LightGBM, K-Means, PCA, Isolation Forest; chronological comparison, labelled synthetic probes, stability and explainability |
+| M7 presentation | Twelve executed code cells, ten figures, HTML, 33 candidate series, 8,250 validation/16,467 test forecasts and 18 detector/scenario comparisons |
 | M8 validation/monitoring framework | Data-engine tests exist; full model-validation workflow pending |
 | M9 exception workflow | Initial quality findings exist; investigation UI/history pending |
 | M10 credit extension (original module 10) | Not started |
 | API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
 
-Current M6 evidence is in `artifacts/m6_statistics/` and
-`docs/m6_statistics_time_series.md`. The full local suite passes 314 tests with
-zero skipped (28 new M6 cases); 19 numerical benchmarks also pass. The M6
-notebook executes 12 code cells and eight figures in a fresh kernel; CI verifies
-all five notebooks. See `docs/verification_m6_2026-11-16.md`. Earlier milestone
-evidence, including negative results and research limitations, is retained.
+Current M7 evidence is in `artifacts/m7_ml/` and `docs/m7_machine_learning.md`.
+The full local suite passes 362 tests, zero skipped (48 new M7 cases), with
+94 numerical checks. The M7 notebook has 12 code cells and ten figures; CI
+checks all six notebooks. See `docs/verification_m7_2026-11-16.md`. Weak forecast
+performance and anomaly-detection failures are documented findings; they are
+not hidden or treated as evidence of live suitability. Earlier evidence remains.
 Cloud setup, data recovery and cutover evidence are documented in
 `docs/cloud_daily_ingestion.md` and `artifacts/cloud_automation/`.
 The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.

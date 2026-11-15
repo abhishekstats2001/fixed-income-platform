@@ -37,6 +37,9 @@ def parser() -> argparse.ArgumentParser:
     market = commands.add_parser("market-risk", help="M5 VaR/ES, stress and rolling backtest study")
     market.add_argument("--request", type=Path, required=True)
     market.add_argument("--output", type=Path, required=True, help="New output directory")
+    ml = commands.add_parser("machine-learning", help="M7 ML forecasts, anomalies, PCA, states and explainability")
+    ml.add_argument("--request", type=Path, required=True)
+    ml.add_argument("--output", type=Path, required=True, help="New output directory")
     statistics = commands.add_parser("statistics", help="M6 statistics, regression, ARIMA/GARCH and held-out forecasting")
     statistics.add_argument("--request", type=Path, required=True)
     statistics.add_argument("--output", type=Path, required=True, help="New output directory")
@@ -83,6 +86,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     engine = None
     try:
+        if args.command == "machine-learning":
+            from fi_platform.ml.service import run_request
+            result = run_request(args.request,args.output)
+            print(json.dumps({'status':result['status'],'module':'M7','report':str(args.output/'report.json')}))
+            return 0 if result['status']=='completed' else 1
         if args.command == "statistics":
             from fi_platform.timeseries.service import run_request
             result = run_request(args.request,args.output)

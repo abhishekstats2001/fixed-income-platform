@@ -1,5 +1,17 @@
 # Jupyter walkthrough — start here
 
+**M7 machine learning:** open `06_M7_Machine_Learning_Walkthrough.ipynb` or its
+`.html` reading copy. Twelve code cells and ten figures cover forecast model
+comparisons, classification, variance, annual stability, PCA, K-Means states,
+anomaly scores/probes, feature importance, TreeSHAP and partial dependence.
+Edit `STUDY_START`, `TRAIN_END`, `VALIDATION_END`, `TEST_END`, then Run All.
+Read the [M7 methodology](../docs/m7_machine_learning.md), especially the reused
+evaluation-period and synthetic-label limits. Negative model results are retained.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py --notebook 06_M7_Machine_Learning_Walkthrough.ipynb --minimum-plots 10 --output-dir .tmp/new-m7-notebook
+```
+
 **M6 statistics/time series:** open `05_M6_Statistics_Time_Series_Walkthrough.ipynb`
 or its `.html` reading copy. Twelve code cells and eight figures show yield
 levels/changes, correlation, ACF/PACF, regression intervals, held-out RMSE,
@@ -106,7 +118,7 @@ The notebook adds the extracted project's `src/` to its import path. It can run
 without an editable install, PostgreSQL service or an internet data download.
 Installing dependencies still needs package access unless they are already cached.
 
-Both lockfiles now include the M6 statistical dependencies. The notebook
+Both lockfiles include the M6 statistical and M7 machine-learning dependencies. The notebook
 lock additionally includes the interactive/execution packages, with platform markers for Windows
 and Linux-specific dependencies.
 
@@ -130,5 +142,5 @@ For a separate scenario without overwriting the default notebook:
 Notebook calculations do not start ingestion, write to the history database,
 modify the 13:00 IST schedule or push anything to GitHub. This walkthrough closes
 the M1/M2 presentation gap. M3 pricing and M4 rate risk now have separate
-walkthroughs, M5 adds market risk, and M6 adds statistics/time series. ML, credit
-and application modules remain future work.
+walkthroughs, M5 adds market risk, M6 statistics/time series and M7 machine
+learning. Broader validation, credit and application modules remain future work.

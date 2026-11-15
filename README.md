@@ -2,13 +2,17 @@
 
 ## Start here: visible results and Jupyter walkthrough
 
-**M6 statistics and time series is complete within the documented research scope.**
-Open the [M6 notebook](notebooks/05_M6_Statistics_Time_Series_Walkthrough.ipynb)
-or its [HTML reading copy](notebooks/05_M6_Statistics_Time_Series_Walkthrough.html):
-descriptive statistics, correlation/covariance, regression, hypothesis tests,
-stationarity, ADF/KPSS, ACF/PACF, AR/MA/ARIMA, GARCH and held-out forecasts.
-It has 12 executed code cells and eight figures. Read the
-[M6 methodology and acceptance checklist](docs/m6_statistics_time_series.md).
+**M7 machine learning is complete within the documented research scope.**
+Open the [M7 notebook](notebooks/06_M7_Machine_Learning_Walkthrough.ipynb) or
+[HTML reading copy](notebooks/06_M7_Machine_Learning_Walkthrough.html) for linear/
+logistic models, trees, Random Forest, XGBoost, LightGBM, PCA, K-Means,
+Isolation Forest, SHAP and partial dependence. It has 12 executed code cells
+and ten figures. Read the [M7 requirement mapping and limitations](docs/m7_machine_learning.md).
+
+The [M6 statistics notebook](notebooks/05_M6_Statistics_Time_Series_Walkthrough.ipynb)
+and [HTML](notebooks/05_M6_Statistics_Time_Series_Walkthrough.html) retain the
+regression, ADF/KPSS, ARIMA/GARCH and chronological forecasting study.
+Its [methodology](docs/m6_statistics_time_series.md) remains applicable.
 
 The [M5 market-risk notebook](notebooks/04_M5_Market_Risk_Walkthrough.ipynb)
 and [HTML](notebooks/04_M5_Market_Risk_Walkthrough.html) remain available, with
@@ -34,29 +38,31 @@ for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.
 
-## Release 0.8.0: M1-M6 research milestones delivered
+## Release 0.9.0: M1-M7 research milestones delivered
 
-M6 adds three explicit next-observation targets for observed 10Y Treasury par
-yields: change in bp, probability of an increase and conditional variance.
-Training is 2011-2022, validation 2023, and final test 2024-2025 (499 targets).
-Validation-only model selection and causal forecast updates prevent use of
-future outcomes within the study; archived vintages still have revision limits.
+M7 compares statistical and ML forecasts on identical causal features, adds
+curve-change anomaly probes, empirical PCA factors, K-Means states and model
+explanations. Training is 2011-2022, validation 2023 and chronological evaluation
+2024-2025. This period was already studied in M6, so it is not an untouched
+project-wide holdout. Archived-vintage and synthetic-label limitations remain.
 
-The full local suite passes **314 tests, zero skipped**, including 28 new M6
-cases. Nineteen numerical checks pass, and 17 candidate series produce 4,250
-validation plus 8,483 test forecast rows. The linear model improves RMSE only
-slightly without convincing statistical evidence; logistic regression performs
-worse than its baseline. These findings are retained without test-set retuning.
-Hosted CI checks all five notebooks, M3-M6 benchmarks, PostgreSQL and Compose.
-See the [M6 verification record](docs/verification_m6_2026-11-16.md).
-Next milestone: M7 machine learning. Full original scope remains in place.
+The full local suite passes **362 tests, zero skipped**, including **48 new M7
+cases**. Ninety-four numerical checks pass. Thirty-three candidate series produce
+8,250 validation and 16,467 test forecast rows; 18 detector/scenario comparisons
+cover controlled anomaly injections. Validation-selected models underperform
+their test baselines, and Isolation Forest misses most single-tenor probes.
+These negative findings remain visible without test-driven retuning.
+
+Hosted CI checks all six notebooks, M3-M7 benchmarks, PostgreSQL and Compose.
+See the [M7 verification record](docs/verification_m7_2026-11-16.md).
+Next milestone: M8 model development, validation and monitoring.
 
 ```powershell
-.\.venv\Scripts\python.exe -m fi_platform statistics --request config/timeseries/study.json --output .tmp/my_m6_study
+.\.venv\Scripts\python.exe -m fi_platform machine-learning --request config/ml/study.json --output .tmp/my_m7_study
 ```
 
-M5 market-risk results and their frozen-date hypothetical-P&L limitations remain
-in [the M5 verification record](docs/verification_m5_2026-11-15.md).
+Earlier [M6](docs/verification_m6_2026-11-16.md) and
+[M5](docs/verification_m5_2026-11-15.md) evidence and limitations are retained.
 
 ## Daily cloud ingestion — laptop not required
 
@@ -103,8 +109,8 @@ PNG/PDF study charts are in `artifacts/completion/` in the full local release.
 Hosted GitHub CI passed all 111 tests on 15 November 2026. The workflow also
 includes a job exercising the supplied Docker Compose service; see
 [GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
-Pricing, rate risk, market-risk and time-series research are delivered in M3-M6. ML, credit,
-dashboard and API integration remain future module work.
+Pricing, rate risk, market-risk, time-series and ML research are delivered in M3-M7.
+Broader validation/monitoring, exceptions, credit, dashboard and API remain future work.
 
 The Git checkout now also contains the historical databases, archived public
 data, generated study artifacts and portable project PostgreSQL dumps.
@@ -148,7 +154,8 @@ For a single date, use a selected history report from
 ```
 
 The output directory must be new or empty. Rate risk, VaR and time series are
-delivered in M4-M6; ML, credit, dashboard and API remain future work. PostgreSQL integration is verified;
+delivered in M4-M6; M7 ML is also delivered. Broader validation, credit,
+dashboard and API remain future work. PostgreSQL integration is verified;
 the numerical layer does not depend on which supported database supplied inputs.
 
 ## Data-engine release: 0.2.0 — 15 November 2026

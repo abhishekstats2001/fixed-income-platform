@@ -116,3 +116,10 @@ narwhals==2.28.0
 patsy==1.0.3
 statsmodels==0.15.0
 wrapt==2.5.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+joblib==1.6.0
+threadpoolctl==3.8.0
+cloudpickle==3.1.2
+nvidia-nccl-cu13==2.31.2; platform_system == "Linux"
