@@ -1,11 +1,11 @@
 {
   "status": "fresh",
-  "checked_at": "2026-11-15T16:55:09.184779+00:00",
+  "checked_at": "2026-11-15T16:57:50.547800+00:00",
   "code_revision": "5cdd2f0d1a6d4a2f1e1c9efe1ef4e44f75c10d9e",
-  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738102389",
-  "run_id": "fc6994c5-7dec-4f6f-a8c2-df3f1ef3a110",
+  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738355520",
+  "run_id": "77c9c211-9865-471d-9ba3-103cfa3372e9",
   "ingestion": {
-    "run_id": "a0beca5b-03a4-40a0-a4d7-28bd4728cc6a",
+    "run_id": "6b78b71e-67d7-439b-a0f2-9ddb427c7338",
     "dataset_id": "00a5697bb05bf5538d91be5c0f3f7cb6574d99bf11d21fb7574de8c1be7c8f71",
     "status": "completed",
     "source_rows": 218,
@@ -25,12 +25,12 @@
   "calendar": "QuantLib-1.44-US-GovernmentBond",
   "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
   "repeated_values_are_not_publication_lateness": true,
-  "finished_at": "2026-11-15T16:55:09.519156+00:00",
+  "finished_at": "2026-11-15T16:57:50.896747+00:00",
   "snapshot": "snapshots/00a5697bb05bf5538d91be5c0f3f7cb6574d99bf11d21fb7574de8c1be7c8f71",
   "snapshot_sha256": {
     "observations.csv": "9b847792dfc5d5891764d99b251099827b5b978bc3626ae4e85ee298bebb833f",
     "findings.csv": "672c21762b813ae6b870526143e1e8b6cb359d72a6146f240f71a08b287b1a30",
     "dataset.json": "326b6f7e14ca666d40a9e5cbaf630113f5003da9f4f3e50478e5b155a5bd3be7"
   },
-  "cloud_finished_at": "2026-11-15T16:55:09.539515+00:00"
+  "cloud_finished_at": "2026-11-15T16:57:50.916056+00:00"
 }

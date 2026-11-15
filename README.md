@@ -5,13 +5,13 @@ Schedule: **13:00 IST (07:30 UTC), Monday–Sunday**. GitHub-hosted runner; no l
 | Check | Latest run |
 |---|---|
 | Status | **fresh** |
-| Checked at (UTC) | 2026-11-15T16:55:09.184779+00:00 |
+| Checked at (UTC) | 2026-11-15T16:57:50.547800+00:00 |
 | Expected latest publication | 2026-11-13 |
 | Latest complete publication in this run | 2026-11-13 |
 | Missing due dates | 0 |
 | Code revision | `5cdd2f0d1a6d4a2f1e1c9efe1ef4e44f75c10d9e` |
 
-[Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738102389.
+[Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738355520.
 
 Last successful snapshot: [snapshots/00a5697bb05bf5538d91be5c0f3f7cb6574d99bf11d21fb7574de8c1be7c8f71/observations.csv](snapshots/00a5697bb05bf5538d91be5c0f3f7cb6574d99bf11d21fb7574de8c1be7c8f71/observations.csv)
 
