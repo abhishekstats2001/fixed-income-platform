@@ -18,3 +18,11 @@ day. Preserve the `daily-ingestion.yml` workflow and the separate `operations-da
 branch for durable raw data/snapshots/receipts. The former Windows task is disabled;
 do not re-enable duplicate local scheduling unless the user requests a switch.
 Never overwrite or force-push the data branch while publishing code on `main`.
+
+After completing each milestone, proactively explain the work in detail in
+accessible Hinglish; the user should not need to ask again. Cover the milestone's
+purpose, each implemented capability, how it works, concrete results/examples,
+what was built and where to open it, verification evidence, assumptions and
+limitations, remaining scope and the next milestone. Distinguish new tests from
+the cumulative suite and research demonstrations from actual trading results.
+Confirm GitHub/OneDrive delivery status with verified links and actual paths.
