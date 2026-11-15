@@ -1,0 +1,50 @@
+{
+  "kind": "bond",
+  "instrument": {
+    "type": "fixed",
+    "schedule": {
+      "start": "2025-01-15",
+      "end": "2030-01-15",
+      "months": 6,
+      "calendar": "us_government_bond",
+      "payment_roll": "following"
+    },
+    "coupon": 0.045,
+    "face": 1000000,
+    "day_count": "ACT/ACT-ICMA"
+  },
+  "settlement": "2025-03-20",
+  "discount_curve": {
+    "kind": "flat",
+    "reference_date": "2025-03-17",
+    "rate": 0.04
+  },
+  "yield_convention": {
+    "frequency": 2,
+    "basis": "ACT/365F",
+    "compounding": "periodic"
+  },
+  "yield_rate": 0.042,
+  "scenarios": [
+    {
+      "name": "parallel_up_25bp",
+      "shape": "parallel",
+      "magnitude_bps": 25
+    },
+    {
+      "name": "parallel_down_25bp",
+      "shape": "parallel",
+      "magnitude_bps": -25
+    },
+    {
+      "name": "steepener_25bp",
+      "shape": "steepener",
+      "magnitude_bps": 25
+    },
+    {
+      "name": "flattener_25bp",
+      "shape": "flattener",
+      "magnitude_bps": 25
+    }
+  ]
+}

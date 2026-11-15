@@ -1,0 +1,18 @@
+{
+  "executed_at_utc": "2026-11-15T17:27:26.158437+00:00",
+  "code_cells": 10,
+  "embedded_plots": 5,
+  "errors": 0,
+  "fresh_kernel": true,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data\\history\\demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts\\history_audit\\history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5"
+  },
+  "date_override": null,
+  "shock_bps_override": null,
+  "notebook": "03_M4_Interest_Rate_Risk_Walkthrough.ipynb",
+  "notebook_sha256": "1977554ccbd7f0176c5919c560d1a263c13b766662a942f3a9512fae3d58c16d",
+  "html": "03_M4_Interest_Rate_Risk_Walkthrough.html",
+  "html_sha256": "3f8630d723596bcf09c3de228c14a73afbf978e808b48ec571da606f9888a995"
+}

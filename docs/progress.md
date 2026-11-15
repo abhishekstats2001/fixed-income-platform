@@ -11,6 +11,10 @@ The final SQL exercises and four-date findings investigations are complete.
 Release 0.5.0 includes dated bonds, clean/dirty/accrued values, YTM, basic swaps,
 JSON CLI requests, seven bond/three swap benchmarks and an executed M3 notebook.
 
+**M4 rate risk complete:** see [the risk acceptance checklist](m4_interest_rate_risk.md).
+Release 0.6.0 adds bond Greeks, key-rate risk, three curve channels and portfolio
+shock repricing. M5 remains the next milestone.
+
 | Area | Status |
 |---|---|
 | Phase 1 plan | Reviewed; user authorised implementation |
@@ -31,7 +35,8 @@ JSON CLI requests, seven bond/three swap benchmarks and an executed M3 notebook.
 | M1/M2 Jupyter walkthrough | Executed notebook with 16 code cells, seven figures, editable date/shock controls and an HTML reading copy; default and March 2020 stress runs verified |
 | M3 pricing | Complete for plain fixed/zero bullet bonds and basic term-rate swaps; schedules/stubs, YTM, single/dual curves, historical fixings and M2 research integration verified |
 | M3 presentation | Ten executed notebook code cells, four figures, HTML, JSON examples, CSV cash flows and benchmark report |
-| M4 interest-rate risk | Not started |
+| M4 interest-rate risk | Complete: yield duration/convexity, DV01/PV01, analytical bond key rates, explicit shocks, signed portfolio/channel risk and independent benchmarks |
+| M4 presentation | Ten executed notebook code cells, five figures, HTML, three JSON request/report examples and convergence CSV |
 | M5 market risk | Not started |
 | M6 statistics/time series | Not started |
 | M7 machine learning | Not started |
@@ -40,9 +45,10 @@ JSON CLI requests, seven bond/three swap benchmarks and an executed M3 notebook.
 | M10 credit extension (original module 10) | Not started |
 | API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
 
-Current M3 evidence is in `artifacts/m3_pricing/` and `docs/m3_pricing.md`.
-The current local full suite passes 191 tests with zero skipped; both notebooks execute
-successfully in fresh kernels. See `docs/verification_m3_2026-11-15.md`.
+Current M4 evidence is in `artifacts/m4_risk/` and `docs/m4_interest_rate_risk.md`.
+The current local full suite passes 245 tests with zero skipped. The M4 notebook
+executes ten code cells and five figures in a fresh kernel; CI verifies all three
+notebooks. See `docs/verification_m4_2026-11-15.md`. Earlier M3 evidence is retained.
 Cloud setup, data recovery and cutover evidence are documented in
 `docs/cloud_daily_ingestion.md` and `artifacts/cloud_automation/`.
 The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.

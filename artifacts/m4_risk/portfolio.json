@@ -1,0 +1,1198 @@
+{
+  "status": "completed",
+  "module": "M4",
+  "kind": "portfolio",
+  "input": {
+    "kind": "portfolio",
+    "discount_curve": {
+      "kind": "flat",
+      "reference_date": "2025-01-02",
+      "rate": 0.035
+    },
+    "projection_curve": {
+      "kind": "flat",
+      "reference_date": "2025-01-02",
+      "rate": 0.045
+    },
+    "positions": [
+      {
+        "name": "fixed_bond_1m",
+        "kind": "bond",
+        "instrument": {
+          "type": "fixed",
+          "schedule": {
+            "start": "2024-01-15",
+            "end": "2030-01-15",
+            "months": 6,
+            "calendar": "us_government_bond",
+            "payment_roll": "following"
+          },
+          "coupon": 0.045,
+          "face": 1000000,
+          "day_count": "ACT/ACT-ICMA"
+        },
+        "currency": "USD"
+      },
+      {
+        "name": "payer_swap_1m",
+        "kind": "swap",
+        "instrument": {
+          "effective": "2025-01-06",
+          "maturity": "2030-01-06",
+          "notional": 1000000,
+          "fixed_rate": 0.04,
+          "fixed_months": 12,
+          "floating_months": 3,
+          "calendar": "target",
+          "roll": "modified_following",
+          "fixed_day_count": "30E/360",
+          "floating_day_count": "ACT/360",
+          "fixing_lag": 2,
+          "pay_fixed": true,
+          "spread": 0.001
+        },
+        "currency": "USD"
+      },
+      {
+        "name": "short_zero_250k",
+        "kind": "bond",
+        "instrument": {
+          "type": "zero",
+          "issue": "2024-01-02",
+          "maturity": "2035-01-02",
+          "face": 250000
+        },
+        "quantity": -1,
+        "currency": "USD"
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "parallel_up_25bp",
+        "shape": "parallel",
+        "magnitude_bps": 25
+      },
+      {
+        "name": "parallel_down_25bp",
+        "shape": "parallel",
+        "magnitude_bps": -25
+      },
+      {
+        "name": "steepener_25bp",
+        "shape": "steepener",
+        "magnitude_bps": 25
+      },
+      {
+        "name": "flattener_25bp",
+        "shape": "flattener",
+        "magnitude_bps": 25
+      },
+      {
+        "name": "projection_up_25bp",
+        "channel": "projection",
+        "shape": "parallel",
+        "magnitude_bps": 25
+      }
+    ]
+  },
+  "discount_provenance": {
+    "kind": "synthetic_flat",
+    "rate": 0.035,
+    "time_basis": "ACT/365F"
+  },
+  "result": {
+    "currency": "USD",
+    "valuation_date": "2025-01-02",
+    "net_value": 920147.8241954132,
+    "gross_absolute_value": 1272424.302703421,
+    "key_tenors_years": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      7.0,
+      10.0,
+      20.0,
+      30.0
+    ],
+    "bump_bps": 1.0,
+    "positions": [
+      {
+        "name": "fixed_bond_1m",
+        "quantity": 1.0,
+        "base_value": 1065153.5114381458,
+        "channels": {
+          "joint": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": 1065153.5114381458,
+              "up_value": 1064675.7022413106,
+              "down_value": 1065631.5527230445,
+              "delta_per_decimal_rate": -4779252.408669563,
+              "gamma_per_decimal_rate_squared": 23208806.38435483,
+              "dv01": 477.9252408669563,
+              "pv01_signed": -477.9252408669563,
+              "up_bump_pnl": -477.80919683515094,
+              "down_bump_pnl": 478.04128489876166
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": 0.08003715169616044,
+                "pv01_signed": -0.08003715169616044
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": 1.099880641209893,
+                "pv01_signed": -1.099880641209893
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": 3.771240985370241,
+                "pv01_signed": -3.771240985370241
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": 8.371445238240995,
+                "pv01_signed": -8.371445238240995
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": 19.882426292751916,
+                "pv01_signed": -19.882426292751916
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": 436.4374925473239,
+                "pv01_signed": -436.4374925473239
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": 8.282716511399485,
+                "pv01_signed": -8.282716511399485
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": -1.4989636838436127e-06
+          },
+          "discount": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": 1065153.5114381458,
+              "up_value": 1064675.7022413106,
+              "down_value": 1065631.5527230445,
+              "delta_per_decimal_rate": -4779252.408669563,
+              "gamma_per_decimal_rate_squared": 23208806.38435483,
+              "dv01": 477.9252408669563,
+              "pv01_signed": -477.9252408669563,
+              "up_bump_pnl": -477.80919683515094,
+              "down_bump_pnl": 478.04128489876166
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": 0.08003715169616044,
+                "pv01_signed": -0.08003715169616044
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": 1.099880641209893,
+                "pv01_signed": -1.099880641209893
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": 3.771240985370241,
+                "pv01_signed": -3.771240985370241
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": 8.371445238240995,
+                "pv01_signed": -8.371445238240995
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": 19.882426292751916,
+                "pv01_signed": -19.882426292751916
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": 436.4374925473239,
+                "pv01_signed": -436.4374925473239
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": 8.282716511399485,
+                "pv01_signed": -8.282716511399485
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": -1.4989636838436127e-06
+          },
+          "projection": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": 1065153.5114381458,
+              "up_value": 1065153.5114381458,
+              "down_value": 1065153.5114381458,
+              "delta_per_decimal_rate": 0.0,
+              "gamma_per_decimal_rate_squared": 0.0,
+              "dv01": -0.0,
+              "pv01_signed": 0.0,
+              "up_bump_pnl": 0.0,
+              "down_bump_pnl": 0.0
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": 0.0
+          }
+        }
+      },
+      {
+        "name": "payer_swap_1m",
+        "quantity": 1.0,
+        "base_value": 31132.552011271415,
+        "channels": {
+          "joint": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": 31132.552011271415,
+              "up_value": 31593.404180766927,
+              "down_value": 30671.473321870668,
+              "delta_per_decimal_rate": 4609654.294481297,
+              "gamma_per_decimal_rate_squared": -22651990.52344542,
+              "dv01": -460.9654294481297,
+              "pv01_signed": 460.9654294481297,
+              "up_bump_pnl": 460.8521694955125,
+              "down_bump_pnl": -461.07868940074695
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": 1.1661924641084624,
+                "pv01_signed": -1.1661924641084624
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": 0.23682571128301788,
+                "pv01_signed": -0.23682571128301788
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": -2.936884009905043,
+                "pv01_signed": 2.936884009905043
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": -5.40696861143806,
+                "pv01_signed": 5.40696861143806
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": -12.859911969368113,
+                "pv01_signed": 12.859911969368113
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": -437.56839971728914,
+                "pv01_signed": 437.56839971728914
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": -3.5962826993054477,
+                "pv01_signed": 3.5962826993054477
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": 6.162154022604227e-07
+          },
+          "discount": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": 31132.552011271415,
+              "up_value": 31131.37028330873,
+              "down_value": 31133.732826853055,
+              "delta_per_decimal_rate": -11812.717721622903,
+              "gamma_per_decimal_rate_squared": -91238.10450546443,
+              "dv01": 1.1812717721622903,
+              "pv01_signed": -1.1812717721622903,
+              "up_bump_pnl": -1.1817279626848176,
+              "down_bump_pnl": 1.180815581639763
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": 0.2852804767608177,
+                "pv01_signed": -0.2852804767608177
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": 0.9896275734208757,
+                "pv01_signed": -0.9896275734208757
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": 0.015754547392134555,
+                "pv01_signed": -0.015754547392134555
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": 1.1464363576669712,
+                "pv01_signed": -1.1464363576669712
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": 2.7616374997451203,
+                "pv01_signed": -2.7616374997451203
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": -3.9193842761742417,
+                "pv01_signed": 3.9193842761742417
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": -0.09808060989598744,
+                "pv01_signed": 0.09808060989598744
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": -2.0324659999459982e-07
+          },
+          "projection": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": 31132.552011271415,
+              "up_value": 31594.704477585474,
+              "down_value": 30670.41111221665,
+              "delta_per_decimal_rate": 4621466.826844117,
+              "gamma_per_decimal_rate_squared": 1156725.9294679388,
+              "dv01": -462.1466826844117,
+              "pv01_signed": 462.1466826844117,
+              "up_bump_pnl": 462.152466314059,
+              "down_bump_pnl": -462.1408990547643
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": 0.8809119876677869,
+                "pv01_signed": -0.8809119876677869
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": -0.7528018728917232,
+                "pv01_signed": 0.7528018728917232
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": -2.9526385813223897,
+                "pv01_signed": 2.9526385813223897
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": -6.553404945792863,
+                "pv01_signed": 6.553404945792863
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": -15.621549521543784,
+                "pv01_signed": 15.621549521543784
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": -433.6489981539053,
+                "pv01_signed": 433.6489981539053
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": -3.4982020894094603,
+                "pv01_signed": 3.4982020894094603
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": -4.927860572934151e-07
+          }
+        }
+      },
+      {
+        "name": "short_zero_250k",
+        "quantity": -1,
+        "base_value": -176138.239254004,
+        "channels": {
+          "joint": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": -176138.239254004,
+              "up_value": -175962.0926369092,
+              "down_value": -176314.5622024339,
+              "delta_per_decimal_rate": 1762347.8276235983,
+              "gamma_per_decimal_rate_squared": -17633133.509662002,
+              "dv01": -176.23478276235983,
+              "pv01_signed": 176.23478276235983,
+              "up_bump_pnl": 176.14661709481152,
+              "down_bump_pnl": -176.32294842990814
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -176.13821572592133,
+                "pv01_signed": 176.13821572592133
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.09656698814069387,
+                "pv01_signed": 0.09656698814069387
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": 4.829780664294958e-08
+          },
+          "discount": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": -176138.239254004,
+              "up_value": -175962.0926369092,
+              "down_value": -176314.5622024339,
+              "delta_per_decimal_rate": 1762347.8276235983,
+              "gamma_per_decimal_rate_squared": -17633133.509662002,
+              "dv01": -176.23478276235983,
+              "pv01_signed": 176.23478276235983,
+              "up_bump_pnl": 176.14661709481152,
+              "down_bump_pnl": -176.32294842990814
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -176.13821572592133,
+                "pv01_signed": 176.13821572592133
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.09656698814069387,
+                "pv01_signed": 0.09656698814069387
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": 4.829780664294958e-08
+          },
+          "projection": {
+            "parallel": {
+              "bump_bps": 1.0,
+              "base_value": -176138.239254004,
+              "up_value": -176138.239254004,
+              "down_value": -176138.239254004,
+              "delta_per_decimal_rate": 0.0,
+              "gamma_per_decimal_rate_squared": 0.0,
+              "dv01": -0.0,
+              "pv01_signed": 0.0,
+              "up_bump_pnl": 0.0,
+              "down_bump_pnl": 0.0
+            },
+            "key_rates": [
+              {
+                "tenor_years": 0.25,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 0.5,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 1.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 2.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 3.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 5.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 7.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 10.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 20.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              },
+              {
+                "tenor_years": 30.0,
+                "dv01": -0.0,
+                "pv01_signed": 0.0
+              }
+            ],
+            "finite_bump_key_sum_error": 0.0
+          }
+        }
+      }
+    ],
+    "channels": {
+      "joint": {
+        "parallel": {
+          "bump_bps": 1.0,
+          "base_value": 920147.8241954132,
+          "up_value": 920307.0137851683,
+          "down_value": 919988.4638424813,
+          "delta_per_decimal_rate": 1592749.713435187,
+          "gamma_per_decimal_rate_squared": -17076317.686587572,
+          "dv01": -159.2749713435187,
+          "pv01_signed": 159.2749713435187,
+          "up_bump_pnl": 159.18958975514397,
+          "down_bump_pnl": -159.36035293189343
+        },
+        "key_rates": [
+          {
+            "tenor_years": 0.25,
+            "dv01": 1.2462296158191748,
+            "pv01_signed": -1.2462296158191748
+          },
+          {
+            "tenor_years": 0.5,
+            "dv01": 1.3367063525365666,
+            "pv01_signed": -1.3367063525365666
+          },
+          {
+            "tenor_years": 1.0,
+            "dv01": 0.8343569754506461,
+            "pv01_signed": -0.8343569754506461
+          },
+          {
+            "tenor_years": 2.0,
+            "dv01": 2.964476626832038,
+            "pv01_signed": -2.964476626832038
+          },
+          {
+            "tenor_years": 3.0,
+            "dv01": 7.022514323412906,
+            "pv01_signed": -7.022514323412906
+          },
+          {
+            "tenor_years": 5.0,
+            "dv01": -1.1309071699506603,
+            "pv01_signed": 1.1309071699506603
+          },
+          {
+            "tenor_years": 7.0,
+            "dv01": 4.6864338120794855,
+            "pv01_signed": -4.6864338120794855
+          },
+          {
+            "tenor_years": 10.0,
+            "dv01": -176.13821572595043,
+            "pv01_signed": 176.13821572595043
+          },
+          {
+            "tenor_years": 20.0,
+            "dv01": -0.09656698815524578,
+            "pv01_signed": 0.09656698815524578
+          },
+          {
+            "tenor_years": 30.0,
+            "dv01": -0.0,
+            "pv01_signed": 0.0
+          }
+        ],
+        "finite_bump_key_sum_error": -8.344068191945553e-07,
+        "sum_position_dv01": -159.27497134353325,
+        "aggregation_error": 1.4551915228366852e-11,
+        "key_aggregation_errors": [
+          1.4551915228366852e-11,
+          4.3655745685100555e-11,
+          -1.4551915228366852e-11,
+          2.9103830456733704e-11,
+          2.9103830456733704e-11,
+          1.4551915228366852e-11,
+          -1.4551915228366852e-11,
+          -2.9103830456733704e-11,
+          -1.4551915228366852e-11,
+          -0.0
+        ]
+      },
+      "discount": {
+        "parallel": {
+          "bump_bps": 1.0,
+          "base_value": 920147.8241954132,
+          "up_value": 919844.9798877102,
+          "down_value": 920450.7233474636,
+          "delta_per_decimal_rate": -3028717.2987672966,
+          "gamma_per_decimal_rate_squared": 5484434.752725065,
+          "dv01": 302.87172987672966,
+          "pv01_signed": -302.87172987672966,
+          "up_bump_pnl": -302.84430770296603,
+          "down_bump_pnl": 302.8991520504933
+        },
+        "key_rates": [
+          {
+            "tenor_years": 0.25,
+            "dv01": 0.36531762848608196,
+            "pv01_signed": -0.36531762848608196
+          },
+          {
+            "tenor_years": 0.5,
+            "dv01": 2.0895082146162167,
+            "pv01_signed": -2.0895082146162167
+          },
+          {
+            "tenor_years": 1.0,
+            "dv01": 3.7869955327478237,
+            "pv01_signed": -3.7869955327478237
+          },
+          {
+            "tenor_years": 2.0,
+            "dv01": 9.51788159593707,
+            "pv01_signed": -9.51788159593707
+          },
+          {
+            "tenor_years": 3.0,
+            "dv01": 22.644063792482484,
+            "pv01_signed": -22.644063792482484
+          },
+          {
+            "tenor_years": 5.0,
+            "dv01": 432.5181082711206,
+            "pv01_signed": -432.5181082711206
+          },
+          {
+            "tenor_years": 7.0,
+            "dv01": 8.184635901532602,
+            "pv01_signed": -8.184635901532602
+          },
+          {
+            "tenor_years": 10.0,
+            "dv01": -176.13821572595043,
+            "pv01_signed": 176.13821572595043
+          },
+          {
+            "tenor_years": 20.0,
+            "dv01": -0.09656698815524578,
+            "pv01_signed": 0.09656698815524578
+          },
+          {
+            "tenor_years": 30.0,
+            "dv01": -0.0,
+            "pv01_signed": 0.0
+          }
+        ],
+        "finite_bump_key_sum_error": -1.653912477195263e-06,
+        "sum_position_dv01": 302.87172987675876,
+        "aggregation_error": -2.9103830456733704e-11,
+        "key_aggregation_errors": [
+          2.9103830456733704e-11,
+          -1.4551915228366852e-11,
+          -1.4551915228366852e-11,
+          2.9103830456733704e-11,
+          -1.4551915228366852e-11,
+          -2.9103830456733704e-11,
+          2.9103830456733704e-11,
+          -2.9103830456733704e-11,
+          -1.4551915228366852e-11,
+          -0.0
+        ]
+      },
+      "projection": {
+        "parallel": {
+          "bump_bps": 1.0,
+          "base_value": 920147.8241954132,
+          "up_value": 920609.9766617273,
+          "down_value": 919685.6832963584,
+          "delta_per_decimal_rate": 4621466.826844262,
+          "gamma_per_decimal_rate_squared": 1156725.944019854,
+          "dv01": -462.1466826844262,
+          "pv01_signed": 462.1466826844262,
+          "up_bump_pnl": 462.1524663141463,
+          "down_bump_pnl": -462.1408990547061
+        },
+        "key_rates": [
+          {
+            "tenor_years": 0.25,
+            "dv01": 0.8809119876823388,
+            "pv01_signed": -0.8809119876823388
+          },
+          {
+            "tenor_years": 0.5,
+            "dv01": -0.7528018728480674,
+            "pv01_signed": 0.7528018728480674
+          },
+          {
+            "tenor_years": 1.0,
+            "dv01": -2.9526385813369416,
+            "pv01_signed": 2.9526385813369416
+          },
+          {
+            "tenor_years": 2.0,
+            "dv01": -6.553404945821967,
+            "pv01_signed": 6.553404945821967
+          },
+          {
+            "tenor_years": 3.0,
+            "dv01": -15.62154952151468,
+            "pv01_signed": 15.62154952151468
+          },
+          {
+            "tenor_years": 5.0,
+            "dv01": -433.6489981539198,
+            "pv01_signed": 433.6489981539198
+          },
+          {
+            "tenor_years": 7.0,
+            "dv01": -3.4982020893949084,
+            "pv01_signed": 3.4982020893949084
+          },
+          {
+            "tenor_years": 10.0,
+            "dv01": -0.0,
+            "pv01_signed": 0.0
+          },
+          {
+            "tenor_years": 20.0,
+            "dv01": -0.0,
+            "pv01_signed": 0.0
+          },
+          {
+            "tenor_years": 30.0,
+            "dv01": -0.0,
+            "pv01_signed": 0.0
+          }
+        ],
+        "finite_bump_key_sum_error": -4.927278496325016e-07,
+        "sum_position_dv01": -462.1466826844117,
+        "aggregation_error": -1.4495071809506044e-11,
+        "key_aggregation_errors": [
+          1.4551915228366852e-11,
+          4.3655745685100555e-11,
+          -1.4551915228366852e-11,
+          -2.9103830456733704e-11,
+          2.9103830456733704e-11,
+          -1.4495071809506044e-11,
+          1.4551915228366852e-11,
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      }
+    },
+    "scenarios": [
+      {
+        "name": "parallel_up_25bp",
+        "channel": "joint",
+        "shifts_bps": [
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0
+        ],
+        "exact_pnl": 3928.9602851441596,
+        "first_order_pnl": 3981.874304448138,
+        "second_order_parallel_pnl": 3928.510811677552,
+        "positions": [
+          {
+            "name": "fixed_bond_1m",
+            "base_value": 1065153.5114381458,
+            "shocked_value": 1053277.6104286339,
+            "pnl": -11875.901009511901
+          },
+          {
+            "name": "payer_swap_1m",
+            "base_value": 31132.552011271415,
+            "shocked_value": 42586.19142064007,
+            "pnl": 11453.639409368654
+          },
+          {
+            "name": "short_zero_250k",
+            "base_value": -176138.239254004,
+            "shocked_value": -171787.0173687166,
+            "pnl": 4351.221885287407
+          }
+        ]
+      },
+      {
+        "name": "parallel_down_25bp",
+        "channel": "joint",
+        "shifts_bps": [
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0
+        ],
+        "exact_pnl": -4035.692967514333,
+        "first_order_pnl": -3981.874304448138,
+        "second_order_parallel_pnl": -4035.237797218724,
+        "positions": [
+          {
+            "name": "fixed_bond_1m",
+            "base_value": 1065153.5114381458,
+            "shocked_value": 1077174.4693463969,
+            "pnl": 12020.95790825109
+          },
+          {
+            "name": "payer_swap_1m",
+            "base_value": 31132.552011271415,
+            "shocked_value": 19537.335842373344,
+            "pnl": -11595.21616889807
+          },
+          {
+            "name": "short_zero_250k",
+            "base_value": -176138.239254004,
+            "shocked_value": -180599.67396087135,
+            "pnl": -4461.434706867352
+          }
+        ]
+      },
+      {
+        "name": "steepener_25bp",
+        "channel": "joint",
+        "shifts_bps": [
+          -25.0,
+          -24.579831932773107,
+          -23.739495798319325,
+          -22.058823529411764,
+          -20.3781512605042,
+          -17.016806722689076,
+          -13.65546218487395,
+          -8.61344537815126,
+          8.193277310924369,
+          25.0
+        ],
+        "exact_pnl": -1184.9183619322139,
+        "first_order_pnl": -1179.2970113998217,
+        "second_order_parallel_pnl": null,
+        "positions": [
+          {
+            "name": "fixed_bond_1m",
+            "base_value": 1065153.5114381458,
+            "shocked_value": 1073435.9024409184,
+            "pnl": 8282.391002772609
+          },
+          {
+            "name": "payer_swap_1m",
+            "base_value": 31132.552011271415,
+            "shocked_value": 23188.15402261133,
+            "pnl": -7944.397988660086
+          },
+          {
+            "name": "short_zero_250k",
+            "base_value": -176138.239254004,
+            "shocked_value": -177661.15063004874,
+            "pnl": -1522.9113760447362
+          }
+        ]
+      },
+      {
+        "name": "flattener_25bp",
+        "channel": "joint",
+        "shifts_bps": [
+          25.0,
+          24.579831932773107,
+          23.739495798319325,
+          22.058823529411764,
+          20.3781512605042,
+          17.016806722689076,
+          13.65546218487395,
+          8.61344537815126,
+          -8.193277310924369,
+          -25.0
+        ],
+        "exact_pnl": 1173.7083260205109,
+        "first_order_pnl": 1179.2970113998217,
+        "second_order_parallel_pnl": null,
+        "positions": [
+          {
+            "name": "fixed_bond_1m",
+            "base_value": 1065153.5114381458,
+            "shocked_value": 1056939.1704421467,
+            "pnl": -8214.340995999053
+          },
+          {
+            "name": "payer_swap_1m",
+            "base_value": 31132.552011271415,
+            "shocked_value": 39010.74435350037,
+            "pnl": 7878.192342228955
+          },
+          {
+            "name": "short_zero_250k",
+            "base_value": -176138.239254004,
+            "shocked_value": -174628.3822742134,
+            "pnl": 1509.8569797906093
+          }
+        ]
+      },
+      {
+        "name": "projection_up_25bp",
+        "channel": "projection",
+        "shifts_bps": [
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0
+        ],
+        "exact_pnl": 11557.28258884477,
+        "first_order_pnl": 11553.667079428851,
+        "second_order_parallel_pnl": 11557.281848003913,
+        "positions": [
+          {
+            "name": "fixed_bond_1m",
+            "base_value": 1065153.5114381458,
+            "shocked_value": 1065153.5114381458,
+            "pnl": 0.0
+          },
+          {
+            "name": "payer_swap_1m",
+            "base_value": 31132.552011271415,
+            "shocked_value": 42689.834600116184,
+            "pnl": 11557.28258884477
+          },
+          {
+            "name": "short_zero_250k",
+            "base_value": -176138.239254004,
+            "shocked_value": -176138.239254004,
+            "pnl": 0.0
+          }
+        ]
+      }
+    ],
+    "joint_decomposition_dv01_error": -1.85358221642673e-05,
+    "conventions": "Signed holdings; all values at one date in one currency. DV01=-dPV/d(rate)*1bp. No normalization by near-zero portfolio/swap NPV. Zero-rate shocks; no quote recalibration.",
+    "projection_provenance": {
+      "kind": "synthetic_flat",
+      "rate": 0.045,
+      "time_basis": "ACT/365F"
+    }
+  },
+  "live_risk_approved": false
+}

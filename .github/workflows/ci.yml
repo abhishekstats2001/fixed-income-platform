@@ -34,6 +34,8 @@ jobs:
         run: python scripts/verify_sql_exercises.py --output .tmp/sql-verification.json
       - name: Verify M3 numerical pricing benchmarks
         run: python scripts/verify_pricing.py --output .tmp/m3-benchmarks
+      - name: Verify M4 interest-rate risk benchmarks
+        run: python scripts/verify_risk.py --output .tmp/m4-benchmarks
   compose-smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -72,3 +74,5 @@ jobs:
         run: python scripts/execute_walkthrough.py --output-dir .tmp/notebook-ci
       - name: Execute M3 pricing walkthrough in a fresh kernel
         run: python scripts/execute_walkthrough.py --notebook 02_M3_Pricing_Walkthrough.ipynb --minimum-plots 4 --output-dir .tmp/notebook-m3-ci
+      - name: Execute M4 risk walkthrough in a fresh kernel
+        run: python scripts/execute_walkthrough.py --notebook 03_M4_Interest_Rate_Risk_Walkthrough.ipynb --minimum-plots 5 --output-dir .tmp/notebook-m4-ci

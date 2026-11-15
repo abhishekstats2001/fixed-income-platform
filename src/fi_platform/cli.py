@@ -31,6 +31,9 @@ def parser() -> argparse.ArgumentParser:
     pricing = commands.add_parser("price", help="Price a dated bond or fixed/floating swap from an explicit JSON request")
     pricing.add_argument("--request", type=Path, required=True)
     pricing.add_argument("--output", type=Path, required=True)
+    risk = commands.add_parser("risk", help="Calculate M4 bond or portfolio interest-rate risk from JSON")
+    risk.add_argument("--request", type=Path, required=True)
+    risk.add_argument("--output", type=Path, required=True)
     fetch = commands.add_parser("fetch", help="Fetch and ingest one annual Treasury XML feed")
     fetch.add_argument("--year", type=int, required=True)
     history = commands.add_parser("backfill", help="Download a year range with resumable, checksum-verified annual cache")
@@ -74,6 +77,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     engine = None
     try:
+        if args.command == "risk":
+            from fi_platform.risk.service import run_request
+            result = run_request(args.request,args.output)
+            print(json.dumps(result,indent=2,default=str))
+            return 0
         if args.command == "price":
             from fi_platform.pricing.service import run_request
             result = run_request(args.request,args.output)

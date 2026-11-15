@@ -1,0 +1,93 @@
+{
+  "kind": "portfolio",
+  "discount_curve": {
+    "kind": "flat",
+    "reference_date": "2025-01-02",
+    "rate": 0.035
+  },
+  "projection_curve": {
+    "kind": "flat",
+    "reference_date": "2025-01-02",
+    "rate": 0.045
+  },
+  "positions": [
+    {
+      "name": "fixed_bond_1m",
+      "kind": "bond",
+      "instrument": {
+        "type": "fixed",
+        "schedule": {
+          "start": "2024-01-15",
+          "end": "2030-01-15",
+          "months": 6,
+          "calendar": "us_government_bond",
+          "payment_roll": "following"
+        },
+        "coupon": 0.045,
+        "face": 1000000,
+        "day_count": "ACT/ACT-ICMA"
+      },
+      "currency": "USD"
+    },
+    {
+      "name": "payer_swap_1m",
+      "kind": "swap",
+      "instrument": {
+        "effective": "2025-01-06",
+        "maturity": "2030-01-06",
+        "notional": 1000000,
+        "fixed_rate": 0.04,
+        "fixed_months": 12,
+        "floating_months": 3,
+        "calendar": "target",
+        "roll": "modified_following",
+        "fixed_day_count": "30E/360",
+        "floating_day_count": "ACT/360",
+        "fixing_lag": 2,
+        "pay_fixed": true,
+        "spread": 0.001
+      },
+      "currency": "USD"
+    },
+    {
+      "name": "short_zero_250k",
+      "kind": "bond",
+      "instrument": {
+        "type": "zero",
+        "issue": "2024-01-02",
+        "maturity": "2035-01-02",
+        "face": 250000
+      },
+      "quantity": -1,
+      "currency": "USD"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "parallel_up_25bp",
+      "shape": "parallel",
+      "magnitude_bps": 25
+    },
+    {
+      "name": "parallel_down_25bp",
+      "shape": "parallel",
+      "magnitude_bps": -25
+    },
+    {
+      "name": "steepener_25bp",
+      "shape": "steepener",
+      "magnitude_bps": 25
+    },
+    {
+      "name": "flattener_25bp",
+      "shape": "flattener",
+      "magnitude_bps": 25
+    },
+    {
+      "name": "projection_up_25bp",
+      "channel": "projection",
+      "shape": "parallel",
+      "magnitude_bps": 25
+    }
+  ]
+}

@@ -1,5 +1,16 @@
 # Jupyter walkthrough — start here
 
+**M4 interest-rate risk:** open `03_M4_Interest_Rate_Risk_Walkthrough.ipynb`
+(or its `.html` reading copy). Ten code cells and five figures explain duration,
+convexity, DV01, key rates, finite-difference convergence and signed bond/swap
+portfolio scenarios. Edit `YIELD_RATE`, `SCENARIO_BPS` and `FD_BUMP_BPS`, then
+Run All. The same project kernel below works. See the
+[M4 methodology](../docs/m4_interest_rate_risk.md).
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py --notebook 03_M4_Interest_Rate_Risk_Walkthrough.ipynb --minimum-plots 5 --output-dir .tmp/new-m4-notebook
+```
+
 **M3 pricing:** open `02_M3_Pricing_Walkthrough.ipynb` (or the matching `.html`).
 Ten code cells and four plots show actual-date bond cash flows, clean/dirty
 prices, accrued interest, YTM round trips, the M2 research-curve bridge and basic
@@ -12,7 +23,7 @@ JupyterLab. All 16 code cells have been executed; tables and seven figures are s
 Without Jupyter, open `01_M1_M2_Interactive_Walkthrough.html` in a browser. The HTML
 contains the tables and embedded images; it is a reading copy, not an execution UI.
 
-The latest notebook includes the [M1/M2 closure status](../docs/m1_m2_closure_2026-11-15.md).
+The first notebook includes the [M1/M2 closure status](../docs/m1_m2_closure_2026-11-15.md).
 Its original 65-date tables remain labelled historical study evidence; the
 four-date follow-up review is separately linked, with all four rejections retained.
 
@@ -94,5 +105,5 @@ For a separate scenario without overwriting the default notebook:
 
 Notebook calculations do not start ingestion, write to the history database,
 modify the 13:00 IST schedule or push anything to GitHub. This walkthrough closes
-the M1/M2 presentation gap; the broader pricing/risk/ML/credit modules remain
-separate future milestones.
+the M1/M2 presentation gap. M3 pricing and M4 rate risk now have separate
+walkthroughs; market risk, ML, credit and application modules remain future work.

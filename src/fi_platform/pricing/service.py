@@ -56,6 +56,18 @@ def load_curve(data: dict, base: Path) -> tuple[DatedCurve,dict]:
     raise ValueError('Curve kind must be flat or m2_study')
 
 
+def parse_bond(instrument):
+    fields(instrument,('type','schedule','coupon','face','day_count','issue','maturity','calendar','payment_roll'),('type',))
+    if instrument['type']=='fixed':
+        fields(instrument,('type','schedule','coupon','face','day_count'),('schedule','coupon'))
+        spec=ScheduleSpec(**parse_dates(instrument['schedule'],('start','end','first_coupon','penultimate_coupon')))
+        return FixedRateBond(spec,instrument['coupon'],instrument.get('face',100),instrument.get('day_count','ACT/ACT-ICMA'))
+    if instrument['type']=='zero':
+        fields(instrument,('type','issue','maturity','face','calendar','payment_roll'),('issue','maturity'))
+        return ZeroCouponBond(**parse_dates({k:v for k,v in instrument.items() if k!='type'},('issue','maturity')))
+    raise ValueError('Bond type must be fixed or zero')
+
+
 def price_request(request: dict, base: Path = Path('.')) -> dict:
     fields(request,('kind','instrument','settlement','discount_curve','projection_curve','fixings',
                     'yield_quote','clean_price_quote','yield_convention'),('kind','instrument','discount_curve'))
@@ -63,15 +75,7 @@ def price_request(request: dict, base: Path = Path('.')) -> dict:
     instrument=request['instrument']
     if request['kind']=='bond':
         if 'projection_curve' in request or 'fixings' in request: raise ValueError('Bond request has swap-only fields')
-        fields(instrument,('type','schedule','coupon','face','day_count','issue','maturity','calendar','payment_roll'),('type',))
-        if instrument['type']=='fixed':
-            fields(instrument,('type','schedule','coupon','face','day_count'),('schedule','coupon'))
-            spec=ScheduleSpec(**parse_dates(instrument['schedule'],('start','end','first_coupon','penultimate_coupon')))
-            bond=FixedRateBond(spec,instrument['coupon'],instrument.get('face',100),instrument.get('day_count','ACT/ACT-ICMA'))
-        elif instrument['type']=='zero':
-            fields(instrument,('type','issue','maturity','face','calendar','payment_roll'),('issue','maturity'))
-            bond=ZeroCouponBond(**parse_dates({k:v for k,v in instrument.items() if k!='type'},('issue','maturity')))
-        else: raise ValueError('Bond type must be fixed or zero')
+        bond=parse_bond(instrument)
         if 'settlement' not in request: raise ValueError('Bond settlement is required')
         settlement=date.fromisoformat(request['settlement'])
         yc=request.get('yield_convention',{})

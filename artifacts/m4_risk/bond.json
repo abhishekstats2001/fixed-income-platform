@@ -1,0 +1,442 @@
+{
+  "status": "completed",
+  "module": "M4",
+  "kind": "bond",
+  "input": {
+    "kind": "bond",
+    "instrument": {
+      "type": "fixed",
+      "schedule": {
+        "start": "2025-01-15",
+        "end": "2030-01-15",
+        "months": 6,
+        "calendar": "us_government_bond",
+        "payment_roll": "following"
+      },
+      "coupon": 0.045,
+      "face": 1000000,
+      "day_count": "ACT/ACT-ICMA"
+    },
+    "settlement": "2025-03-20",
+    "discount_curve": {
+      "kind": "flat",
+      "reference_date": "2025-03-17",
+      "rate": 0.04
+    },
+    "yield_convention": {
+      "frequency": 2,
+      "basis": "ACT/365F",
+      "compounding": "periodic"
+    },
+    "yield_rate": 0.042,
+    "scenarios": [
+      {
+        "name": "parallel_up_25bp",
+        "shape": "parallel",
+        "magnitude_bps": 25
+      },
+      {
+        "name": "parallel_down_25bp",
+        "shape": "parallel",
+        "magnitude_bps": -25
+      },
+      {
+        "name": "steepener_25bp",
+        "shape": "steepener",
+        "magnitude_bps": 25
+      },
+      {
+        "name": "flattener_25bp",
+        "shape": "flattener",
+        "magnitude_bps": 25
+      }
+    ]
+  },
+  "discount_provenance": {
+    "kind": "synthetic_flat",
+    "rate": 0.04,
+    "time_basis": "ACT/365F"
+  },
+  "result": {
+    "yield": {
+      "yield_rate": 0.042,
+      "frequency": 2,
+      "compounding": "periodic",
+      "basis": "ACT/365F",
+      "dirty_value": 1020716.4647856993,
+      "clean_value": 1012760.6636807269,
+      "accrued": 7955.8011049723755,
+      "pv_weighted_time_years": 4.363568142196251,
+      "macaulay_duration_years": 4.363568142196251,
+      "modified_duration": 4.273817964932665,
+      "convexity": 21.58537750507456,
+      "delta_per_decimal_yield": -4362356.364303681,
+      "gamma_per_decimal_yield_squared": 22032550.218044464,
+      "dv01": 436.2356364303681,
+      "pv01_signed": -436.2356364303681,
+      "dv01_per_100": 0.043623563643036815,
+      "exact_up_1bp_pnl": -436.12549429561477,
+      "finite_difference": {
+        "bump_bps": 1.0,
+        "base_value": 1020716.4647856993,
+        "up_value": 1020280.3392914037,
+        "down_value": 1021152.8106055028,
+        "delta_per_decimal_rate": -4362356.570495758,
+        "gamma_per_decimal_rate_squared": 22032550.792209804,
+        "dv01": 436.2356570495758,
+        "pv01_signed": -436.2356570495758,
+        "up_bump_pnl": -436.12549429561477,
+        "down_bump_pnl": 436.34581980353687
+      },
+      "dv01_fd_error": 2.0619207703020948e-05,
+      "convexity_fd_error": 5.625120778063319e-07,
+      "convention": "Dirty-PV denominator. DV01=-dPV/dy*1bp; signed PV01=dPV/dy*1bp. Cash flows and accrued interest frozen."
+    },
+    "curve": {
+      "risk_factor": "additive continuous-zero rates; ACT/365F; no par-quote recalibration",
+      "base_dirty_value": 1027712.7351253578,
+      "key_tenors_years": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        5.0,
+        7.0,
+        10.0,
+        20.0,
+        30.0
+      ],
+      "key_rates": [
+        {
+          "tenor_years": 0.25,
+          "key_rate_duration": -0.0033519934899900023,
+          "dv01": -0.3444886397720019,
+          "pv01_signed": 0.3444886397720019,
+          "finite_difference_dv01": -0.3444886397337541,
+          "dv01_fd_error": 3.8247793821000187e-11
+        },
+        {
+          "tenor_years": 0.5,
+          "key_rate_duration": 0.008135926214502737,
+          "dv01": 0.8361394982684706,
+          "pv01_signed": -0.8361394982684706,
+          "finite_difference_dv01": 0.8361394983367063,
+          "dv01_fd_error": 6.823575038339413e-11
+        },
+        {
+          "tenor_years": 1.0,
+          "key_rate_duration": 0.03650214706688309,
+          "dv01": 3.751372140005447,
+          "pv01_signed": -3.751372140005447,
+          "finite_difference_dv01": 3.751372143276967,
+          "dv01_fd_error": 3.27151994383712e-09
+        },
+        {
+          "tenor_years": 2.0,
+          "key_rate_duration": 0.08015494807552626,
+          "dv01": 8.237626092053011,
+          "pv01_signed": -8.237626092053011,
+          "finite_difference_dv01": 8.237626118119806,
+          "dv01_fd_error": 2.6066794944767935e-08
+        },
+        {
+          "tenor_years": 3.0,
+          "key_rate_duration": 0.5096018698548336,
+          "dv01": 52.37243314935077,
+          "pv01_signed": -52.37243314935077,
+          "finite_difference_dv01": 52.37243332056096,
+          "dv01_fd_error": 1.712101891371276e-07
+        },
+        {
+          "tenor_years": 5.0,
+          "key_rate_duration": 3.7345226688912923,
+          "dv01": 383.8016506433921,
+          "pv01_signed": -383.8016506433921,
+          "finite_difference_dv01": 383.80166301550344,
+          "dv01_fd_error": 1.2372111314107315e-05
+        },
+        {
+          "tenor_years": 7.0,
+          "key_rate_duration": 0.0,
+          "dv01": 0.0,
+          "pv01_signed": -0.0,
+          "finite_difference_dv01": -0.0,
+          "dv01_fd_error": -0.0
+        },
+        {
+          "tenor_years": 10.0,
+          "key_rate_duration": 0.0,
+          "dv01": 0.0,
+          "pv01_signed": -0.0,
+          "finite_difference_dv01": -0.0,
+          "dv01_fd_error": -0.0
+        },
+        {
+          "tenor_years": 20.0,
+          "key_rate_duration": 0.0,
+          "dv01": 0.0,
+          "pv01_signed": -0.0,
+          "finite_difference_dv01": -0.0,
+          "dv01_fd_error": -0.0
+        },
+        {
+          "tenor_years": 30.0,
+          "key_rate_duration": 0.0,
+          "dv01": 0.0,
+          "pv01_signed": -0.0,
+          "finite_difference_dv01": -0.0,
+          "dv01_fd_error": -0.0
+        }
+      ],
+      "parallel": {
+        "duration_years": 4.365565566613047,
+        "convexity_years_squared": 20.331685479962893,
+        "dv01": 448.65473288329775,
+        "pv01_signed": -448.65473288329775,
+        "delta_per_decimal_rate": -4486547.328832977,
+        "gamma_per_decimal_rate_squared": 20895132.094321188,
+        "finite_difference": {
+          "bump_bps": 1.0,
+          "base_value": 1027712.7351253578,
+          "up_value": 1027264.1848516244,
+          "down_value": 1028161.4943504158,
+          "delta_per_decimal_rate": -4486547.49395675,
+          "gamma_per_decimal_rate_squared": 20895132.469013333,
+          "dv01": 448.654749395675,
+          "pv01_signed": -448.654749395675,
+          "up_bump_pnl": -448.55027373332996,
+          "down_bump_pnl": 448.7592250580201
+        }
+      },
+      "key_rate_delta": [
+        3444.8863977200185,
+        -8361.394982684706,
+        -37513.72140005447,
+        -82376.26092053011,
+        -523724.33149350766,
+        -3838016.506433921,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "key_rate_hessian": [
+        [
+          1113.5816422085138,
+          449.4111858179885,
+          -308.3319567127764,
+          -677.0651582509324,
+          -4304.583546521981,
+          -31545.341148771946,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          449.41118581798855,
+          1925.4859681399657,
+          3360.458706325233,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -308.33195671277645,
+          3360.458706325233,
+          25633.94031698307,
+          18096.435991896215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -677.0651582509324,
+          0.0,
+          18096.43599189621,
+          107014.31703687711,
+          46213.734293765956,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -4304.583546521981,
+          0.0,
+          0.0,
+          46213.734293765956,
+          546867.7221260676,
+          1665836.66415655,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -31545.34114877195,
+          0.0,
+          0.0,
+          0.0,
+          1665836.66415655,
+          16818334.282182723,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "analytic_key_dv01_sum_error": 5.684341886080802e-14,
+      "endpoint_rule": "Flat shock before first/after last key; hat weights partition unity."
+    },
+    "scenarios": [
+      {
+        "name": "parallel_up_25bp",
+        "channel": "joint",
+        "shifts_bps": [
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0,
+          25.0
+        ],
+        "base_value": 1027712.7351253578,
+        "shocked_value": 1016561.4068527803,
+        "exact_pnl": -11151.328272577492,
+        "first_order_pnl": -11216.368322082444,
+        "second_order_pnl": -11151.07103428769,
+        "second_order_error": 0.25723828980153485
+      },
+      {
+        "name": "parallel_down_25bp",
+        "channel": "joint",
+        "shifts_bps": [
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0,
+          -25.0
+        ],
+        "base_value": 1027712.7351253578,
+        "shocked_value": 1038994.6595138127,
+        "exact_pnl": 11281.924388454994,
+        "first_order_pnl": 11216.368322082444,
+        "second_order_pnl": 11281.665609877198,
+        "second_order_error": -0.25877857779596525
+      },
+      {
+        "name": "steepener_25bp",
+        "channel": "joint",
+        "shifts_bps": [
+          -25.0,
+          -24.579831932773107,
+          -23.739495798319325,
+          -22.058823529411764,
+          -20.3781512605042,
+          -17.016806722689076,
+          -13.65546218487395,
+          -8.61344537815126,
+          8.193277310924369,
+          25.0
+        ],
+        "base_value": 1027712.7351253578,
+        "shocked_value": 1035625.6296188232,
+        "exact_pnl": 7912.894493465428,
+        "first_order_pnl": 7881.0398492127115,
+        "second_order_pnl": 7912.8076140920475,
+        "second_order_error": -0.08687937338072516
+      },
+      {
+        "name": "flattener_25bp",
+        "channel": "joint",
+        "shifts_bps": [
+          25.0,
+          24.579831932773107,
+          23.739495798319325,
+          22.058823529411764,
+          20.3781512605042,
+          17.016806722689076,
+          13.65546218487395,
+          8.61344537815126,
+          -8.193277310924369,
+          -25.0
+        ],
+        "base_value": 1027712.7351253578,
+        "shocked_value": 1019863.3765189826,
+        "exact_pnl": -7849.358606375172,
+        "first_order_pnl": -7881.0398492127115,
+        "second_order_pnl": -7849.2720843333755,
+        "second_order_error": 0.08652204179634282
+      }
+    ],
+    "yield_source": "explicit quote"
+  },
+  "live_risk_approved": false
+}

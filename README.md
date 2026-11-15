@@ -2,14 +2,17 @@
 
 ## Start here: visible results and Jupyter walkthrough
 
-**M3 pricing is now implemented.** Open the new
-[bond and swap notebook](notebooks/02_M3_Pricing_Walkthrough.ipynb), or its
-[HTML reading copy](notebooks/02_M3_Pricing_Walkthrough.html), for dated cash flows,
-clean/dirty prices, accrued interest, YTM and fixed/floating swaps. It contains
-10 executed code cells and four figures. Read the
-[M3 methodology and acceptance checklist](docs/m3_pricing.md) for conventions,
-benchmarks and scope. Seven bond cases and three swap cases match QuantLib
-within the predeclared tolerances. JSON requests are in `config/pricing/`.
+**M4 interest-rate risk is complete.** Open the new
+[risk notebook](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.ipynb), or its
+[HTML reading copy](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.html), for
+Macaulay/modified duration, convexity, DV01, key-rate exposure and bond/swap
+portfolio scenarios. It contains 10 executed code cells and five figures.
+Read the [M4 methodology and acceptance checklist](docs/m4_interest_rate_risk.md)
+for formulas, shock conventions and limits. JSON examples are in `config/risk/`.
+
+The earlier [M3 pricing notebook](notebooks/02_M3_Pricing_Walkthrough.ipynb)
+and [HTML](notebooks/02_M3_Pricing_Walkthrough.html) cover cash flows, prices,
+YTM and swaps. Its [methodology](docs/m3_pricing.md) remains applicable.
 
 Open [the executed notebook](notebooks/01_M1_M2_Interactive_Walkthrough.ipynb)
 to see saved tables and seven figures immediately. It imports the tested project
@@ -21,18 +24,24 @@ for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.
 
-## Release 0.5.0: M1–M3 research milestones delivered
+## Release 0.6.0: M1-M4 research milestones delivered
 
-M3 adds its own dated PV, clean/dirty decomposition, bracketed YTM solver and
-basic term-rate swap formulas. QuantLib supplies financial dates/day counts and
-separate benchmark pricing engines. Single/dual curves, historical fixings and
-short/long bond stubs are covered. M2's rejected research curves remain blocked
-by the pricing-request bridge. Next milestone: M4 interest-rate risk.
+M4 adds own analytical bond derivatives, explicit continuous-zero curve shocks,
+key-rate duration/DV01, full scenario repricing and signed portfolio aggregation.
+Swap exposure separates joint, discount and projection channels. Near-zero net
+values are supported without misleading normalized duration. M2 research gates
+and M3 date/day-count/fixing conventions remain enforced.
 
-The current full suite passes **191 tests, zero skipped**, including actual
-PostgreSQL and cloud-persistence tests. Both notebooks passed fresh-kernel
-execution. The original 185-test M3 evidence is preserved in
-[the M3 verification record](docs/verification_m3_2026-11-15.md).
+The full local suite passes **245 tests, zero skipped**, including actual
+PostgreSQL, cloud persistence and 54 M4 tests. M4's independent benchmark has
+12 yield-Greek cases, 60 bond bucket comparisons and 33 swap risk comparisons.
+CI executes all three notebooks plus M3/M4 benchmarks and Docker Compose checks.
+See the [M4 verification record](docs/verification_m4_2026-11-15.md).
+Next milestone: M5 market risk, VaR/Expected Shortfall and backtesting.
+
+```powershell
+.\.venv\Scripts\python.exe -m fi_platform risk --request config/risk/portfolio.json --output artifacts/my_portfolio_risk.json
+```
 
 ## Daily cloud ingestion — laptop not required
 
@@ -79,7 +88,7 @@ PNG/PDF study charts are in `artifacts/completion/` in the full local release.
 Hosted GitHub CI passed all 111 tests on 15 November 2026. The workflow also
 includes a job exercising the supplied Docker Compose service; see
 [GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
-General bond/basic swap pricing is now delivered in M3. Risk, ML, credit,
+General bond/basic swap pricing is delivered in M3 and rate risk in M4. Market risk, ML, credit,
 dashboard and API integration remain future module work.
 
 The Git checkout now also contains the historical databases, archived public
