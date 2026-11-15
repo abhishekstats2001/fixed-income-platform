@@ -1,5 +1,17 @@
 # Jupyter walkthrough — start here
 
+**M5 market risk:** open `04_M5_Market_Risk_Walkthrough.ipynb` or its `.html`.
+Eleven code cells and six figures show VaR/ES comparisons, loss distributions,
+portfolio ES contributions, stress losses, rolling forecasts/exceptions and
+Monte Carlo sampling error. Edit `LOOKBACK`, `CONFIDENCES`, `HORIZONS`,
+`SIMULATIONS`, `SEED`, `ROLLING_SIMULATIONS` and `BACKTEST_END`, then Run All.
+Read the [M5 assumptions](../docs/m5_market_risk.md): this is frozen-date
+hypothetical P&L with an explicit Treasury par-to-zero shock proxy.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py --notebook 04_M5_Market_Risk_Walkthrough.ipynb --minimum-plots 6 --output-dir .tmp/new-m5-notebook
+```
+
 **M4 interest-rate risk:** open `03_M4_Interest_Rate_Risk_Walkthrough.ipynb`
 (or its `.html` reading copy). Ten code cells and five figures explain duration,
 convexity, DV01, key rates, finite-difference convergence and signed bond/swap
@@ -106,4 +118,5 @@ For a separate scenario without overwriting the default notebook:
 Notebook calculations do not start ingestion, write to the history database,
 modify the 13:00 IST schedule or push anything to GitHub. This walkthrough closes
 the M1/M2 presentation gap. M3 pricing and M4 rate risk now have separate
-walkthroughs; market risk, ML, credit and application modules remain future work.
+walkthroughs, and M5 now adds market risk. Time series, ML, credit and application
+modules remain future work.

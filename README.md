@@ -2,13 +2,17 @@
 
 ## Start here: visible results and Jupyter walkthrough
 
-**M4 interest-rate risk is complete.** Open the new
-[risk notebook](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.ipynb), or its
-[HTML reading copy](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.html), for
-Macaulay/modified duration, convexity, DV01, key-rate exposure and bond/swap
-portfolio scenarios. It contains 10 executed code cells and five figures.
-Read the [M4 methodology and acceptance checklist](docs/m4_interest_rate_risk.md)
-for formulas, shock conventions and limits. JSON examples are in `config/risk/`.
+**M5 market risk is complete within the documented research scope.** Open the
+[market-risk notebook](notebooks/04_M5_Market_Risk_Walkthrough.ipynb) or its
+[HTML reading copy](notebooks/04_M5_Market_Risk_Walkthrough.html): Historical,
+Parametric and Monte Carlo VaR/ES, stress scenarios, portfolio risk contributions,
+rolling forecasts and exceptions. It has 11 executed code cells and six figures.
+Read the [M5 assumptions and acceptance checklist](docs/m5_market_risk.md).
+
+The [M4 rate-risk notebook](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.ipynb)
+and [HTML](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.html) cover duration,
+convexity, DV01, key rates and curve scenarios. Its
+[methodology](docs/m4_interest_rate_risk.md) remains applicable.
 
 The earlier [M3 pricing notebook](notebooks/02_M3_Pricing_Walkthrough.ipynb)
 and [HTML](notebooks/02_M3_Pricing_Walkthrough.html) cover cash flows, prices,
@@ -24,23 +28,24 @@ for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.
 
-## Release 0.6.0: M1-M4 research milestones delivered
+## Release 0.7.0: M1-M5 research milestones delivered
 
-M4 adds own analytical bond derivatives, explicit continuous-zero curve shocks,
-key-rate duration/DV01, full scenario repricing and signed portfolio aggregation.
-Swap exposure separates joint, discount and projection channels. Near-zero net
-values are supported without misleading normalized duration. M2 research gates
-and M3 date/day-count/fixing conventions remain enforced.
+M5 adds a full-repricing scenario engine, three VaR methods, Expected Shortfall,
+portfolio contributions, historical/hypothetical stress and rolling backtests.
+The default study uses explicit Treasury-par-to-zero proxy shocks on synthetic
+base curves and a frozen-date USD portfolio. It is risk-only hypothetical P&L,
+with no carry/aging, market swap-basis calibration or regulatory approval.
 
-The full local suite passes **245 tests, zero skipped**, including actual
-PostgreSQL, cloud persistence and 54 M4 tests. M4's independent benchmark has
-12 yield-Greek cases, 60 bond bucket comparisons and 33 swap risk comparisons.
-CI executes all three notebooks plus M3/M4 benchmarks and Docker Compose checks.
-See the [M4 verification record](docs/verification_m4_2026-11-15.md).
-Next milestone: M5 market risk, VaR/Expected Shortfall and backtesting.
+The full local suite passes **286 tests, zero skipped**, including 41 M5 cases.
+Numerical evidence includes 207 scenario/position comparisons, 12 exact-tail
+Monte Carlo sampling cases and a published coverage-statistic benchmark.
+The rolling study has 248 dates and 1,488 method/confidence rows. Hosted CI checks
+all four notebooks, M3/M4/M5 benchmarks, PostgreSQL and Docker Compose.
+See the [M5 verification record](docs/verification_m5_2026-11-15.md).
+Next milestone: M6 statistics and time-series models.
 
 ```powershell
-.\.venv\Scripts\python.exe -m fi_platform risk --request config/risk/portfolio.json --output artifacts/my_portfolio_risk.json
+.\.venv\Scripts\python.exe -m fi_platform market-risk --request config/market_risk/study.json --output .tmp/my_market_risk_study
 ```
 
 ## Daily cloud ingestion — laptop not required
@@ -88,7 +93,7 @@ PNG/PDF study charts are in `artifacts/completion/` in the full local release.
 Hosted GitHub CI passed all 111 tests on 15 November 2026. The workflow also
 includes a job exercising the supplied Docker Compose service; see
 [GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
-General bond/basic swap pricing is delivered in M3 and rate risk in M4. Market risk, ML, credit,
+Pricing, rate risk and market-risk research are delivered in M3-M5. Time series, ML, credit,
 dashboard and API integration remain future module work.
 
 The Git checkout now also contains the historical databases, archived public

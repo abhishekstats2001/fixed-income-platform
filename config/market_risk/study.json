@@ -1,0 +1,71 @@
+{
+  "portfolio": "portfolio.json",
+  "history": {
+    "csv": "../../artifacts/history_audit/history_observations.csv",
+    "sha256": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5",
+    "calendar_dir": "../../artifacts/history_audit/reference_observed_dates",
+    "mapping": "treasury_par_changes_as_zero_proxy"
+  },
+  "lookback": 250,
+  "confidences": [
+    0.95,
+    0.99
+  ],
+  "horizons": [
+    1,
+    10
+  ],
+  "simulations": 20000,
+  "seed": 20261115,
+  "mean_policy": "zero",
+  "historical_stresses": [
+    {
+      "name": "2013_taper_episode",
+      "start": "2013-05-01",
+      "end": "2013-09-05"
+    },
+    {
+      "name": "2020_pandemic_rate_move",
+      "start": "2020-02-19",
+      "end": "2020-03-18"
+    },
+    {
+      "name": "2022_rate_rise",
+      "start": "2022-01-03",
+      "end": "2022-10-24"
+    }
+  ],
+  "hypothetical_stresses": [
+    {
+      "name": "parallel_up_200bp",
+      "shape": "parallel",
+      "magnitude_bps": 200
+    },
+    {
+      "name": "parallel_down_100bp",
+      "shape": "parallel",
+      "magnitude_bps": -100
+    },
+    {
+      "name": "steepener_100bp",
+      "shape": "steepener",
+      "magnitude_bps": 100
+    },
+    {
+      "name": "flattener_100bp",
+      "shape": "flattener",
+      "magnitude_bps": 100
+    },
+    {
+      "name": "projection_only_up_100bp",
+      "channel": "projection",
+      "shape": "parallel",
+      "magnitude_bps": 100
+    }
+  ],
+  "backtest": {
+    "start": "2025-01-03",
+    "end": "2025-12-31",
+    "simulations": 4000
+  }
+}

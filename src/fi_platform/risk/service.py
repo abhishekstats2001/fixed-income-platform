@@ -29,6 +29,22 @@ def parse_scenarios(items,keys):
     return result
 
 
+def parse_positions(items):
+    if not isinstance(items,list):raise ValueError('Positions must be a list')
+    positions=[]
+    for p in items:
+        fields(p,('name','kind','instrument','quantity','currency','settlement','fixings'),('name','kind','instrument','currency'))
+        if p['kind']=='bond':
+            if 'fixings' in p:raise ValueError('Bonds do not accept fixings')
+            instrument=parse_bond(p['instrument'])
+        elif p['kind']=='swap':instrument=VanillaSwap(**parse_dates(p['instrument'],('effective','maturity')))
+        else:raise ValueError('Position kind must be bond or swap')
+        positions.append(Position(p['name'],instrument,p.get('quantity',1.),p['currency'],
+            date.fromisoformat(p['settlement']) if 'settlement' in p else None,
+            {date.fromisoformat(k):v for k,v in p.get('fixings',{}).items()}))
+    return positions
+
+
 def risk_request(request,base=Path('.')):
     common=('kind','discount_curve','key_tenors_years','bump_bps','scenarios')
     fields(request,common+('instrument','settlement','yield_rate','yield_convention','positions','projection_curve'),('kind','discount_curve'))
@@ -51,18 +67,7 @@ def risk_request(request,base=Path('.')):
         result['yield_source']='explicit quote' if request.get('yield_rate') is not None else 'implied by curve price'
     elif request['kind']=='portfolio':
         fields(request,common+('positions','projection_curve'),('positions',))
-        if not isinstance(request['positions'],list):raise ValueError('Positions must be a list')
-        positions=[]
-        for p in request['positions']:
-            fields(p,('name','kind','instrument','quantity','currency','settlement','fixings'),('name','kind','instrument','currency'))
-            if p['kind']=='bond':
-                if 'fixings' in p:raise ValueError('Bonds do not accept fixings')
-                instrument=parse_bond(p['instrument'])
-            elif p['kind']=='swap':instrument=VanillaSwap(**parse_dates(p['instrument'],('effective','maturity')))
-            else:raise ValueError('Position kind must be bond or swap')
-            positions.append(Position(p['name'],instrument,p.get('quantity',1.),p['currency'],
-                date.fromisoformat(p['settlement']) if 'settlement' in p else None,
-                {date.fromisoformat(k):v for k,v in p.get('fixings',{}).items()}))
+        positions=parse_positions(request['positions'])
         projection,pp=load_curve(request['projection_curve'],base) if 'projection_curve' in request else (discount,provenance)
         result=portfolio_risk(positions,discount,projection,keys=keys,bump_bps=bump,scenarios=scenarios)
         result['projection_provenance']=pp

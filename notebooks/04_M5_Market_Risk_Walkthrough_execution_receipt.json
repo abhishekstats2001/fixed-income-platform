@@ -1,0 +1,18 @@
+{
+  "executed_at_utc": "2026-11-15T18:00:31.565897+00:00",
+  "code_cells": 11,
+  "embedded_plots": 6,
+  "errors": 0,
+  "fresh_kernel": true,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data\\history\\demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts\\history_audit\\history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5"
+  },
+  "date_override": null,
+  "shock_bps_override": null,
+  "notebook": "04_M5_Market_Risk_Walkthrough.ipynb",
+  "notebook_sha256": "55969d6d89c283b8c3e86d0cb2375013e51b71860c582218bbebcda9d1928d3e",
+  "html": "04_M5_Market_Risk_Walkthrough.html",
+  "html_sha256": "8e6305a7104250e273aef4f1679240f234a5ae863c21329a5a4be58d7bd22186"
+}

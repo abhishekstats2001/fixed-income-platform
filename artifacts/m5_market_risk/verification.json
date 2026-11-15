@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-15T17:58:26.864745+00:00",
+  "package_version": "0.7.0",
+  "python": "3.12.15",
+  "tolerances": {
+    "scenario_pnl_currency_per_1m": 3e-07,
+    "es_allocation_currency": 1e-07,
+    "lognormal_mc_relative_error_100k": 0.02,
+    "published_test_statistic_absolute": 5e-06
+  },
+  "scenario_comparisons": 207,
+  "maximum_scenario_pnl_error": 6.96672941558063e-10,
+  "monte_carlo_analytic_cases": 12,
+  "lognormal_exact_var": 28089.100857313304,
+  "lognormal_exact_es": 32090.90982437094,
+  "published_coverage_benchmark": {
+    "observations": 1043,
+    "exceptions": 57,
+    "expected_exceptions": 52.15000000000005,
+    "exception_rate": 0.05465004793863854,
+    "kupiec_unconditional_coverage": {
+      "statistic": 0.4614663953288414,
+      "p_value": 0.4969394476804424,
+      "degrees_of_freedom": 1
+    },
+    "exact_binomial_p_value": 0.47717998442556814,
+    "exception_rate_95pct_interval": [
+      0.04165073952953134,
+      0.07022896119154493
+    ],
+    "christoffersen_independence": {
+      "statistic": 0.2586631525858252,
+      "p_value": 0.6110400778479221,
+      "degrees_of_freedom": 1
+    },
+    "conditional_coverage": {
+      "statistic": 0.7201295479146665,
+      "p_value": 0.6976311362780305,
+      "degrees_of_freedom": 2
+    },
+    "transition_counts": [
+      [
+        932,
+        53
+      ],
+      [
+        53,
+        4
+      ]
+    ],
+    "independence_status": "estimated",
+    "sparse_sample_warning": true,
+    "interpretation": "Small p-values are evidence against the null; large p-values do not establish model validity. No regulatory approval."
+  },
+  "published_reference": "https://www.mathworks.com/help/risk/varbacktest.cc.html",
+  "forecast_dates": 248,
+  "forecast_model_confidence_rows": 1488,
+  "historical_stresses": 3,
+  "hypothetical_stresses": 5,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data/history/demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts/history_audit/history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5"
+  },
+  "script_sha256": "48e5a474d63c708410f65a8df07221928c771fb35e042fed72c707c3cad1b75d",
+  "independence": "Compiled scenario pricer versus M3 scalar engine (already benchmarked to QuantLib); exact lognormal zero-bond tail; published statistical example; hand-checked empirical tails.",
+  "limitations": [
+    "Synthetic portfolio with Treasury par changes mapped to joint zero-rate proxy shocks; no swap-basis calibration.",
+    "Frozen-date risk-only P&L; no carry, cash settlements, aging, position changes, liquidity, credit or FX.",
+    "Historical tail has few independent observations; overlapping multi-day windows are dependent.",
+    "Gaussian models assume iid changes, constant estimated covariance and thin tails; parameter uncertainty not included.",
+    "Selected archived vintages are not a point-in-time data-revision database.",
+    "VaR exceptions and descriptive ES diagnostics are research evidence, not regulatory compliance or live-model approval."
+  ]
+}

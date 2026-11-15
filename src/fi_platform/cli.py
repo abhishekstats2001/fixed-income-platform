@@ -34,6 +34,9 @@ def parser() -> argparse.ArgumentParser:
     risk = commands.add_parser("risk", help="Calculate M4 bond or portfolio interest-rate risk from JSON")
     risk.add_argument("--request", type=Path, required=True)
     risk.add_argument("--output", type=Path, required=True)
+    market = commands.add_parser("market-risk", help="M5 VaR/ES, stress and rolling backtest study")
+    market.add_argument("--request", type=Path, required=True)
+    market.add_argument("--output", type=Path, required=True, help="New output directory")
     fetch = commands.add_parser("fetch", help="Fetch and ingest one annual Treasury XML feed")
     fetch.add_argument("--year", type=int, required=True)
     history = commands.add_parser("backfill", help="Download a year range with resumable, checksum-verified annual cache")
@@ -77,6 +80,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     engine = None
     try:
+        if args.command == "market-risk":
+            from fi_platform.market_risk.service import run_request
+            result = run_request(args.request,args.output)
+            print(json.dumps({'status':result['status'],'module':'M5','report':str(args.output/'report.json')}))
+            return 0
         if args.command == "risk":
             from fi_platform.risk.service import run_request
             result = run_request(args.request,args.output)
