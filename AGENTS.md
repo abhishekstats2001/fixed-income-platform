@@ -12,3 +12,9 @@ Also save final deliverables under
 Use a new dated delivery folder when updating an earlier snapshot, so that open
 notebooks and previous evidence remain intact. Report the actual local path;
 a successful copy does not prove OneDrive cloud synchronization.
+
+Daily Treasury ingestion now runs on GitHub-hosted runners at 13:00 IST every
+day. Preserve the `daily-ingestion.yml` workflow and the separate `operations-data`
+branch for durable raw data/snapshots/receipts. The former Windows task is disabled;
+do not re-enable duplicate local scheduling unless the user requests a switch.
+Never overwrite or force-push the data branch while publishing code on `main`.

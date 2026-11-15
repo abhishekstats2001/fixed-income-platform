@@ -29,8 +29,20 @@ separate benchmark pricing engines. Single/dual curves, historical fixings and
 short/long bond stubs are covered. M2's rejected research curves remain blocked
 by the pricing-request bridge. Next milestone: M4 interest-rate risk.
 
-**185 tests passed, zero skipped**, including actual PostgreSQL. Both notebooks
-passed fresh-kernel execution. See [the M3 verification record](docs/verification_m3_2026-11-15.md).
+The current full suite passes **191 tests, zero skipped**, including actual
+PostgreSQL and cloud-persistence tests. Both notebooks passed fresh-kernel
+execution. The original 185-test M3 evidence is preserved in
+[the M3 verification record](docs/verification_m3_2026-11-15.md).
+
+## Daily cloud ingestion — laptop not required
+
+The [Daily Treasury ingestion workflow](https://github.com/abhishekstats2001/fixed-income-platform/actions/workflows/daily-ingestion.yml)
+runs on GitHub-hosted Ubuntu at **13:00 IST every day** (07:30 UTC).
+Open [the operations-data branch](https://github.com/abhishekstats2001/fixed-income-platform/tree/operations-data)
+for the latest status and successful CSV snapshot. Public raw data, versions and
+run receipts persist there; failed runs retain the last successful snapshot.
+The old laptop task is disabled and retained as an optional fallback. See
+[cloud operations and recovery](docs/cloud_daily_ingestion.md).
 
 ```powershell
 .\.venv\Scripts\python.exe -m fi_platform price --request config/pricing/fixed_bond.json --output artifacts/my_bond_report.json
@@ -75,8 +87,8 @@ data, generated study artifacts and portable project PostgreSQL dumps.
 Earlier delivery ZIPs are attached to the
 [project archive release](https://github.com/abhishekstats2001/fixed-income-platform/releases/tag/project-archive-2026-11-15).
 See [the archive inventory](docs/project_archive_2026-11-15.md) for coverage.
-The local daily task runs at 13:00 IST;
-GitHub Actions runs tests on pushes and pull requests.
+The daily data workflow now runs in GitHub at 13:00 IST; the old local task is
+disabled. Separate GitHub Actions jobs run tests on pushes and pull requests.
 
 ## Earlier release: 0.3.0 — M2 research yield curves
 

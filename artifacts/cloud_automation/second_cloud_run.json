@@ -1,0 +1,162 @@
+{
+  "cloud_workflow": "https://github.com/abhishekstats2001/fixed-income-platform/blob/main/.github/workflows/daily-ingestion.yml",
+  "workflow_state": "active",
+  "run": {
+    "conclusion": "success",
+    "databaseId": 43738355520,
+    "headSha": "5cdd2f0d1a6d4a2f1e1c9efe1ef4e44f75c10d9e",
+    "jobs": [
+      {
+        "completedAt": "2026-11-15T16:57:56Z",
+        "conclusion": "success",
+        "databaseId": 132885858347,
+        "name": "ingest",
+        "startedAt": "2026-11-15T16:57:30Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-11-15T16:57:32Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-11-15T16:57:31Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:34Z",
+            "conclusion": "success",
+            "name": "Check out project code",
+            "number": 2,
+            "startedAt": "2026-11-15T16:57:32Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:34Z",
+            "conclusion": "success",
+            "name": "Restore durable operation history",
+            "number": 3,
+            "startedAt": "2026-11-15T16:57:34Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:37Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-python@v5",
+            "number": 4,
+            "startedAt": "2026-11-15T16:57:34Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:49Z",
+            "conclusion": "success",
+            "name": "Install pinned runtime",
+            "number": 5,
+            "startedAt": "2026-11-15T16:57:37Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:50Z",
+            "conclusion": "success",
+            "name": "Fetch, validate and prepare snapshot",
+            "number": 6,
+            "startedAt": "2026-11-15T16:57:49Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:52Z",
+            "conclusion": "success",
+            "name": "Persist data and failure receipts",
+            "number": 7,
+            "startedAt": "2026-11-15T16:57:50Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:53Z",
+            "conclusion": "success",
+            "name": "Upload recoverable run package",
+            "number": 8,
+            "startedAt": "2026-11-15T16:57:52Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:53Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-python@v5",
+            "number": 14,
+            "startedAt": "2026-11-15T16:57:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:53Z",
+            "conclusion": "success",
+            "name": "Post Restore durable operation history",
+            "number": 15,
+            "startedAt": "2026-11-15T16:57:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:54Z",
+            "conclusion": "success",
+            "name": "Post Check out project code",
+            "number": 16,
+            "startedAt": "2026-11-15T16:57:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-15T16:57:54Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 17,
+            "startedAt": "2026-11-15T16:57:54Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738355520/job/132885858347"
+      }
+    ],
+    "status": "completed",
+    "url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738355520"
+  },
+  "data_branch_commit": "f5918dec7b5bddcf08c9e5ffde8dc2df347a04ca",
+  "latest_report": {
+    "status": "fresh",
+    "checked_at": "2026-11-15T16:57:50.547800+00:00",
+    "code_revision": "5cdd2f0d1a6d4a2f1e1c9efe1ef4e44f75c10d9e",
+    "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738355520",
+    "run_id": "77c9c211-9865-471d-9ba3-103cfa3372e9",
+    "ingestion": {
+      "run_id": "6b78b71e-67d7-439b-a0f2-9ddb427c7338",
+      "dataset_id": "00a5697bb05bf5538d91be5c0f3f7cb6574d99bf11d21fb7574de8c1be7c8f71",
+      "status": "completed",
+      "source_rows": 218,
+      "observations": 2180,
+      "valid_observations": 2180,
+      "start_date": "2026-01-02",
+      "end_date": "2026-11-13",
+      "findings": {
+        "stale_candidate": 2
+      },
+      "synthetic": false
+    },
+    "expected_latest_date": "2026-11-13",
+    "latest_complete_date": "2026-11-13",
+    "missing_expected_dates": [],
+    "future_dates": [],
+    "calendar": "QuantLib-1.44-US-GovernmentBond",
+    "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
+    "repeated_values_are_not_publication_lateness": true,
+    "finished_at": "2026-11-15T16:57:50.896747+00:00",
+    "snapshot": "snapshots/00a5697bb05bf5538d91be5c0f3f7cb6574d99bf11d21fb7574de8c1be7c8f71",
+    "snapshot_sha256": {
+      "observations.csv": "9b847792dfc5d5891764d99b251099827b5b978bc3626ae4e85ee298bebb833f",
+      "findings.csv": "672c21762b813ae6b870526143e1e8b6cb359d72a6146f240f71a08b287b1a30",
+      "dataset.json": "326b6f7e14ca666d40a9e5cbaf630113f5003da9f4f3e50478e5b155a5bd3be7"
+    },
+    "cloud_finished_at": "2026-11-15T16:57:50.916056+00:00"
+  },
+  "snapshot_files_sha256_verified": true,
+  "raw_source_sha256_verified": true,
+  "csv_rows": 2180,
+  "persisted_data_url": "https://github.com/abhishekstats2001/fixed-income-platform/tree/operations-data",
+  "schedule": "30 7 * * * UTC = 13:00 IST daily; manual hosted execution verified, scheduled tick not yet observed"
+}

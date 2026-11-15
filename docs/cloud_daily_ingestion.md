@@ -71,10 +71,24 @@ that raw XML into a new database with the recorded rules and expected year.
 Verify the resulting dataset ID against the snapshot metadata. The unit tests
 exercise this recovery and exact ID/observation preservation.
 
-After a successful hosted run and durable-state verification, the old Windows
-task is disabled, not deleted. Its definition is saved with the cutover receipt
-so it can be restored as an explicitly chosen fallback. Old schedule receipts
-and dated OneDrive folders remain historical evidence.
+The first hosted run and durable-state checks passed on 15 November 2026:
+[run 43738102389](https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738102389)
+reported 2,180 observations, latest/expected publication 2026-11-13, status fresh.
+CSV and raw-source checksums were verified directly from the data branch.
+The [second hosted run](https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738355520)
+also passed and reused the same snapshot/checksums while retaining both monitor
+receipts. The first run's downloadable SQLite database passed `integrity_check`,
+contained 2,180 observations and included the verified raw source in its recovery
+package. Evidence is in `artifacts/cloud_automation/`.
+The old Windows task was then **disabled, not deleted**. Its definition remains
+in Windows; action/schedule details and the re-enable command are recorded in
+`artifacts/cloud_automation/windows_task_cutover.json`. No credentials or principal
+SID were exported. Old schedule receipts and dated OneDrive folders are historical.
+
+The full local regression suite passes 191 tests with zero skipped, including six
+cloud tests for persistence, repeated data, recovery, last-good preservation and
+corruption rejection. The first hosted run is a manually dispatched execution;
+the cron schedule is active, but its next scheduled tick has not yet been observed.
 
 ## Scheduling and usage limits
 

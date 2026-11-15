@@ -22,6 +22,7 @@ JSON CLI requests, seven bond/three swap benchmarks and an executed M3 notebook.
 | M1 temporal checks across years | Implemented; reference gaps reset comparisons/streaks |
 | M1 HTTP failure auditing | Implemented via durable per-attempt JSON receipts before HTTP starts |
 | M1 scheduling/database migrations/performance | Populated v1-to-v2 upgrade verified; four SQL queries and actual query plans executed; daily Windows task verified and subsequently rescheduled to 13:00 IST |
+| Daily cloud operations | GitHub-hosted 13:00 IST daily workflow enabled; first real run verified fresh with 2,180 observations; durable operations-data branch and last-success protection; old Windows task disabled |
 | M1 live publication freshness | 2,180 current-year values loaded; expected/latest date 2026-11-13; no missing due dates |
 | M2 yield curves | First research implementation complete: four methods, synthetic par bootstrap, curve outputs and three-date comparisons |
 | M2 further validation | Completed 65-date study, held-out 5Y, three-regime quote/settings sensitivity, explicit selection gates, one actual auction and QuantLib benchmark; flagged models remain review-required |
@@ -40,8 +41,10 @@ JSON CLI requests, seven bond/three swap benchmarks and an executed M3 notebook.
 | API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
 
 Current M3 evidence is in `artifacts/m3_pricing/` and `docs/m3_pricing.md`.
-The local full suite passes 185 tests with zero skipped; both notebooks execute
+The current local full suite passes 191 tests with zero skipped; both notebooks execute
 successfully in fresh kernels. See `docs/verification_m3_2026-11-15.md`.
+Cloud setup, data recovery and cutover evidence are documented in
+`docs/cloud_daily_ingestion.md` and `artifacts/cloud_automation/`.
 The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.
 The workflow also includes a separate Docker Compose integration job; current
 run status is linked in `docs/github_setup_2026-11-15.md`. Docker/WSL remains

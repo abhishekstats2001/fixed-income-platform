@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "first_run": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738102389",
+  "second_run": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738355520",
+  "snapshot_reused": true,
+  "snapshot_sha256_unchanged": true,
+  "both_monitor_receipts_preserved": true,
+  "csv_rows": 2180,
+  "durable_data_commit": "f5918dec7b5bddcf08c9e5ffde8dc2df347a04ca"
+}

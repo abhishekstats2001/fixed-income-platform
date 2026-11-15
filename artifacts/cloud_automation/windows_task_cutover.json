@@ -1,0 +1,25 @@
+﻿{
+    "task_name":  "FixedIncomePlatform-DailyTreasury",
+    "previous_state":  "Ready",
+    "verified_cloud_run":  "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738102389",
+    "verified_data_commit":  "f2dab0236c571fc6ab719e7dfad12751149bf5b0",
+    "actions":  [
+                    {
+                        "execute":  "C:\\Users\\Akumar\\source\\git-practice\\fixed-income-platform\\.venv\\Scripts\\python.exe",
+                        "arguments":  "\"C:\\Users\\Akumar\\source\\git-practice\\fixed-income-platform\\scripts\\daily_ingestion.py\"",
+                        "working_directory":  "C:\\Users\\Akumar\\source\\git-practice\\fixed-income-platform"
+                    }
+                ],
+    "triggers":  [
+                     {
+                         "start_boundary":  "2026-11-15T13:00:00+05:30",
+                         "enabled":  true,
+                         "days_interval":  1
+                     }
+                 ],
+    "note":  "Task definition is retained in Windows; no password or principal SID is exported.",
+    "final_state":  "Disabled",
+    "changed_at_utc":  "2026-11-15T16:57:22.7256254Z",
+    "cloud_schedule":  "13:00 IST daily on GitHub-hosted runner",
+    "restore_command":  "Enable-ScheduledTask -TaskName FixedIncomePlatform-DailyTreasury"
+}
