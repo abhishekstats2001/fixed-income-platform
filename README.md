@@ -2,13 +2,20 @@
 
 ## Start here: visible results and Jupyter walkthrough
 
-**M8 model development, validation and monitoring is complete within the documented research scope.**
-Open the [M8 notebook](notebooks/07_M8_Model_Validation_Walkthrough.ipynb) or
-[HTML reading copy](notebooks/07_M8_Model_Validation_Walkthrough.html): four
-model records, separate numerical references, sensitivities, quarterly backtests,
-residual diagnostics, drift/parameter monitoring and findings. Eleven code cells
-and nine figures are executed. Read [M8 methodology](docs/m8_model_validation.md).
-Technical code separation does not imply organizational independence or live approval.
+**M9 market-data exceptions and investigation workflow is complete within the documented research scope.**
+Open the [M9 notebook](notebooks/08_M9_Exception_Monitoring_Walkthrough.ipynb) or
+[HTML reading copy](notebooks/08_M9_Exception_Monitoring_Walkthrough.html): eight
+rule families, configurable thresholds, historical flags, controlled synthetic
+examples and an investigation lifecycle. Twelve code cells and eight figures are
+executed. The [read-only exception desk](artifacts/m9_exceptions/study/desk/exception_desk.html)
+lets you filter cases and inspect evidence/history after downloading it locally.
+Read [M9 methodology and review commands](docs/m9_exception_monitoring.md).
+
+The [M8 notebook](notebooks/07_M8_Model_Validation_Walkthrough.ipynb) and
+[HTML](notebooks/07_M8_Model_Validation_Walkthrough.html) retain model records,
+separate references, sensitivities, backtests, monitoring and findings.
+Its [limitations](docs/m8_model_validation.md), including no organizational
+independence or live approval, remain applicable.
 
 The [M7 notebook](notebooks/06_M7_Machine_Learning_Walkthrough.ipynb) and
 [HTML](notebooks/06_M7_Machine_Learning_Walkthrough.html) retain the ML comparison,
@@ -44,31 +51,30 @@ for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.
 
-## Release 0.10.0: M1-M8 research milestones delivered
+## Release 0.11.0: M1-M9 research milestones delivered
 
-M8 creates a reusable development registry, technical validation framework,
-findings, report template and historical monitoring replay. Separate QR OLS,
-Newton logistic and JSON-tree traversal challenge development predictions.
-Fifteen numerical checks and six detection/governance controls pass. Forty-eight
-sensitivities, 32 quarterly backtests and 96 monthly reviews are saved.
-Four early outcome windows are explicitly insufficient-data; shadow refits use
-only information available by each review date.
+M9 adds causal rules for yield moves, conventional/robust scores, slope, missing
+observations, repeated quotes, duplicates and maturity inconsistencies. Historical
+replay produces **478 review candidates**, all open; ten labelled synthetic
+scenarios detect their expected targets. The transactional SQLite/PostgreSQL
+ledger preserves immutable evidence, optimistic versions and append-only events.
+It contains 527 cases and 532 events, including a synthetic resolve/reopen demo.
 
-The full local suite passes **389 tests, zero skipped**, including **27 new M8
-cases**. The review retains eleven research restrictions, including weak
-performance, monitoring signals and floating-point tree-boundary sensitivity.
-The disposition is research-only; passing tests never grant live approval.
-Hosted CI checks all seven notebooks, M3-M8 benchmarks, PostgreSQL and Compose.
-See the [M8 verification record](docs/verification_m8_2026-11-16.md).
-Next milestone: M9 market-data exception workflow.
+The full local suite passes **433 tests, zero skipped**, including **44 new M9
+tests**. The historical database and CSV remain unchanged. Hosted CI checks all
+eight notebooks, M3-M9 benchmarks, PostgreSQL and Compose. See the
+[M9 verification record](docs/verification_m9_2026-11-16.md).
+Next milestone: M10 credit analytics; final application/API integration also remains.
 
 ```powershell
-.\.venv\Scripts\python.exe -m fi_platform model-validation --request config/validation/study.json --output .tmp/my_m8_review
+.\.venv\Scripts\python.exe -m fi_platform exceptions --request config/exceptions/study.json --output .tmp/my_m9_study
 ```
 
-Start with the [completed validation report](artifacts/m8_validation/study/validation_report.md)
-or reuse the [blank report template](docs/templates/model_validation_report.md).
-Earlier [M7 evidence](docs/verification_m7_2026-11-16.md) remains unchanged.
+Alerts are not confirmed errors; repeated quotes can be genuine and normalized
+history cannot reconstruct duplicates already collapsed upstream. The desk is a
+read-only export: use the documented review CLI on a working copy and re-export.
+M9 is an explicit batch workflow; the existing daily ingestion below is unchanged.
+Earlier [M8 evidence](docs/verification_m8_2026-11-16.md) remains preserved.
 
 ## Daily cloud ingestion — laptop not required
 
@@ -116,7 +122,7 @@ Hosted GitHub CI passed all 111 tests on 15 November 2026. The workflow also
 includes a job exercising the supplied Docker Compose service; see
 [GitHub setup and run links](docs/github_setup_2026-11-15.md) for execution status.
 Pricing, rate risk, market-risk, time-series and ML research are delivered in M3-M7.
-M8 validation/monitoring is now delivered; exceptions, credit, dashboard and API remain future work.
+M8 validation/monitoring and M9 exceptions are delivered; credit, final dashboard and API remain future work.
 
 The Git checkout now also contains the historical databases, archived public
 data, generated study artifacts and portable project PostgreSQL dumps.
@@ -160,7 +166,7 @@ For a single date, use a selected history report from
 ```
 
 The output directory must be new or empty. Rate risk, VaR and time series are
-delivered in M4-M6; M7 ML is also delivered. M8 validation is also delivered; credit, dashboard and API remain future work. PostgreSQL integration is verified;
+delivered in M4-M6; M7 ML is also delivered. M8 validation and M9 exception investigations are delivered; credit, final dashboard and API remain future work. PostgreSQL integration is verified;
 the numerical layer does not depend on which supported database supplied inputs.
 
 ## Data-engine release: 0.2.0 — 15 November 2026

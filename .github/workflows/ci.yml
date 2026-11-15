@@ -44,6 +44,8 @@ jobs:
         run: python scripts/verify_ml.py --output .tmp/m7-benchmarks
       - name: Verify M8 model validation and monitoring
         run: python scripts/verify_validation.py --output .tmp/m8-benchmarks
+      - name: Verify M9 market-data exceptions and investigation ledger
+        run: python scripts/verify_exceptions.py --output .tmp/m9-benchmarks
   compose-smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -92,3 +94,5 @@ jobs:
         run: python scripts/execute_walkthrough.py --notebook 06_M7_Machine_Learning_Walkthrough.ipynb --minimum-plots 10 --output-dir .tmp/notebook-m7-ci
       - name: Execute M8 validation walkthrough in a fresh kernel
         run: python scripts/execute_walkthrough.py --notebook 07_M8_Model_Validation_Walkthrough.ipynb --minimum-plots 9 --output-dir .tmp/notebook-m8-ci
+      - name: Execute M9 exception walkthrough in a fresh kernel
+        run: python scripts/execute_walkthrough.py --notebook 08_M9_Exception_Monitoring_Walkthrough.ipynb --minimum-plots 8 --output-dir .tmp/notebook-m9-ci

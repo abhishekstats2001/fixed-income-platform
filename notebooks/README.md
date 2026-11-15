@@ -1,5 +1,22 @@
 # Jupyter walkthrough — start here
 
+**M9 market-data exceptions:** open `08_M9_Exception_Monitoring_Walkthrough.ipynb`
+or its HTML reading copy. Twelve code cells and eight figures show historical
+rule counts, yearly patterns, moves, z/robust scores, repeated quotes, slope,
+synthetic controls, investigation history and threshold sensitivity. Editable
+controls include tenor, jump threshold and z threshold. All public cases remain
+open; the resolve/reopen example uses an in-memory synthetic ledger.
+
+The separate [exception desk](../artifacts/m9_exceptions/study/desk/exception_desk.html)
+provides read-only filters and case histories. Download HTML to view locally.
+[M9 methodology](../docs/m9_exception_monitoring.md) explains persistent review
+commands and how to export a new desk after changes.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/execute_walkthrough.py --notebook 08_M9_Exception_Monitoring_Walkthrough.ipynb --minimum-plots 8 --output-dir .tmp/new-m9-notebook
+```
+
+
 **M8 model validation:** open `07_M8_Model_Validation_Walkthrough.ipynb` or its
 `.html` reading copy. Eleven code cells and nine figures cover numerical checks,
 performance/quarterly backtests, residuals, sensitivity, data drift, conditional
@@ -156,4 +173,4 @@ Notebook calculations do not start ingestion, write to the history database,
 modify the 13:00 IST schedule or push anything to GitHub. This walkthrough closes
 the M1/M2 presentation gap. M3 pricing and M4 rate risk now have separate
 walkthroughs, M5 adds market risk, M6 statistics/time series and M7 machine
-learning. M8 adds validation/monitoring. Exceptions, credit and application integration remain future work.
+learning. M8 adds validation/monitoring and M9 adds exception investigations. Credit and final application integration remain future work.

@@ -37,6 +37,20 @@ def parser() -> argparse.ArgumentParser:
     market = commands.add_parser("market-risk", help="M5 VaR/ES, stress and rolling backtest study")
     market.add_argument("--request", type=Path, required=True)
     market.add_argument("--output", type=Path, required=True, help="New output directory")
+    exceptions = commands.add_parser("exceptions", help="M9 market-data exception study and investigation desk")
+    exceptions.add_argument("--request", type=Path, required=True)
+    exceptions.add_argument("--output", type=Path, required=True)
+    review = commands.add_parser("exception-review", help="Append an explicit investigation event to a local M9 ledger")
+    review.add_argument("--ledger", type=Path, required=True)
+    review.add_argument("--case-id", required=True)
+    review.add_argument("--expected-version", type=int, required=True)
+    review.add_argument("--action", choices=['start_review','comment','resolve','reopen'], required=True)
+    review.add_argument("--actor", required=True)
+    review.add_argument("--note", required=True)
+    review.add_argument("--resolution")
+    desk = commands.add_parser("exception-export", help="Verify and export a local M9 ledger as a fresh read-only desk")
+    desk.add_argument("--ledger", type=Path, required=True)
+    desk.add_argument("--output", type=Path, required=True)
     validation = commands.add_parser("model-validation", help="M8 development registry, technical validation and monitoring replay")
     validation.add_argument("--request", type=Path, required=True)
     validation.add_argument("--output", type=Path, required=True, help="New output directory")
@@ -89,6 +103,24 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     engine = None
     try:
+        if args.command == "exceptions":
+            from fi_platform.exceptions.service import run_request
+            result = run_request(args.request,args.output)
+            print(json.dumps({'status':result['status'],'module':'M9','public_cases':result['public_case_count'],'ledger':result['ledger']}))
+            return 0
+        if args.command in {'exception-review','exception-export'}:
+            from fi_platform.exceptions.ledger import review
+            from fi_platform.exceptions.service import export_files
+            if not args.ledger.is_file():
+                raise ValueError('Existing ledger file required')
+            engine = make_engine('sqlite:///' + args.ledger.resolve().as_posix())
+            if args.command == 'exception-review':
+                result = review(engine,args.case_id,args.expected_version,args.action,args.actor,args.note,args.resolution)
+            else:
+                snapshot = export_files(engine,args.output)
+                result = {'cases':len(snapshot['cases']),'events':len(snapshot['events']),'integrity_verified':snapshot['integrity_verified']}
+            print(json.dumps(result))
+            return 0
         if args.command == "model-validation":
             from fi_platform.validation.service import run_request
             result = run_request(args.request,args.output)

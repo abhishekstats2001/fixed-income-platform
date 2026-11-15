@@ -35,7 +35,14 @@ four model cards, separate QR/Newton/tree references, numerical and leakage chec
 sensitivities, residual/backtest evidence and as-of monitoring. See
 [M8 methodology](m8_model_validation.md). Eleven findings remain research
 restrictions; organizational independence and live approval are not claimed.
-M9 market-data exceptions is the next milestone.
+M9 is now delivered below.
+
+**M9 market-data exception workflow complete:** release 0.11.0 provides all eight
+required rule families, configurable policies, causal baselines, explicit calendars,
+controlled fixtures and a transactional SQLite/PostgreSQL investigation ledger.
+The study has 478 open historical candidates and 49 labelled synthetic cases;
+a synthetic resolve/reopen example produces six linked history events. Read
+[M9 methodology](m9_exception_monitoring.md). M10 credit is the next original module.
 
 | Area | Status |
 |---|---|
@@ -67,17 +74,19 @@ M9 market-data exceptions is the next milestone.
 | M7 presentation | Twelve executed code cells, ten figures, HTML, 33 candidate series, 8,250 validation/16,467 test forecasts and 18 detector/scenario comparisons |
 | M8 validation/monitoring framework | Complete research framework: development cards, separate technical references, numerical/leakage checks, 48 sensitivities, 32 quarterly results, 96 model/month monitoring records and findings |
 | M8 presentation | Eleven executed code cells, nine figures, HTML, populated validation report, reusable template, JSON/CSV evidence; no organizational independence or live signoff claimed |
-| M9 exception workflow | Initial quality findings exist; investigation UI/history pending |
+| M9 exception workflow | Complete: eight rule families, ten controlled scenarios, 478 open historical flags, persistent versioned ledger, investigation history and read-only filterable HTML desk |
+| M9 presentation | Twelve executed code cells, eight figures, HTML, policy sensitivity, CSV/JSON evidence and SQLite ledger; CLI updates with fresh snapshot export |
 | M10 credit extension (original module 10) | Not started |
 | API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
 
-Current M8 evidence is in `artifacts/m8_validation/` and `docs/m8_model_validation.md`.
-The cumulative suite passes 389 tests, zero skipped (27 new M8 cases), with
-15 numerical comparisons and six acceptance controls. The M8 notebook has
-11 code cells and nine figures; CI checks all seven notebooks. See
-`docs/verification_m8_2026-11-16.md`. Four initial monthly outcome windows are
-explicitly insufficient-data, and eleven research restrictions remain recorded.
-Earlier milestone outputs and limitations are preserved.
+Current M9 evidence is in `artifacts/m9_exceptions/` and `docs/m9_exception_monitoring.md`.
+The cumulative suite passes 433 tests, zero skipped (44 new M9 cases), including
+actual PostgreSQL rollback/replay and stale-version checks. All ten synthetic
+acceptance targets are detected. The M9 notebook has 12 code cells and eight
+figures; CI checks all eight notebooks. See `docs/verification_m9_2026-11-16.md`.
+Historical cases remain open; synthetic reviews are not actual institutional
+investigations. M9 is batch/replay, not a newly deployed live notification service.
+Earlier milestone outputs and limitations are preserved, including M8 findings.
 Cloud setup, data recovery and cutover evidence are documented in
 `docs/cloud_daily_ingestion.md` and `artifacts/cloud_automation/`.
 The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.

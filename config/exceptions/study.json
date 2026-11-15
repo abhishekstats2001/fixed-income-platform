@@ -1,0 +1,23 @@
+{
+  "history": {
+    "csv": "../../artifacts/history_audit/history_observations.csv",
+    "sha256": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5",
+    "calendar_dir": "../../artifacts/history_audit/reference_observed_dates"
+  },
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "policy": {
+    "jump_bps": 25.0,
+    "z_threshold": 4.0,
+    "robust_z_threshold": 4.5,
+    "slope_change_bps": 20.0,
+    "maturity_residual_bps": 75.0,
+    "lookback": 60,
+    "minimum_history": 40,
+    "scale_floor_bps": 1.0,
+    "stale_observations": 10,
+    "stale_tolerance_bps": 1e-06,
+    "min_rate": -0.05,
+    "max_rate": 0.3
+  }
+}
