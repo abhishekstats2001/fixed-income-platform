@@ -11,6 +11,7 @@ for name,version in sorted(versions.items()):
     lines.append(name+'=='+version+marker)
 for line in (root/'requirements-notebooks-lock.txt').read_text().splitlines():
     if '==' not in line:continue
+    line=line.rstrip(' \\')
     name=line.split('==')[0].lower().replace('_','-')
     if name not in versions and ('sys_platform != "win32"' in line or 'platform_system == "Linux"' in line):
         lines.append(line)

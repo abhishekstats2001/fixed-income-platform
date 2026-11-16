@@ -7,8 +7,8 @@ engineering defects while retaining genuine research limitations.
 
 | Check | Observed result |
 |---|---|
-| Full regression suite | **521 passed**, zero failed/skipped, 141.31 seconds; 40 added tests versus the original 481 |
-| Coverage | **83.7662% combined statement/branch coverage**; full counts in `artifacts/remediation/coverage.json` |
+| Full regression suite | **525 passed**, zero failed/skipped, 140.53 seconds; 44 added tests versus the original 481 |
+| Coverage | **83.7129% combined statement/branch coverage**; full counts in `artifacts/remediation/coverage.json`; CI minimum 80% |
 | Feature arithmetic repair | Raw-v1 reproduced 61 changed predictions / 0.879522133 bp maximum; bp-8dp-v2 had zero changed predictions / 0 bp |
 | Current model validation | Five records, 18 numerical checks, 60 sensitivities and 120 monthly reviews; both tree reference paths agree |
 | UI tests | All eleven workspaces render; interactive bond price calculation verified |
@@ -25,7 +25,7 @@ Source evidence: `artifacts/remediation/test-results-final.xml`, `coverage.json`
 `dependency-audit.json`, `security-review.json`, `supply_chain.json` and
 `artifacts/remediation_v2/verification.json`.
 
-The 521 suite mixes engine unit/component, financial, SQL/CLI, API and UI integration
+The 525 suite mixes engine unit/component, financial, SQL/CLI, API and UI integration
 tests. The PostgreSQL marker still identifies the existing two selected database
 tests; container acceptance separately verifies the application's PostgreSQL ledger.
 Do not add selected reruns to the unique pytest test count. One upstream Starlette

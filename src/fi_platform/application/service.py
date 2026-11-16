@@ -9,6 +9,7 @@ from datetime import date
 from functools import lru_cache
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import secrets
@@ -53,6 +54,35 @@ def plain(value):
         if isinstance(x,np.generic): return x.item()
         raise TypeError(type(x).__name__)
     return json.loads(json.dumps(value,default=convert,allow_nan=False))
+
+
+def validate_calculation_types(body):
+    """Reject malformed JSON types before calling the financial engine contracts."""
+    numeric={'rate','max_time','coupon','face','notional','fixed_rate','spread','quantity',
+             'yield_quote','clean_price_quote','yield_rate','bump_bps','magnitude_bps'}
+    dates={'reference_date','date','settlement','start','end','issue','maturity','effective',
+           'first_coupon','penultimate_coupon'}
+    objects={'instrument','schedule','discount_curve','projection_curve','yield_convention','fixings'}
+    lists={'positions','scenarios','key_tenors_years','shifts_bps'}
+    def visit(value):
+        if isinstance(value,dict):
+            for key,item in value.items():
+                if key in numeric and (type(item) not in (int,float) or not math.isfinite(item)):
+                    raise ValueError(f'{key} must be a finite number')
+                if key in dates and item is not None:
+                    if not isinstance(item,str):raise ValueError(f'{key} must be an ISO date string')
+                    date.fromisoformat(item)
+                if key in objects and not isinstance(item,dict):raise ValueError(f'{key} must be an object')
+                if key in lists and not isinstance(item,list):raise ValueError(f'{key} must be an array')
+                if key=='fixings':
+                    for day,rate in item.items():
+                        date.fromisoformat(day)
+                        if type(rate) not in (int,float) or not math.isfinite(rate):raise ValueError('Fixings must be finite rates')
+                visit(item)
+        elif isinstance(value,list):
+            if len(value)>100:raise ValueError('Calculation arrays are limited to 100 entries')
+            for item in value:visit(item)
+    visit(body)
 
 
 class Platform:
@@ -144,7 +174,7 @@ class Platform:
     def calculate(self, operation, request):
         fields(request,('request',),('request',))
         if not isinstance(request['request'],dict):raise ValueError('Calculation request must be an object')
-        if len(request['request'].get('positions',[]))>100:raise ValueError('At most 100 portfolio positions supported')
+        validate_calculation_types(request['request'])
         body=self._safe_curves(request['request'])
         if operation not in ('pricing','interest-risk'):raise ValueError('Unknown calculation')
         result=(price_request if operation=='pricing' else risk_request)(body,self.root)
@@ -156,7 +186,7 @@ class Platform:
         fields(request,('confidence','horizon','lookback','simulations','seed','mean_policy'))
         confidence=float(request.get('confidence',.99));horizon=request.get('horizon',1)
         sims=request.get('simulations',5000);lookback=request.get('lookback',250)
-        if not .9<=confidence<=.999 or horizon not in (1,5,10):raise ValueError('Supported confidence .90–.999; horizons 1/5/10 observations')
+        if not .9<=confidence<=.999 or type(horizon)!=int or horizon not in (1,5,10):raise ValueError('Supported confidence .90–.999; horizons 1/5/10 observations')
         if type(sims)!=int or not 1000<=sims<=20000:raise ValueError('Use 1000–20000 simulations')
         if type(lookback)!=int or not 60<=lookback<=1000:raise ValueError('Use 60–1000 lookback observations')
         config=self.read('config/market_risk/study.json');config.pop('backtest',None)
@@ -174,6 +204,8 @@ class Platform:
 
     def exception_preview(self, request):
         fields(request,('start','end','policy'),('start','end'))
+        if not all(isinstance(request[k],str) for k in ('start','end')):raise ValueError('Detection dates must be ISO strings')
+        if 'policy' in request and not isinstance(request['policy'],dict):raise ValueError('Policy must be an object')
         config=self.read('config/exceptions/study.json');config.update(request)
         public,_,provenance=study_request(config,self.root/'config/exceptions')
         return self.envelope({'preview':public,'provenance':provenance,
@@ -228,7 +260,7 @@ class Platform:
         if not self.review_token or not secrets.compare_digest(str(token),self.review_token):
             raise PermissionError('Review requires the configured owner credential')
         fields(request,('expected_version','action','note','resolution'),('expected_version','action','note'))
-        if len(request['note'])>4000:raise ValueError('Investigation note exceeds 4000 characters')
+        if not isinstance(request['note'],str) or len(request['note'])>4000:raise ValueError('Investigation note must be text up to 4000 characters')
         engine=self._ledger()
         try:event=review(engine,case_id,actor=self.reviewer,**request)
         finally:engine.dispose()

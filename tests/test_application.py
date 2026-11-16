@@ -147,3 +147,9 @@ def test_inventory_distinguishes_candidate_testing_from_detailed_validation(clie
 
 def test_invalid_calculation_container_is_rejected(client):
     assert client.post('/v1/pricing',json={'request':'not an object'}).status_code==422
+
+
+@pytest.mark.parametrize('replacement',[None,[],True,{'kind':'flat','reference_date':'2025-01-02','rate':'four percent'}])
+def test_malformed_curve_types_are_client_errors(client,replacement):
+    body=client.get('/v1/examples/fixed-bond').json()['result'];body['discount_curve']=replacement
+    assert client.post('/v1/pricing',json={'request':body}).status_code==422

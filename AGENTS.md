@@ -26,3 +26,22 @@ what was built and where to open it, verification evidence, assumptions and
 limitations, remaining scope and the next milestone. Distinguish new tests from
 the cumulative suite and research demonstrations from actual trading results.
 Confirm GitHub/OneDrive delivery status with verified links and actual paths.
+
+Release 0.13.0 provides the API/Streamlit application. For new ML research use
+`config/ml/study_stable.json` and its `bp-8dp-v2` feature contract. The old
+`config/ml/study.json` and original M7/M8 reports remain legacy reproduction
+evidence; do not silently overwrite or present raw-v1 as the current repaired
+pipeline. If validation selection changes, extend the reference adapters/cards to
+cover every selected model. Current application reports use
+`artifacts/remediation_v2/`. Preserve original archive hashes.
+
+Local application credentials, process receipts and investigation state are under
+`.runtime/application` and must remain excluded from GitHub/deliveries. The launcher
+can stop only its recorded project processes with `--stop`. Public exception
+candidates must not be bulk-resolved without evidence; automated checks resolve
+explicitly synthetic cases only. Never describe technical reference code as
+organizationally independent human approval.
+
+Inspect current GitHub branch protection before future publication. If required
+checks are enabled, push a work branch, verify its checks, and use the permitted
+PR/fast-forward workflow; do not bypass protection or force-push.

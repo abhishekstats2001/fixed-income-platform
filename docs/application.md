@@ -138,6 +138,10 @@ python scripts/verify_remediation.py --output .tmp/fresh-remediation
 python scripts/verify_http_application.py --output .tmp/http-verification.json
 ```
 
+For a new ML study use `fi-data machine-learning --request config/ml/study_stable.json --output .tmp/new-ml-study`
+with a fresh output directory. The original `study.json` is
+retained for legacy raw-v1 reproduction, not the active repaired application.
+
 The last command requires a running API/dashboard and the two credential environment
 variables. It updates **only synthetic** investigation cases. Original archives are
 not modified. Keep verification output directories fresh; earlier evidence is not
