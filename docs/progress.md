@@ -1,5 +1,12 @@
 # Progress — 16 November 2026
 
+Current operational repairs and verification are in the
+[16 November investigation](operations_investigation_2026-11-16.md). The research
+milestone descriptions and test counts below are historical unless explicitly
+identified as the current application release. A configured timer is not evidence
+of a scheduled execution; a pushed devcontainer is not proof an existing instance
+has been rebuilt.
+
 All ten original modules remain in scope. The earlier 11-21 month estimate was
 withdrawn; work is tracked through demonstrable module outputs, not that estimate.
 

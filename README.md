@@ -11,6 +11,8 @@ the browser tab does not open. Resume an existing instance from
 Keep port 8501 **Private**. This is an on-demand cloud session with GitHub usage
 quotas, not an always-on website. No local Python installation is needed.
 Read [browser launch, stopping and usage instructions](docs/github_dashboard.md).
+For startup repairs, verified checks and remaining external restrictions, read
+the [operational investigation](docs/operations_investigation_2026-11-16.md).
 
 ![Actual dashboard overview; static preview, use the launch link for interactive controls](artifacts/remediation/dashboard_overview.png)
 

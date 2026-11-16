@@ -190,11 +190,12 @@ rollback, replay and stale-version behavior is exercised on an actual server.
   figures, editable controls, threshold comparison and in-memory synthetic review.
 - `docs/verification_m9_2026-11-16.md`: verification and delivery record.
 
-The 13:00 IST daily GitHub ingestion and its `operations-data` branch are unchanged.
-M9 is an explicit batch/replay workflow on versioned inputs. It does not add a
-new scheduled live alert job, email alerts, authenticated review service or final
-application integration. Those deployment capabilities remain later platform
-work; M10 credit is the next original module.
+The M9 milestone itself was a batch/replay workflow on versioned inputs. The
+subsequent 0.13.0 application added authenticated owner review and integrated
+dashboard/API access; see [application contracts](application.md). It did not add
+scheduled live exception alerts or email notifications. The separate 13:00 IST
+Treasury ingestion configuration and `operations-data` branch remain unchanged.
+M10 credit has also subsequently been implemented within its synthetic scope.
 
 Implementation references: SQLAlchemy's [transaction handling](https://docs.sqlalchemy.org/en/20/core/connections.html)
 and [conditional updates / row counts](https://docs.sqlalchemy.org/en/20/tutorial/data_update.html).
