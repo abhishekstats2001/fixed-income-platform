@@ -2,19 +2,21 @@
 
 ## Open the interactive dashboard
 
-### [Open my private dashboard](https://fixed-income-platform-jj4q7rp7xqpqhq76j-8501.app.github.dev)
+### [Open dashboard workspace](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
 
-[Resume the existing Codespace](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j) · [Dashboard help](docs/github_dashboard.md) · [Jupyter notebooks](notebooks)
+[Direct dashboard — when running](https://fixed-income-platform-jj4q7rp7xqpqhq76j-8501.app.github.dev) · [Dashboard help](docs/github_dashboard.md) · [Jupyter notebooks](notebooks)
 
-Sign in with the GitHub account that has access to this repository. If the
-dashboard is unavailable, resume the existing Codespace above, then select
-**Ports → 8501 → Open in Browser**. Keep port visibility **Private**.
-The dashboard is available while its Codespace is running.
+Open the workspace in the browser where you are signed in as **abhishekstats2001**.
+This opens/resumes the existing cloud workspace. Once it is ready, select
+**Ports → 8501 / Fixed Income Dashboard → Open in Browser** to open the dashboard.
+The project is also configured to open port 8501 when it is forwarded automatically.
+Keep port visibility **Private**. The dashboard is available while its Codespace
+is running; the direct link above is a shortcut for an already-running session.
 
-[![Dashboard preview: click to open the interactive dashboard](artifacts/remediation/dashboard_overview.png)](https://fixed-income-platform-jj4q7rp7xqpqhq76j-8501.app.github.dev)
+[![Dashboard preview: click to open the dashboard workspace](artifacts/remediation/dashboard_overview.png)](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
 
-*This image is a static preview; click it or the link above to use the interactive
-dashboard. The existing M1–M10 dashboard is available. New Phase 1–2 model controls
+*This image is a static preview; click it or the main link above to open the
+workspace, then its dashboard port. The existing M1–M10 dashboard is available. New Phase 1–2 model controls
 are planned for Phase 4; their executed notebooks are available below.*
 
 For a first setup only, [create a new Codespace](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1).

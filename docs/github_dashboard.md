@@ -5,6 +5,25 @@ processes run on GitHub's cloud machine; you use the browser and do not need to
 install the project on your laptop. The README image is a static preview only.
 GitHub Pages cannot run the Python application.
 
+## Open the existing project dashboard
+
+Use [Open dashboard workspace](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
+in the browser where you are signed in as **abhishekstats2001**. This is the README's
+main entry point and opens/resumes the existing workspace. Once ready, choose
+**Ports → 8501 / Fixed Income Dashboard → Open in Browser**. The development
+configuration also requests automatic browser opening when port 8501 is forwarded.
+
+The [direct dashboard shortcut](https://fixed-income-platform-jj4q7rp7xqpqhq76j-8501.app.github.dev)
+is for an already-running Codespace and still requires browser authentication.
+If the instance is no longer present, use [Your Codespaces](https://github.com/codespaces)
+to select the project before creating another instance. Keep port 8501 **Private**.
+
+Browser sign-in belongs to the computer and browser profile where the link is
+opened. GitHub CLI authorization on a development VM does not sign in the browser
+on a separate laptop, and inspecting the VM browser does not diagnose that laptop's
+session. Server health, CLI tunnel rendering and actual browser access are separate
+checks. A successful health check alone is not a resolved browser-access incident.
+
 ## First opening
 
 1. Sign in to the GitHub account with access to this private repository.
