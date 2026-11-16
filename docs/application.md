@@ -20,6 +20,12 @@ OpenAPI description at `/openapi.json`. The launcher starts hidden local process
 waits for both health endpoints, and refuses to replace occupied ports. It disables
 Streamlit's first-run email prompt and usage telemetry.
 
+Use `python scripts/start_platform.py --ensure` for safe repeated startup. A lock
+serializes startup/stop calls; healthy owned services are reused, partial startup
+is recovered, and PID creation time/workspace/module are checked before stopping
+anything. POSIX processes are detached from the lifecycle shell. Codespaces waits
+for this startup and repeats the health check when the editor attaches.
+
 The launcher generates separate API and owner-review credentials in the ignored
 `.runtime/application/local_credentials.json`. Do not commit, email or publish
 that file. The dashboard passes the API credential server-side; the review form

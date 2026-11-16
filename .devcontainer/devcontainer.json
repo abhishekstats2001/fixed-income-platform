@@ -2,6 +2,7 @@
   "name": "Fixed Income Dashboard",
   "build": {"dockerfile": "Dockerfile", "context": ".."},
   "remoteUser": "research",
+  "features": {"ghcr.io/devcontainers/features/sshd@sha256:f5251b8e4325f68f7280973c6cd65daff414449c66f240621502d4e8e74eb7ee": {}},
   "hostRequirements": {"cpus": 2, "memory": "8gb"},
   "forwardPorts": [8501],
   "portsAttributes": {
@@ -9,8 +10,9 @@
   },
   "otherPortsAttributes": {"onAutoForward": "ignore"},
   "postCreateCommand": "python -m pip install --user --no-build-isolation --no-deps -e .",
-  "postStartCommand": "python scripts/start_platform.py",
-  "waitFor": "postCreateCommand",
+  "postStartCommand": "python scripts/start_platform.py --ensure",
+  "postAttachCommand": "python scripts/start_platform.py --ensure",
+  "waitFor": "postStartCommand",
   "customizations": {
     "vscode": {
       "settings": {"remote.autoForwardPorts": false}

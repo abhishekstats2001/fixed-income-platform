@@ -120,30 +120,32 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - name: Build the exact Codespaces environment
-        run: docker build --file .devcontainer/Dockerfile --tag fi-codespaces .
-      - name: Start with a writable mounted workspace and isolated home
+      - name: Install pinned official development-container CLI
+        run: npm install --global @devcontainers/cli@0.90.0
+      - name: Build the complete configuration and execute lifecycle hooks
         run: |
-          docker run -d --name fi-codespaces --user "$(id -u):$(id -g)" \
-            -e HOME=/tmp/fi-home -v "$PWD:/workspaces/fixed-income-platform" \
-            -w /workspaces/fixed-income-platform fi-codespaces
-          docker exec fi-codespaces mkdir -p /tmp/fi-home
-          docker exec fi-codespaces python -m pip install --user --no-build-isolation --no-deps -e .
-          docker exec fi-codespaces python scripts/start_platform.py
+          mkdir -p .tmp
+          devcontainer up --workspace-folder . > .tmp/devcontainer-up.json
+          devcontainer exec --workspace-folder . test -x /usr/sbin/sshd
+          devcontainer exec --workspace-folder . python scripts/start_platform.py --ensure
+      - name: Verify restart, concurrent launch and session survival
+        run: devcontainer exec --workspace-folder . python scripts/verify_launcher_lifecycle.py --output .tmp/launcher-lifecycle.json
       - name: Verify private API and dashboard runtime
         run: |
-          docker exec fi-codespaces python -c "import json,os,subprocess,sys; from pathlib import Path; c=json.loads(Path('.runtime/application/local_credentials.json').read_text()); e=os.environ.copy(); e.update(FI_API_TOKEN=c['api_token'],FI_REVIEW_TOKEN=c['review_token']); subprocess.run([sys.executable,'scripts/verify_http_application.py','--output','.tmp/codespaces-http.json'],env=e,check=True)"
+          devcontainer exec --workspace-folder . python -c "import json,os,subprocess,sys; from pathlib import Path; c=json.loads(Path('.runtime/application/local_credentials.json').read_text()); e=os.environ.copy(); e.update(FI_API_TOKEN=c['api_token'],FI_REVIEW_TOKEN=c['review_token']); subprocess.run([sys.executable,'scripts/verify_http_application.py','--output','.tmp/codespaces-http.json'],env=e,check=True)"
       - name: Retain Codespaces runtime verification
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: codespaces-runtime-${{ github.run_id }}
-          path: .tmp/codespaces-http.json
+          path: |
+            .tmp/codespaces-http.json
+            .tmp/launcher-lifecycle.json
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 30
       - name: Stop disposable Codespaces test container
         if: always()
-        run: docker rm --force fi-codespaces || true
+        run: docker ps -aq --filter "label=devcontainer.local_folder=$GITHUB_WORKSPACE" | xargs -r docker rm --force
   application-container:
     runs-on: ubuntu-latest
     timeout-minutes: 20

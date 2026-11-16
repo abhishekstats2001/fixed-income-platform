@@ -48,8 +48,8 @@ a synthetic resolve/reopen example produces six linked history events. Read
 EAD, expected loss, an additive logistic scorecard, classification, rating
 migration, ROC-AUC/Gini/KS, calibration and mature-outcome monthly backtests.
 All credit data is explicitly synthetic. See [M10 methodology](m10_credit_risk.md).
-All ten original modules have research implementations; unified application/API
-integration is the next phase.
+All ten original modules have research implementations. Unified application/API
+integration was subsequently implemented in release 0.13.0.
 
 | Area | Status |
 |---|---|

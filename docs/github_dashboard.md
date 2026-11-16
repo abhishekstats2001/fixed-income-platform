@@ -22,6 +22,17 @@ after creation. A running Codespaces instance and its browser authentication gat
 must be verified before calling this a live deployment. A tested container or a
 launch button alone does not prove the hosted instance is running.
 
+The lifecycle now waits for service health before reporting startup completion.
+Both startup and editor attach call `python scripts/start_platform.py --ensure`.
+Repeated calls reuse healthy owned processes; a partial crash is recovered under
+a launcher lock. POSIX services have detached sessions and closed stdin so that
+the lifecycle shell's hangup does not terminate them. The exact forwarded browser
+hostname is passed to Streamlit while CORS/XSRF checks remain enabled.
+
+The SSH server feature is pinned to its OCI digest. It enables GitHub-authenticated
+CLI diagnostics; it does not make the dashboard port public. Existing codespaces
+must pull the updated configuration and rebuild before this feature is present.
+
 ## Returning and stopping
 
 Open [Your Codespaces](https://github.com/codespaces) and resume the existing
@@ -69,6 +80,18 @@ inside the codespace. To restart existing services deliberately, run:
 python scripts/start_platform.py --stop
 python scripts/start_platform.py
 ```
+
+For ordinary recovery without deliberately stopping healthy services, use:
+
+```text
+python scripts/start_platform.py --ensure
+```
+
+The launcher records `startup-status.json` or `startup-error.json` under the
+ignored private runtime directory. A failed-start record contains the exception
+type and timestamp, not credentials. The actual first browser failure's terminal
+output was unavailable; process-lifecycle defects are verified separately and are
+not claimed to conclusively explain that original incident.
 
 The launcher refuses occupied ports and stops only the project processes recorded
 in its receipt. If no receipt exists because initial startup failed, inspect the

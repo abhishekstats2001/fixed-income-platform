@@ -107,7 +107,7 @@ observed defaults. These errors remain documented, alongside 24 monthly backtest
 six sensitivity scenarios and 108 Markov projection entries. They are research
 results on generated data, not actual loan performance.
 
-The cumulative local suite passes **481 tests, zero skipped**, including **48 new
+At the M10 release, the cumulative local suite passed **481 tests, zero skipped**, including **48 new
 M10 tests**. Eight numerical checks and three immature-outcome controls pass.
 Hosted CI checks all nine notebooks, M3-M10 benchmarks, PostgreSQL and Compose.
 See [M10 verification](docs/verification_m10_2026-11-16.md).
@@ -116,15 +116,18 @@ See [M10 verification](docs/verification_m10_2026-11-16.md).
 .\.venv\Scripts\python.exe -m fi_platform credit --request config/credit/study.json --output .tmp/my_credit_study
 ```
 
-The next phase is the original unified Streamlit/FastAPI application integration,
-end-to-end deployment validation and final platform documentation. There is no
-invented eleventh research module. Daily Treasury ingestion remains unchanged.
+The unified Streamlit/FastAPI application, container validation and platform
+documentation are now implemented. Codespaces runtime and operational follow-up
+are documented in [the dashboard guide](docs/github_dashboard.md). There is no
+eleventh research module. Daily Treasury ingestion remains configured separately.
 Earlier [M9 evidence](docs/verification_m9_2026-11-16.md) and limitations are preserved.
 
 ## Daily cloud ingestion — laptop not required
 
 The [Daily Treasury ingestion workflow](https://github.com/abhishekstats2001/fixed-income-platform/actions/workflows/daily-ingestion.yml)
-runs on GitHub-hosted Ubuntu at **13:00 IST every day** (07:30 UTC).
+is scheduled on GitHub-hosted Ubuntu at **13:00 IST every day** (07:30 UTC).
+Manual runs have passed; the first actual schedule-triggered run remains unobserved
+as of the 16 November 2026 operational investigation.
 Open [the operations-data branch](https://github.com/abhishekstats2001/fixed-income-platform/tree/operations-data)
 for the latest status and successful CSV snapshot. Public raw data, versions and
 run receipts persist there; failed runs retain the last successful snapshot.
