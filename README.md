@@ -1,5 +1,19 @@
 # Fixed Income Quantitative Risk & Model Validation Platform
 
+## Open the dashboard on GitHub
+
+[**Launch the private dashboard in GitHub Codespaces**](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1)
+
+Sign in to GitHub, create the codespace, and wait for its first-time installation.
+The dashboard starts automatically; open **Ports → 8501 → Open in Browser** if
+the browser tab does not open. Resume an existing instance from
+[your Codespaces](https://github.com/codespaces) instead of creating another.
+Keep port 8501 **Private**. This is an on-demand cloud session with GitHub usage
+quotas, not an always-on website. No local Python installation is needed.
+Read [browser launch, stopping and usage instructions](docs/github_dashboard.md).
+
+![Actual dashboard overview; static preview, use the launch link for interactive controls](artifacts/remediation/dashboard_overview.png)
+
 ## Current application — release 0.13.0
 
 The FastAPI/Streamlit research application now connects all ten modules. Start at

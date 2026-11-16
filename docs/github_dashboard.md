@@ -1,0 +1,80 @@
+# View the dashboard from GitHub
+
+The complete Streamlit dashboard can run in a private GitHub Codespace. Its Python
+processes run on GitHub's cloud machine; you use the browser and do not need to
+install the project on your laptop. The README image is a static preview only.
+GitHub Pages cannot run the Python application.
+
+## First opening
+
+1. Sign in to the GitHub account with access to this private repository.
+2. Open [Launch dashboard](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1).
+3. Review GitHub's machine and usage information, then create the codespace.
+   Prefer the smallest available two-core machine. First-time installation takes
+   several minutes and requires outbound access to the pinned image and packages.
+4. The project launcher automatically starts the API and Streamlit dashboard.
+   If a browser tab does not open, select **Ports**, find **8501 / Fixed Income
+   Dashboard**, then **Open in Browser**. Keep port visibility **Private**.
+5. Select a workspace such as Market data, Yield curves, Pricing or Credit risk.
+
+The forwarded URL belongs to your particular codespace and is available only
+after creation. A running Codespaces instance and its browser authentication gate
+must be verified before calling this a live deployment. A tested container or a
+launch button alone does not prove the hosted instance is running.
+
+## Returning and stopping
+
+Open [Your Codespaces](https://github.com/codespaces) and resume the existing
+project instance. The dashboard restarts with the container. Avoid creating a
+fresh instance for each visit. To stop compute use, choose **Stop codespace** from
+its menu. Closing the browser alone is not an immediate stop command. Configure
+the idle timeout in your Codespaces settings as appropriate; the project does
+not override your account policy or promise continuous availability.
+
+Personal accounts have included monthly compute/storage quotas. Additional usage
+can be billable depending on account settings; inspect
+[GitHub billing settings](https://github.com/settings/billing) before creation.
+Stopped instances still retain storage. Before deleting an instance, back up any
+owner-authenticated investigation changes you need; deletion discards its private
+runtime state. This setup neither enables paid usage nor changes budgets.
+
+## Access and data
+
+Only dashboard port 8501 is explicitly forwarded. The internal API has a generated
+credential and is not configured for forwarding. Keep the dashboard port private:
+its browser access is controlled by Codespaces authentication, not by Streamlit
+itself. Never share the untracked `.runtime/application/local_credentials.json`.
+Owner review still requires the separate review credential; viewing the dashboard
+does not adjudicate the 478 public investigation candidates.
+
+The dashboard uses versioned historical research data and studies committed to
+the project. The independent 13:00 IST ingestion workflow continues on GitHub
+Actions and writes to `operations-data`; this launch does not replace the schedule
+or turn historical research screens into real-time market feeds. The browser UI
+stops when the codespace stops; Actions ingestion does not depend on it.
+
+## Verification and troubleshooting
+
+The `codespaces-container` CI job builds the exact development Dockerfile,
+installs the package, starts both services with the same launcher as Codespaces,
+and runs the eight HTTP acceptance checks. This covers the runtime environment,
+not GitHub's per-user provisioning, browser login or forwarded WebSocket transport.
+Those require an actual Codespaces session. Existing dashboard tests cover all
+eleven workspaces and a pricing calculation.
+
+If the launch failed, inspect `.runtime/application/api.log` and `dashboard.log`
+inside the codespace. To restart existing services deliberately, run:
+
+```text
+python scripts/start_platform.py --stop
+python scripts/start_platform.py
+```
+
+The launcher refuses occupied ports and stops only the project processes recorded
+in its receipt. If no receipt exists because initial startup failed, inspect the
+logs and port owner before retrying; do not terminate unrelated processes.
+
+References: [GitHub Pages limitations](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site),
+[creating a codespace](https://docs.github.com/en/codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository),
+[forwarded port access](https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace),
+[usage and billing](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces).

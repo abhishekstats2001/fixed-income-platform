@@ -1,0 +1,19 @@
+{
+  "name": "Fixed Income Dashboard",
+  "build": {"dockerfile": "Dockerfile", "context": ".."},
+  "remoteUser": "research",
+  "hostRequirements": {"cpus": 2, "memory": "8gb"},
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": {"label": "Fixed Income Dashboard", "onAutoForward": "openBrowser"}
+  },
+  "otherPortsAttributes": {"onAutoForward": "ignore"},
+  "postCreateCommand": "python -m pip install --user --no-build-isolation --no-deps -e .",
+  "postStartCommand": "python scripts/start_platform.py",
+  "waitFor": "postCreateCommand",
+  "customizations": {
+    "vscode": {
+      "settings": {"remote.autoForwardPorts": false}
+    }
+  }
+}
