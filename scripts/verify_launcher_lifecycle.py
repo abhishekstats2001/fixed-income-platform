@@ -81,6 +81,9 @@ def main():
         checks.append('partial crash recovery preserves credentials')
         launch('--stop')
         with socket.socket() as occupied:
+            # Reuse closed connections so this fixture creates a real listener,
+            # rather than itself failing on TIME_WAIT before testing the guard.
+            if os.name!='nt':occupied.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1)
             occupied.bind(('127.0.0.1',api_port));occupied.listen()
             refused=subprocess.run(command+['--ensure'],cwd=ROOT,capture_output=True,text=True,timeout=120)
             assert refused.returncode!=0

@@ -55,6 +55,7 @@ def test_atomic_status_replacement(tmp_path):
 def test_active_unrelated_listener_remains_protected():
     import socket
     with socket.socket() as listener:
+        if launcher.os.name!='nt':listener.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1)
         listener.bind(('127.0.0.1',0));listener.listen()
         with pytest.raises(OSError):launcher.assert_port_available(listener.getsockname()[1])
 

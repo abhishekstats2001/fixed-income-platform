@@ -57,7 +57,10 @@ server port. The POSIX probe now matches the application's `SO_REUSEADDR` policy
 Windows does not enable that option because its sharing semantics differ. A
 deterministic closed-connection regression first reproduces the old bind failure,
 then verifies the repaired probe; a separate test still rejects a live unrelated
-listener. The final delivery records the subsequent execution result.
+listener, including a listener that itself enables address reuse. A subsequent
+failure (`43852930210`) was in the negative-test fixture's own bind, not the repaired
+launcher; that fixture now also handles closed connections before opening its
+actual listener. The final delivery records the subsequent execution result.
 
 A Windows unit run also encountered a denied atomic file replacement. The writer
 now retries that same atomic operation for a bounded interval, without deleting
