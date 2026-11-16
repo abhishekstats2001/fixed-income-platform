@@ -72,3 +72,17 @@ CSV/JSON evidence. A separate `validation/short_rates_reference.py` and
 installed QuantLib references. This path adds no SQL schema or application route.
 The [Phase 1 report](upgrade_phase1_report.md) maps implemented features, tests,
 learning material and later-phase integration boundaries.
+
+## Model-development upgrade: Phase 2
+
+`pricing/options` provides own analytical/tree/MC option calculations and a
+versioned synthetic-study service. `pricing/rate_options.py` reuses existing
+`ScheduleSpec`, `VanillaSwap`, `DatedCurve` and Phase 1 Q models; it explicitly
+separates deterministic dual-curve Black conventions from single-model stochastic
+pricing. `pricing/volatility_surface.py` owns the rectangular quote convention and
+finite-grid diagnostics. These additions do not enter the fixed-cashflow portfolio
+compiler or add SQL/API/dashboard routes prematurely.
+
+`derivatives` CLI -> bounded synthetic request -> own models -> immutable numeric
+artifacts. Separate conditional integration/PDE references, financial benchmarks
+and notebook execution run in CI. See the [Phase 2 support/evidence map](upgrade_phase2_report.md).

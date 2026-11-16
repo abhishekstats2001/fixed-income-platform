@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "preserved_baseline": "cad8704bfc4c38aeea3e09e7c3b6c9a00956936c",
+  "unchanged_archived_files": 626,
+  "local_tests": {
+    "tests": 669,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_test_cases": 66,
+  "coverage_percent": 85.32629682069765,
+  "statement_coverage_percent": 89.6360050206204,
+  "branch_coverage_percent": 74.36131386861314,
+  "financial_comparisons": 135,
+  "mc_95_covered": 63,
+  "mc_experiments": 72,
+  "notebook_code_cells": 10,
+  "notebook_plots": 9,
+  "notebook_errors": 0,
+  "source_input_and_artifact_hashes_verified": true,
+  "publication_ci": "Separate exact-revision receipts are delivered with the release."
+}

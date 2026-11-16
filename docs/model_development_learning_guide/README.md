@@ -1,10 +1,14 @@
 # Model-development learning guide: curriculum
 
-**Phase 1: foundations and the three short-rate model chapters are delivered.**
+**Phases 1 and 2: foundations, short-rate models and derivatives chapters are delivered.**
 Read [Brownian motion, Ito and measures](01_stochastic_foundations.md),
 [Vasicek](02_vasicek.md), [CIR](03_cir.md), and [Hull-White](04_hull_white.md).
 The [executed Phase 1 notebook](../../notebooks/10_Phase1_Short_Rate_Models.ipynb)
 contains visible simulation, pricing, calibration and uncertainty plots.
+Continue with [Black-Scholes/Black-76 and IV](05_black_scholes_black76.md),
+[trees and Monte Carlo](06_trees_and_monte_carlo.md), [rate options](07_rate_options.md)
+and [volatility surfaces](08_volatility_surfaces.md). The
+[Phase 2 notebook](../../notebooks/11_Phase2_Derivatives.ipynb) adds nine executed plots.
 Later-phase chapters in the curriculum below remain planned.
 This directory will grow alongside the implementation, with executed examples and
 worked derivations. The existing [Hinglish platform walkthrough](../project_walkthrough_hinglish.md)

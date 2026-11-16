@@ -1,0 +1,21 @@
+{
+  "initial_financial_run": "failed",
+  "failed_checks": [
+    {
+      "check": "CIR_caplet_PDE_grid_budget",
+      "actual": 2.1160530883355608e-05,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "CIR_swaption_PDE_grid_budget",
+      "actual": 4.567089467361757e-05,
+      "tolerance": 2e-05
+    }
+  ],
+  "resolution": "Refined CIR reference rate grid from 201/401/801 to 801/1601/3201 points; retained 2e-5 acceptance budget.",
+  "other_findings": [
+    "Black deep-tail cancellation fixed with log-scaled underflow handling and ATM erf formula; added tail/parity regression.",
+    "QuantLib analytic cap engine uses accrual-start exercise; reference comparisons align zero fixing lag, while lagged payoff is checked by independent integration.",
+    "QuantLib Jamshidian root tolerance propagated into a derived reference error budget; own parity/root/integration checks remain separate."
+  ]
+}

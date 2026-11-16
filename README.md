@@ -1,6 +1,22 @@
 # Fixed Income Quantitative Risk & Model Validation Platform
 
-## Model-development upgrade: Phase 1
+## Model-development upgrade: Phase 2
+
+Phase 2 adds Black-Scholes/Black-76, Greeks and implied volatility, CRR early
+exercise, variance-reduced Monte Carlo, dated rate options using the Phase 1 models,
+and a research volatility surface. Read the [scope/evidence/limitations report](docs/upgrade_phase2_report.md)
+and open the [nine-plot derivatives notebook](notebooks/11_Phase2_Derivatives.ipynb)
+or its [standalone HTML](notebooks/11_Phase2_Derivatives.html).
+
+```text
+fi-data derivatives --request config/options/synthetic_study.json --output artifacts/my_derivatives_study
+python scripts/verify_derivatives.py --output artifacts/my_derivatives_validation
+```
+
+Use fresh output directories. Portfolio integration and new-model application
+controls remain later phases; synthetic research is not production approval.
+
+### Phase 1 foundation
 
 The new stochastic-rate/derivatives upgrade has a
 [source-backed gap assessment](docs/upgrade_gap_assessment.md),

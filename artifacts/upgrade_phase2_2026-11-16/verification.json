@@ -1,0 +1,2039 @@
+{
+  "status": "passed",
+  "scope": "Phase 2 research derivatives and surfaces",
+  "source_revision": "cad8704bfc4c38aeea3e09e7c3b6c9a00956936c",
+  "working_tree_dirty": true,
+  "source_hashes": {
+    "src/fi_platform/pricing/options/binomial.py": "37c9e9dda361be37f23b9b43e2deb6167bb11de68a1d83fa038f628e439b3d0b",
+    "src/fi_platform/pricing/options/black76.py": "ae4fed5d3f9cf5fe1421e8fb82eb9742b232e59c604d0b30f7de414a966f1e2e",
+    "src/fi_platform/pricing/options/black_scholes.py": "eaf22667008e4093d983e6d210e31ac4d70ab7f25defc81b0088841e8dbc3eb0",
+    "src/fi_platform/pricing/options/contracts.py": "45d777c8cc7ac74cd14127306bfedd902486669b67d94654e1a122b6b9d2bcff",
+    "src/fi_platform/pricing/options/implied_vol.py": "d6a50d71ed4cef12d740bb292dc98c0ec88112ce6589f4e002a2f1f93ebb52d9",
+    "src/fi_platform/pricing/options/monte_carlo.py": "5ed755a6d28fc8b938a2e47c39a1121ee08561d6328b35db619d821f79bc9c11",
+    "src/fi_platform/pricing/options/service.py": "2d6ebeb7b7919a4ba68bd679a04445ced8143e7364d7d1e062fdd3e60caf6245",
+    "src/fi_platform/pricing/options/__init__.py": "5ea7f43792733bdcb97df6eb2a0cbde08e3dfa35c0ae1db98fba8e9f65a8091c",
+    "src/fi_platform/pricing/rate_options.py": "18bc86fc2e3469b6a6f5ab36146027b2f35db5df43a37bbd5be52dbe53f6a5a2",
+    "src/fi_platform/pricing/volatility_surface.py": "9ff56bfc3c8de3b9f6768a16720b13cdcd598f750e90bcd03e701f235d2a2ddf"
+  },
+  "verifier_sha256": "5967e530528dd9358f2948a51758c643e6c976343a896604b894b2125d0638a5",
+  "reference_sha256": "631b0b647d675b7010247c9e6f798a565e4ff1bef1efb3c181b96e78fc7fc189",
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "QuantLib": "1.44"
+  },
+  "checks": [
+    {
+      "check": "BS_standard_regression_fixture",
+      "actual": 10.450583572185575,
+      "reference": 10.450583572185565,
+      "error": 1.0658141036401503e-14,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "call_80.0_0.25_QuantLib",
+      "actual": 20.382435622163204,
+      "reference": 20.38243562216319,
+      "error": 1.4210854715202004e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_80.0_0.25_quadrature",
+      "actual": 20.382435622163204,
+      "reference": 20.382435622163197,
+      "error": 7.105427357601002e-15,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_80.0_1.0_QuantLib",
+      "actual": 22.318548020384362,
+      "reference": 22.318548020384377,
+      "error": 1.4210854715202004e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_80.0_1.0_quadrature",
+      "actual": 22.318548020384362,
+      "reference": 22.318548020384366,
+      "error": 3.552713678800501e-15,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_80.0_3.0_QuantLib",
+      "actual": 27.301410309880072,
+      "reference": 27.301410309880076,
+      "error": 3.552713678800501e-15,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_80.0_3.0_quadrature",
+      "actual": 27.301410309880072,
+      "reference": 27.301410309880083,
+      "error": 1.0658141036401503e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_100.0_0.25_QuantLib",
+      "actual": 4.221592583133531,
+      "reference": 4.2215925831335035,
+      "error": 2.7533531010703882e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_100.0_0.25_quadrature",
+      "actual": 4.221592583133531,
+      "reference": 4.221592583133516,
+      "error": 1.509903313490213e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_100.0_1.0_QuantLib",
+      "actual": 8.827321225352154,
+      "reference": 8.827321225352126,
+      "error": 2.842170943040401e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_100.0_1.0_quadrature",
+      "actual": 8.827321225352154,
+      "reference": 8.827321225352124,
+      "error": 3.019806626980426e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_100.0_3.0_QuantLib",
+      "actual": 15.973580882501986,
+      "reference": 15.97358088250196,
+      "error": 2.6645352591003757e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_100.0_3.0_quadrature",
+      "actual": 15.973580882501986,
+      "reference": 15.97358088250196,
+      "error": 2.6645352591003757e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_120.0_0.25_QuantLib",
+      "actual": 0.16624655798197946,
+      "reference": 0.1662465579819784,
+      "error": 1.0547118733938987e-15,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_120.0_0.25_quadrature",
+      "actual": 0.16624655798197946,
+      "reference": 0.16624655798197624,
+      "error": 3.219646771412954e-15,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_120.0_1.0_QuantLib",
+      "actual": 2.521583917935719,
+      "reference": 2.521583917935721,
+      "error": 1.7763568394002505e-15,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_120.0_1.0_quadrature",
+      "actual": 2.521583917935719,
+      "reference": 2.5215839179357196,
+      "error": 4.440892098500626e-16,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_120.0_3.0_QuantLib",
+      "actual": 8.766063077575389,
+      "reference": 8.766063077575367,
+      "error": 2.1316282072803006e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "call_120.0_3.0_quadrature",
+      "actual": 8.766063077575389,
+      "reference": 8.76606307757537,
+      "error": 1.9539925233402755e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "call_delta_FD",
+      "actual": 0.5734959790277754,
+      "reference": 0.5734959789673866,
+      "error": 6.038880506764599e-11,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "call_vega_FD",
+      "actual": 38.71517541592269,
+      "reference": 38.715175416115244,
+      "error": 1.9255708139098715e-10,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "call_theta_FD",
+      "actual": -4.7536898628872555,
+      "reference": -4.753689863346011,
+      "error": 4.587557000945708e-10,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "call_rho_FD",
+      "actual": 48.52227667742541,
+      "reference": 48.52227667120345,
+      "error": 6.221959836238966e-09,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "call_dividend_rho_FD",
+      "actual": -57.34959790277753,
+      "reference": -57.34959790677507,
+      "error": 3.9975347476683964e-09,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "call_CRR_1600",
+      "actual": 8.826095340639084,
+      "reference": 8.827321225352154,
+      "error": 0.001225884713070613,
+      "tolerance": 0.003,
+      "passed": true
+    },
+    {
+      "check": "put_80.0_0.25_QuantLib",
+      "actual": 0.03436776794826504,
+      "reference": 0.034367767948266216,
+      "error": 1.1726730697603216e-15,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_80.0_0.25_quadrature",
+      "actual": 0.03436776794826504,
+      "reference": 0.03436776794826587,
+      "error": 8.257283745649602e-16,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_80.0_1.0_QuantLib",
+      "actual": 0.949207329348216,
+      "reference": 0.9492073293482168,
+      "error": 8.881784197001252e-16,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_80.0_1.0_quadrature",
+      "actual": 0.949207329348216,
+      "reference": 0.9492073293482165,
+      "error": 5.551115123125783e-16,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_80.0_3.0_QuantLib",
+      "actual": 3.371351776727501,
+      "reference": 3.371351776727519,
+      "error": 1.7763568394002505e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_80.0_3.0_quadrature",
+      "actual": 3.371351776727501,
+      "reference": 3.3713517767275167,
+      "error": 1.554312234475219e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_100.0_0.25_QuantLib",
+      "actual": 3.7240858253013585,
+      "reference": 3.7240858253013527,
+      "error": 5.773159728050814e-15,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_100.0_0.25_quadrature",
+      "actual": 3.7240858253013585,
+      "reference": 3.7240858253013576,
+      "error": 8.881784197001252e-16,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_100.0_1.0_QuantLib",
+      "actual": 6.866891205286171,
+      "reference": 6.86689120528615,
+      "error": 2.1316282072803006e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_100.0_1.0_quadrature",
+      "actual": 6.866891205286171,
+      "reference": 6.866891205286142,
+      "error": 2.930988785010413e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_100.0_3.0_QuantLib",
+      "actual": 10.32214605477398,
+      "reference": 10.322146054773965,
+      "error": 1.4210854715202004e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_100.0_3.0_quadrature",
+      "actual": 10.32214605477398,
+      "reference": 10.322146054773963,
+      "error": 1.5987211554602254e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_120.0_0.25_QuantLib",
+      "actual": 19.519300896532574,
+      "reference": 19.519300896532588,
+      "error": 1.4210854715202004e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_120.0_0.25_quadrature",
+      "actual": 19.519300896532574,
+      "reference": 19.519300896532595,
+      "error": 2.1316282072803006e-14,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_120.0_1.0_QuantLib",
+      "actual": 19.9700645688399,
+      "reference": 19.970064568839916,
+      "error": 1.7763568394002505e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_120.0_1.0_quadrature",
+      "actual": 19.9700645688399,
+      "reference": 19.970064568839902,
+      "error": 3.552713678800501e-15,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_120.0_3.0_QuantLib",
+      "actual": 21.393251955271946,
+      "reference": 21.393251955271932,
+      "error": 1.4210854715202004e-14,
+      "tolerance": 2e-11,
+      "passed": true
+    },
+    {
+      "check": "put_120.0_3.0_quadrature",
+      "actual": 21.393251955271946,
+      "reference": 21.393251955271943,
+      "error": 3.552713678800501e-15,
+      "tolerance": 5e-10,
+      "passed": true
+    },
+    {
+      "check": "put_delta_FD",
+      "actual": -0.4165538547213927,
+      "reference": -0.41655385478067686,
+      "error": 5.928413315814396e-11,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "put_vega_FD",
+      "actual": 38.71517541592269,
+      "reference": 38.715175416115244,
+      "error": 1.9255708139098715e-10,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "put_theta_FD",
+      "actual": -2.832403095990899,
+      "reference": -2.8324030973081444,
+      "error": 1.3172454238485898e-09,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "put_rho_FD",
+      "actual": -48.52227667742541,
+      "reference": -48.52227668559194,
+      "error": 8.166530562903063e-09,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "put_dividend_rho_FD",
+      "actual": 41.65538547213927,
+      "reference": 41.655385469407946,
+      "error": 2.731326276261825e-09,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "check": "put_CRR_1600",
+      "actual": 6.865665320576648,
+      "reference": 6.866891205286171,
+      "error": 0.0012258847095232284,
+      "tolerance": 0.003,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_17_4000",
+      "actual": 8.616623462436447,
+      "reference": 8.827321225352154,
+      "error": 0.2106977629157072,
+      "tolerance": 1.0630396831809756,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_17_4000",
+      "actual": 8.85929259130817,
+      "reference": 8.827321225352154,
+      "error": 0.03197136595601613,
+      "tolerance": 0.8260500863053237,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_17_4000",
+      "actual": 8.80721137301442,
+      "reference": 8.827321225352154,
+      "error": 0.020109852337734324,
+      "tolerance": 0.45739745666301757,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_17_4000",
+      "actual": 8.825690684642439,
+      "reference": 8.827321225352154,
+      "error": 0.0016305407097156888,
+      "tolerance": 0.23140509666921147,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_17_16000",
+      "actual": 8.852565897738883,
+      "reference": 8.827321225352154,
+      "error": 0.02524467238672834,
+      "tolerance": 0.5429779414908784,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_17_16000",
+      "actual": 8.7574644963349,
+      "reference": 8.827321225352154,
+      "error": 0.06985672901725337,
+      "tolerance": 0.40891083430234865,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_17_16000",
+      "actual": 8.865877547237945,
+      "reference": 8.827321225352154,
+      "error": 0.03855632188579072,
+      "tolerance": 0.2299784497395706,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_17_16000",
+      "actual": 8.82309036171182,
+      "reference": 8.827321225352154,
+      "error": 0.004230863640334093,
+      "tolerance": 0.11340325074189964,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_17_64000",
+      "actual": 8.854050636405962,
+      "reference": 8.827321225352154,
+      "error": 0.02672941105380744,
+      "tolerance": 0.27166901967943996,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_17_64000",
+      "actual": 8.848687077773075,
+      "reference": 8.827321225352154,
+      "error": 0.021365852420920817,
+      "tolerance": 0.20509619340397828,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_17_64000",
+      "actual": 8.834887796530957,
+      "reference": 8.827321225352154,
+      "error": 0.007566571178802661,
+      "tolerance": 0.11472444463814861,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_17_64000",
+      "actual": 8.84593919190141,
+      "reference": 8.827321225352154,
+      "error": 0.018617966549255627,
+      "tolerance": 0.05711462673808054,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_29_4000",
+      "actual": 8.80635092166396,
+      "reference": 8.827321225352154,
+      "error": 0.020970303688194747,
+      "tolerance": 1.0542232459974707,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_29_4000",
+      "actual": 8.80804106341441,
+      "reference": 8.827321225352154,
+      "error": 0.0192801619377434,
+      "tolerance": 0.7921916473542833,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_29_4000",
+      "actual": 8.808961383168059,
+      "reference": 8.827321225352154,
+      "error": 0.018359842184095143,
+      "tolerance": 0.4460852185657637,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_29_4000",
+      "actual": 8.912225902965341,
+      "reference": 8.827321225352154,
+      "error": 0.08490467761318676,
+      "tolerance": 0.2214652631143664,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_29_16000",
+      "actual": 8.893155673643884,
+      "reference": 8.827321225352154,
+      "error": 0.06583444829172969,
+      "tolerance": 0.5445931765291172,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_29_16000",
+      "actual": 8.887061960124065,
+      "reference": 8.827321225352154,
+      "error": 0.05974073477191055,
+      "tolerance": 0.4106789966079188,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_29_16000",
+      "actual": 8.84336429923981,
+      "reference": 8.827321225352154,
+      "error": 0.016043073887654913,
+      "tolerance": 0.2307556856133944,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_29_16000",
+      "actual": 8.856888043855513,
+      "reference": 8.827321225352154,
+      "error": 0.029566818503358405,
+      "tolerance": 0.11388246742803232,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_29_64000",
+      "actual": 8.909845877331568,
+      "reference": 8.827321225352154,
+      "error": 0.08252465197941383,
+      "tolerance": 0.2713323341406827,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_29_64000",
+      "actual": 8.759305280840787,
+      "reference": 8.827321225352154,
+      "error": 0.06801594451136772,
+      "tolerance": 0.2045812589918933,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_29_64000",
+      "actual": 8.811682854062102,
+      "reference": 8.827321225352154,
+      "error": 0.015638371290052078,
+      "tolerance": 0.11484857904615975,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_29_64000",
+      "actual": 8.825488217314426,
+      "reference": 8.827321225352154,
+      "error": 0.0018330080377282343,
+      "tolerance": 0.057551386524375026,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_71_4000",
+      "actual": 9.432627797538451,
+      "reference": 8.827321225352154,
+      "error": 0.6053065721862971,
+      "tolerance": 1.1136405294653082,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_71_4000",
+      "actual": 9.226446374141846,
+      "reference": 8.827321225352154,
+      "error": 0.3991251487896914,
+      "tolerance": 0.8715654813765429,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_71_4000",
+      "actual": 8.888802817437607,
+      "reference": 8.827321225352154,
+      "error": 0.06148159208545323,
+      "tolerance": 0.46817877034668715,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_71_4000",
+      "actual": 8.795489365687848,
+      "reference": 8.827321225352154,
+      "error": 0.03183185966430635,
+      "tolerance": 0.24380778707181244,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_71_16000",
+      "actual": 9.067474537840452,
+      "reference": 8.827321225352154,
+      "error": 0.24015331248829774,
+      "tolerance": 0.5498442934927446,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_71_16000",
+      "actual": 9.039831358626694,
+      "reference": 8.827321225352154,
+      "error": 0.21251013327453983,
+      "tolerance": 0.4211279881548562,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_71_16000",
+      "actual": 8.926165374861823,
+      "reference": 8.827321225352154,
+      "error": 0.09884414950966836,
+      "tolerance": 0.232127188567222,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_71_16000",
+      "actual": 8.830359558751068,
+      "reference": 8.827321225352154,
+      "error": 0.003038333398913906,
+      "tolerance": 0.11657175283039697,
+      "passed": true
+    },
+    {
+      "check": "MC_call_plain_71_64000",
+      "actual": 8.898254100860926,
+      "reference": 8.827321225352154,
+      "error": 0.07093287550877214,
+      "tolerance": 0.2706645687943692,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_71_64000",
+      "actual": 8.892400026228113,
+      "reference": 8.827321225352154,
+      "error": 0.06507880087595908,
+      "tolerance": 0.2078441905212292,
+      "passed": true
+    },
+    {
+      "check": "MC_call_control_71_64000",
+      "actual": 8.835712448053373,
+      "reference": 8.827321225352154,
+      "error": 0.008391222701218837,
+      "tolerance": 0.11511171409379246,
+      "passed": true
+    },
+    {
+      "check": "MC_call_antithetic_control_71_64000",
+      "actual": 8.824275943987127,
+      "reference": 8.827321225352154,
+      "error": 0.0030452813650274635,
+      "tolerance": 0.05767947765658938,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_17_4000",
+      "actual": 6.9618866566441175,
+      "reference": 6.866891205286171,
+      "error": 0.09499545135794651,
+      "tolerance": 0.760935598096566,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_17_4000",
+      "actual": 6.885971082343706,
+      "reference": 6.866891205286171,
+      "error": 0.019079877057534667,
+      "tolerance": 0.5332077176957946,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_17_4000",
+      "actual": 6.8467813529484305,
+      "reference": 6.866891205286171,
+      "error": 0.02010985233774054,
+      "tolerance": 0.45739745666301757,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_17_4000",
+      "actual": 6.865260664576451,
+      "reference": 6.866891205286171,
+      "error": 0.0016305407097201297,
+      "tolerance": 0.23140509666921155,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_17_16000",
+      "actual": 6.913487079385072,
+      "reference": 6.866891205286171,
+      "error": 0.04659587409890076,
+      "tolerance": 0.3795332746306791,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_17_16000",
+      "actual": 6.822212068819699,
+      "reference": 6.866891205286171,
+      "error": 0.04467913646647226,
+      "tolerance": 0.26451934438105407,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_17_16000",
+      "actual": 6.905447527171956,
+      "reference": 6.866891205286171,
+      "error": 0.038556321885785394,
+      "tolerance": 0.2299784497395706,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_17_16000",
+      "actual": 6.862660341645831,
+      "reference": 6.866891205286171,
+      "error": 0.00423086364034031,
+      "tolerance": 0.11340325074189965,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_17_64000",
+      "actual": 6.862884405956863,
+      "reference": 6.866891205286171,
+      "error": 0.004006799329308031,
+      "tolerance": 0.1887096011702955,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_17_64000",
+      "actual": 6.887202821691217,
+      "reference": 6.866891205286171,
+      "error": 0.02031161640504564,
+      "tolerance": 0.13217179382469965,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_17_64000",
+      "actual": 6.8744577764649675,
+      "reference": 6.866891205286171,
+      "error": 0.007566571178796444,
+      "tolerance": 0.11472444463814861,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_17_64000",
+      "actual": 6.8855091718354196,
+      "reference": 6.866891205286171,
+      "error": 0.01861796654924852,
+      "tolerance": 0.05711462673808055,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_29_4000",
+      "actual": 6.850086489770734,
+      "reference": 6.866891205286171,
+      "error": 0.01680471551543672,
+      "tolerance": 0.7494023553634793,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_29_4000",
+      "actual": 6.890333432011395,
+      "reference": 6.866891205286171,
+      "error": 0.02344222672522367,
+      "tolerance": 0.5170620497248584,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_29_4000",
+      "actual": 6.848531363102071,
+      "reference": 6.866891205286171,
+      "error": 0.018359842184100472,
+      "tolerance": 0.4460852185657637,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_29_4000",
+      "actual": 6.9517958828993525,
+      "reference": 6.866891205286171,
+      "error": 0.08490467761318143,
+      "tolerance": 0.22146526311436626,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_29_16000",
+      "actual": 6.853272131663303,
+      "reference": 6.866891205286171,
+      "error": 0.013619073622868072,
+      "tolerance": 0.3792142505816001,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_29_16000",
+      "actual": 6.914258721614149,
+      "reference": 6.866891205286171,
+      "error": 0.04736751632797809,
+      "tolerance": 0.2643561597178049,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_29_16000",
+      "actual": 6.88293427917382,
+      "reference": 6.866891205286171,
+      "error": 0.016043073887648696,
+      "tolerance": 0.2307556856133944,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_29_16000",
+      "actual": 6.896458023789524,
+      "reference": 6.866891205286171,
+      "error": 0.029566818503353076,
+      "tolerance": 0.11388246742803228,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_29_64000",
+      "actual": 6.792774310132369,
+      "reference": 6.866891205286171,
+      "error": 0.07411689515380182,
+      "tolerance": 0.18875289092866648,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_29_64000",
+      "actual": 6.826014460173395,
+      "reference": 6.866891205286171,
+      "error": 0.040876745112775836,
+      "tolerance": 0.13170980881952374,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_29_64000",
+      "actual": 6.851252833996114,
+      "reference": 6.866891205286171,
+      "error": 0.015638371290057407,
+      "tolerance": 0.11484857904615975,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_29_64000",
+      "actual": 6.865058197248436,
+      "reference": 6.866891205286171,
+      "error": 0.0018330080377353397,
+      "tolerance": 0.057551386524375005,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_71_4000",
+      "actual": 6.585077155997813,
+      "reference": 6.866891205286171,
+      "error": 0.28181404928835807,
+      "tolerance": 0.7611300433988354,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_71_4000",
+      "actual": 7.097918574878768,
+      "reference": 6.866891205286171,
+      "error": 0.23102736959259662,
+      "tolerance": 0.5504624756628156,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_71_4000",
+      "actual": 6.92837279737162,
+      "reference": 6.866891205286171,
+      "error": 0.06148159208544879,
+      "tolerance": 0.46817877034668715,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_71_4000",
+      "actual": 6.835059345621861,
+      "reference": 6.866891205286171,
+      "error": 0.0318318596643099,
+      "tolerance": 0.24380778707181244,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_71_16000",
+      "actual": 6.876532354728149,
+      "reference": 6.866891205286171,
+      "error": 0.009641149441978136,
+      "tolerance": 0.38199310658776475,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_71_16000",
+      "actual": 6.997695405781406,
+      "reference": 6.866891205286171,
+      "error": 0.130804200495235,
+      "tolerance": 0.26962699238404114,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_71_16000",
+      "actual": 6.965735354795835,
+      "reference": 6.866891205286171,
+      "error": 0.09884414950966391,
+      "tolerance": 0.232127188567222,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_71_16000",
+      "actual": 6.8699295386850805,
+      "reference": 6.866891205286171,
+      "error": 0.003038333398909465,
+      "tolerance": 0.116571752830397,
+      "passed": true
+    },
+    {
+      "check": "MC_put_plain_71_64000",
+      "actual": 6.835802305523783,
+      "reference": 6.866891205286171,
+      "error": 0.03108889976238771,
+      "tolerance": 0.1899097075338813,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_71_64000",
+      "actual": 6.905397733963488,
+      "reference": 6.866891205286171,
+      "error": 0.038506528677316965,
+      "tolerance": 0.13341655625802268,
+      "passed": true
+    },
+    {
+      "check": "MC_put_control_71_64000",
+      "actual": 6.8752824279873845,
+      "reference": 6.866891205286171,
+      "error": 0.008391222701213508,
+      "tolerance": 0.11511171409379246,
+      "passed": true
+    },
+    {
+      "check": "MC_put_antithetic_control_71_64000",
+      "actual": 6.863845923921137,
+      "reference": 6.866891205286171,
+      "error": 0.0030452813650336807,
+      "tolerance": 0.05767947765658938,
+      "passed": true
+    },
+    {
+      "check": "vasicek_caplet_conditional_integral",
+      "actual": 0.0037093619847922274,
+      "reference": 0.00370936200668592,
+      "error": 2.1893692588037528e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "check": "vasicek_caplet_MC",
+      "actual": 0.003728819100432456,
+      "reference": 0.0037093619847922274,
+      "error": 1.9457115640228798e-05,
+      "tolerance": 0.00016068473565845296,
+      "passed": true
+    },
+    {
+      "check": "vasicek_swaption_conditional_integral",
+      "actual": 0.01592918025474802,
+      "reference": 0.01592918024946218,
+      "error": 5.2858377397324574e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "check": "vasicek_swaption_MC",
+      "actual": 0.015994508896565087,
+      "reference": 0.01592918025474802,
+      "error": 6.532864181706816e-05,
+      "tolerance": 0.000504627365384945,
+      "passed": true
+    },
+    {
+      "check": "hull_white_caplet_conditional_integral",
+      "actual": 0.001919809164997603,
+      "reference": 0.0019198091650620116,
+      "error": 6.440854793954287e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "check": "hull_white_caplet_MC",
+      "actual": 0.0019324160658032645,
+      "reference": 0.001919809164997603,
+      "error": 1.2606900805661476e-05,
+      "tolerance": 0.0001141915225985082,
+      "passed": true
+    },
+    {
+      "check": "hull_white_swaption_conditional_integral",
+      "actual": 0.005177875931528049,
+      "reference": 0.005177875931492811,
+      "error": 3.523830532925487e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "check": "hull_white_swaption_MC",
+      "actual": 0.005216950698770972,
+      "reference": 0.005177875931528049,
+      "error": 3.9074767242922893e-05,
+      "tolerance": 0.0003362888748106665,
+      "passed": true
+    },
+    {
+      "check": "CIR_caplet_PDE_grid_budget",
+      "actual": 5.126479218566134e-06,
+      "reference": 0.0,
+      "error": 5.126479218566134e-06,
+      "tolerance": 2e-05,
+      "passed": true
+    },
+    {
+      "check": "CIR_caplet_PDE_boundary",
+      "actual": 0.005069111351408398,
+      "reference": 0.005069111351408398,
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "check": "CIR_caplet_MC_vs_PDE",
+      "actual": 0.005093448005285939,
+      "reference": 0.005069111351408398,
+      "error": 2.4336653877540457e-05,
+      "tolerance": 0.00025760271016842586,
+      "passed": true
+    },
+    {
+      "check": "CIR_swaption_PDE_grid_budget",
+      "actual": 1.222742399527646e-05,
+      "reference": 0.0,
+      "error": 1.222742399527646e-05,
+      "tolerance": 2e-05,
+      "passed": true
+    },
+    {
+      "check": "CIR_swaption_PDE_boundary",
+      "actual": 0.01800979234852928,
+      "reference": 0.01800979234852928,
+      "error": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "check": "CIR_swaption_MC_vs_PDE",
+      "actual": 0.018057948023457653,
+      "reference": 0.01800979234852928,
+      "error": 4.815567492837472e-05,
+      "tolerance": 0.0006017327954396552,
+      "passed": true
+    }
+  ],
+  "monte_carlo_coverage": [
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 17,
+      "paths": 4000,
+      "price": 8.616623462436447,
+      "standard_error": 0.21260793663619515,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 17,
+      "paths": 4000,
+      "price": 8.85929259130817,
+      "standard_error": 0.16521001726106474,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 17,
+      "paths": 4000,
+      "price": 8.80721137301442,
+      "standard_error": 0.09147949133260351,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 17,
+      "paths": 4000,
+      "price": 8.825690684642439,
+      "standard_error": 0.046281019333842294,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 17,
+      "paths": 16000,
+      "price": 8.852565897738883,
+      "standard_error": 0.10859558829817567,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 17,
+      "paths": 16000,
+      "price": 8.7574644963349,
+      "standard_error": 0.08178216686046973,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 17,
+      "paths": 16000,
+      "price": 8.865877547237945,
+      "standard_error": 0.04599568994791412,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 17,
+      "paths": 16000,
+      "price": 8.82309036171182,
+      "standard_error": 0.022680650148379927,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 17,
+      "paths": 64000,
+      "price": 8.854050636405962,
+      "standard_error": 0.05433380393588799,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 17,
+      "paths": 64000,
+      "price": 8.848687077773075,
+      "standard_error": 0.041019238680795655,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 17,
+      "paths": 64000,
+      "price": 8.834887796530957,
+      "standard_error": 0.022944888927629723,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 17,
+      "paths": 64000,
+      "price": 8.84593919190141,
+      "standard_error": 0.011422925347616108,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 29,
+      "paths": 4000,
+      "price": 8.80635092166396,
+      "standard_error": 0.21084464919949417,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 29,
+      "paths": 4000,
+      "price": 8.80804106341441,
+      "standard_error": 0.15843832947085665,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 29,
+      "paths": 4000,
+      "price": 8.808961383168059,
+      "standard_error": 0.08921704371315274,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 29,
+      "paths": 4000,
+      "price": 8.912225902965341,
+      "standard_error": 0.04429305262287328,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 29,
+      "paths": 16000,
+      "price": 8.893155673643884,
+      "standard_error": 0.10891863530582344,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 29,
+      "paths": 16000,
+      "price": 8.887061960124065,
+      "standard_error": 0.08213579932158376,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 29,
+      "paths": 16000,
+      "price": 8.84336429923981,
+      "standard_error": 0.04615113712267888,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 29,
+      "paths": 16000,
+      "price": 8.856888043855513,
+      "standard_error": 0.022776493485606463,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 29,
+      "paths": 64000,
+      "price": 8.909845877331568,
+      "standard_error": 0.05426646682813654,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 29,
+      "paths": 64000,
+      "price": 8.759305280840787,
+      "standard_error": 0.04091625179837866,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 29,
+      "paths": 64000,
+      "price": 8.811682854062102,
+      "standard_error": 0.02296971580923195,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 29,
+      "paths": 64000,
+      "price": 8.825488217314426,
+      "standard_error": 0.011510277304875005,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 71,
+      "paths": 4000,
+      "price": 9.432627797538451,
+      "standard_error": 0.22272810589306163,
+      "analytic": 8.827321225352154,
+      "covered_95": false
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 71,
+      "paths": 4000,
+      "price": 9.226446374141846,
+      "standard_error": 0.17431309627530858,
+      "analytic": 8.827321225352154,
+      "covered_95": false
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 71,
+      "paths": 4000,
+      "price": 8.888802817437607,
+      "standard_error": 0.09363575406933743,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 71,
+      "paths": 4000,
+      "price": 8.795489365687848,
+      "standard_error": 0.048761557414362486,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 71,
+      "paths": 16000,
+      "price": 9.067474537840452,
+      "standard_error": 0.10996885869854892,
+      "analytic": 8.827321225352154,
+      "covered_95": false
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 71,
+      "paths": 16000,
+      "price": 9.039831358626694,
+      "standard_error": 0.08422559763097123,
+      "analytic": 8.827321225352154,
+      "covered_95": false
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 71,
+      "paths": 16000,
+      "price": 8.926165374861823,
+      "standard_error": 0.0464254377134444,
+      "analytic": 8.827321225352154,
+      "covered_95": false
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 71,
+      "paths": 16000,
+      "price": 8.830359558751068,
+      "standard_error": 0.023314350566079396,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "plain",
+      "seed": 71,
+      "paths": 64000,
+      "price": 8.898254100860926,
+      "standard_error": 0.05413291375887384,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic",
+      "seed": 71,
+      "paths": 64000,
+      "price": 8.892400026228113,
+      "standard_error": 0.041568838104245845,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "control",
+      "seed": 71,
+      "paths": 64000,
+      "price": 8.835712448053373,
+      "standard_error": 0.023022342818758493,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "call",
+      "method": "antithetic_control",
+      "seed": 71,
+      "paths": 64000,
+      "price": 8.824275943987127,
+      "standard_error": 0.011535895531317876,
+      "analytic": 8.827321225352154,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 17,
+      "paths": 4000,
+      "price": 6.9618866566441175,
+      "standard_error": 0.1521871196193132,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 17,
+      "paths": 4000,
+      "price": 6.885971082343706,
+      "standard_error": 0.1066415435391589,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 17,
+      "paths": 4000,
+      "price": 6.8467813529484305,
+      "standard_error": 0.09147949133260351,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 17,
+      "paths": 4000,
+      "price": 6.865260664576451,
+      "standard_error": 0.04628101933384231,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 17,
+      "paths": 16000,
+      "price": 6.913487079385072,
+      "standard_error": 0.07590665492613582,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 17,
+      "paths": 16000,
+      "price": 6.822212068819699,
+      "standard_error": 0.05290386887621082,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 17,
+      "paths": 16000,
+      "price": 6.905447527171956,
+      "standard_error": 0.04599568994791412,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 17,
+      "paths": 16000,
+      "price": 6.862660341645831,
+      "standard_error": 0.02268065014837993,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 17,
+      "paths": 64000,
+      "price": 6.862884405956863,
+      "standard_error": 0.037741920234059104,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 17,
+      "paths": 64000,
+      "price": 6.887202821691217,
+      "standard_error": 0.026434358764939932,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 17,
+      "paths": 64000,
+      "price": 6.8744577764649675,
+      "standard_error": 0.022944888927629723,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 17,
+      "paths": 64000,
+      "price": 6.8855091718354196,
+      "standard_error": 0.01142292534761611,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 29,
+      "paths": 4000,
+      "price": 6.850086489770734,
+      "standard_error": 0.14988047107269586,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 29,
+      "paths": 4000,
+      "price": 6.890333432011395,
+      "standard_error": 0.10341240994497167,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 29,
+      "paths": 4000,
+      "price": 6.848531363102071,
+      "standard_error": 0.08921704371315274,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 29,
+      "paths": 4000,
+      "price": 6.9517958828993525,
+      "standard_error": 0.04429305262287325,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 29,
+      "paths": 16000,
+      "price": 6.853272131663303,
+      "standard_error": 0.07584285011632001,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 29,
+      "paths": 16000,
+      "price": 6.914258721614149,
+      "standard_error": 0.05287123194356098,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 29,
+      "paths": 16000,
+      "price": 6.88293427917382,
+      "standard_error": 0.04615113712267888,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 29,
+      "paths": 16000,
+      "price": 6.896458023789524,
+      "standard_error": 0.022776493485606456,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 29,
+      "paths": 64000,
+      "price": 6.792774310132369,
+      "standard_error": 0.0377505781857333,
+      "analytic": 6.866891205286171,
+      "covered_95": false
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 29,
+      "paths": 64000,
+      "price": 6.826014460173395,
+      "standard_error": 0.02634196176390475,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 29,
+      "paths": 64000,
+      "price": 6.851252833996114,
+      "standard_error": 0.02296971580923195,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 29,
+      "paths": 64000,
+      "price": 6.865058197248436,
+      "standard_error": 0.011510277304875001,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 71,
+      "paths": 4000,
+      "price": 6.585077155997813,
+      "standard_error": 0.15222600867976707,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 71,
+      "paths": 4000,
+      "price": 7.097918574878768,
+      "standard_error": 0.11009249513256311,
+      "analytic": 6.866891205286171,
+      "covered_95": false
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 71,
+      "paths": 4000,
+      "price": 6.92837279737162,
+      "standard_error": 0.09363575406933743,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 71,
+      "paths": 4000,
+      "price": 6.835059345621861,
+      "standard_error": 0.048761557414362486,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 71,
+      "paths": 16000,
+      "price": 6.876532354728149,
+      "standard_error": 0.07639862131755296,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 71,
+      "paths": 16000,
+      "price": 6.997695405781406,
+      "standard_error": 0.053925398476808224,
+      "analytic": 6.866891205286171,
+      "covered_95": false
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 71,
+      "paths": 16000,
+      "price": 6.965735354795835,
+      "standard_error": 0.0464254377134444,
+      "analytic": 6.866891205286171,
+      "covered_95": false
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 71,
+      "paths": 16000,
+      "price": 6.8699295386850805,
+      "standard_error": 0.0233143505660794,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "plain",
+      "seed": 71,
+      "paths": 64000,
+      "price": 6.835802305523783,
+      "standard_error": 0.037981941506776265,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic",
+      "seed": 71,
+      "paths": 64000,
+      "price": 6.905397733963488,
+      "standard_error": 0.026683311251604534,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "control",
+      "seed": 71,
+      "paths": 64000,
+      "price": 6.8752824279873845,
+      "standard_error": 0.023022342818758493,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    },
+    {
+      "kind": "put",
+      "method": "antithetic_control",
+      "seed": 71,
+      "paths": 64000,
+      "price": 6.863845923921137,
+      "standard_error": 0.011535895531317876,
+      "analytic": 6.866891205286171,
+      "covered_95": true
+    }
+  ],
+  "cir_pde_studies": {
+    "caplet": {
+      "refinement": [
+        {
+          "price": 0.005084257088337772,
+          "grid_points": 801,
+          "time_steps": 1602,
+          "max_rate": 0.5,
+          "method": "upwind-generator Crank-Nicolson with Rannacher start",
+          "boundary": "inward CIR drift at zero; reflecting truncation at max_rate"
+        },
+        {
+          "price": 0.0050742378306269645,
+          "grid_points": 1601,
+          "time_steps": 3202,
+          "max_rate": 0.5,
+          "method": "upwind-generator Crank-Nicolson with Rannacher start",
+          "boundary": "inward CIR drift at zero; reflecting truncation at max_rate"
+        },
+        {
+          "price": 0.005069111351408398,
+          "grid_points": 3201,
+          "time_steps": 6402,
+          "max_rate": 0.5,
+          "method": "upwind-generator Crank-Nicolson with Rannacher start",
+          "boundary": "inward CIR drift at zero; reflecting truncation at max_rate"
+        }
+      ],
+      "boundary_challenger": {
+        "price": 0.005069111351408398,
+        "grid_points": 3841,
+        "time_steps": 6402,
+        "max_rate": 0.6,
+        "method": "upwind-generator Crank-Nicolson with Rannacher start",
+        "boundary": "inward CIR drift at zero; reflecting truncation at max_rate"
+      },
+      "monte_carlo": {
+        "price": 0.005093448005285939,
+        "standard_error": 4.7520542033685174e-05,
+        "ci95": [
+          0.005000309454374094,
+          0.005186586556197783
+        ],
+        "status": "completed",
+        "method": "conditional_mc",
+        "paths": 30000,
+        "seed": 71,
+        "steps": 128,
+        "integration": "trapezoid_biased",
+        "positive_payoffs": 14167,
+        "curve_basis": "single model curve",
+        "warning": "Sampling interval excludes CIR discount-integration bias; zero payoff hits do not prove zero price; no calibrated stochastic basis"
+      },
+      "finite_grid_budget": 2e-05
+    },
+    "swaption": {
+      "refinement": [
+        {
+          "price": 0.018045930080754374,
+          "grid_points": 801,
+          "time_steps": 1602,
+          "max_rate": 0.5,
+          "method": "upwind-generator Crank-Nicolson with Rannacher start",
+          "boundary": "inward CIR drift at zero; reflecting truncation at max_rate"
+        },
+        {
+          "price": 0.018022019772524555,
+          "grid_points": 1601,
+          "time_steps": 3202,
+          "max_rate": 0.5,
+          "method": "upwind-generator Crank-Nicolson with Rannacher start",
+          "boundary": "inward CIR drift at zero; reflecting truncation at max_rate"
+        },
+        {
+          "price": 0.01800979234852928,
+          "grid_points": 3201,
+          "time_steps": 6402,
+          "max_rate": 0.5,
+          "method": "upwind-generator Crank-Nicolson with Rannacher start",
+          "boundary": "inward CIR drift at zero; reflecting truncation at max_rate"
+        }
+      ],
+      "boundary_challenger": {
+        "price": 0.01800979234852928,
+        "grid_points": 3841,
+        "time_steps": 6402,
+        "max_rate": 0.6,
+        "method": "upwind-generator Crank-Nicolson with Rannacher start",
+        "boundary": "inward CIR drift at zero; reflecting truncation at max_rate"
+      },
+      "monte_carlo": {
+        "price": 0.018057948023457653,
+        "standard_error": 0.00011634655908793104,
+        "ci95": [
+          0.017829912957920146,
+          0.01828598308899516
+        ],
+        "status": "completed",
+        "method": "conditional_mc",
+        "paths": 30000,
+        "seed": 71,
+        "steps": 128,
+        "integration": "trapezoid_biased",
+        "positive_payoffs": 21358,
+        "curve_basis": "single model curve",
+        "warning": "Sampling interval excludes CIR discount-integration bias; zero payoff hits do not prove zero price; no calibrated stochastic basis"
+      },
+      "finite_grid_budget": 2e-05
+    }
+  },
+  "cir_integration_grid": [
+    {
+      "steps": 8,
+      "price": 0.005162146549309819,
+      "paired_difference_from_finest": 7.743314624910506e-08,
+      "paired_difference_se": 8.549878322500304e-08
+    },
+    {
+      "steps": 32,
+      "price": 0.0051620802273057995,
+      "paired_difference_from_finest": 1.1111142229397589e-08,
+      "paired_difference_se": 2.1437825676165018e-08
+    },
+    {
+      "steps": 128,
+      "price": 0.005162072413407008,
+      "paired_difference_from_finest": 3.2972434376773146e-09,
+      "paired_difference_se": 4.837171159079292e-09
+    },
+    {
+      "steps": 256,
+      "price": 0.005162069116163569,
+      "paired_difference_from_finest": 1.531435568635775e-21,
+      "paired_difference_se": 4.171230569490974e-21
+    }
+  ],
+  "surface_diagnostics": {
+    "linear": {
+      "status": "passed",
+      "quotes": {
+        "lower_bound_violations": 0,
+        "upper_bound_violations": 0,
+        "strike_monotonicity_violations": 0,
+        "vertical_spread_bound_violations": 0,
+        "strike_convexity_violations": 0,
+        "calendar_violations": 0
+      },
+      "interpolation_grid": {
+        "lower_bound_violations": 0,
+        "upper_bound_violations": 0,
+        "strike_monotonicity_violations": 0,
+        "vertical_spread_bound_violations": 0,
+        "strike_convexity_violations": 0,
+        "calendar_violations": 0
+      },
+      "method": "linear",
+      "grid_size": 41,
+      "tolerance": 1e-08,
+      "convention": "Common flat-forward underlying; total variance interpolation; undiscounted calendar comparison",
+      "limitations": [
+        "Finite-grid sanity checks, not global no-arbitrage proof.",
+        "No unrelated-futures calendar inference or swaption cube.",
+        "Explicit flat-vol extrapolation is a scenario assumption, not observed quotes."
+      ]
+    },
+    "pchip": {
+      "status": "passed",
+      "quotes": {
+        "lower_bound_violations": 0,
+        "upper_bound_violations": 0,
+        "strike_monotonicity_violations": 0,
+        "vertical_spread_bound_violations": 0,
+        "strike_convexity_violations": 0,
+        "calendar_violations": 0
+      },
+      "interpolation_grid": {
+        "lower_bound_violations": 0,
+        "upper_bound_violations": 0,
+        "strike_monotonicity_violations": 0,
+        "vertical_spread_bound_violations": 0,
+        "strike_convexity_violations": 0,
+        "calendar_violations": 0
+      },
+      "method": "pchip",
+      "grid_size": 41,
+      "tolerance": 1e-08,
+      "convention": "Common flat-forward underlying; total variance interpolation; undiscounted calendar comparison",
+      "limitations": [
+        "Finite-grid sanity checks, not global no-arbitrage proof.",
+        "No unrelated-futures calendar inference or swaption cube.",
+        "Explicit flat-vol extrapolation is a scenario assumption, not observed quotes."
+      ]
+    }
+  },
+  "limitations": [
+    "Sampling regression uses 5 SE; actual 95% coverage is reported, not forced.",
+    "CIR PDE has finite grid/time and reflecting-upper-boundary errors; sensitivity is measured, not assumed absent.",
+    "CIR MC discount integration and finite-bump Greek truncation are separate from sampling CI.",
+    "All quotes and instruments are synthetic; no independent human or production approval."
+  ],
+  "evidence_sha256": {
+    "numerical_benchmarks.csv": "cba6967bc8831d017933a633f6ca7443db6a907f952916023c67089964580401",
+    "study/analytical_greeks.csv": "3caa764dc759e30d3ffc419a8aa6c43c9cf65ddfd3aaa47ed4ac87550f740e8b",
+    "study/monte_carlo.csv": "8ff9eeb59f271cfa3696d1bc73a2056792a80b41856d13c50d8cce10746633ba",
+    "study/rate_options.csv": "232f80397b4de34f8a09afb4e76c96bde851e0a2f8462445a0e2643d12ed6a2d",
+    "study/report.json": "5c1979f8f8fa2e1adf4d37056cf0c82cb68f9b4fca9f59999a82bb64dfefa1e1",
+    "study/surface_comparison.csv": "328b53f0c9e85563a6755a8363cfee57f9811db1c1ce7db99ebf970aa3e512dd",
+    "study/surface_quotes.csv": "9f8deff04979498a32e68b1be7ae56b11c5ec7630f112d9e412bc7ebe7e85aa6",
+    "study/tree_convergence.csv": "525118b823bc2ff2726ec222ed3835b5b465bf57a9c9e3e0c11cbdc4c001a6fb"
+  }
+}

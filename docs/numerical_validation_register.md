@@ -1,5 +1,10 @@
 # Calculation-level technical validation register
 
+The derivatives upgrade has a separate [Phase 2 support/evidence map](upgrade_phase2_report.md),
+covering analytical Greeks/IV, tree exercise, MC sampling units, dated rate-option
+conventions, CIR PDE references and surface diagnostics. Its acceptance boundaries
+remain separate from the original scope register below.
+
 The new short-rate upgrade has a separate [Phase 1 requirement/evidence
 map](upgrade_phase1_report.md#requirement-to-evidence-map), covering own Vasicek,
 CIR and Hull-White prices, state/integral simulations, P estimation and Q calibration.

@@ -14,3 +14,4 @@ config/credit/** -text
 docs/specification/original_master_specification.txt -text
 docs/specification/upgrade_master_engineering_prompt.txt -text
 config/short_rates/** -text
+config/options/** -text

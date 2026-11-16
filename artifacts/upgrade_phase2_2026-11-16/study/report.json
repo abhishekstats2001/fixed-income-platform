@@ -1,0 +1,2316 @@
+{
+  "schema_version": 1,
+  "model_version": "1.0.0",
+  "status": "completed",
+  "created_at_utc": "2026-11-16T18:11:43.954756+00:00",
+  "source_revision": "cad8704bfc4c38aeea3e09e7c3b6c9a00956936c",
+  "working_tree_dirty": true,
+  "config": {
+    "schema_version": 1,
+    "model_version": "1.0.0",
+    "data_label": "synthetic",
+    "parameter_source": "synthetic://phase2-derivatives",
+    "seed": 20261116,
+    "paths": 12000,
+    "spot": 100.0,
+    "strike": 100.0,
+    "expiry": 1.0,
+    "rate": 0.03,
+    "dividend": 0.01,
+    "volatility": 0.2
+  },
+  "config_sha256": "f3353dabe10f34a8b91f6be4885183a969a7f84a1cabda7a392a9f4ae1815c48",
+  "source_hashes": {
+    "src/fi_platform/pricing/options/binomial.py": "37c9e9dda361be37f23b9b43e2deb6167bb11de68a1d83fa038f628e439b3d0b",
+    "src/fi_platform/pricing/options/black76.py": "ae4fed5d3f9cf5fe1421e8fb82eb9742b232e59c604d0b30f7de414a966f1e2e",
+    "src/fi_platform/pricing/options/black_scholes.py": "eaf22667008e4093d983e6d210e31ac4d70ab7f25defc81b0088841e8dbc3eb0",
+    "src/fi_platform/pricing/options/contracts.py": "45d777c8cc7ac74cd14127306bfedd902486669b67d94654e1a122b6b9d2bcff",
+    "src/fi_platform/pricing/options/implied_vol.py": "d6a50d71ed4cef12d740bb292dc98c0ec88112ce6589f4e002a2f1f93ebb52d9",
+    "src/fi_platform/pricing/options/monte_carlo.py": "5ed755a6d28fc8b938a2e47c39a1121ee08561d6328b35db619d821f79bc9c11",
+    "src/fi_platform/pricing/options/service.py": "2d6ebeb7b7919a4ba68bd679a04445ced8143e7364d7d1e062fdd3e60caf6245",
+    "src/fi_platform/pricing/options/__init__.py": "5ea7f43792733bdcb97df6eb2a0cbde08e3dfa35c0ae1db98fba8e9f65a8091c",
+    "src/fi_platform/pricing/rate_options.py": "18bc86fc2e3469b6a6f5ab36146027b2f35db5df43a37bbd5be52dbe53f6a5a2",
+    "src/fi_platform/pricing/volatility_surface.py": "9ff56bfc3c8de3b9f6768a16720b13cdcd598f750e90bcd03e701f235d2a2ddf"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "QuantLib": "1.44"
+  },
+  "analytical": [
+    {
+      "kind": "call",
+      "price": 8.827321225352154,
+      "delta": 0.5734959790277754,
+      "gamma": 0.019357587707961345,
+      "vega": 38.71517541592269,
+      "theta": -4.7536898628872555,
+      "rho": 48.52227667742541,
+      "dividend_rho": -57.34959790277753
+    },
+    {
+      "kind": "put",
+      "price": 6.866891205286171,
+      "delta": -0.4165538547213927,
+      "gamma": 0.019357587707961345,
+      "vega": 38.71517541592269,
+      "theta": -2.832403095990899,
+      "rho": -48.52227667742541,
+      "dividend_rho": 41.65538547213927
+    }
+  ],
+  "implied_volatility": [
+    {
+      "kind": "call",
+      "bounds": [
+        1.9604300200659825,
+        99.0049833749168
+      ],
+      "price_tolerance": 1e-10,
+      "max_vol": 8.0,
+      "volatility": 0.20000000000001192,
+      "status": "completed",
+      "residual": 4.511946372076636e-13,
+      "vega": 38.71517541592271,
+      "vol_uncertainty_per_price_tolerance": 2.5829664705295947e-12,
+      "weak_identification": false
+    },
+    {
+      "kind": "put",
+      "bounds": [
+        0.0,
+        97.04455335485082
+      ],
+      "price_tolerance": 1e-10,
+      "max_vol": 8.0,
+      "volatility": 0.20000000000001186,
+      "status": "completed",
+      "residual": 4.5208281562736374e-13,
+      "vega": 38.71517541592271,
+      "vol_uncertainty_per_price_tolerance": 2.5829664705295947e-12,
+      "weak_identification": false
+    }
+  ],
+  "monte_carlo": [
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.616623462436447,
+      "standard_error": 0.21260793663619515,
+      "ci95": [
+        8.19991956380213,
+        9.033327361070764
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.04520213472070037,
+      "adjusted_estimator_variance": 0.04520213472070037,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.85929259130817,
+      "standard_error": 0.16521001726106474,
+      "ci95": [
+        8.535486907591244,
+        9.183098275025097
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.027294349803401313,
+      "adjusted_estimator_variance": 0.027294349803401313,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.80721137301442,
+      "standard_error": 0.09147949133260351,
+      "ci95": [
+        8.627914864678473,
+        8.986507881350366
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6234613713320977,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.04520213472070037,
+      "adjusted_estimator_variance": 0.008368497334471882,
+      "control_variance_ratio": 5.401463717327334,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.825690684642439,
+      "standard_error": 0.046281019333842294,
+      "ci95": [
+        8.734981553580306,
+        8.91639981570457
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.606518683013013,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.027294349803401313,
+      "adjusted_estimator_variance": 0.0021419327505794845,
+      "control_variance_ratio": 12.742860295691834,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.852565897738883,
+      "standard_error": 0.10859558829817567,
+      "ci95": [
+        8.63972245579452,
+        9.065409339683246
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.01179300179782687,
+      "adjusted_estimator_variance": 0.01179300179782687,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.7574644963349,
+      "standard_error": 0.08178216686046973,
+      "ci95": [
+        8.597174394710734,
+        8.917754597959068
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.006688322816393713,
+      "adjusted_estimator_variance": 0.006688322816393713,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.865877547237945,
+      "standard_error": 0.04599568994791412,
+      "ci95": [
+        8.775727651495963,
+        8.956027442979927
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6234613713320977,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.01179300179782687,
+      "adjusted_estimator_variance": 0.0021156034937846483,
+      "control_variance_ratio": 5.5742968058396025,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.82309036171182,
+      "standard_error": 0.022680650148379927,
+      "ci95": [
+        8.778637104275042,
+        8.867543619148599
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.606518683013013,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.006688322816393713,
+      "adjusted_estimator_variance": 0.0005144118911532063,
+      "control_variance_ratio": 13.001882210381764,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.854050636405962,
+      "standard_error": 0.05433380393588799,
+      "ci95": [
+        8.747558337548561,
+        8.960542935263362
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.002952162250143518,
+      "adjusted_estimator_variance": 0.002952162250143518,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.848687077773075,
+      "standard_error": 0.041019238680795655,
+      "ci95": [
+        8.768290847285463,
+        8.929083308260687
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0016825779419520825,
+      "adjusted_estimator_variance": 0.0016825779419520825,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.834887796530957,
+      "standard_error": 0.022944888927629723,
+      "ci95": [
+        8.789916640603531,
+        8.879858952458383
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6234613713320977,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.002952162250143518,
+      "adjusted_estimator_variance": 0.0005264679279012651,
+      "control_variance_ratio": 5.607487358084939,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.84593919190141,
+      "standard_error": 0.011422925347616108,
+      "ci95": [
+        8.823550669621993,
+        8.868327714180827
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.606518683013013,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0016825779419520825,
+      "adjusted_estimator_variance": 0.00013048322349721057,
+      "control_variance_ratio": 12.894975283838326,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.80635092166396,
+      "standard_error": 0.21084464919949417,
+      "ci95": [
+        8.393103002899968,
+        9.21959884042795
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.04445546609605776,
+      "adjusted_estimator_variance": 0.04445546609605776,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.80804106341441,
+      "standard_error": 0.15843832947085665,
+      "ci95": [
+        8.49750764388084,
+        9.118574482947981
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.025102704245515726,
+      "adjusted_estimator_variance": 0.025102704245515726,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.808961383168059,
+      "standard_error": 0.08921704371315274,
+      "ci95": [
+        8.634099190683145,
+        8.983823575652973
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6266729680982187,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.04445546609605776,
+      "adjusted_estimator_variance": 0.007959680888914607,
+      "control_variance_ratio": 5.5850814519424485,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.912225902965341,
+      "standard_error": 0.04429305262287328,
+      "ci95": [
+        8.825413115059172,
+        8.99903869087151
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.4386473418614316,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.025102704245515726,
+      "adjusted_estimator_variance": 0.0019618745106526215,
+      "control_variance_ratio": 12.795264992339016,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.893155673643884,
+      "standard_error": 0.10891863530582344,
+      "ci95": [
+        8.679679071199217,
+        9.10663227608855
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.011863269116882968,
+      "adjusted_estimator_variance": 0.011863269116882968,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.887061960124065,
+      "standard_error": 0.08213579932158376,
+      "ci95": [
+        8.72607875161235,
+        9.04804516863578
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.006746289530195479,
+      "adjusted_estimator_variance": 0.006746289530195479,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.84336429923981,
+      "standard_error": 0.04615113712267888,
+      "ci95": [
+        8.752909732633789,
+        8.93381886584583
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6266729680982187,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.011863269116882968,
+      "adjusted_estimator_variance": 0.0021299274577163086,
+      "control_variance_ratio": 5.5697996069794184,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.856888043855513,
+      "standard_error": 0.022776493485606463,
+      "ci95": [
+        8.812246936929613,
+        8.901529150781412
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.4386473418614316,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.006746289530195479,
+      "adjusted_estimator_variance": 0.0005187686554998736,
+      "control_variance_ratio": 13.004427809338072,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.909845877331568,
+      "standard_error": 0.05426646682813654,
+      "ci95": [
+        8.803485556780183,
+        9.016206197882953
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0029448494220092433,
+      "adjusted_estimator_variance": 0.0029448494220092433,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.759305280840787,
+      "standard_error": 0.04091625179837866,
+      "ci95": [
+        8.679110900933592,
+        8.83949966074798
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.001674139661228325,
+      "adjusted_estimator_variance": 0.001674139661228325,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.811682854062102,
+      "standard_error": 0.02296971580923195,
+      "ci95": [
+        8.766663038340887,
+        8.856702669783317
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6266729680982187,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0029448494220092433,
+      "adjusted_estimator_variance": 0.0005276078443568801,
+      "control_variance_ratio": 5.5815118245613355,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.825488217314426,
+      "standard_error": 0.011510277304875005,
+      "ci95": [
+        8.802928488344802,
+        8.84804794628405
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.4386473418614316,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.001674139661228325,
+      "adjusted_estimator_variance": 0.0001324864836351206,
+      "control_variance_ratio": 12.63630534446859,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 9.432627797538451,
+      "standard_error": 0.22272810589306163,
+      "ci95": [
+        8.996088731643226,
+        9.869166863433676
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.04960780915471087,
+      "adjusted_estimator_variance": 0.04960780915471087,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 9.226446374141846,
+      "standard_error": 0.17431309627530858,
+      "ci95": [
+        8.884798983408578,
+        9.568093764875114
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.030385055533084994,
+      "adjusted_estimator_variance": 0.030385055533084994,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.888802817437607,
+      "standard_error": 0.09363575406933743,
+      "ci95": [
+        8.705280111796457,
+        9.072325523078758
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6130225889652423,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.04960780915471087,
+      "adjusted_estimator_variance": 0.00876765444013344,
+      "control_variance_ratio": 5.658047941263965,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.795489365687848,
+      "standard_error": 0.048761557414362486,
+      "ci95": [
+        8.699918469325615,
+        8.89106026205008
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.563728149844933,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.030385055533084994,
+      "adjusted_estimator_variance": 0.002377689481474169,
+      "control_variance_ratio": 12.779236216432368,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 9.067474537840452,
+      "standard_error": 0.10996885869854892,
+      "ci95": [
+        8.851939535370322,
+        9.283009540310582
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.012093149883461418,
+      "adjusted_estimator_variance": 0.012093149883461418,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 9.039831358626694,
+      "standard_error": 0.08422559763097123,
+      "ci95": [
+        8.874752220693628,
+        9.20491049655976
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.007093951296294268,
+      "adjusted_estimator_variance": 0.007093951296294268,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.926165374861823,
+      "standard_error": 0.0464254377134444,
+      "ci95": [
+        8.835173188976963,
+        9.017157560746682
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6130225889652423,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.012093149883461418,
+      "adjusted_estimator_variance": 0.0021553212668849056,
+      "control_variance_ratio": 5.6108340177702125,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.830359558751068,
+      "standard_error": 0.023314350566079396,
+      "ci95": [
+        8.784664271318611,
+        8.876054846183525
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.563728149844933,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.007093951296294268,
+      "adjusted_estimator_variance": 0.0005435589423180466,
+      "control_variance_ratio": 13.050932923744382,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.898254100860926,
+      "standard_error": 0.05413291375887384,
+      "ci95": [
+        8.79215553951532,
+        9.004352662206532
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0029303723520256726,
+      "adjusted_estimator_variance": 0.0029303723520256726,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.892400026228113,
+      "standard_error": 0.041568838104245845,
+      "ci95": [
+        8.810926600664615,
+        8.973873451791611
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0017279683013370012,
+      "adjusted_estimator_variance": 0.0017279683013370012,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.835712448053373,
+      "standard_error": 0.023022342818758493,
+      "ci95": [
+        8.790589485288873,
+        8.880835410817873
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 0.6130225889652423,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0029303723520256726,
+      "adjusted_estimator_variance": 0.0005300282688644407,
+      "control_variance_ratio": 5.528709550348797,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "call",
+      "analytic": 8.827321225352154,
+      "price": 8.824275943987127,
+      "standard_error": 0.011535895531317876,
+      "ci95": [
+        8.801666004216328,
+        8.846885883757926
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 2.563728149844933,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0017279683013370012,
+      "adjusted_estimator_variance": 0.00013307688570947976,
+      "control_variance_ratio": 12.984736546279946,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.9618866566441175,
+      "standard_error": 0.1521871196193132,
+      "ci95": [
+        6.663605383279375,
+        7.26016793000886
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.023160919378023143,
+      "adjusted_estimator_variance": 0.023160919378023143,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.885971082343706,
+      "standard_error": 0.1066415435391589,
+      "ci95": [
+        6.676957497751194,
+        7.0949846669362175
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.011372418808414324,
+      "adjusted_estimator_variance": 0.011372418808414324,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.8467813529484305,
+      "standard_error": 0.09147949133260351,
+      "ci95": [
+        6.667484844612484,
+        7.026077861284377
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.37653862866790233,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.023160919378023143,
+      "adjusted_estimator_variance": 0.008368497334471882,
+      "control_variance_ratio": 2.767631804412205,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.865260664576451,
+      "standard_error": 0.04628101933384231,
+      "ci95": [
+        6.774551533514318,
+        6.955969795638584
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.6065186830130145,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.011372418808414324,
+      "adjusted_estimator_variance": 0.0021419327505794853,
+      "control_variance_ratio": 5.3094191707641585,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.913487079385072,
+      "standard_error": 0.07590665492613582,
+      "ci95": [
+        6.764712769542935,
+        7.062261389227208
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.005761820262075459,
+      "adjusted_estimator_variance": 0.005761820262075459,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.822212068819699,
+      "standard_error": 0.05290386887621082,
+      "ci95": [
+        6.718522391179496,
+        6.9259017464599015
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.002798819342071308,
+      "adjusted_estimator_variance": 0.002798819342071308,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.905447527171956,
+      "standard_error": 0.04599568994791412,
+      "ci95": [
+        6.815297631429973,
+        6.9955974229139395
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.37653862866790233,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.005761820262075459,
+      "adjusted_estimator_variance": 0.0021156034937846483,
+      "control_variance_ratio": 2.723487779729469,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.862660341645831,
+      "standard_error": 0.02268065014837993,
+      "ci95": [
+        6.818207084209053,
+        6.907113599082608
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.6065186830130145,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.002798819342071308,
+      "adjusted_estimator_variance": 0.0005144118911532066,
+      "control_variance_ratio": 5.440813850156003,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.862884405956863,
+      "standard_error": 0.037741920234059104,
+      "ci95": [
+        6.788911601590724,
+        6.936857210323002
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0014244525429540802,
+      "adjusted_estimator_variance": 0.0014244525429540802,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.887202821691217,
+      "standard_error": 0.026434358764939932,
+      "ci95": [
+        6.8353924305575235,
+        6.93901321282491
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0006987753233135566,
+      "adjusted_estimator_variance": 0.0006987753233135566,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.8744577764649675,
+      "standard_error": 0.022944888927629723,
+      "ci95": [
+        6.8294866205375415,
+        6.919428932392393
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.37653862866790233,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0014244525429540802,
+      "adjusted_estimator_variance": 0.0005264679279012651,
+      "control_variance_ratio": 2.70567772026034,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.8855091718354196,
+      "standard_error": 0.01142292534761611,
+      "ci95": [
+        6.863120649556002,
+        6.907897694114837
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 17,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.6065186830130145,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0006987753233135566,
+      "adjusted_estimator_variance": 0.00013048322349721062,
+      "control_variance_ratio": 5.355288630867512,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.850086489770734,
+      "standard_error": 0.14988047107269586,
+      "ci95": [
+        6.556326164482353,
+        7.143846815059115
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.022464155608973222,
+      "adjusted_estimator_variance": 0.022464155608973222,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.890333432011395,
+      "standard_error": 0.10341240994497167,
+      "ci95": [
+        6.687648832964759,
+        7.093018031058031
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.010694126530626876,
+      "adjusted_estimator_variance": 0.010694126530626876,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.848531363102071,
+      "standard_error": 0.08921704371315274,
+      "ci95": [
+        6.673669170617155,
+        7.023393555586986
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.3733270319017814,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.022464155608973222,
+      "adjusted_estimator_variance": 0.007959680888914607,
+      "control_variance_ratio": 2.822243243477122,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.9517958828993525,
+      "standard_error": 0.04429305262287325,
+      "ci95": [
+        6.864983094993184,
+        7.038608670805521
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.438647341861433,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.010694126530626876,
+      "adjusted_estimator_variance": 0.0019618745106526193,
+      "control_variance_ratio": 5.45097378683485,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.853272131663303,
+      "standard_error": 0.07584285011632001,
+      "ci95": [
+        6.704622876950446,
+        7.00192138637616
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.005752137913766582,
+      "adjusted_estimator_variance": 0.005752137913766582,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.914258721614149,
+      "standard_error": 0.05287123194356098,
+      "ci95": [
+        6.810633011186506,
+        7.017884432041792
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0027953671672298224,
+      "adjusted_estimator_variance": 0.0027953671672298224,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.88293427917382,
+      "standard_error": 0.04615113712267888,
+      "ci95": [
+        6.7924797125678,
+        6.97338884577984
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.3733270319017814,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.005752137913766582,
+      "adjusted_estimator_variance": 0.0021299274577163086,
+      "control_variance_ratio": 2.7006262081498207,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.896458023789524,
+      "standard_error": 0.022776493485606456,
+      "ci95": [
+        6.8518169168636245,
+        6.941099130715424
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.438647341861433,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0027953671672298224,
+      "adjusted_estimator_variance": 0.0005187686554998733,
+      "control_variance_ratio": 5.388465817265448,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.792774310132369,
+      "standard_error": 0.0377505781857333,
+      "ci95": [
+        6.718784536492769,
+        6.86676408377197
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0014251061533571627,
+      "adjusted_estimator_variance": 0.0014251061533571627,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.826014460173395,
+      "standard_error": 0.02634196176390475,
+      "ci95": [
+        6.774385163834011,
+        6.8776437565127795
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0006938989495710199,
+      "adjusted_estimator_variance": 0.0006938989495710199,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.851252833996114,
+      "standard_error": 0.02296971580923195,
+      "ci95": [
+        6.806233018274899,
+        6.896272649717329
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.3733270319017814,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0014251061533571627,
+      "adjusted_estimator_variance": 0.0005276078443568801,
+      "control_variance_ratio": 2.7010708210646017,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.865058197248436,
+      "standard_error": 0.011510277304875001,
+      "ci95": [
+        6.842498468278812,
+        6.887617926218059
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 29,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.438647341861433,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0006938989495710199,
+      "adjusted_estimator_variance": 0.00013248648363512052,
+      "control_variance_ratio": 5.237507484024399,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.585077155997813,
+      "standard_error": 0.15222600867976707,
+      "ci95": [
+        6.286719661475188,
+        6.883434650520438
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.02317275771857252,
+      "adjusted_estimator_variance": 0.02317275771857252,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 7.097918574878768,
+      "standard_error": 0.11009249513256311,
+      "ci95": [
+        6.882141249450793,
+        7.313695900306742
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.012120357484513433,
+      "adjusted_estimator_variance": 0.012120357484513433,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.92837279737162,
+      "standard_error": 0.09363575406933743,
+      "ci95": [
+        6.744850091730469,
+        7.111895503012771
+      ],
+      "paths": 4000,
+      "effective_independent_units": 4000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.38697741103475786,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.02317275771857252,
+      "adjusted_estimator_variance": 0.00876765444013344,
+      "control_variance_ratio": 2.6429825532927644,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.835059345621861,
+      "standard_error": 0.048761557414362486,
+      "ci95": [
+        6.739488449259628,
+        6.930630241984094
+      ],
+      "paths": 4000,
+      "effective_independent_units": 2000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.5637281498449336,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.012120357484513433,
+      "adjusted_estimator_variance": 0.0023776894814741692,
+      "control_variance_ratio": 5.097535897327855,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.876532354728149,
+      "standard_error": 0.07639862131755296,
+      "ci95": [
+        6.726793808477232,
+        7.026270900979067
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.005836749339222856,
+      "adjusted_estimator_variance": 0.005836749339222856,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.997695405781406,
+      "standard_error": 0.053925398476808224,
+      "ci95": [
+        6.892003566914891,
+        7.103387244647921
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.002907948600882551,
+      "adjusted_estimator_variance": 0.002907948600882551,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.965735354795835,
+      "standard_error": 0.0464254377134444,
+      "ci95": [
+        6.874743168910976,
+        7.0567275406806935
+      ],
+      "paths": 16000,
+      "effective_independent_units": 16000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.38697741103475786,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.005836749339222856,
+      "adjusted_estimator_variance": 0.0021553212668849056,
+      "control_variance_ratio": 2.7080646532378596,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.8699295386850805,
+      "standard_error": 0.0233143505660794,
+      "ci95": [
+        6.824234251252624,
+        6.915624826117537
+      ],
+      "paths": 16000,
+      "effective_independent_units": 8000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.5637281498449336,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.002907948600882551,
+      "adjusted_estimator_variance": 0.0005435589423180468,
+      "control_variance_ratio": 5.349831222500712,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.835802305523783,
+      "standard_error": 0.037981941506776265,
+      "ci95": [
+        6.761359068107595,
+        6.910245542939972
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "plain",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0014426278806241738,
+      "adjusted_estimator_variance": 0.0014426278806241738,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.905397733963488,
+      "standard_error": 0.026683311251604534,
+      "ci95": [
+        6.85309940492207,
+        6.957696063004906
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 0,
+      "control_beta": 0.0,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0007119990993500051,
+      "adjusted_estimator_variance": 0.0007119990993500051,
+      "control_variance_ratio": 1.0,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.8752824279873845,
+      "standard_error": 0.023022342818758493,
+      "ci95": [
+        6.830159465222883,
+        6.920405390751886
+      ],
+      "paths": 64000,
+      "effective_independent_units": 64000,
+      "sampling_unit": "path",
+      "method": "control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": -0.38697741103475786,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0014426278806241738,
+      "adjusted_estimator_variance": 0.0005300282688644407,
+      "control_variance_ratio": 2.7217942237589186,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    },
+    {
+      "kind": "put",
+      "analytic": 6.866891205286171,
+      "price": 6.863845923921137,
+      "standard_error": 0.011535895531317876,
+      "ci95": [
+        6.841235984150337,
+        6.886455863691937
+      ],
+      "paths": 64000,
+      "effective_independent_units": 32000,
+      "sampling_unit": "antithetic_pair_average",
+      "method": "antithetic_control",
+      "seed": 71,
+      "rng": "PCG64; independent SeedSequence child streams for main and pilot",
+      "pilot_paths": 4000,
+      "control_beta": 1.5637281498449336,
+      "control_expected_value": 99.0049833749168,
+      "raw_estimator_variance": 0.0007119990993500051,
+      "adjusted_estimator_variance": 0.00013307688570947976,
+      "control_variance_ratio": 5.350283751788202,
+      "warnings": [
+        "Normal-approximation sampling CI; extreme rare payoffs can be poorly sampled.",
+        "A control-variate estimate may be negative within sampling noise; no clipping is applied."
+      ]
+    }
+  ],
+  "rate_options": [
+    {
+      "model": "vasicek",
+      "instrument": "caplet",
+      "analytic": 0.0036936046904093543,
+      "price": 0.0037232691512083917,
+      "standard_error": 5.0415621691682954e-05,
+      "ci95": [
+        0.003624456348434497,
+        0.0038220819539822866
+      ],
+      "status": "completed",
+      "method": "conditional_mc",
+      "paths": 12000,
+      "seed": 20261116,
+      "steps": 1,
+      "integration": "exact_joint_gaussian",
+      "positive_payoffs": 5853,
+      "curve_basis": "single model curve",
+      "warning": "Sampling interval excludes CIR discount-integration bias; zero payoff hits do not prove zero price; no calibrated stochastic basis"
+    },
+    {
+      "model": "vasicek",
+      "instrument": "swaption",
+      "analytic": 0.01592918025474802,
+      "price": 0.016060988642284207,
+      "standard_error": 0.0001590982920527644,
+      "ci95": [
+        0.015749161719858955,
+        0.01637281556470946
+      ],
+      "status": "completed",
+      "method": "conditional_mc",
+      "paths": 12000,
+      "seed": 20261116,
+      "steps": 1,
+      "integration": "exact_joint_gaussian",
+      "positive_payoffs": 8063,
+      "curve_basis": "single model curve",
+      "warning": "Sampling interval excludes CIR discount-integration bias; zero payoff hits do not prove zero price; no calibrated stochastic basis"
+    },
+    {
+      "model": "cir",
+      "instrument": "caplet",
+      "analytic": null,
+      "price": 0.00488851538792495,
+      "standard_error": 7.282461892310265e-05,
+      "ci95": [
+        0.004745781757647815,
+        0.0050312490182020855
+      ],
+      "status": "completed",
+      "method": "conditional_mc",
+      "paths": 12000,
+      "seed": 20261116,
+      "steps": 128,
+      "integration": "trapezoid_biased",
+      "positive_payoffs": 5568,
+      "curve_basis": "single model curve",
+      "warning": "Sampling interval excludes CIR discount-integration bias; zero payoff hits do not prove zero price; no calibrated stochastic basis"
+    },
+    {
+      "model": "cir",
+      "instrument": "swaption",
+      "analytic": null,
+      "price": 0.017585372726184562,
+      "standard_error": 0.00018063413178202978,
+      "ci95": [
+        0.017231336333513123,
+        0.017939409118856
+      ],
+      "status": "completed",
+      "method": "conditional_mc",
+      "paths": 12000,
+      "seed": 20261116,
+      "steps": 128,
+      "integration": "trapezoid_biased",
+      "positive_payoffs": 8472,
+      "curve_basis": "single model curve",
+      "warning": "Sampling interval excludes CIR discount-integration bias; zero payoff hits do not prove zero price; no calibrated stochastic basis"
+    },
+    {
+      "model": "hull_white",
+      "instrument": "caplet",
+      "analytic": 0.001908528741850521,
+      "price": 0.0019162699674085553,
+      "standard_error": 3.5753185507485385e-05,
+      "ci95": [
+        0.0018461950114813045,
+        0.001986344923335806
+      ],
+      "status": "completed",
+      "method": "conditional_mc",
+      "paths": 12000,
+      "seed": 20261116,
+      "steps": 1,
+      "integration": "exact_joint_gaussian",
+      "positive_payoffs": 3845,
+      "curve_basis": "single model curve",
+      "warning": "Sampling interval excludes CIR discount-integration bias; zero payoff hits do not prove zero price; no calibrated stochastic basis"
+    },
+    {
+      "model": "hull_white",
+      "instrument": "swaption",
+      "analytic": 0.005177875931528049,
+      "price": 0.005184251384202211,
+      "standard_error": 0.00010579544550750606,
+      "ci95": [
+        0.004976896121279129,
+        0.005391606647125293
+      ],
+      "status": "completed",
+      "method": "conditional_mc",
+      "paths": 12000,
+      "seed": 20261116,
+      "steps": 1,
+      "integration": "exact_joint_gaussian",
+      "positive_payoffs": 3331,
+      "curve_basis": "single model curve",
+      "warning": "Sampling interval excludes CIR discount-integration bias; zero payoff hits do not prove zero price; no calibrated stochastic basis"
+    }
+  ],
+  "rate_option_sensitivities": {
+    "vasicek_caplet": {
+      "dP_dr0": 0.252346663286206,
+      "d2P_dr02": 10.974220403942024,
+      "dv01_down": -2.52346663286206e-05,
+      "bump": 1e-05,
+      "held_fixed": "Initial state bumps freeze Q parameters and deterministic HW shift; parameter bumps refit HW shift to the same initial curve",
+      "dP_dkappa": 0.00025903246973215614,
+      "dP_dtheta": 0.20622441875182906,
+      "dP_dsigma": 0.25408718776760536
+    },
+    "vasicek_swaption": {
+      "dP_dr0": 0.8607774613726346,
+      "d2P_dr02": 23.70585821392934,
+      "dv01_down": -8.607774613726346e-05,
+      "bump": 1e-05,
+      "held_fixed": "Initial state bumps freeze Q parameters and deterministic HW shift; parameter bumps refit HW shift to the same initial curve",
+      "dP_dkappa": 0.0072616359152438,
+      "dP_dtheta": 2.061838239041146,
+      "dP_dsigma": 0.46267714073807326
+    },
+    "cir_caplet": {
+      "initial_rate": {
+        "parameter": "initial_rate",
+        "bump": 0.002,
+        "sensitivity": 0.2406379770980506,
+        "standard_error": 0.026260956754778336,
+        "ci95": [
+          0.1891674476591212,
+          0.29210850653698
+        ],
+        "independent_seeds": [
+          20261126,
+          20261127
+        ],
+        "up_price": 0.0055233590692034705,
+        "down_price": 0.004560807160811268,
+        "paths_per_side": 12000,
+        "definition": "Central finite-bump derivative; independent up/down streams; HW parameter bumps refit the same initial curve",
+        "warning": "CI includes sampling error only, excluding finite-difference truncation, CIR integration bias and model error"
+      },
+      "sigma": {
+        "parameter": "sigma",
+        "bump": 0.006,
+        "sensitivity": 0.037439551428016825,
+        "standard_error": 0.008765879583237563,
+        "ci95": [
+          0.02025874315205622,
+          0.054620359703977425
+        ],
+        "independent_seeds": [
+          20261126,
+          20261127
+        ],
+        "up_price": 0.005233791211068292,
+        "down_price": 0.00478451659393209,
+        "paths_per_side": 12000,
+        "definition": "Central finite-bump derivative; independent up/down streams; HW parameter bumps refit the same initial curve",
+        "warning": "CI includes sampling error only, excluding finite-difference truncation, CIR integration bias and model error"
+      }
+    },
+    "cir_swaption": {
+      "initial_rate": {
+        "parameter": "initial_rate",
+        "bump": 0.002,
+        "sensitivity": 0.6424111372218362,
+        "standard_error": 0.06472803455569384,
+        "ci95": [
+          0.5155465207026122,
+          0.7692757537410602
+        ],
+        "independent_seeds": [
+          20261126,
+          20261127
+        ],
+        "up_price": 0.019255868276137983,
+        "down_price": 0.016686223727250638,
+        "paths_per_side": 12000,
+        "definition": "Central finite-bump derivative; independent up/down streams; HW parameter bumps refit the same initial curve",
+        "warning": "CI includes sampling error only, excluding finite-difference truncation, CIR integration bias and model error"
+      },
+      "sigma": {
+        "parameter": "sigma",
+        "bump": 0.006,
+        "sensitivity": 0.036211878602145434,
+        "standard_error": 0.021583034896409888,
+        "ci95": [
+          -0.006090092471889123,
+          0.07851384967618
+        ],
+        "independent_seeds": [
+          20261126,
+          20261127
+        ],
+        "up_price": 0.018125689228715547,
+        "down_price": 0.0176911466854898,
+        "paths_per_side": 12000,
+        "definition": "Central finite-bump derivative; independent up/down streams; HW parameter bumps refit the same initial curve",
+        "warning": "CI includes sampling error only, excluding finite-difference truncation, CIR integration bias and model error"
+      }
+    },
+    "hull_white_caplet": {
+      "dP_dr0": 0.22156973172518651,
+      "d2P_dr02": 18.642578967099222,
+      "dv01_down": -2.2156973172518654e-05,
+      "bump": 1e-05,
+      "held_fixed": "Initial state bumps freeze Q parameters and deterministic HW shift; parameter bumps refit HW shift to the same initial curve",
+      "dP_da": -0.0032208081935828714,
+      "dP_dsigma": 0.2815780063650444
+    },
+    "hull_white_swaption": {
+      "dP_dr0": 0.6280808959930293,
+      "d2P_dr02": 56.54134396793075,
+      "dv01_down": -6.280808959930294e-05,
+      "bump": 1e-05,
+      "held_fixed": "Initial state bumps freeze Q parameters and deterministic HW shift; parameter bumps refit HW shift to the same initial curve",
+      "dP_da": -0.02615835656908337,
+      "dP_dsigma": 0.87463409792137
+    }
+  },
+  "black_rate_options": {
+    "caplet": {
+      "price": 0.0007846537170914669,
+      "forward": 0.0300373485568932,
+      "accrual": 1.0138888888888888,
+      "expiry_years": 0.9945205479452055,
+      "vega": 0.009135469061832302,
+      "forward_delta": 0.24101688309808686,
+      "status": "completed",
+      "convention": "Unshifted Black term-rate; explicit projection/discount curves; fixing-date expiry, payment-date discount"
+    },
+    "swaption": {
+      "price": 0.004197400506824888,
+      "annuity": 4.433658063973974,
+      "forward_swap_rate": 0.030488440963820345,
+      "vega": 0.04531249414452843,
+      "forward_delta": 1.230759521289557,
+      "status": "completed",
+      "convention": "European physical settlement; lognormal forward swap rate under annuity measure; annuity/curves frozen for forward delta and vega"
+    }
+  },
+  "surface_diagnostics": {
+    "linear": {
+      "status": "passed",
+      "quotes": {
+        "lower_bound_violations": 0,
+        "upper_bound_violations": 0,
+        "strike_monotonicity_violations": 0,
+        "vertical_spread_bound_violations": 0,
+        "strike_convexity_violations": 0,
+        "calendar_violations": 0
+      },
+      "interpolation_grid": {
+        "lower_bound_violations": 0,
+        "upper_bound_violations": 0,
+        "strike_monotonicity_violations": 0,
+        "vertical_spread_bound_violations": 0,
+        "strike_convexity_violations": 0,
+        "calendar_violations": 0
+      },
+      "method": "linear",
+      "grid_size": 41,
+      "tolerance": 1e-08,
+      "convention": "Common flat-forward underlying; total variance interpolation; undiscounted calendar comparison",
+      "limitations": [
+        "Finite-grid sanity checks, not global no-arbitrage proof.",
+        "No unrelated-futures calendar inference or swaption cube.",
+        "Explicit flat-vol extrapolation is a scenario assumption, not observed quotes."
+      ]
+    },
+    "pchip": {
+      "status": "passed",
+      "quotes": {
+        "lower_bound_violations": 0,
+        "upper_bound_violations": 0,
+        "strike_monotonicity_violations": 0,
+        "vertical_spread_bound_violations": 0,
+        "strike_convexity_violations": 0,
+        "calendar_violations": 0
+      },
+      "interpolation_grid": {
+        "lower_bound_violations": 0,
+        "upper_bound_violations": 0,
+        "strike_monotonicity_violations": 0,
+        "vertical_spread_bound_violations": 0,
+        "strike_convexity_violations": 0,
+        "calendar_violations": 0
+      },
+      "method": "pchip",
+      "grid_size": 41,
+      "tolerance": 1e-08,
+      "convention": "Common flat-forward underlying; total variance interpolation; undiscounted calendar comparison",
+      "limitations": [
+        "Finite-grid sanity checks, not global no-arbitrage proof.",
+        "No unrelated-futures calendar inference or swaption cube.",
+        "Explicit flat-vol extrapolation is a scenario assumption, not observed quotes."
+      ]
+    }
+  },
+  "surface_generation": {
+    "forward": 100.0,
+    "discount_rate": 0.03,
+    "mixture_vols": [
+      0.15,
+      0.3
+    ],
+    "mixture_weights": [
+      0.5,
+      0.5
+    ],
+    "synthetic": true
+  },
+  "warnings": [
+    "Synthetic examples, not traded quotes.",
+    "CIR rate-option MC includes discount-integration bias.",
+    "Surface finite-grid diagnostics do not prove global absence of arbitrage.",
+    "Gaussian sensitivities use deterministic finite differences; CIR finite-bump sensitivities report independent-sampling uncertainty; portfolio integration remains Phase 3."
+  ],
+  "artifact_sha256": {
+    "analytical_greeks.csv": "3caa764dc759e30d3ffc419a8aa6c43c9cf65ddfd3aaa47ed4ac87550f740e8b",
+    "monte_carlo.csv": "8ff9eeb59f271cfa3696d1bc73a2056792a80b41856d13c50d8cce10746633ba",
+    "rate_options.csv": "232f80397b4de34f8a09afb4e76c96bde851e0a2f8462445a0e2643d12ed6a2d",
+    "surface_comparison.csv": "328b53f0c9e85563a6755a8363cfee57f9811db1c1ce7db99ebf970aa3e512dd",
+    "surface_quotes.csv": "9f8deff04979498a32e68b1be7ae56b11c5ec7630f112d9e412bc7ebe7e85aa6",
+    "tree_convergence.csv": "525118b823bc2ff2726ec222ed3835b5b465bf57a9c9e3e0c11cbdc4c001a6fb"
+  }
+}

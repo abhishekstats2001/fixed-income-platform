@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model_version": "1.0.0",
+  "data_label": "synthetic",
+  "parameter_source": "synthetic://phase2-derivatives",
+  "seed": 20261116,
+  "paths": 12000,
+  "spot": 100.0,
+  "strike": 100.0,
+  "expiry": 1.0,
+  "rate": 0.03,
+  "dividend": 0.01,
+  "volatility": 0.2
+}
