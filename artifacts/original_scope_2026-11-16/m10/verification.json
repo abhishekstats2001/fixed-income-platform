@@ -1,0 +1,104 @@
+{
+  "status": "passed",
+  "module": "M10",
+  "package_version": "0.13.0",
+  "created_at_utc": "2026-11-16T11:34:06.940915+00:00",
+  "source_kind": "synthetic",
+  "dataset_rows": 17280,
+  "split_counts": {
+    "train": 7680,
+    "validation": 1920,
+    "test": 3840
+  },
+  "excluded_gap_rows": 3840,
+  "numerical_checks": 8,
+  "negative_controls": [
+    {
+      "control": "fit_date_immature_labels",
+      "detected": true
+    },
+    {
+      "control": "freeze_date_immature_labels",
+      "detected": true
+    },
+    {
+      "control": "evaluation_date_immature_labels",
+      "detected": true
+    }
+  ],
+  "generator_reproduced": true,
+  "monthly_backtests": 24,
+  "sensitivity_scenarios": 6,
+  "migration_projection_rows": 108,
+  "test_metrics": {
+    "stage": "test",
+    "model": "scorecard_calibrated",
+    "observations": 3840,
+    "defaults": 295,
+    "default_rate": 0.07682291666666667,
+    "mean_pd": 0.06774028320149732,
+    "roc_auc": 0.7249174057517153,
+    "gini": 0.4498348115034305,
+    "ks": 0.3459252707322321,
+    "average_precision": 0.21986651442257144,
+    "log_loss": 0.24685201447000663,
+    "brier": 0.06674646513174534,
+    "ece": 0.009082633465169337,
+    "precision": 0.18862275449101795,
+    "recall": 0.4271186440677966,
+    "f1": 0.2616822429906542,
+    "accuracy": 0.81484375,
+    "false_positive_rate": 0.1528913963328632,
+    "false_negative_rate": 0.5728813559322034,
+    "true_negative": 3003,
+    "false_positive": 542,
+    "false_negative": 169,
+    "true_positive": 126,
+    "ranking_status": "evaluated"
+  },
+  "test_loss_totals": {
+    "stage": "test",
+    "observations": 3840,
+    "default_count": 295,
+    "predicted_defaults": 260.1226874937497,
+    "ead_usd": 80747232.63176428,
+    "expected_loss_usd": 2698970.5934687164,
+    "realized_loss_usd": 3014024.3167818794,
+    "realized_to_expected_loss": 1.1167310692734358
+  },
+  "findings": [
+    {
+      "id": "CREDIT-01",
+      "severity": "restriction",
+      "finding": "Synthetic cohorts only; no external borrower validation or lending suitability established."
+    },
+    {
+      "id": "CREDIT-02",
+      "severity": "restriction",
+      "finding": "LGD and CCF are pooled training estimates. Individual recovery and drawdown uncertainty is not modelled."
+    },
+    {
+      "id": "CREDIT-03",
+      "severity": "restriction",
+      "finding": "Validation selects regularization, calibration and threshold; validation metrics are not independent performance evidence."
+    },
+    {
+      "id": "CREDIT-04",
+      "severity": "restriction",
+      "finding": "Migration powers assume time-homogeneous Markov transitions and absorbing default; multi-year predictions are unvalidated scenarios."
+    },
+    {
+      "id": "CREDIT-10",
+      "severity": "observation",
+      "finding": "Held-out mean PD 6.774028% versus default rate 7.682292%; expected loss USD 2698970.59 versus realized synthetic loss USD 3014024.32. These gaps remain recorded; no test-set recalibration is performed."
+    }
+  ],
+  "live_lending_approved": false,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data/history/demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts/history_audit/history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5",
+    "data/credit/synthetic_loans.csv": "b5d6b3de1593df115ada6ec76c978130d757e55aa5fbaddb6abd3d63a2733251"
+  },
+  "script_sha256": "7b4780c78d46156b45ff62a667d48a7bc035e48e4b984b1dfdbabd81856849e7"
+}

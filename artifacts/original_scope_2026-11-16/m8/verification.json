@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-16T11:33:36.221347+00:00",
+  "package_version": "0.13.0",
+  "registered_models": 4,
+  "numerical_checks": 15,
+  "negative_controls": [
+    {
+      "control": "duplicate_forecast",
+      "detected": true
+    },
+    {
+      "control": "future_fit",
+      "detected": true
+    },
+    {
+      "control": "target_leakage",
+      "detected": true
+    },
+    {
+      "control": "failed_check_blocks_use",
+      "detected": true
+    },
+    {
+      "control": "passing_tests_do_not_grant_live_approval",
+      "detected": true
+    },
+    {
+      "control": "synthetic_covariate_shift",
+      "detected": true
+    }
+  ],
+  "sensitivity_cases": 48,
+  "quarterly_backtest_rows": 32,
+  "monitoring_rows": 96,
+  "evaluated_monitoring_rows": 92,
+  "insufficient_data_rows": 4,
+  "alert_counts": {
+    "data_drift_alert": 92,
+    "performance_alert": 0,
+    "concept_drift_proxy_alert": 24,
+    "parameter_alert": 91,
+    "any_alert": 96
+  },
+  "findings": 11,
+  "roundoff_sensitivity": [
+    {
+      "model_id": "M7-MEAN-LGB7",
+      "max_feature_difference": 5.639932965095795e-14,
+      "max_prediction_difference_bp": 0.8795221333539226,
+      "affected_predictions": 61,
+      "interpretation": "Equivalent feature arithmetic can fall on opposite sides of discrete split thresholds. Same-input traversal verification is separate from feature arithmetic robustness."
+    }
+  ],
+  "decision": {
+    "technical_checks": "passed",
+    "research_disposition": "research_only_with_restrictions",
+    "material_findings": 6,
+    "live_approved": false,
+    "organizational_independence": "not_established",
+    "reason": "Separate reference code provides technical challenge. The same project/developer supplies both roles; no external independent validator or human approval is claimed."
+  },
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data/history/demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts/history_audit/history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5",
+    "artifacts/m7_ml/study/report.json": "52d5a6f0a1fa785b362668f0ba666b8f16f1660d2a6ced322440504a835a7692"
+  },
+  "script_sha256": "40e0b33a55ddadf4084d396305031b6b779d711f3d79c12af19acfc73fbde261",
+  "independence": "Reference code uses separate QR/Newton/tree traversal and feature reconstruction; same project ownership and shared numerical/data primitives remain. No organizational independence or signoff claimed."
+}

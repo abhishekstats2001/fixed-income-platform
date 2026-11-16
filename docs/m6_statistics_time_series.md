@@ -1,5 +1,7 @@
 # M6: statistics and time-series research
 
+> Historical milestone methodology and results. All M1-M10 modules and the integrated application were subsequently implemented. For current original-scope acceptance, see [the evidence map](original_scope_acceptance.md). Current repaired ML/validation evidence is under `artifacts/remediation_v2/`; historical counts and future-work statements below describe the original milestone.
+
 Release 0.8.0 completes the original M6 scope on audited public Treasury data.
 This is a reproducible statistical research study, not a live trading model.
 M1-M5 remain intact. M7 machine learning is the next milestone.

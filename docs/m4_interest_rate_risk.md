@@ -1,5 +1,7 @@
 # M4 interest-rate risk: methodology and acceptance
 
+> Historical milestone methodology and results. All M1-M10 modules and the integrated application were subsequently implemented. For current original-scope acceptance, see [the evidence map](original_scope_acceptance.md). Current repaired ML/validation evidence is under `artifacts/remediation_v2/`; historical counts and future-work statements below describe the original milestone.
+
 Release 0.6.0 completes the original M4 research scope on top of M3's dated
 fixed/zero bullet bonds and basic term-rate fixed/floating swaps. Start with
 `notebooks/03_M4_Interest_Rate_Risk_Walkthrough.ipynb`, or its HTML reading copy.

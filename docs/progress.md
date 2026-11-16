@@ -1,6 +1,12 @@
 # Progress — 16 November 2026
 
-Current operational repairs and verification are in the
+Current original-specification mapping, new forecast-reference checks and
+interview materials are in the [original-scope closure report](original_scope_closure_2026-11-16.md).
+Its local run passed 550 tests (13 new); hosted exact-revision evidence accompanies
+the release. The [requirement map](original_scope_acceptance.md) distinguishes
+tested implementation, reference strength and pending external conditions.
+
+Earlier operational repairs and verification are in the
 [16 November investigation](operations_investigation_2026-11-16.md). The research
 milestone descriptions and test counts below are historical unless explicitly
 identified as the current application release. A configured timer is not evidence

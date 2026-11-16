@@ -1,5 +1,7 @@
 # M8: model development, technical validation and monitoring
 
+> Historical milestone methodology and results. All M1-M10 modules and the integrated application were subsequently implemented. For current original-scope acceptance, see [the evidence map](original_scope_acceptance.md). Current repaired ML/validation evidence is under `artifacts/remediation_v2/`; historical counts and future-work statements below describe the original milestone.
+
 Release 0.10.0 implements the original M8 framework and demonstrates it on four
 registered M7 forecast models. It creates complete development records, separate
 reference checks, a completed validation report, findings/recommendations and

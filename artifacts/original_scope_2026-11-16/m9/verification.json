@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "module": "M9",
+  "package_version": "0.13.0",
+  "created_at_utc": "2026-11-16T11:33:51.711578+00:00",
+  "source_rows": 40020,
+  "expected_calendar_dates": 4001,
+  "public_case_count": 478,
+  "public_category_counts": {
+    "zscore_breach": 160,
+    "missing_observation": 10,
+    "unexpected_date": 1,
+    "abnormal_change": 247,
+    "day_over_day_move": 49,
+    "stale_candidate": 10,
+    "curve_slope_change": 1
+  },
+  "required_rule_categories_verified": [
+    "abnormal_change",
+    "curve_slope_change",
+    "day_over_day_move",
+    "duplicate_observation",
+    "maturity_inconsistency",
+    "missing_observation",
+    "stale_candidate",
+    "zscore_breach"
+  ],
+  "synthetic_scenarios_passed": 10,
+  "synthetic_case_count": 49,
+  "ledger": {
+    "file": "investigations.db",
+    "cases": 527,
+    "events": 532,
+    "integrity_verified": true,
+    "idempotent_replay_inserted": 0,
+    "synthetic_demo_case": "5ecdba796435f878f506bf34b6a506009d70d8fb1053ec3861f59fe32d9dadfd",
+    "public_investigations_automatically_resolved": 0
+  },
+  "synthetic_demo_history_events": 6,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data/history/demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts/history_audit/history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5"
+  },
+  "script_sha256": "7df6ad1be6d373a4410a415262c12a47c856d7b38b9d04cc920a61fbf96e667d",
+  "limitations": [
+    "Calendar is explicit; no missing-weekday guessing. Source dates outside it are separately flagged.",
+    "Temporal baselines use only earlier contiguous expected observations and reset on missing/conflicted data.",
+    "Large moves, repeated values and curve curvature may be genuine. No historical alert is automatically confirmed.",
+    "Selected normalized historical vintages cannot reconstruct duplicates already collapsed upstream; original M1 raw evidence remains available.",
+    "Application appends events transactionally; hash chains detect ordinary modification, not an administrator rewriting the whole database. Actor labels are user supplied, not authenticated identities.",
+    "Synthetic datasets and review actors are demonstration fixtures, not actual institutional events or authenticated reviewer actions.",
+    "Snapshot HTML is a read-only desk; ledger changes require the explicit CLI/API. Live alerts, authentication and final application integration are outside this milestone.",
+    "M9 is an explicit batch/replay workflow; the existing daily cloud ingestion schedule is unchanged."
+  ]
+}

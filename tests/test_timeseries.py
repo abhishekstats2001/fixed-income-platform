@@ -18,6 +18,38 @@ def panel(n=400):
     return HistoryPanel(dates,np.array([2.,10.]),levels,{})
 
 
+@pytest.mark.parametrize('order', [(1,0,0),(5,0,0),(0,0,1),(0,0,2),(1,1,1)])
+def test_arima_forecasts_match_independent_innovation_recursion(order):
+    """Challenge one-step forecasts with scalar ARMA equations, not Kalman output.
+
+    A long burn-in removes the difference between zero-initialized innovations
+    and exact diffuse/stationary initialization. This checks fixed-parameter
+    forecasting and trend/differencing conventions, not optimizer independence.
+    """
+    from statsmodels.tsa.arima.model import ARIMA
+    p, d, q = order
+    ar = [.30, -.10, .08, .03, -.02][:p]
+    ma = [.40, -.20][:q]
+    center, sigma2 = .23, 1.7
+    rng = np.random.default_rng(721)
+    stationary = rng.normal(center, 1.2, 720)
+    values = np.cumsum(stationary) + 250 if d else stationary
+    training, future = values[:700], values[700:]
+    fitted = ARIMA(training, order=order, trend='t' if d else 'c').filter([center, *ar, *ma, sigma2])
+    actual, variance = predict_arima(fitted, training, future)
+    transformed = np.diff(values) if d else values
+    centered = transformed - center
+    innovations, forecasts = [], []
+    for t, value in enumerate(centered):
+        prediction = sum(a * centered[t-j-1] for j, a in enumerate(ar) if t > j)
+        prediction += sum(b * innovations[t-j-1] for j, b in enumerate(ma) if t > j)
+        forecasts.append(center + prediction)
+        innovations.append(value - prediction)
+    expected = np.asarray(forecasts)[len(training)-d:]
+    np.testing.assert_allclose(actual, expected, rtol=0, atol=1e-8)
+    np.testing.assert_allclose(variance, sigma2, rtol=0, atol=1e-8)
+
+
 def test_causal_features_exact_lags_and_future_perturbation():
     p=panel();data=make_features(p,p.dates[30],p.dates[-1]);changes=np.diff(p.levels[:,1])*10000
     i=100;j=list(data.source_indices).index(i)

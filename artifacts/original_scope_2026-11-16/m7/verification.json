@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-16T11:33:25.290634+00:00",
+  "package_version": "0.13.0",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0"
+  },
+  "elapsed_seconds": 16.155999999988126,
+  "numerical_checks": 94,
+  "splits": {
+    "train": {
+      "start": "2011-01-03",
+      "end": "2022-12-30",
+      "targets": 3001
+    },
+    "validation": {
+      "start": "2023-01-03",
+      "end": "2023-12-29",
+      "targets": 250
+    },
+    "test": {
+      "start": "2024-01-02",
+      "end": "2025-12-31",
+      "targets": 499
+    }
+  },
+  "candidate_series_per_stage": 33,
+  "validation_forecast_rows": 8250,
+  "test_forecast_rows": 16467,
+  "synthetic_anomaly_scenarios": 18,
+  "selection": {
+    "mean": {
+      "model": "lightgbm_l7",
+      "metric": "rmse_bp",
+      "validation_score": 7.41495110225251,
+      "selection_date": "2023-12-29"
+    },
+    "direction": {
+      "model": "linear",
+      "metric": "log_loss",
+      "validation_score": 0.6915006221439812,
+      "selection_date": "2023-12-29"
+    },
+    "variance": {
+      "model": "linear",
+      "metric": "qlike",
+      "validation_score": 5.031565978369095,
+      "selection_date": "2023-12-29"
+    }
+  },
+  "findings": [
+    {
+      "category": "mean",
+      "model": "lightgbm_l7",
+      "metric": "rmse_bp",
+      "validation_score": 7.41495110225251,
+      "selection_date": "2023-12-29",
+      "test_score": 5.426541983343896,
+      "baseline": "zero_change",
+      "baseline_test_score": 5.338257579770384
+    },
+    {
+      "category": "direction",
+      "model": "linear",
+      "metric": "log_loss",
+      "validation_score": 0.6915006221439812,
+      "selection_date": "2023-12-29",
+      "test_score": 0.6942044971420094,
+      "baseline": "training_up_rate",
+      "baseline_test_score": 0.6903577068986502
+    },
+    {
+      "category": "variance",
+      "model": "linear",
+      "metric": "qlike",
+      "validation_score": 5.031565978369095,
+      "selection_date": "2023-12-29",
+      "test_score": 4.358669909923287,
+      "baseline": "rolling60",
+      "baseline_test_score": 4.327103650720661
+    }
+  ],
+  "pca_explained_variance_ratio": [
+    0.7893527514005363,
+    0.12099957300120391,
+    0.044817964721447424
+  ],
+  "shap_additivity_error_bp": 7.152557373046875e-07,
+  "archived_inputs_unchanged": true,
+  "input_sha256": {
+    "data/history/demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts/history_audit/history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5"
+  },
+  "script_sha256": "f38fc9ea73b9798b6986ce9670fe18dd57fd14057112ef93321ecd56b45034a2",
+  "independence": "Matrix OLS/logistic score, covariance eigensystem, forest average and SHAP additivity complement library metric comparisons and causal-prefix tests; not independent economic validation.",
+  "limitations": [
+    "Selected archived vintages are not point-in-time revision histories; chronological splitting cannot eliminate revision bias.",
+    "The test period was previously studied in M6; prospective performance requires new data and a separately governed protocol.",
+    "Synthetic anomaly labels are controlled probes, not verified historical errors. Metrics depend on injection design and artificial prevalence.",
+    "KMeans states have no recession/regime ground truth. PCA factors and SHAP/PDP are descriptive, not causal.",
+    "One-step one-tenor forecasts; squared changes are noisy volatility targets. Clipped linear variance forecasts can perform badly.",
+    "Small fixed model catalogue, no claims of exhaustive tuning or guaranteed alpha. Seeds and year-wise results are diagnostics, not model reselection.",
+    "Correlated predictors complicate attribution; marginal perturbations can be off-support. No deep learning or live trading approval."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "synthetic_only": true,
+  "inserted_rows": 4,
+  "updated_ids": [
+    2
+  ],
+  "repeat_update_rows": 0,
+  "deleted_duplicate_ids": [
+    4
+  ],
+  "remaining_rows": 3,
+  "correlated_subquery_rows": 2,
+  "latest_per_tenor": [
+    {
+      "tenor_months": 24,
+      "observed_on": "2025-01-03",
+      "rate": "0.050000"
+    },
+    {
+      "tenor_months": 120,
+      "observed_on": "2025-01-03",
+      "rate": "0.045000"
+    }
+  ],
+  "savepoint_rollback_verified": true,
+  "outer_rollback_removed_temp_table": true,
+  "archive_before": {
+    "rows": 40020,
+    "sha256": "c98a9c3d65dedc4e6d64ec29556a502560f6fc50412f619756b2cb47ab1d5eba"
+  },
+  "archive_after": {
+    "rows": 40020,
+    "sha256": "c98a9c3d65dedc4e6d64ec29556a502560f6fc50412f619756b2cb47ab1d5eba"
+  },
+  "sql_sha256": "5d39d8390a1f2beedaa7883dc33eb93abdf094f32dfffad6c8a20bbbdf3801f8"
+}

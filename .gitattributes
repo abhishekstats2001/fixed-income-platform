@@ -10,3 +10,5 @@ config/exceptions/** -text
 
 # Preserve M10 request bytes for provenance.
 config/credit/** -text
+# The original specification checksum refers to the exact user-supplied bytes.
+docs/specification/original_master_specification.txt -text

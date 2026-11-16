@@ -1,0 +1,2729 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-16T11:35:11.414162+00:00",
+  "requirement_rows": 200,
+  "areas": {
+    "M1": 20,
+    "M2": 12,
+    "M3": 11,
+    "M4": 11,
+    "M5": 15,
+    "M6": 19,
+    "M7": 19,
+    "M8": 28,
+    "M9": 15,
+    "M10": 14,
+    "APP": 12,
+    "ENG": 16,
+    "QUANT": 8
+  },
+  "deliverable_categories_present": 20,
+  "executed_test_cases": 550,
+  "junit_sha256": "b89c3d4529fc88b7e34d6ed000f65f17edf215f4df071c8ae163bff3c241a0f1",
+  "requirements": [
+    {
+      "id": "M1-01",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_replay_does_not_duplicate_observations",
+        "tests/test_history.py::test_backfill_reuses_cache_without_network",
+        "tests/test_completion.py::test_daily_ingest_replay_and_freshness"
+      ],
+      "boundary": "Public Treasury snapshots; not historical point-in-time vintages. Hosted timer execution is tracked separately as OPS-01."
+    },
+    {
+      "id": "M1-02",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_replay_does_not_duplicate_observations",
+        "tests/test_history.py::test_backfill_reuses_cache_without_network",
+        "tests/test_completion.py::test_daily_ingest_replay_and_freshness"
+      ],
+      "boundary": "Public Treasury snapshots; not historical point-in-time vintages. Hosted timer execution is tracked separately as OPS-01."
+    },
+    {
+      "id": "M1-03",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_replay_does_not_duplicate_observations",
+        "tests/test_history.py::test_backfill_reuses_cache_without_network",
+        "tests/test_completion.py::test_daily_ingest_replay_and_freshness"
+      ],
+      "boundary": "Public Treasury snapshots; not historical point-in-time vintages. Hosted timer execution is tracked separately as OPS-01."
+    },
+    {
+      "id": "M1-04",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_replay_does_not_duplicate_observations",
+        "tests/test_history.py::test_backfill_reuses_cache_without_network",
+        "tests/test_completion.py::test_daily_ingest_replay_and_freshness"
+      ],
+      "boundary": "Public Treasury snapshots; not historical point-in-time vintages. Hosted timer execution is tracked separately as OPS-01."
+    },
+    {
+      "id": "M1-05",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_replay_does_not_duplicate_observations",
+        "tests/test_history.py::test_backfill_reuses_cache_without_network",
+        "tests/test_completion.py::test_daily_ingest_replay_and_freshness"
+      ],
+      "boundary": "Public Treasury snapshots; not historical point-in-time vintages. Hosted timer execution is tracked separately as OPS-01."
+    },
+    {
+      "id": "M1-06",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_treasury.py::test_missing_and_invalid_values_quarantined",
+        "tests/test_treasury.py::test_duplicates_and_conflicts_are_not_silently_overwritten",
+        "tests/test_treasury.py::test_time_order_stale_and_jump_rules"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M1-07",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_treasury.py::test_missing_and_invalid_values_quarantined",
+        "tests/test_treasury.py::test_duplicates_and_conflicts_are_not_silently_overwritten",
+        "tests/test_treasury.py::test_time_order_stale_and_jump_rules"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M1-08",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_treasury.py::test_missing_and_invalid_values_quarantined",
+        "tests/test_treasury.py::test_duplicates_and_conflicts_are_not_silently_overwritten",
+        "tests/test_treasury.py::test_time_order_stale_and_jump_rules"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M1-09",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_treasury.py::test_missing_and_invalid_values_quarantined",
+        "tests/test_treasury.py::test_duplicates_and_conflicts_are_not_silently_overwritten",
+        "tests/test_treasury.py::test_time_order_stale_and_jump_rules"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M1-10",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-11",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-12",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-13",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-14",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-15",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-16",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-17",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-18",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_postgres_transactional_replay",
+        "tests/test_completion.py::test_upgrade_preserves_legacy_observations"
+      ],
+      "boundary": "SQL statement coverage includes the separately executed SQL benchmark; a database replay test alone does not prove every SQL exercise."
+    },
+    {
+      "id": "M1-19",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_synthetic_and_real_are_separate_versions",
+        "tests/test_history.py::test_reference_checksum_verified"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M1-20",
+      "area": "M1",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pipeline.py::test_synthetic_and_real_are_separate_versions",
+        "tests/test_history.py::test_reference_checksum_verified"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M2-01",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-02",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-03",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-04",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-05",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-06",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-07",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-08",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-09",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-10",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_curves.py::test_flat_zero_curve_analytical_identities",
+        "tests/test_curves.py::test_bootstrap_matches_independent_linear_system",
+        "tests/test_curves.py::test_parametric_formula_and_par_quotes_against_scalar_benchmark",
+        "tests/test_curves.py::test_forward_discount_identity"
+      ],
+      "boundary": "Synthetic par instruments built from Treasury estimates; not executable OIS quotes. Four reviewed dates remain rejected."
+    },
+    {
+      "id": "M2-11",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_rejected_curves_have_no_output_or_fallback"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M2-12",
+      "area": "M2",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_rejected_curves_have_no_output_or_fallback"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M3-01",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-02",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-03",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-04",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-05",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-06",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-07",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-08",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-09",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-10",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M3-11",
+      "area": "M3",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_bond_prices_cashflows_accrual_and_ytm_against_quantlib",
+        "tests/test_pricing.py::test_zero_coupon_closed_form_and_settlement_discount_ratio",
+        "tests/test_pricing.py::test_swap_single_dual_curve_against_quantlib",
+        "tests/test_pricing.py::test_invalid_conventions_dates_curve_horizon_and_yields"
+      ],
+      "boundary": "Plain bullet bonds and basic term swaps. Shared QuantLib calendar dependency is separately checked with hand fixtures."
+    },
+    {
+      "id": "M4-01",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-02",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-03",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-04",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-05",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-06",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-07",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-08",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-09",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-10",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M4-11",
+      "area": "M4",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_risk.py::test_quantlib_analytical_yield_greeks",
+        "tests/test_risk.py::test_yield_fd_convergence_and_face_scaling",
+        "tests/test_risk.py::test_quantlib_full_curve_repricing_bucket_dv01",
+        "tests/test_risk.py::test_portfolio_curve_channels_aggregation_and_scenarios"
+      ],
+      "boundary": "Key rates perturb continuous-zero nodes; not quote-calibrated hedge sensitivities."
+    },
+    {
+      "id": "M5-01",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-02",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-03",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-04",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-05",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-06",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-07",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-08",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-09",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-10",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-11",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-12",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-13",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-14",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M5-15",
+      "area": "M5",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_market_risk.py::test_empirical_fractional_tail_hand_example",
+        "tests/test_market_risk.py::test_gaussian_closed_form_horizon_covariance_and_euler_allocation",
+        "tests/test_market_risk.py::test_monte_carlo_zero_bond_matches_analytic_lognormal_loss_tail",
+        "tests/test_market_risk.py::test_coverage_matches_published_mathworks_example",
+        "tests/test_market_risk.py::test_adverse_stress_exact_aggregation_and_historical_cutoff"
+      ],
+      "boundary": "Frozen-date hypothetical risk P&L with Treasury changes used as zero-rate proxies; no actual trading or regulatory-compliance claim."
+    },
+    {
+      "id": "M6-01",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-02",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-03",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-04",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-05",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-06",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-07",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-08",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-09",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_descriptive_covariance_correlation_and_constant_column",
+        "tests/test_timeseries.py::test_adf_kpss_against_independent_arch_unitroot_implementation",
+        "tests/test_timeseries.py::test_acf_pacf_first_lag_hand_formula",
+        "tests/test_timeseries.py::test_ols_coefficients_and_newey_west_covariance_hand_calculation",
+        "tests/test_timeseries.py::test_logistic_score_equations_and_probability_bounds",
+        "tests/test_timeseries.py::test_hac_mean_confidence_and_frozen_validation_selection"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M6-10",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-11",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-12",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-13",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-14",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-15",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-16",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-17",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-18",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M6-19",
+      "area": "M6",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_timeseries.py::test_arima_forecasts_match_independent_innovation_recursion",
+        "tests/test_timeseries.py::test_arima_filtered_forecasts_are_prefix_invariant",
+        "tests/test_timeseries.py::test_garch_recursion_matches_library_and_reveals_only_past",
+        "tests/test_timeseries.py::test_garch_hand_recursion_and_variance_baselines",
+        "tests/test_timeseries.py::test_rolling_volatility_uses_only_trailing_observations",
+        "tests/test_timeseries.py::test_mean_classification_and_variance_scores_hand_values",
+        "tests/test_timeseries.py::test_causal_features_exact_lags_and_future_perturbation"
+      ],
+      "boundary": "ARIMA fixed-parameter forecasts have separate scalar references after burn-in; likelihood estimation still uses statsmodels. Holdout has already been examined."
+    },
+    {
+      "id": "M7-01",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_all_candidate_models_finite_and_rowwise_prefix_invariant",
+        "tests/test_ml.py::test_linear_scaler_and_ols_direct_matrix_reference",
+        "tests/test_ml.py::test_logistic_unpenalized_score_equation",
+        "tests/test_ml.py::test_tree_leaf_means_and_random_forest_average",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference",
+        "tests/test_validation.py::test_tree_export_matches_native_development_prediction"
+      ],
+      "boundary": "Candidate training libraries are not independently reimplemented. Detailed reference validation covers selected models/challengers, not all hyperparameter variants."
+    },
+    {
+      "id": "M7-02",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_all_candidate_models_finite_and_rowwise_prefix_invariant",
+        "tests/test_ml.py::test_linear_scaler_and_ols_direct_matrix_reference",
+        "tests/test_ml.py::test_logistic_unpenalized_score_equation",
+        "tests/test_ml.py::test_tree_leaf_means_and_random_forest_average",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference",
+        "tests/test_validation.py::test_tree_export_matches_native_development_prediction"
+      ],
+      "boundary": "Candidate training libraries are not independently reimplemented. Detailed reference validation covers selected models/challengers, not all hyperparameter variants."
+    },
+    {
+      "id": "M7-03",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_all_candidate_models_finite_and_rowwise_prefix_invariant",
+        "tests/test_ml.py::test_linear_scaler_and_ols_direct_matrix_reference",
+        "tests/test_ml.py::test_logistic_unpenalized_score_equation",
+        "tests/test_ml.py::test_tree_leaf_means_and_random_forest_average",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference",
+        "tests/test_validation.py::test_tree_export_matches_native_development_prediction"
+      ],
+      "boundary": "Candidate training libraries are not independently reimplemented. Detailed reference validation covers selected models/challengers, not all hyperparameter variants."
+    },
+    {
+      "id": "M7-04",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_all_candidate_models_finite_and_rowwise_prefix_invariant",
+        "tests/test_ml.py::test_linear_scaler_and_ols_direct_matrix_reference",
+        "tests/test_ml.py::test_logistic_unpenalized_score_equation",
+        "tests/test_ml.py::test_tree_leaf_means_and_random_forest_average",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference",
+        "tests/test_validation.py::test_tree_export_matches_native_development_prediction"
+      ],
+      "boundary": "Candidate training libraries are not independently reimplemented. Detailed reference validation covers selected models/challengers, not all hyperparameter variants."
+    },
+    {
+      "id": "M7-05",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_all_candidate_models_finite_and_rowwise_prefix_invariant",
+        "tests/test_ml.py::test_linear_scaler_and_ols_direct_matrix_reference",
+        "tests/test_ml.py::test_logistic_unpenalized_score_equation",
+        "tests/test_ml.py::test_tree_leaf_means_and_random_forest_average",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference",
+        "tests/test_validation.py::test_tree_export_matches_native_development_prediction"
+      ],
+      "boundary": "Candidate training libraries are not independently reimplemented. Detailed reference validation covers selected models/challengers, not all hyperparameter variants."
+    },
+    {
+      "id": "M7-06",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_all_candidate_models_finite_and_rowwise_prefix_invariant",
+        "tests/test_ml.py::test_linear_scaler_and_ols_direct_matrix_reference",
+        "tests/test_ml.py::test_logistic_unpenalized_score_equation",
+        "tests/test_ml.py::test_tree_leaf_means_and_random_forest_average",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference",
+        "tests/test_validation.py::test_tree_export_matches_native_development_prediction"
+      ],
+      "boundary": "Candidate training libraries are not independently reimplemented. Detailed reference validation covers selected models/challengers, not all hyperparameter variants."
+    },
+    {
+      "id": "M7-07",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-08",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-09",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-10",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-11",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-12",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-13",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-14",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-15",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-16",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-17",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-18",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M7-19",
+      "area": "M7",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_ml.py::test_pca_against_eigenvalues_and_reconstruction",
+        "tests/test_ml.py::test_states_centers_and_scaler_independent_of_test_and_transitions",
+        "tests/test_ml.py::test_anomaly_thresholds_never_fit_test_and_synthetic_denominators",
+        "tests/test_ml.py::test_binary_metrics_hand_counts_and_library_reference",
+        "tests/test_ml.py::test_shap_additivity_and_partial_dependence_direct_average"
+      ],
+      "boundary": "Unsupervised results are library-backed exploratory studies. Synthetic anomaly labels are not real institutional anomaly ground truth. Negative forecasting results are retained."
+    },
+    {
+      "id": "M8-01",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-02",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-03",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-04",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-05",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-06",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-07",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-08",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-09",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-10",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-11",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-12",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-13",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-14",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-15",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-16",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-17",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-18",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-19",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-20",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_model_registry_requires_complete_distinct_records",
+        "tests/test_validation.py::test_qr_reference_recovers_exact_linear_relation",
+        "tests/test_validation.py::test_newton_logistic_score_and_development_agreement",
+        "tests/test_validation.py::test_separate_feature_builder_and_future_source_mutation",
+        "tests/test_validation.py::test_chronology_detects_positive_controls",
+        "tests/test_feature_contract.py::test_selected_xgboost_has_separate_export_reference"
+      ],
+      "boundary": "Five detailed current reviews; technical independence only. No organizationally independent human approval. Versioned bp-8dp-v2 supersedes legacy raw-v1 for current research."
+    },
+    {
+      "id": "M8-21",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_psi_hand_histogram_and_tail_capture",
+        "tests/test_validation.py::test_surveillance_detects_covariate_shift_and_conditional_failure",
+        "tests/test_validation.py::test_asof_monitoring_and_shadow_refits_do_not_see_future",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "Conditional residual shifts are concept-drift proxies, not causal proof. Monitoring is a historical replay."
+    },
+    {
+      "id": "M8-22",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_psi_hand_histogram_and_tail_capture",
+        "tests/test_validation.py::test_surveillance_detects_covariate_shift_and_conditional_failure",
+        "tests/test_validation.py::test_asof_monitoring_and_shadow_refits_do_not_see_future",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "Conditional residual shifts are concept-drift proxies, not causal proof. Monitoring is a historical replay."
+    },
+    {
+      "id": "M8-23",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_psi_hand_histogram_and_tail_capture",
+        "tests/test_validation.py::test_surveillance_detects_covariate_shift_and_conditional_failure",
+        "tests/test_validation.py::test_asof_monitoring_and_shadow_refits_do_not_see_future",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "Conditional residual shifts are concept-drift proxies, not causal proof. Monitoring is a historical replay."
+    },
+    {
+      "id": "M8-24",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_psi_hand_histogram_and_tail_capture",
+        "tests/test_validation.py::test_surveillance_detects_covariate_shift_and_conditional_failure",
+        "tests/test_validation.py::test_asof_monitoring_and_shadow_refits_do_not_see_future",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "Conditional residual shifts are concept-drift proxies, not causal proof. Monitoring is a historical replay."
+    },
+    {
+      "id": "M8-25",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_psi_hand_histogram_and_tail_capture",
+        "tests/test_validation.py::test_surveillance_detects_covariate_shift_and_conditional_failure",
+        "tests/test_validation.py::test_asof_monitoring_and_shadow_refits_do_not_see_future",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "Conditional residual shifts are concept-drift proxies, not causal proof. Monitoring is a historical replay."
+    },
+    {
+      "id": "M8-26",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_psi_hand_histogram_and_tail_capture",
+        "tests/test_validation.py::test_surveillance_detects_covariate_shift_and_conditional_failure",
+        "tests/test_validation.py::test_asof_monitoring_and_shadow_refits_do_not_see_future",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "Conditional residual shifts are concept-drift proxies, not causal proof. Monitoring is a historical replay."
+    },
+    {
+      "id": "M8-27",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_psi_hand_histogram_and_tail_capture",
+        "tests/test_validation.py::test_surveillance_detects_covariate_shift_and_conditional_failure",
+        "tests/test_validation.py::test_asof_monitoring_and_shadow_refits_do_not_see_future",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "Conditional residual shifts are concept-drift proxies, not causal proof. Monitoring is a historical replay."
+    },
+    {
+      "id": "M8-28",
+      "area": "M8",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_validation.py::test_psi_hand_histogram_and_tail_capture",
+        "tests/test_validation.py::test_surveillance_detects_covariate_shift_and_conditional_failure",
+        "tests/test_validation.py::test_asof_monitoring_and_shadow_refits_do_not_see_future",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "Conditional residual shifts are concept-drift proxies, not causal proof. Monitoring is a historical replay."
+    },
+    {
+      "id": "M9-01",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-02",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-03",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-04",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-05",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-06",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-07",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-08",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-09",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-10",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_controlled_injection_detected",
+        "tests/test_exceptions.py::test_z_and_mad_agree_with_hand_reference_and_floor",
+        "tests/test_exceptions.py::test_strict_threshold_boundary",
+        "tests/test_exceptions.py::test_explicit_calendar_and_stale_one_per_episode"
+      ],
+      "boundary": "478 public candidates remain investigation candidates; no false bulk resolution."
+    },
+    {
+      "id": "M9-11",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_ledger_full_lifecycle_replay_and_stale_version",
+        "tests/test_application.py::test_actual_concurrent_review_has_one_winner",
+        "tests/test_exceptions.py::test_postgres_ledger_atomic_review_and_replay"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M9-12",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_ledger_full_lifecycle_replay_and_stale_version",
+        "tests/test_application.py::test_actual_concurrent_review_has_one_winner",
+        "tests/test_exceptions.py::test_postgres_ledger_atomic_review_and_replay"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M9-13",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_ledger_full_lifecycle_replay_and_stale_version",
+        "tests/test_application.py::test_actual_concurrent_review_has_one_winner",
+        "tests/test_exceptions.py::test_postgres_ledger_atomic_review_and_replay"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M9-14",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_ledger_full_lifecycle_replay_and_stale_version",
+        "tests/test_application.py::test_actual_concurrent_review_has_one_winner",
+        "tests/test_exceptions.py::test_postgres_ledger_atomic_review_and_replay"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M9-15",
+      "area": "M9",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_exceptions.py::test_ledger_full_lifecycle_replay_and_stale_version",
+        "tests/test_application.py::test_actual_concurrent_review_has_one_winner",
+        "tests/test_exceptions.py::test_postgres_ledger_atomic_review_and_replay"
+      ],
+      "boundary": "Documented research assumptions apply."
+    },
+    {
+      "id": "M10-01",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-02",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-03",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-04",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-05",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-06",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-07",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-08",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-09",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-10",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-11",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-12",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-13",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "M10-14",
+      "area": "M10",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_credit.py::test_expected_loss_hand_calculations",
+        "tests/test_credit.py::test_exposure_weighted_lgd_and_ccf_reference",
+        "tests/test_credit.py::test_serialized_score_additivity_inverse_and_pdo",
+        "tests/test_credit.py::test_auc_gini_and_tied_ks",
+        "tests/test_credit.py::test_migration_count_smoothing_and_absorbing_default",
+        "tests/test_credit.py::test_end_to_end_study_findings_and_monthly_backtests",
+        "tests/test_credit.py::test_heldout_outcomes_cannot_affect_fitting"
+      ],
+      "boundary": "Explicitly synthetic research; pooled LGD/CCF; no actual lending validation or lifetime ECL."
+    },
+    {
+      "id": "APP-01",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-02",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-03",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-04",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-05",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-06",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-07",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-08",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-09",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-10",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-11",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "APP-12",
+      "area": "APP",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_dashboard.py::test_workspaces_render_without_errors",
+        "tests/test_dashboard.py::test_user_can_calculate_bond_price",
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_registered_evidence_has_provenance",
+        "tests/test_application.py::test_threshold_preview_does_not_resolve_cases"
+      ],
+      "boundary": "Pricing/risk calculate new results; statistical/ML/validation study views are labelled retrospective. Professional appearance remains a human judgment."
+    },
+    {
+      "id": "ENG-01",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-02",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-03",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-04",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-05",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-06",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-07",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-08",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-09",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-10",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-11",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-12",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-13",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-14",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-15",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "ENG-16",
+      "area": "ENG",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_application.py::test_curve_to_price_to_risk_same_provenance",
+        "tests/test_application.py::test_invalid_calculation_container_is_rejected",
+        "tests/test_pipeline.py::test_failed_parse_logged_without_partial_rows",
+        "tests/test_pipeline.py::test_postgres_transactional_replay"
+      ],
+      "boundary": "HTTP timings and query plans are performance smoke evidence, not load/HA certification. Tests do not measure code readability."
+    },
+    {
+      "id": "QUANT-01",
+      "area": "QUANT",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_hand_day_counts",
+        "tests/test_pricing.py::test_one_year_zero_independent_compounding_formulas",
+        "tests/test_risk.py::test_zero_closed_form",
+        "tests/test_market_risk.py::test_historical_horizon_is_observed_sums_not_square_root",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "No assertion that every third-party estimator has a separately reimplemented optimizer or that technical tests prove economic validity."
+    },
+    {
+      "id": "QUANT-02",
+      "area": "QUANT",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_hand_day_counts",
+        "tests/test_pricing.py::test_one_year_zero_independent_compounding_formulas",
+        "tests/test_risk.py::test_zero_closed_form",
+        "tests/test_market_risk.py::test_historical_horizon_is_observed_sums_not_square_root",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "No assertion that every third-party estimator has a separately reimplemented optimizer or that technical tests prove economic validity."
+    },
+    {
+      "id": "QUANT-03",
+      "area": "QUANT",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_hand_day_counts",
+        "tests/test_pricing.py::test_one_year_zero_independent_compounding_formulas",
+        "tests/test_risk.py::test_zero_closed_form",
+        "tests/test_market_risk.py::test_historical_horizon_is_observed_sums_not_square_root",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "No assertion that every third-party estimator has a separately reimplemented optimizer or that technical tests prove economic validity."
+    },
+    {
+      "id": "QUANT-04",
+      "area": "QUANT",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_hand_day_counts",
+        "tests/test_pricing.py::test_one_year_zero_independent_compounding_formulas",
+        "tests/test_risk.py::test_zero_closed_form",
+        "tests/test_market_risk.py::test_historical_horizon_is_observed_sums_not_square_root",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "No assertion that every third-party estimator has a separately reimplemented optimizer or that technical tests prove economic validity."
+    },
+    {
+      "id": "QUANT-05",
+      "area": "QUANT",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_hand_day_counts",
+        "tests/test_pricing.py::test_one_year_zero_independent_compounding_formulas",
+        "tests/test_risk.py::test_zero_closed_form",
+        "tests/test_market_risk.py::test_historical_horizon_is_observed_sums_not_square_root",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "No assertion that every third-party estimator has a separately reimplemented optimizer or that technical tests prove economic validity."
+    },
+    {
+      "id": "QUANT-06",
+      "area": "QUANT",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_hand_day_counts",
+        "tests/test_pricing.py::test_one_year_zero_independent_compounding_formulas",
+        "tests/test_risk.py::test_zero_closed_form",
+        "tests/test_market_risk.py::test_historical_horizon_is_observed_sums_not_square_root",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "No assertion that every third-party estimator has a separately reimplemented optimizer or that technical tests prove economic validity."
+    },
+    {
+      "id": "QUANT-07",
+      "area": "QUANT",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_hand_day_counts",
+        "tests/test_pricing.py::test_one_year_zero_independent_compounding_formulas",
+        "tests/test_risk.py::test_zero_closed_form",
+        "tests/test_market_risk.py::test_historical_horizon_is_observed_sums_not_square_root",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "No assertion that every third-party estimator has a separately reimplemented optimizer or that technical tests prove economic validity."
+    },
+    {
+      "id": "QUANT-08",
+      "area": "QUANT",
+      "status": "mapped_tests_passed",
+      "test_references": [
+        "tests/test_pricing.py::test_hand_day_counts",
+        "tests/test_pricing.py::test_one_year_zero_independent_compounding_formulas",
+        "tests/test_risk.py::test_zero_closed_form",
+        "tests/test_market_risk.py::test_historical_horizon_is_observed_sums_not_square_root",
+        "tests/test_validation.py::test_decision_never_turns_test_pass_into_live_approval"
+      ],
+      "boundary": "No assertion that every third-party estimator has a separately reimplemented optimizer or that technical tests prove economic validity."
+    }
+  ],
+  "evidence_sha256": {
+    "docs/specification/original_master_specification.txt": "9bcd494f758f9c745bf4a6c05931b806e2618dd1c0db722be92d408f8056c6c3",
+    "src/fi_platform/treasury.py": "0c16a0bfd744baa157e43607e6bbb6bd05f88ab1f48a2e7ae0d8f8a3b4d3d191",
+    "src/fi_platform/pipeline.py": "45670aa7da1187ea77a78d5372f380ab83fb7358b2dadfc9c6783c97fa92f8f1",
+    "src/fi_platform/history.py": "55b3326e418104733a2eca03b90fd20d23f9d89177d23c00a244714789ebb150",
+    "src/fi_platform/cloud.py": "82cadbd51cb40ccdeff0643b7f0c29e6b11f664e6b7cbe71eae6eb2f5ec77c02",
+    "docs/m1_data_engine.md": "f8cfba5f388ef3434fe93a74b559aeac580c5ba8ead846020ea25fc3a15e708c",
+    "tests/test_pipeline.py": "da30da79fce8166e09301b93d0c4bb0e87af83d3ee288c9d48ab9861d4c952e4",
+    "tests/test_history.py": "41a902817771149d1511dc95aa703ce025f94b2287ce562c26ac75bbb6a71ae0",
+    "tests/test_completion.py": "cb36db42804e36dad013ba6078434ff5ca01f7553d969cc07248872afa4bf860",
+    "src/fi_platform/monitoring.py": "63465666515f015253f50255b69e8e3425adb3fd5cccf23647801c27dbc047fb",
+    "tests/test_treasury.py": "5369941e4c43e22d6caae1d8fed73a329fc61a7c97387f5f617a6a0f89e141ed",
+    "src/fi_platform/database.py": "a1438641a6fd23dbed3b48676fe76f4bb335163c09f3f25bb2b9f16654cb2981",
+    "src/fi_platform/migrations.py": "b36be23f121d0b34e4ae43053f2447dd749f2a5540aa6f2da54bb5974a08e5fd",
+    "sql/schema.sql": "d1fd91006cd50dcd254ba8806d19086b57ac61b2476a03cbd1d9392a99563adf",
+    "sql/analysis.sql": "ebabd8ae812798b50ed54c1027eb2a48daecbf146234361570b658a0eed83cff",
+    "sql/controlled_crud.sql": "5d39d8390a1f2beedaa7883dc33eb93abdf094f32dfffad6c8a20bbbdf3801f8",
+    "scripts/verify_sql_exercises.py": "0e5bd65da6e53337181855c4f72106f03ef91a04fa5d115b4e39433ff3b17761",
+    "docs/m1_m2_closure_2026-11-15.md": "360cc358f814b28f098c0df9beef3c287915140c751d160f48190f46144f5f59",
+    "docs/history_backfill.md": "87ee426aef8851f08de172694361da8a7aa62cca99097c14943e9c5e90f82a6e",
+    "docs/technical_report.md": "521ed4fb9f1ec3281d743da462caa8094e04572e218158ab80b87caf29df3f01",
+    "data/history/demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "src/fi_platform/curves/models.py": "f010a429a3ec2c7a825030024f4b59760ba8cf3d5f6b9192f9804562d0175971",
+    "src/fi_platform/curves/calibration.py": "3ce8a28372d38b03d73b656b452a63439c04c676165931e07e70cc5f358fbfd8",
+    "src/fi_platform/curves/service.py": "58cd3673c80b03c021c55d6c5b20aabb73abf23edc81d24bc2e3b7ccd48f052c",
+    "docs/m2_yield_curves.md": "2a652a40a2e173f0a9fe391047c4de321e82b043e5002d0635225100c0f00749",
+    "tests/test_curves.py": "8cd2fe642b5beeffdad3aa45c56497c76678c3ab08c3a8d7df3590378a0ff6ad",
+    "src/fi_platform/curves/policy.py": "02c1057eb51558bc47786db0feabbf58f0a766ebefe8b9e8b36540e64d1f7608",
+    "tests/test_application.py": "67a1a7ee8aa5b0090d7602b17fb909dd2738d6f738ece8026a26181f33dcf7b5",
+    "src/fi_platform/pricing/bonds.py": "5b5d3d352a906822c236f805b86a9c407289f98643d7b4716ad7780db15273bf",
+    "src/fi_platform/pricing/dates.py": "016a1c051fe98d326537a9c770d8c248895bac9e7a21c7bbb464484b6ef814a8",
+    "src/fi_platform/pricing/curves.py": "f89d0cc666861d5301584086b815f4cc8f688011c163576fc61f67dd42b7c085",
+    "src/fi_platform/pricing/swaps.py": "f7786397be7ec5393dd3e15518247f33d6c31133dfdeb26391fb70d4557fca7d",
+    "docs/m3_pricing.md": "a14f4925ccf0e73fe70dfc6d787e2f9056897672f36d75765e1ef781153ef777",
+    "tests/test_pricing.py": "2ffa130e5b92f2549a8d35a74dd022945db0bc0db33756d125b34f521fea61ad",
+    "src/fi_platform/risk/bonds.py": "489e6cc322fa5e90f8def0f623d4103d1c8b19568ebb5bc58cf121e58f34247a",
+    "src/fi_platform/risk/shocks.py": "e19217a58771e051cf4b54f28b3251d65addcab5855ba7180f863ea284aa6f50",
+    "src/fi_platform/risk/portfolio.py": "cba3c939db707333e4991c278539b509478221b6fd905f20d43886d3aaa46e6f",
+    "docs/m4_interest_rate_risk.md": "028c2d64b3c5ad623a39fc6c67711b4eb1a77d21a51a222f35ce73fcc0858e0c",
+    "tests/test_risk.py": "78b62574f575d2fb25ffb6748fe9d0d16fb5dbec0f057ba10a69ef82c8b6ca16",
+    "src/fi_platform/market_risk/metrics.py": "368ef8d91638312b06de5c3ca479e96a594eef53795a7377c094531f32455f39",
+    "src/fi_platform/market_risk/models.py": "02905d9a0f0fea9e7089a5a34a4cd740997b1e2b41ca5cded684de3345cd6ae7",
+    "src/fi_platform/market_risk/backtest.py": "30d2ff5b0eaa26894c661123661e65337b3cfbfbbd90e8975578475b8a2568ac",
+    "src/fi_platform/market_risk/service.py": "cd4cee0cff0de0512cf7d814e12b2c079bc5b3ddef0ec3430bfc3dc74b1a32d0",
+    "docs/m5_market_risk.md": "c0e60f3a7bb2e1e206c9bf2ff46c248a8f4f3523d38f8673e62aad5c2c0948ed",
+    "tests/test_market_risk.py": "50d21d3c259c5462a6f806f8ab78f6f7c09293e3a54e7d25b1092155d6b87ac1",
+    "src/fi_platform/timeseries/diagnostics.py": "f7d5c112b5b9ad6c77806a85530d1a1d52e25990e713398c7b819cd493c72a1b",
+    "src/fi_platform/timeseries/regression.py": "21e1c6c97aef9183f743b7cd75043a287f6a0731300d6b8b4d1445cd5e8459cc",
+    "docs/m6_statistics_time_series.md": "70380d0edf216b14b45ee88adefc04b07a089fc7f6e50ebac9bf2e0d8c09af93",
+    "tests/test_timeseries.py": "2679993be43831cb7877c1bbe3d9098ff033ed1d6f54f34295a2f87d2e32af3a",
+    "src/fi_platform/timeseries/models.py": "d32e3821ed4ef015f26df6bded4f11b2c4b559a16c318c7151180a9a73e61974",
+    "src/fi_platform/timeseries/data.py": "04c8559268e7c6dc95b0587e15deb302cfaed6e35727d919414f68e20cdf3615",
+    "src/fi_platform/timeseries/evaluation.py": "ba2300fba669d37a2f6bca20edb4a1f5d5c15a2661dedba4257ecef107bd066a",
+    "src/fi_platform/timeseries/study.py": "1159e6444ca5c7341498acacdf2f459667d5bd67e10845dc612a5ba9680e46ad",
+    "src/fi_platform/ml/models.py": "6ee1e46f5afd967a4e71b43934e0958fd416a79bd6110751a59f6f2fd66a6da9",
+    "src/fi_platform/ml/study.py": "4f6daa14fb67f00cda046c02cdeb4e7dfc8ceb6556ad0a29f7744f289e2e0aac",
+    "docs/m7_machine_learning.md": "73974323bc35f00fd15f0a0289691c9dd7785ab3d2099a2d63701769097801b2",
+    "tests/test_ml.py": "0c664e3c3dcea09327c10aa5cd718cadec10c1417f7a4bd6fa0cf04f571e86ed",
+    "tests/test_feature_contract.py": "5afcf6d87b09f951ab270387de59523d77eb4e6109fa279c52e242084c7e5375",
+    "tests/test_validation.py": "4fdcc408a7c6a2a69eef5b6f58ecbca0273a95c30b8b4d4392ef1bfa7e9842c7",
+    "src/fi_platform/ml/unsupervised.py": "a0baa9146853f8cb4714690ce64945f7b636f0d249581dbd3c210f3132d1f8e1",
+    "src/fi_platform/validation/service.py": "37b088c6ce96dc694e7bd5f31a1b6aa3d80104678761aa6a1f0d47dc892ab92e",
+    "src/fi_platform/validation/reference.py": "bea49045c5f78a6ca8227cfccdfc3a20a92b07419e006005437ad32c8c806ba7",
+    "src/fi_platform/validation/governance.py": "56904ad0b17e56fbdaa3aba1fc0e924c68363f7abddebdc3eb093d418b242c8f",
+    "artifacts/remediation_v2/validation_request.json": "e3293f8166fcad311629edab8f2de0f37e940b729e4b7129c0a1b8c1677b7f6a",
+    "docs/m8_model_validation.md": "bb3727c5210ded3aab74c91d335cce3802d57c499ea648a5ac341fad3c4ad144",
+    "src/fi_platform/validation/monitoring.py": "70f5a836181a4cdeecec8d777e2204e5f7cd8293e27fa272580573f93a82783a",
+    "docs/templates/model_validation_report.md": "877400b280d5c80fd54b826f352151a40992d42de7d61aa62fb0356791fb392c",
+    "artifacts/remediation_v2/validation/validation_report.md": "f8440772150e13d56cf6f3490086ad3f0d1f46726b9276652512f245abb3635c",
+    "src/fi_platform/exceptions/detector.py": "540eb33832c0c9c67d39317f526a048382f36084817f3785f2601dce78699b80",
+    "src/fi_platform/exceptions/fixtures.py": "706694da904c6e08b0914b8af1f6b7d38a9f6801680ab1fa7c0f1aa0300a4015",
+    "docs/m9_exception_monitoring.md": "03a725445dca2d7ab79813c2fc9a02ad010334eafb1e4404af6b0e85ebe5a885",
+    "tests/test_exceptions.py": "4a55fba786a46d7905db66d93c877eb832dff1936c1ae681bc02354d685eeef6",
+    "src/fi_platform/exceptions/ledger.py": "74c35b3e1e0729aee38375b0c443ae2691ed2df74aa72ed9f7c9aabb0587fd13",
+    "src/fi_platform/exceptions/service.py": "85fae5a4da38ccbeccac600308f6124e1e837376645b74c85174f644a9ba7fa0",
+    "src/fi_platform/credit/scorecard.py": "f41c015ff52e6a57c3d918aa44adde734765fcb3346e56e7ee154e7d3619b55c",
+    "src/fi_platform/credit/metrics.py": "fb46aa7d92f5fd6bf563efb5832bc050b282550b572454aeec2747ea2e0d9c88",
+    "src/fi_platform/credit/migration.py": "18dd3a14fd4690cbb1b613329061011ae61fd7059561d042457e75a5156ec047",
+    "src/fi_platform/credit/service.py": "d7bf804a80dc0bd2a2efd5802fff679b0793b609c96c014e3868813c02716a89",
+    "docs/m10_credit_risk.md": "9d7e88995f6ea4da05d37924e8532c640b48373569a82569143e74342a61a88d",
+    "tests/test_credit.py": "9f47e695cc66cbde84cabadcfa3ab5c3d16c97795791c33f942ee3b53f9b962b",
+    "src/fi_platform/application/dashboard.py": "7c7e8f42ae9c62258886b3b504a0238675147d27d3da71c38af0e2c5b039a60f",
+    "src/fi_platform/application/api.py": "4d6efdd73d33e95c03e79a5b18eec5838c31e229bfa010d8dd0b038ed77d7f9a",
+    "src/fi_platform/application/service.py": "34d95ef85e6e7eaed7a1622ee4ed05c7b373cd1dff0496ba7006db8cd6f643ab",
+    "docs/application.md": "b905c9ef216dc588fd68bd999eedb104ea71b7e4be479d9ba80028ff49996c9a",
+    "tests/test_dashboard.py": "0461d23581f31a266f7dc6bdd32de7474cad286426ca7d75bb773ef097ec4b90",
+    "docs/architecture.md": "81af8bbf105e7f7049720958268635c18c86eb7cbddde3237eaac6f43c889ccf",
+    "pyproject.toml": "aa1468d7c01862da18ef1ef1ce593eea4fab53392570f1b7a5fe5d5a046b0fe3",
+    ".github/workflows/ci.yml": "9b55f3e16eca27bef201466daeabc9160713ae72417008851f119051aabee9f5",
+    "Dockerfile": "1ac5a574fac71268b66e4d29047221a11ffc57efd92c996e17ea01c3c4cde241",
+    "compose.app.yaml": "35a3fb65034a85636bff9138a1575443b8119c82437a5a3579ed8d8c018aa200",
+    "requirements-app-lock.txt": "a864384bd93f4289d063e8e18ea56e39b6a67b726fbe673b859fab0d77ec3830",
+    "docs/numerical_validation_register.md": "bb8bffb7bd0b816807c477a42c1db544753039531004046c9c39f03114499cc2",
+    "src/fi_platform/__init__.py": "7e7df684a17e5e41772e53fe6e91d9f7736b27d6eb905dce8c6023615812367f",
+    "README.md": "be93d8b68eb4b225bd56b90e7f853af680499c9f7a04569e347dd37c46b4fbd4"
+  },
+  "external_acceptance": [
+    {
+      "id": "OPS-01",
+      "requirement": "Actual GitHub schedule-triggered ingestion",
+      "status": "awaiting_observed_event",
+      "reason": "Configuration and workflow_dispatch are not schedule execution."
+    },
+    {
+      "id": "USER-01",
+      "requirement": "Owner independently understands and defends project",
+      "status": "requires_owner_demonstration",
+      "reason": "Worked walkthrough is supplied; human understanding cannot be certified by generated files."
+    }
+  ],
+  "meaning": "Mapped evidence exists and referenced tests actually passed. Not a weighted completion percentage, exhaustive proof, human signoff or production approval.",
+  "manifest_sha256": "a188bf822b1cb4256395a2be7275c693704e4bd5eb8aff64a5aeaa37a304c8c9",
+  "benchmarks": {
+    "m3": {
+      "sha256": "9dba5f446fb0fab51e9af04659a770d22fe8ad1c4d37608d4c9bf4260987b890",
+      "status": "passed"
+    },
+    "m4": {
+      "sha256": "447261fefe28ef599e72261a7edb9c7c8b33be8d78fede146b7d89ad87d3b1e1",
+      "status": "passed"
+    },
+    "m5": {
+      "sha256": "1b52c5741d616cac837a2bfaa756376e004ba96d440d2b5b272ff3e7b8d7981a",
+      "status": "passed"
+    },
+    "m6": {
+      "sha256": "ab8122dc2a2aedd0cfc3ffe8d0ae2df8aeb54e9ca30532e11c8c102b293979f1",
+      "status": "passed"
+    },
+    "m7": {
+      "sha256": "4928228c7fc18f214889d1dfb34cc54a5d04273e811a4280f84409612651edcf",
+      "status": "passed"
+    },
+    "m8": {
+      "sha256": "8c2144f94f9c9b50afd606a5db64d397434143b199c978dd596f8bead91230e9",
+      "status": "passed"
+    },
+    "m9": {
+      "sha256": "6f2b114756ff02be71576557fa4678f8e9181433748f4607b05b79a844da276f",
+      "status": "passed"
+    },
+    "m10": {
+      "sha256": "7caf7be9bebe43140f7cd6808b27a50fa67445d60d54c6242b2599cbafc992db",
+      "status": "passed"
+    },
+    "current_repaired_study": {
+      "sha256": "f270d051fd9ccdd4fe7ce3099c2bef04ba8de8f155841645249a71ad7c489cd6",
+      "status": "passed"
+    },
+    "sql": {
+      "sha256": "d0bd180dff3425aa98ee3a87bbd2bcb774140910398ffaa9c97249c49c31b7f3",
+      "status": "passed"
+    }
+  },
+  "checkout_sha": "b88ddbc61b0d46b2606469e8c8e589c7d4607e51",
+  "working_tree_dirty": true
+}

@@ -1,5 +1,7 @@
 # M7: machine learning for financial risk
 
+> Historical milestone methodology and results. All M1-M10 modules and the integrated application were subsequently implemented. For current original-scope acceptance, see [the evidence map](original_scope_acceptance.md). Current repaired ML/validation evidence is under `artifacts/remediation_v2/`; historical counts and future-work statements below describe the original milestone.
+
 Release 0.9.0 completes the original M7 research scope. It investigates all nine
 requested algorithm families and provides forecasting, anomaly detection,
 statistical market states, risk factors and model explanations on public data.

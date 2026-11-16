@@ -23,6 +23,14 @@ The FastAPI/Streamlit research application now connects all ten modules. Start a
 [technical report](docs/technical_report.md), [audit remediation/acceptance matrix](docs/remediation.md)
 and [interview walkthrough](docs/interview_guide.md).
 
+For completion against the **original master specification**, use the
+[requirement/evidence map](docs/original_scope_acceptance.md),
+[calculation-level validation register](docs/numerical_validation_register.md),
+[worked Hinglish walkthrough](docs/project_walkthrough_hinglish.md) and
+[latest closure report](docs/original_scope_closure_2026-11-16.md).
+CI verifies the map against actual executed tests and benchmark receipts;
+file presence alone is not treated as validation or production approval.
+
 ```text
 python -m pip install --require-hashes -r requirements-app-lock.txt
 python -m pip install --no-build-isolation --no-deps -e .
