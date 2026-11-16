@@ -1,5 +1,14 @@
 # Fixed Income Quantitative Risk & Model Validation Platform
 
+## Model-development upgrade: Phase 0
+
+The new stochastic-rate/derivatives upgrade has a
+[source-backed gap assessment](docs/upgrade_gap_assessment.md),
+[file-wise implementation plan](docs/upgrade_implementation_plan.md) and
+[learning curriculum](docs/model_development_learning_guide/README.md).
+Phase 0 is an audit and fresh baseline; the proposed new models are not yet
+implemented. Existing M1-M10 functionality and evidence remain preserved.
+
 ## Open the dashboard on GitHub
 
 [**Launch the private dashboard in GitHub Codespaces**](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1)

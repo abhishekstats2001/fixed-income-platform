@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "baseline_sha": "7bda31cd690f3c7341f9b2ec1373400275c4b27a",
+  "baseline_tracked_files": 820,
+  "unchanged_baseline_files": 818,
+  "intentional_existing_file_changes": [
+    ".gitattributes",
+    "README.md"
+  ],
+  "all_application_source_tests_config_sql_workflows_dependencies_and_archives_unchanged": true,
+  "gap_entries": 24,
+  "valid_local_document_links": 8,
+  "application_features_added": 0,
+  "limits": "Checks evidence preservation and document references; this does not certify planned mathematics or implement any upgrade models."
+}

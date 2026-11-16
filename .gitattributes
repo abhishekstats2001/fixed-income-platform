@@ -12,3 +12,4 @@ config/exceptions/** -text
 config/credit/** -text
 # The original specification checksum refers to the exact user-supplied bytes.
 docs/specification/original_master_specification.txt -text
+docs/specification/upgrade_master_engineering_prompt.txt -text

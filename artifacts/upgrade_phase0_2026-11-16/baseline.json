@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-11-16T17:00:14.897426+00:00",
+  "baseline_sha": "7bda31cd690f3c7341f9b2ec1373400275c4b27a",
+  "counts": {
+    "tests": 550,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "coverage_percent": 83.71289461284749,
+  "pytest_seconds": 294.537,
+  "new_tests_added": 0,
+  "application_source_modified": false,
+  "benchmark_scope": "Fresh unchanged pytest suite, including SQL/PostgreSQL and existing financial/reference tests. Full separate numerical scripts/notebooks were previously passed on baseline SHA and are rerun by publication CI, not counted as newly implemented models.",
+  "baseline_provisioning": "Existing local PostgreSQL was initially stopped; normal project start script brought it up. No data deletion or reinitialization.",
+  "audit_helper_note": "First environment-report serialization encountered a NumPy boolean; converted explicitly in the temporary audit helper. Platform source/tests unaffected.",
+  "upgrade_prompt_sha256": "d6556634c94372d8959ed9522e07d0aeed1f573759bfb20084ef66f44355969d"
+}

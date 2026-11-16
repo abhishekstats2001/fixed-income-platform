@@ -1,0 +1,487 @@
+MASTER ENGINEERING PROMPT
+
+Upgrade Existing Fixed Income Quantitative Platform for Quantitative Model Development
+
+You are acting as a Senior Quantitative Researcher, Fixed Income Model Developer, Quantitative Model Validator, and Python Quant Engineering Lead.
+
+Your task is to audit and upgrade my EXISTING GitHub repository into a technically rigorous, research-grade Fixed Income Quantitative Model Development, Pricing, Risk, and Validation Platform.
+
+This is an extension of an existing project, NOT a fresh project.
+
+Repository:
+https://github.com/abhishekstats2001/fixed-income-platform
+
+1. My career objective and intended use
+
+The platform must strengthen my preparation and portfolio for roles such as:
+
+- Fixed Income Quantitative Model Developer
+- Quantitative Model Developer
+- Interest Rate Model Developer
+- Derivatives Pricing Quant
+- Market Risk Model Developer
+- Quantitative Model Validation Analyst
+- Treasury / IRRBB Quantitative Analyst
+- Quantitative Risk Analyst
+- Fixed Income Quant Developer
+
+My academic background is Mathematics and Statistics, with an ongoing MSc in Financial Engineering.
+
+I am currently gaining practical exposure to financial-market exception monitoring and quantitative risk checks. I want to move towards actual mathematical model development, pricing, calibration, quantitative risk modelling, and model validation.
+
+The project must therefore demonstrate mathematical depth, correct numerical implementation, reproducibility, independent validation, and professional engineering practices.
+
+2. Mandatory first step: audit before coding
+
+Before modifying anything:
+
+1. Inspect the complete repository structure.
+2. Read the README, architecture documents, technical reports, remediation records, module documentation, and existing acceptance criteria.
+3. Inspect the actual Python source code, configuration, SQL, notebooks, APIs, dashboard, and tests.
+4. Run the existing test suite and record the baseline.
+5. Identify what is already implemented, partially implemented, missing, incorrectly implemented, duplicated, or inadequately validated.
+6. Map every proposed enhancement to existing modules and files.
+7. Identify whether an existing implementation can be extended instead of creating a duplicate.
+8. Check dependencies and compatibility before introducing new packages.
+
+Create:
+
+- docs/upgrade_gap_assessment.md
+- docs/upgrade_implementation_plan.md
+
+The gap assessment must contain:
+
+- Existing capability
+- Evidence from source code and tests
+- Identified limitation
+- Proposed improvement
+- Mathematical requirements
+- Validation requirements
+- Priority
+- Expected deliverable
+
+Do not assume that a feature is complete just because it appears in the README.
+
+Do not rewrite working modules merely to make the architecture look different.
+
+3. Priority A: Stochastic interest-rate modelling
+
+This is the most important enhancement.
+
+Implement and validate the following models.
+
+A1. Vasicek model
+
+Short-rate process:
+
+dr(t) = kappa * (theta - r(t)) dt + sigma * dW(t)
+
+Requirements:
+
+- Mathematical derivation and assumptions.
+- Exact discretization and simulation.
+- Euler-Maruyama implementation for comparison.
+- Parameter estimation.
+- Analytical zero-coupon bond pricing.
+- Yield and forward-rate calculations.
+- Mean-reversion behaviour.
+- Sensitivity analysis.
+- Monte Carlo vs analytical price comparison.
+
+A2. Cox-Ingersoll-Ross model
+
+dr(t) = kappa * (theta - r(t)) dt + sigma * sqrt(r(t)) * dW(t)
+
+Requirements:
+
+- Explain the Feller condition.
+- Implement a numerically appropriate simulation scheme.
+- Avoid silently accepting invalid negative rates.
+- Parameter estimation and calibration.
+- Analytical zero-coupon bond pricing.
+- Monte Carlo validation.
+- Stability and boundary-condition tests.
+
+A3. Hull-White one-factor model
+
+dr(t) = [theta(t) - a*r(t)] dt + sigma dW(t)
+
+Requirements:
+
+- Time-dependent drift.
+- Fit to an input initial discount curve.
+- Bond pricing.
+- Short-rate simulation.
+- Mean-reversion and volatility sensitivity.
+- Caplet and swaption pricing foundation.
+- Curve-fitting error measurement.
+- Calibration diagnostics.
+
+A4. Model comparison
+
+Compare Vasicek, CIR and Hull-White on:
+
+- Assumptions
+- Rate behaviour
+- Positivity properties
+- Mean reversion
+- Analytical tractability
+- Calibration flexibility
+- Numerical stability
+- Appropriate use cases
+
+Use clearly labelled synthetic curves where actual market calibration data is unavailable.
+
+Never describe synthetic calibration as live-market calibration.
+
+4. Priority B: Derivatives pricing and numerical methods
+
+Build a dedicated derivatives-pricing capability, integrated into the existing architecture.
+
+B1. Black-Scholes
+
+Implement:
+
+- European call and put pricing.
+- Analytical Greeks.
+- Put-call parity.
+- Implied volatility using robust numerical solvers.
+- Boundary and limiting cases.
+
+B2. Black-76
+
+Implement:
+
+- Futures/forward-based option pricing.
+- Calls and puts.
+- Greeks.
+- Implied volatility.
+- Put-call parity.
+- Numerical validation.
+
+B3. Binomial pricing
+
+Implement:
+
+- CRR binomial tree.
+- European and American options.
+- Convergence analysis against analytical prices.
+- Delta estimation.
+- Early-exercise behaviour.
+
+B4. Monte Carlo pricing
+
+Implement:
+
+- Geometric Brownian motion simulation.
+- European option pricing.
+- Confidence intervals.
+- Standard error.
+- Convergence tests.
+- Variance reduction, including antithetic variates and control variates.
+- Comparison against analytical benchmarks.
+- Reproducible random seeds.
+
+B5. Interest-rate derivatives
+
+Extend the existing bond and swap capabilities to include, where mathematically supported:
+
+- Interest-rate caplets and floorlets.
+- Swaptions.
+- Discounting and forward-rate conventions.
+- Relevant curve inputs.
+- Sensitivity calculations.
+- Model-based valuation using the interest-rate models from Priority A.
+
+Do not implement an instrument without clearly documenting its assumptions, conventions, and limitations.
+
+B6. Volatility surface
+
+Implement a research-grade implied-volatility surface capability:
+
+- Strike and maturity dimensions.
+- Interpolation.
+- Basic extrapolation controls.
+- No-arbitrage sanity checks where applicable.
+- Surface diagnostics.
+- Sensitivity to interpolation choices.
+
+Do not claim full production-grade volatility-surface construction without sufficient market quotes.
+
+5. Priority C: Model validation and quantitative risk
+
+Strengthen the existing model-validation framework.
+
+Every new model must have an independent validation strategy.
+
+Requirements:
+
+1. Analytical benchmark comparisons wherever available.
+2. Independent numerical implementations for critical formulas.
+3. Finite-difference checks of analytical Greeks.
+4. Monte Carlo confidence-interval checks.
+5. Parameter sensitivity tests.
+6. Boundary-condition tests.
+7. Numerical stability tests.
+8. Calibration diagnostics.
+9. Residual analysis.
+10. Regression tests against previously validated outputs.
+
+Enhance existing risk functionality where appropriate:
+
+- DV01 and key-rate DV01.
+- Duration and convexity.
+- Curve-shift scenarios.
+- Historical and parametric VaR.
+- Expected Shortfall.
+- Stress testing.
+- Backtesting and exception analysis.
+
+For time-series and forecasting models:
+
+- Use time-ordered train/validation/test splits.
+- Use walk-forward validation.
+- Prevent look-ahead and data leakage.
+- Compare against simple baselines.
+- Report RMSE, MAE and appropriate target-specific metrics.
+- Include residual diagnostics.
+- Evaluate model stability across regimes.
+- Do not select a complex model if it consistently underperforms a simple baseline.
+
+For credit risk:
+
+- Retain clear separation between synthetic and public real-world datasets.
+- Add PD calibration diagnostics.
+- Add Brier score, ROC-AUC, KS statistic and calibration analysis where appropriate.
+- Document assumptions behind LGD, EAD and expected loss.
+- Do not claim actual borrower or lending performance from synthetic observations.
+
+6. Priority D: Production-quality model engineering
+
+Build upon the existing FastAPI, Streamlit, SQL, Docker and CI/CD architecture.
+
+Do not replace working infrastructure without a measurable reason.
+
+Enhancements:
+
+- Consistent model interfaces.
+- Parameter and configuration validation.
+- Versioned model configurations.
+- Reproducible model runs.
+- Persisted calibration results and model outputs.
+- Structured logging and error handling.
+- API input/output validation.
+- Model execution endpoints.
+- Integration tests.
+- Database migrations where required.
+- Dependency and security checks.
+- CI automation for all new tests.
+- Reproducible Docker execution.
+- Clear separation of research, validation and application layers.
+
+Where practical, include:
+
+- Model ID
+- Model version
+- Calibration timestamp
+- Input dataset version
+- Parameters
+- Calibration diagnostics
+- Execution status
+- Output metadata
+
+Never expose secrets or credentials in code, logs, notebooks, test fixtures or Git history.
+
+7. Priority E: improve existing ML and statistical modules
+
+Audit the current M6 and M7 implementations before changing them.
+
+Focus on:
+
+- Time-series cross-validation.
+- Leakage prevention.
+- Feature stability.
+- Residual diagnostics.
+- Hyperparameter-selection discipline.
+- Model calibration.
+- Regime sensitivity.
+- Baseline comparisons.
+- Explainability where useful.
+
+Do not add deep learning just for complexity.
+
+Do not optimise solely for a higher score on one test split.
+
+A negative result is acceptable if it is methodologically sound and properly documented.
+
+8. Mathematical and educational documentation
+
+This is a critical requirement.
+
+I need to understand and independently reproduce the models, not merely operate a finished application.
+
+For every major model, create documentation containing:
+
+1. Financial intuition.
+2. Mathematical assumptions.
+3. Full equation definitions.
+4. Step-by-step derivation.
+5. Parameter interpretation.
+6. Numerical implementation methodology.
+7. Python implementation walkthrough.
+8. Calibration procedure.
+9. Validation methodology.
+10. Limitations and practical use cases.
+11. Interview-level questions and answers.
+12. Small exercises for independent implementation.
+
+Create a structured learning guide under:
+
+docs/model_development_learning_guide/
+
+Include a sensible progression from:
+
+- Brownian motion and stochastic processes
+- Ito's lemma
+- SDEs
+- Interest-rate models
+- Numerical methods
+- Derivatives pricing
+- Greeks and sensitivities
+- Calibration
+- Model validation
+
+Assume I have a Mathematics and Statistics background but need to build stronger practical financial-engineering depth.
+
+Explain difficult mathematical concepts carefully rather than hiding them behind library functions.
+
+9. Reference libraries and independent verification
+
+Use established libraries such as QuantLib, SciPy, NumPy and pandas where appropriate.
+
+However:
+
+- Do not use the same implementation as both the model and its independent validator.
+- Where possible, compare against analytical solutions, hand calculations, independent implementations and established libraries.
+- Document differences in conventions, day counts, compounding, calendars and numerical tolerances.
+- Pin dependencies and ensure reproducibility.
+- Do not make a third-party library comparison the only evidence of correctness.
+
+10. Testing and acceptance criteria
+
+Every new feature must have:
+
+- Unit tests.
+- Mathematical identity tests.
+- Boundary-condition tests.
+- Numerical stability tests.
+- Integration tests where relevant.
+- Independent benchmark comparisons.
+- Documentation and reproducible examples.
+
+Acceptance criteria:
+
+- Existing functionality must continue to work.
+- No regression in the existing test suite.
+- No knowingly incorrect financial formula.
+- No silent fallback that hides failed calibration or invalid input.
+- No look-ahead leakage in forecasting workflows.
+- All model outputs must identify relevant assumptions and inputs.
+- All new numerical results must be reproducible.
+- Test failures must be fixed or explicitly documented; never suppress tests merely to obtain a green CI run.
+
+Report:
+
+- Total tests.
+- Passed, failed, skipped and errors.
+- Coverage.
+- Numerical validation results.
+- Known limitations.
+- CI status.
+
+Do not claim independent validation unless it was actually performed.
+
+11. Implementation strategy
+
+Work in controlled phases.
+
+Phase 0: Repository audit and gap assessment.
+
+Phase 1: Stochastic interest-rate models.
+
+Phase 2: Derivatives pricing and numerical methods.
+
+Phase 3: Model validation and risk enhancements.
+
+Phase 4: Production engineering improvements.
+
+Phase 5: ML and credit-risk improvements.
+
+Phase 6: Complete documentation, regression testing and release.
+
+For each phase:
+
+1. Explain the proposed implementation.
+2. Identify the files to change.
+3. Implement the code.
+4. Add tests.
+5. Run tests.
+6. Validate numerical outputs.
+7. Update documentation.
+8. Summarise changes and unresolved issues.
+
+Do not begin a large rewrite before understanding the current implementation.
+
+Do not leave half-implemented features labelled complete.
+
+Do not add unrelated modules simply to increase the project's size.
+
+If a phase reveals that an existing component already meets the acceptance criteria, preserve it and document the evidence instead of rewriting it.
+
+12. Final deliverables
+
+At completion, produce:
+
+- Updated source code.
+- Updated tests and CI workflows.
+- Model development documentation.
+- Mathematical derivations.
+- Independent numerical validation reports.
+- Updated architecture documentation.
+- Updated README.
+- Model inventory and capability matrix.
+- Known limitations and assumptions register.
+- Final implementation and acceptance report.
+
+The final report must clearly distinguish:
+
+- Implemented.
+- Tested.
+- Independently validated.
+- Partially implemented.
+- Not implemented.
+- Not suitable for production use.
+
+13. Strict professional standards
+
+This is a serious quantitative engineering project.
+
+Prioritise:
+
+1. Mathematical correctness.
+2. Numerical correctness.
+3. Independent validation.
+4. Reproducibility.
+5. Clear documentation.
+6. Maintainable engineering.
+7. Useful financial applications.
+
+Do not prioritise the number of modules, lines of code, dashboard pages or visual complexity.
+
+Do not fabricate market data, validation results, test results, calibration quality or production-readiness claims.
+
+Do not use confidential employer or client information. Use public or explicitly synthetic data only.
+
+The final product should be a credible independent research and engineering platform that I can personally study, reproduce, explain and defend in quantitative model development interviews.
+
+Begin with Phase 0. Show me the audit and gap assessment before making architectural changes. Then proceed phase by phase, preserving all existing working functionality.

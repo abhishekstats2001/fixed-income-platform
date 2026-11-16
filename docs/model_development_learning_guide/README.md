@@ -1,0 +1,35 @@
+# Model-development learning guide: curriculum
+
+**Phase 0 status: curriculum designed; new model chapters are not yet delivered.**
+This directory will grow alongside the implementation, with executed examples and
+worked derivations. The existing [Hinglish platform walkthrough](../project_walkthrough_hinglish.md)
+and [interview guide](../interview_guide.md) remain the guide to the current M1-M10
+application. They do not claim to teach newly unimplemented models.
+
+| Order | Topic / planned chapter | What the learner must be able to do | Delivery phase |
+|---|---|---|---|
+| 1 | Brownian motion and probability measures | Simulate increments, explain scaling/filtration and distinguish physical estimates from pricing assumptions | 1 |
+| 2 | Ito's lemma and SDEs | Apply Ito to a stated function, identify drift/diffusion and explain why ordinary chain rules are insufficient | 1 |
+| 3 | Vasicek | Derive OU moments and affine bond price; implement transitions/Euler, estimate parameters and reconcile MC discounting | 1 |
+| 4 | CIR | Explain positivity/boundary regimes, transition law, likelihood and bond pricing; diagnose invalid simulations | 1 |
+| 5 | Hull-White | Derive the curve-fitting shift, separate curve fit from volatility calibration and explain supported curve smoothness | 1 |
+| 6 | Numerical pricing and Black formulas | Derive discounted payoffs, Black-Scholes/Black-76, parity, Greeks and robust implied-volatility inversion | 2 |
+| 7 | Trees and Monte Carlo | Implement backward induction, early exercise, SE/CI, antithetic/control estimators and convergence studies | 2 |
+| 8 | Rate options and volatility surfaces | Trace fixing/expiry/payment dates, transform payoffs, explain interpolation and sanity-check limitations | 2 |
+| 9 | Calibration and model validation | Distinguish estimation, curve fit, price fit, identifiability and independent numerical challenge; interpret residuals | 1-3 |
+| 10 | Risk and engineering | Trace model inputs through Greeks, portfolio repricing, persisted run metadata, API and dashboard | 3-4 |
+| 11 | Temporal ML/credit evaluation | Build leakage-free walk-forward folds, defend baseline choices and separate ranking from PD calibration | 5 |
+| 12 | Interview demonstration | Reproduce a small model from scratch, defend assumptions and show both successful checks and limitations | 6 |
+
+Each major model chapter will have: financial intuition; assumptions; full
+notation/equations; derivation; parameter interpretation; numerical method; Python
+walkthrough; calibration; validation; limitations/use cases; interview questions
+with answers; and exercises with small reference calculations.
+
+Exercises must include independent work, not only copying library calls. Saved
+outputs identify seeds, configurations, inputs and versions. A diagram or simulation
+plot is an aid to understanding, not evidence of correct pricing by itself.
+
+The implementation order and acceptance requirements are in the
+[upgrade plan](../upgrade_implementation_plan.md). Personal understanding is assessed
+by performing/explaining exercises, not certified by a generated file or test count.

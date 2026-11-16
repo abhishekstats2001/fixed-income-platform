@@ -1,0 +1,42 @@
+{
+  "python": "3.12.15",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "QuantLib": "1.44",
+    "statsmodels": "0.15.0",
+    "arch": "8.0.0",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "SQLAlchemy": "2.0.57",
+    "psycopg": "3.3.9",
+    "fastapi": "0.163.1",
+    "pydantic": "2.14.3",
+    "streamlit": "1.67.0",
+    "pytest": "9.2.0"
+  },
+  "capability_probes": {
+    "numpy_generator_noncentral_chisquare": true,
+    "scipy_ncx2_logpdf": true,
+    "scipy_brentq": true,
+    "scipy_least_squares": true,
+    "quantlib_vasicek_reference": 0.9695220987138385,
+    "quantlib_cir_reference": 0.9695075549249236,
+    "quantlib_hullwhite_reference": 0.9704455335478314,
+    "quantlib_black_reference": 7.72660043174363,
+    "additional_reference_symbols": {
+      "BlackCalculator": true,
+      "VanillaOption": true,
+      "BinomialVanillaEngine": true,
+      "AnalyticEuropeanEngine": true,
+      "JamshidianSwaptionEngine": true,
+      "AnalyticCapFloorEngine": true,
+      "SwaptionHelper": true,
+      "CapHelper": true
+    }
+  },
+  "classification": "Installed dependency capability smoke tests, not implementations of the new requested platform models. No dependency changes made."
+}
