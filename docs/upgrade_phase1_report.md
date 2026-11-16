@@ -122,7 +122,10 @@ depend on grid, machine and numerical library; no universal speed claim is made.
 
 - Development found a QuantLib Python binding argument mismatch and a notebook
   label-string syntax error; both were corrected and the relevant executions
-  passed. A curve-knot derivative comparison needed a smaller finite-difference
+  passed. The first hosted notebook run also exposed reliance on the local editable
+  package installation; its bootstrap now explicitly locates the repository `src`
+  directory, matching the existing notebooks, so a fresh checkout is supported.
+  A curve-knot derivative comparison needed a smaller finite-difference
   step because spline smoothness changes the truncation behaviour at knots.
 - Vasicek local optimization can terminate successfully at an unacceptable fit.
   This is retained as a negative test and rejected by residual acceptance; it is
