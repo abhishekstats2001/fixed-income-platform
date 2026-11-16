@@ -1,0 +1,12 @@
+{
+  "history": {
+    "csv": "../../artifacts/history_audit/history_observations.csv",
+    "sha256": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5",
+    "calendar_dir": "../../artifacts/history_audit/reference_observed_dates"
+  },
+  "study_start": "2011-01-03",
+  "train_end": "2022-12-30",
+  "validation_end": "2023-12-29",
+  "test_end": "2025-12-31",
+  "feature_contract": "bp-8dp-v2"
+}

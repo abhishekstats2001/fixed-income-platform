@@ -1,0 +1,5 @@
+model_id,pretest_in_sample_metric,test_metric,test_relative_gap,original_train_metric,validation_metric,gap_alert,interpretation
+M7-MEAN-LGB7,5.075474977705684,5.450922288439757,0.07397284242031454,4.850597506260827,7.4988459297683585,False,Generalization gap can reflect regime changes as well as overfit; QLIKE ratios are unit-dependent diagnostics.
+M7-MEAN-OLS,5.2563632045656385,5.324693212993357,0.012999483819605029,5.031459301092007,7.449513536112523,False,Generalization gap can reflect regime changes as well as overfit; QLIKE ratios are unit-dependent diagnostics.
+M7-DIRECTION-LOGIT,0.6864188730409088,0.6942044971405633,0.011342380586307987,0.6860321264038286,0.691500622147202,False,Generalization gap can reflect regime changes as well as overfit; QLIKE ratios are unit-dependent diagnostics.
+M7-VARIANCE-OLS,4.223905566319107,4.3586699098817245,0.031905150682631556,4.166878592878636,5.031565978298855,False,Generalization gap can reflect regime changes as well as overfit; QLIKE ratios are unit-dependent diagnostics.

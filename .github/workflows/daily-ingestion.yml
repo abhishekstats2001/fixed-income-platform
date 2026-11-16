@@ -18,16 +18,16 @@ jobs:
       contents: write
     steps:
       - name: Check out project code
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           path: code
           persist-credentials: false
       - name: Restore durable operation history
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: operations-data
           path: state
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.12'
           cache: pip
@@ -46,7 +46,7 @@ jobs:
         run: python code/scripts/publish_cloud_state.py --state-dir state
       - name: Upload recoverable run package
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: treasury-run-${{ github.run_id }}-${{ github.run_attempt }}
           path: code/.tmp/cloud-run/

@@ -35,7 +35,7 @@ def segment(training, evaluation, stage):
     garch, garch_meta = fit_garch(y); record('variance','GARCH11_normal',predict_garch(garch,y,future))
     for category in METRICS:
         for name in SPECS:
-            model = fit_model(name,category,x,y)
+            model = fit_model(name,category,x,y,feature_contract=training.feature_contract)
             values = predict(model,category,evaluation.features)
             record(category,name,values,predict(model,category,x))
             fitted[category,name] = model

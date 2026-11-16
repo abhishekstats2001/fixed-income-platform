@@ -10,7 +10,7 @@ from fi_platform.timeseries.models import variance_baseline
 from fi_platform.timeseries.diagnostics import dependence,hac_mean_test
 from fi_platform.timeseries.service import write_csv
 from fi_platform.pricing.service import fields
-from .reference import (qr_fit,newton_logit,reference_predict,tree_predict,feature_reference,
+from .reference import (qr_fit,newton_logit,reference_predict,tree_predict,xgboost_predict,feature_reference,
                         chronology,metric,loss_values)
 from .monitoring import validate_thresholds,surveillance,month_ends,residual
 from .governance import validate_cards,finding,decision,render_report
@@ -42,7 +42,7 @@ def replay(data,train,reference,test,cards,frozen,thresholds):
                     **{k:v for k,v in result.items() if k not in ('data_drift','conditional_moment_effects')}}
             for d in result['data_drift']:drift_rows.append({'model_id':mid,'as_of':str(asof),**d})
             try:
-                shadow=fit_model(name,kind,data.features[idx],data.changes[idx])
+                shadow=fit_model(name,kind,data.features[idx],data.changes[idx],feature_contract=data.feature_contract)
                 if name=='linear':
                     a=coefficients_at_anchor(model,center,scale);b=coefficients_at_anchor(shadow,center,scale)
                     shift=float(np.linalg.norm(b-a)/max(np.linalg.norm(a),1e-8))
@@ -78,7 +78,7 @@ def validation_request(request,base=Path('.')):
         error=float(error)
         if not np.isfinite(error):raise ValueError('Nonfinite validation comparison')
         checks.append({'model_id':model,'check':name,'error':error,'tolerance':tolerance,'status':'pass' if error<=tolerance else 'fail'})
-    reference_features,reference_targets=feature_reference(panel,data.source_indices)
+    reference_features,reference_targets=feature_reference(panel,data.source_indices,dev.get('feature_contract','raw-v1'))
     check('separate_feature_builder',np.max(np.abs(reference_features-data.features)),1e-8)
     check('separate_target_builder',np.max(np.abs(reference_targets-data.changes)),1e-8)
     temporal=chronology(evidence['validation']['predictions']+evidence['test']['predictions'])
@@ -87,12 +87,12 @@ def validation_request(request,base=Path('.')):
               'variance':variance_baseline(refit.changes,test.changes,'rolling',60)}
     for card in cards:
         mid,kind,name=card['model_id'],card['category'],card['estimator']
-        if kind not in ('mean','direction','variance') or not (name=='linear' or (name=='lightgbm_l7' and kind=='mean')):
+        if kind not in ('mean','direction','variance') or not (name=='linear' or (name in ('lightgbm_l7','xgboost_d2','xgboost_d3') and kind=='mean')):
             raise ValueError('No independent reference adapter for requested card')
         if card['role']=='selected' and evidence['selection'][kind]['model']!=name:raise ValueError('Card changes frozen development selection')
         if card['role'] not in ('selected','challenger'):raise ValueError('Unknown card role')
-        model=fit_model(name,kind,refit.features,refit.changes)
-        frozen[mid]=fit_model(name,kind,train.features,train.changes)
+        model=fit_model(name,kind,refit.features,refit.changes,feature_contract=data.feature_contract)
+        frozen[mid]=fit_model(name,kind,train.features,train.changes,feature_contract=data.feature_contract)
         p=predict(model,kind,test.features)
         saved=[r for r in evidence['test']['predictions'] if r['category']==kind and r['model']==name]
         if [r['target_date'] for r in saved]!=list(map(str,test.dates)):raise ValueError('Saved prediction dates mismatch')
@@ -107,13 +107,17 @@ def validation_request(request,base=Path('.')):
                                'features':['intercept']+list(data.feature_names),'coefficients':reference['beta'].tolist(),
                                'interpretation':'Log-odds for direction; bp for mean; bp^2 before flooring for variance. Associations, not causal effects.'}
         else:
-            dump=model.booster_.dump_model();independent=tree_predict(dump,test.features);fits[mid]={'tree_dump':dump,'reference_kind':'separate JSON numeric-tree traversal on identical input bytes'}
-            rebuilt=tree_predict(dump,reference_features[masks['test']]);difference=np.abs(rebuilt-independent)
+            is_xgb=name.startswith('xgboost')
+            dump=json.loads(model.get_booster().save_raw(raw_format='json')) if is_xgb else model.booster_.dump_model()
+            dump['fi_feature_contract']=data.feature_contract
+            traverse=xgboost_predict if is_xgb else tree_predict
+            independent=traverse(dump,test.features);fits[mid]={'tree_dump':dump,'reference_kind':'separate JSON numeric-tree traversal with versioned feature precision'}
+            rebuilt=traverse(dump,reference_features[masks['test']]);difference=np.abs(rebuilt-independent)
             roundoff.append({'model_id':mid,'max_feature_difference':float(np.max(np.abs(reference_features[masks['test']]-test.features))),
                              'max_prediction_difference_bp':float(difference.max()),'affected_predictions':int(np.sum(difference>1e-8)),
                              'interpretation':'Equivalent feature arithmetic can fall on opposite sides of discrete split thresholds. Same-input traversal verification is separate from feature arithmetic robustness.'})
             if difference.max()>1e-5:findings.append(finding(mid,'floating_point_boundary','medium','Equivalent feature arithmetic changes predictions near numerical tree split boundaries.','report.json: roundoff_sensitivity','Version and preserve feature arithmetic; review boundary robustness before live use. No tolerance widening or automatic rounding is applied.'))
-            importance=model.booster_.feature_importance(importance_type='gain')
+            importance=model.feature_importances_ if is_xgb else model.booster_.feature_importance(importance_type='gain')
             explanations[mid]={'type':'split gain','features':list(data.feature_names),'gain':importance.tolist(),
                                'interpretation':'Tree split importance is model-specific and biased by correlated predictors; not causal.'}
         check('independent_prediction',np.max(np.abs(p-independent)),1e-5,mid)

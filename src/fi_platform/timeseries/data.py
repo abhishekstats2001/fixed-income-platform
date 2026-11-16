@@ -5,6 +5,22 @@ import numpy as np
 from fi_platform.market_risk.metrics import integer
 
 FEATURE_NAMES=('last_change_bp','change_lag2_bp','change_lag5_bp','level_10y_bp','slope_10y_2y_bp','past_20_std_bp')
+FEATURE_CONTRACTS = ('raw-v1', 'bp-8dp-v2')
+
+
+def canonical_features(values, contract='bp-8dp-v2'):
+    """Versioned basis-point feature precision, applied before fit AND inference.
+
+    Eight decimals in bp is far below the public quote resolution. This removes
+    measured arithmetic noise, not genuine changes or all possible split edges.
+    Historical raw-v1 studies remain reproducible and explicitly restricted.
+    """
+    if contract not in FEATURE_CONTRACTS:
+        raise ValueError('Unknown feature contract')
+    values = np.asarray(values, dtype=float)
+    if values.ndim != 2 or not np.isfinite(values).all():
+        raise ValueError('Finite feature matrix required')
+    return np.around(values, 8) if contract == 'bp-8dp-v2' else values.copy()
 
 
 @dataclass(frozen=True)
@@ -16,15 +32,16 @@ class ForecastData:
     levels: np.ndarray
     source_indices: np.ndarray
     feature_names: tuple = FEATURE_NAMES
+    feature_contract: str = 'raw-v1'
 
     def subset(self,mask):
         mask=np.asarray(mask)
         if mask.shape!=(len(self.dates),) or mask.dtype!=np.bool_:raise ValueError('Invalid date mask')
         return ForecastData(tuple(d for d,k in zip(self.dates,mask) if k),tuple(d for d,k in zip(self.origin_dates,mask) if k),
-            self.features[mask],self.changes[mask],self.levels[mask],self.source_indices[mask],self.feature_names)
+            self.features[mask],self.changes[mask],self.levels[mask],self.source_indices[mask],self.feature_names,self.feature_contract)
 
 
-def make_features(panel,start,end):
+def make_features(panel,start,end,feature_contract='raw-v1'):
     if not start<=end:raise ValueError('Study dates must be ordered')
     keys=list(panel.keys)
     if 10. not in keys or 2. not in keys:raise ValueError('Study requires 10Y and 2Y observations')
@@ -42,7 +59,7 @@ def make_features(panel,start,end):
         dates.append(d);origins.append(panel.dates[i-1]);indices.append(i)
     if missing:raise ValueError(f'Study crosses insufficient/missing feature or target history: {missing[:5]}; no filling or gap compression')
     if len(dates)<40:raise ValueError('Study requires at least 40 target observations')
-    return ForecastData(tuple(dates),tuple(origins),np.asarray(x),np.asarray(y),np.asarray(levels),np.asarray(indices))
+    return ForecastData(tuple(dates),tuple(origins),canonical_features(x,feature_contract),np.asarray(y),np.asarray(levels),np.asarray(indices),feature_contract=feature_contract)
 
 
 def split_masks(data,train_end,validation_end,test_end):

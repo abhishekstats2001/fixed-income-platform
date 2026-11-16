@@ -10,6 +10,7 @@ from sklearn.preprocessing import StandardScaler
 from xgboost import XGBRegressor, XGBClassifier, DMatrix
 from lightgbm import LGBMRegressor, LGBMClassifier
 from fi_platform.timeseries.evaluation import mean_scores, classification_scores, variance_scores
+from fi_platform.timeseries.data import canonical_features
 
 SEED = 20261116
 VARIANCE_FLOOR = 0.01  # bp squared, declared before evaluating models
@@ -45,7 +46,7 @@ def estimator(name, category, seed=SEED):
                deterministic=True, force_col_wise=True, verbosity=-1)
 
 
-def fit_model(name, category, x, changes, seed=SEED):
+def fit_model(name, category, x, changes, seed=SEED, feature_contract='raw-v1'):
     x = np.asarray(x, dtype=float); y = np.asarray(changes, dtype=float)
     if x.ndim != 2 or len(x) < 100 or y.shape != (len(x),) or not np.isfinite(x).all() or not np.isfinite(y).all():
         raise ValueError('Need finite aligned training data and >=100 observations')
@@ -53,6 +54,8 @@ def fit_model(name, category, x, changes, seed=SEED):
     if category == 'direction' and len(np.unique(target)) != 2:
         raise ValueError('Direction training needs both classes')
     model = estimator(name, category, seed)
+    x = canonical_features(x, feature_contract)
+    model.fi_feature_contract_ = feature_contract
     with warnings.catch_warnings():
         warnings.simplefilter('error', ConvergenceWarning)
         model.fit(x, target)
@@ -62,6 +65,7 @@ def fit_model(name, category, x, changes, seed=SEED):
 def predict(model, category, x):
     x = np.asarray(x, dtype=float)
     if x.ndim != 2 or not np.isfinite(x).all(): raise ValueError('Finite prediction matrix required')
+    x = canonical_features(x, getattr(model,'fi_feature_contract_','raw-v1'))
     # Native LightGBM prediction avoids sklearn feature-name warnings on arrays.
     if isinstance(model, (LGBMClassifier, LGBMRegressor)):
         values = np.asarray(model.booster_.predict(x))

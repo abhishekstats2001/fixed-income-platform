@@ -1,8 +1,28 @@
 # Fixed Income Quantitative Risk & Model Validation Platform
 
+## Current application — release 0.13.0
+
+The FastAPI/Streamlit research application now connects all ten modules. Start at
+[application setup and API contracts](docs/application.md), [as-built architecture](docs/architecture.md),
+[technical report](docs/technical_report.md), [audit remediation/acceptance matrix](docs/remediation.md)
+and [interview walkthrough](docs/interview_guide.md).
+
+```text
+python -m pip install --require-hashes -r requirements-app-lock.txt
+python -m pip install --no-build-isolation --no-deps -e .
+python scripts/start_platform.py
+```
+
+Open http://127.0.0.1:8501. The application displays research-only approval status,
+selected data provenance, curve rejections and model limitations. The measured
+LightGBM arithmetic issue is repaired by a versioned feature contract; the new
+validation-selected mean model is XGBoost, with a separate exported-tree reference.
+Neither arithmetic success nor a dashboard establishes forecasting alpha or live
+approval. Historical M1–M10 notebooks/reports below remain preserved evidence.
+
 ## Start here: visible results and Jupyter walkthrough
 
-**M10 credit-risk research is complete. All ten original research modules are implemented; final application/API integration remains.**
+**All ten research modules and the application/API integration are implemented within their documented research scope. External validation and production approval are not established.**
 Open the [M10 notebook](notebooks/09_M10_Credit_Risk_Walkthrough.ipynb) or
 [HTML reading copy](notebooks/09_M10_Credit_Risk_Walkthrough.html): PD/LGD/EAD,
 expected loss, an additive logistic scorecard, classification, ROC/PR/calibration,

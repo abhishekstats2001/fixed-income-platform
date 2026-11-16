@@ -1,0 +1,11 @@
+.git
+.venv
+.runtime
+.tmp
+.test-tmp
+__pycache__
+.env
+*.pem
+*.key
+docs/deliveries
+notebooks

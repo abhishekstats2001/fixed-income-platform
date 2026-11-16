@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "checks": [
+    "authenticated HTTP",
+    "selected data",
+    "bond price",
+    "rejected curve",
+    "review authentication",
+    "durable synthetic investigation",
+    "validation restriction",
+    "dashboard health"
+  ],
+  "timings": [
+    {
+      "route": "/health",
+      "seconds": 0.060367099998984486
+    },
+    {
+      "route": "/v1/catalog",
+      "seconds": 0.06478700001025572
+    },
+    {
+      "route": "/v1/examples/fixed-bond",
+      "seconds": 0.027453099988633767
+    },
+    {
+      "route": "/v1/pricing",
+      "seconds": 0.05069149998598732
+    },
+    {
+      "route": "/v1/curves/2022-12-30?method=linear",
+      "seconds": 0.006176499999128282
+    },
+    {
+      "route": "/v1/exceptions",
+      "seconds": 1.0520315000030678
+    },
+    {
+      "route": "/v1/exceptions/00f6b3d9f014263c53b2f166897f85ebd05ef28842c2b7085cff2e791a84b2f1/review",
+      "seconds": 0.05934550001984462
+    },
+    {
+      "route": "/v1/exceptions/00f6b3d9f014263c53b2f166897f85ebd05ef28842c2b7085cff2e791a84b2f1/review",
+      "seconds": 0.08709610000369139
+    },
+    {
+      "route": "/v1/reports/validation",
+      "seconds": 0.14674950001062825
+    }
+  ],
+  "limitations": "Single-user acceptance and measured request timings; no load/HA certification."
+}

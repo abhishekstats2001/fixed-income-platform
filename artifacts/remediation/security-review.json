@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "reachable_blobs": 767,
+  "bytes_scanned": 114549254,
+  "nested_zip_entries": 73,
+  "patterns": [
+    "github_token",
+    "private_key",
+    "aws_key"
+  ],
+  "findings": [],
+  "limits": "Pattern-based scan, one ZIP level. No credential-validity check, entropy scan or security certification."
+}

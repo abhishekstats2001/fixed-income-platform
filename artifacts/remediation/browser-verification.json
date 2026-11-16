@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "browser": "Microsoft Edge headless",
+  "checks": [
+    "React/Streamlit render",
+    "selected observation count",
+    "research status",
+    "module table"
+  ],
+  "screenshot": "dashboard_overview.png",
+  "limitations": "Overview rendering only; per-page interactions separately covered by AppTest."
+}

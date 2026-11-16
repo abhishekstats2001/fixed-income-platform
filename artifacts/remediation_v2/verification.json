@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-11-16T08:10:54.691762+00:00",
+  "arithmetic_comparison": [
+    {
+      "feature_contract": "raw-v1",
+      "max_feature_difference": 5.639932965095795e-14,
+      "max_prediction_difference_bp": 0.8795221333539226,
+      "affected_predictions": 61,
+      "reference_tree_max_error": 0.0
+    },
+    {
+      "feature_contract": "bp-8dp-v2",
+      "max_feature_difference": 0.0,
+      "max_prediction_difference_bp": 0.0,
+      "affected_predictions": 0,
+      "reference_tree_max_error": 0.0
+    }
+  ],
+  "feature_contract": "bp-8dp-v2",
+  "m7_selected_results": [
+    {
+      "category": "mean",
+      "model": "xgboost_d3",
+      "metric": "rmse_bp",
+      "validation_score": 7.420895901905975,
+      "selection_date": "2023-12-29",
+      "test_score": 5.456111453640613,
+      "baseline": "zero_change",
+      "baseline_test_score": 5.338257579770384
+    },
+    {
+      "category": "direction",
+      "model": "linear",
+      "metric": "log_loss",
+      "validation_score": 0.691500622147202,
+      "selection_date": "2023-12-29",
+      "test_score": 0.6942044971405633,
+      "baseline": "training_up_rate",
+      "baseline_test_score": 0.6903577068986502
+    },
+    {
+      "category": "variance",
+      "model": "linear",
+      "metric": "qlike",
+      "validation_score": 5.031565978298855,
+      "selection_date": "2023-12-29",
+      "test_score": 4.3586699098817245,
+      "baseline": "rolling60",
+      "baseline_test_score": 4.327103650720661
+    }
+  ],
+  "m8_checks": 18,
+  "m8_decision": {
+    "technical_checks": "passed",
+    "research_disposition": "research_only_with_restrictions",
+    "material_findings": 7,
+    "live_approved": false,
+    "organizational_independence": "not_established",
+    "reason": "Separate reference code provides technical challenge. The same project/developer supplies both roles; no external independent validator or human approval is claimed."
+  },
+  "protected_inputs_unchanged": true,
+  "protected_sha256": {
+    "data/history/demo.db": "30616b6a6090350eaa2ef4735579d4ad60447a14fb8c6588aa9d99f34921fa7a",
+    "artifacts/history_audit/history_observations.csv": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5",
+    "artifacts/m7_ml/study/report.json": "52d5a6f0a1fa785b362668f0ba666b8f16f1660d2a6ced322440504a835a7692",
+    "artifacts/m8_validation/study/report.json": "fe26ce8e4578f86cd1a5beb164d11c5711f94e6ea99f81c72a78fbff7314a4ad",
+    "data/credit/synthetic_loans.csv": "b5d6b3de1593df115ada6ec76c978130d757e55aa5fbaddb6abd3d63a2733251",
+    "artifacts/m9_exceptions/study/investigations.db": "398e65b23c2bed8cc87afef20a8882a41542287f245febe4365e65d15f068ffe"
+  },
+  "limitations": [
+    "Fix applies to the measured arithmetic defect, not every possible rounding boundary.",
+    "Results remain retrospective research, not untouched holdout or live approval.",
+    "Historical raw-v1 artifacts are deliberately preserved and superseded for current application use."
+  ]
+}

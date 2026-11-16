@@ -85,7 +85,7 @@ integration is the next phase.
 | M9 presentation | Twelve executed code cells, eight figures, HTML, policy sensitivity, CSV/JSON evidence and SQLite ledger; CLI updates with fresh snapshot export |
 | M10 credit extension (original module 10) | Complete research extension: PD/LGD/EAD/EL, logistic scorecard, classification, migration, discrimination, calibration and 24 monthly backtests on synthetic data |
 | M10 presentation | Fourteen executed code cells, ten figures, HTML, portable scorecard/bin points, validation report and full CSV/JSON evidence; no lending approval |
-| API/dashboard/final packaging | Module-specific source package delivered; application UI/API pending |
+| API/dashboard/final packaging | Implemented in release 0.13.0: FastAPI, eleven-page Streamlit workstation, application container, API/UI/HTTP tests and final documentation; see docs/remediation.md for execution evidence and external conditions |
 
 Current M10 evidence is in `artifacts/m10_credit/` and `docs/m10_credit_risk.md`.
 The cumulative suite passes 481 tests, zero skipped (48 new M10 cases), including
@@ -100,7 +100,7 @@ Cloud setup, data recovery and cutover evidence are documented in
 The 111-test M1/M2 reports in `artifacts/completion/` remain historical evidence.
 The workflow also includes a separate Docker Compose integration job; current
 run status is linked in `docs/github_setup_2026-11-15.md`. Docker/WSL remains
-uninstalled locally. All ten research modules are implemented; the unified application/API and final integration phase are not yet complete.
+uninstalled locally. All ten research modules and the unified application/API are now implemented; current integration evidence and unresolved external validation conditions are in docs/remediation.md. Earlier test counts above refer to their historical milestones.
 
 The data and numerical layers remain separate. The
 database service supplies versioned inputs; numerical functions have no database

@@ -6,6 +6,8 @@ from sqlalchemy import (MetaData,Table,Column,String,Integer,Text,Boolean,Foreig
 from .detector import canonical,digest
 
 metadata=MetaData()
+schema_versions=Table('exception_schema_versions',metadata,
+                      Column('version',Integer,primary_key=True),Column('applied_at',String(40),nullable=False))
 batches=Table('exception_batches',metadata,Column('batch_id',String(64),primary_key=True),
               Column('manifest_json',Text,nullable=False),Column('created_at',String(40),nullable=False))
 cases=Table('exception_cases',metadata,Column('case_id',String(64),primary_key=True),
@@ -25,6 +27,16 @@ def now():return datetime.now(timezone.utc).isoformat()
 def initialize(engine):
     if engine.dialect.name not in ('sqlite','postgresql'):raise ValueError('SQLite or PostgreSQL required')
     metadata.create_all(engine)
+    # Adopt existing ledgers without rewriting cases/events. Upgrades are forward-only.
+    with engine.begin() as conn:
+        versions=list(conn.execute(select(schema_versions.c.version)).scalars())
+        if any(v!=1 for v in versions):raise ValueError('Unsupported exception schema version')
+        if not versions:
+            if engine.dialect.name=='postgresql':
+                from sqlalchemy.dialects.postgresql import insert as safe_insert
+            else:
+                from sqlalchemy.dialects.sqlite import insert as safe_insert
+            conn.execute(safe_insert(schema_versions).values(version=1,applied_at=now()).on_conflict_do_nothing())
 
 
 def event_payload(case_id,version,action,actor,note,status,resolution,previous_hash,evidence_hash,timestamp):

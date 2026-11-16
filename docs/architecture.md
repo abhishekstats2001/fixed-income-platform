@@ -1,0 +1,59 @@
+# As-built architecture — release 0.13.0
+
+```mermaid
+flowchart TD
+    Treasury[Public US Treasury XML] --> Ingest[Validated ingestion / immutable raw hash]
+    Ingest --> Core[SQLAlchemy core schema: SQLite / PostgreSQL]
+    Core --> Selected[Selected annual vintages / audited CSV]
+    Selected --> Curves[M2 curve construction and rejection gates]
+    Curves --> Pricing[M3 bond / basic swap pricing]
+    Pricing --> Rates[M4 sensitivities and scenarios]
+    Rates --> MarketRisk[M5 research VaR / ES / backtests]
+    Selected --> Research[M6 / M7 chronological studies]
+    Research --> Validation[M8 references, findings and monitoring]
+    Selected --> Exceptions[M9 configurable detection]
+    Exceptions --> Ledger[Private transactional investigation ledger]
+    Synthetic[Explicit synthetic credit cohorts] --> Credit[M10 scorecard / loss / migration]
+    Curves --> Service[Provenance-aware application service]
+    Pricing --> Service
+    Rates --> Service
+    MarketRisk --> Service
+    Research --> Service
+    Validation --> Service
+    Ledger --> Service
+    Credit --> Service
+    Service --> API[FastAPI: typed transport / input gates / authentication]
+    API --> UI[Streamlit workstation]
+    Service --> Local[In-process workstation option]
+    UI --> Export[CSV / JSON exports with scope and provenance]
+    Actions[13:00 IST GitHub schedule] --> Ingest
+    Actions --> State[operations-data raw / CSV / receipts]
+```
+
+The diagram distinguishes online calculations from frozen research studies.
+Public 2026 cloud data do not silently replace the selected 2010–2025 research
+vintage. Synthetic credit has separate provenance and cohort maturity rules.
+
+The numerical engines contain no HTTP/UI dependency. `application/service.py`
+assembles existing contracts with registered file identifiers, bounded workloads,
+source hashes, units/as-of dates and explicit research approval flags. The API and
+local dashboard use the same service; the HTTP dashboard client does not duplicate
+financial mathematics. Raw filesystem paths cannot be supplied over the API.
+
+Core tables: data_sources, market_series, dataset_versions, observations,
+quality_findings, ingestion_runs, schema_migrations, monitor_runs. The preserved
+historical SQLite archive remains in its legacy six-table form by design; runtime
+migration is distinct from archival evidence preservation. Exception tables:
+exception_batches, exception_cases, exception_events, exception_schema_versions.
+
+Local investigations start from a private copy of the archived ledger. Container
+investigations use PostgreSQL, with an advisory lock during initial seed and
+transactional version checks during review. An authenticated server-side owner
+identity records new reviews. Historical imported actor labels are not retroactively
+authenticated. There is no administrator-proof ledger or enterprise RBAC claim.
+
+Containers run the API/dashboard as an unprivileged user, with loopback published
+ports. Compose health dependencies connect PostgreSQL → API → dashboard. The
+ephemeral GitHub ingestion runner persists raw/normalized evidence on the separate
+operations branch, not in a managed cloud PostgreSQL service. Source releases,
+operations snapshots and local OneDrive deliveries have separate lifecycles.

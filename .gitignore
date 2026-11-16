@@ -16,3 +16,5 @@ pytest-cache-files-*/
 *.db-wal
 *.db-shm
 dist/
+.coverage
+.coverage.*

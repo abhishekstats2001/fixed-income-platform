@@ -16,12 +16,12 @@ from .unsupervised import risk_factors,states,anomaly_study
 
 def load_data(request,base):
     required=('history','study_start','train_end','validation_end','test_end')
-    fields(request,required,required); history=request['history']
+    fields(request,required+('feature_contract',),required); history=request['history']
     fields(history,('csv','sha256','calendar_dir'),('csv','sha256','calendar_dir'))
     panel=load_history(base/history['csv'],(.25,.5,1,2,3,5,7,10,20,30),
                        expected_sha256=history['sha256'],calendar_dir=base/history['calendar_dir'])
     dates={k:date.fromisoformat(request[k]) for k in required[1:]}
-    data=make_features(panel,dates['study_start'],dates['test_end'])
+    data=make_features(panel,dates['study_start'],dates['test_end'],request.get('feature_contract','raw-v1'))
     masks=split_masks(data,dates['train_end'],dates['validation_end'],dates['test_end'])
     return panel,data,masks
 
@@ -47,6 +47,7 @@ def ml_request(request,base=Path('.')):
             'input':request,'history_provenance':provenance,
             'versions':{name:version(name) for name in ('scikit-learn','xgboost','lightgbm')},
             'protocol':{'seed':SEED,'candidate_specs':SPECS,'variance_floor_bp2':VARIANCE_FLOOR,
+                        'feature_contract':request.get('feature_contract','raw-v1'),
                         'targets':{'mean':'Next observed 10Y change in bp','direction':'Next change >0; ties not-up; decision threshold 0.5',
                                    'variance':'Next squared 10Y change in bp^2, noisy conditional second-moment proxy'},
                         'supervised':'Fit train, select validation, refit train+validation, freeze test parameters. Same six causal M6 features. No test early stopping.',

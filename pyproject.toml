@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fi-platform"
-version = "0.12.0"
+version = "0.13.0"
 description = "Public Treasury data, fixed-income analytics, model validation and synthetic credit research"
 requires-python = ">=3.12"
 dependencies = ["SQLAlchemy>=2.0,<2.1", "psycopg[binary]>=3.2,<4", "requests>=2.32,<3", "defusedxml>=0.7,<1", "numpy>=2,<3", "scipy>=1.15,<2", "matplotlib>=3.9,<4", "QuantLib>=1.38,<2", "tzdata>=2025.1", "pandas>=2.2,<4", "statsmodels>=0.15,<0.16", "arch>=8,<9", "scikit-learn>=1.9,<2", "xgboost>=3.4,<4", "lightgbm>=4.7,<5"]
@@ -12,6 +12,8 @@ dependencies = ["SQLAlchemy>=2.0,<2.1", "psycopg[binary]>=3.2,<4", "requests>=2.
 [project.optional-dependencies]
 dev = ["pytest>=8,<10"]
 notebooks = ["pandas>=2.2,<4", "jupyterlab>=4,<5", "nbclient>=0.10,<1", "nbconvert>=7,<8", "ipykernel>=6,<8"]
+app = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "httpx>=0.27,<1", "streamlit>=1.40,<2", "plotly>=5,<7", "filelock>=3,<5", "psutil>=6,<9"]
+quality = ["pytest-cov>=6,<8", "pip-audit>=2,<3"]
 
 [project.scripts]
 fi-data = "fi_platform.cli:main"

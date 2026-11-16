@@ -10,6 +10,12 @@ if password.exists() and not environment.get('FI_TEST_DATABASE_URL'):
     environment['FI_TEST_DATABASE_URL']=URL.create('postgresql+psycopg',username='fi_local',password=password.read_text(encoding='ascii'),host='127.0.0.1',port=55432,database='fi_validation').render_as_string(hide_password=False)
 parser=argparse.ArgumentParser()
 parser.add_argument('--output',default='artifacts/latest/test-results.xml',help='JUnit report; preserve earlier milestone evidence')
+parser.add_argument('--coverage',action='store_true',help='Measure branch coverage of application and research code')
 args=parser.parse_args()
-result=subprocess.run([sys.executable,'-m','pytest','-q','--junitxml',args.output],cwd=root,env=environment)
+command=[sys.executable,'-m','pytest','-q','--junitxml',args.output]
+if args.coverage:
+    folder=Path(args.output).parent
+    command += ['--cov=fi_platform','--cov-branch','--cov-report=term',
+                '--cov-report=xml:'+str(folder/'coverage.xml'),'--cov-report=json:'+str(folder/'coverage.json')]
+result=subprocess.run(command,cwd=root,env=environment)
 raise SystemExit(result.returncode)

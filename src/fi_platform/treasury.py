@@ -31,11 +31,15 @@ def fetch_year(year: int) -> tuple[bytes, str]:
     retry = Retry(total=2, backoff_factor=0.5, status_forcelist=[429, 500, 502, 503, 504])
     with requests.Session() as session:
         session.mount("https://", HTTPAdapter(max_retries=retry))
-        response = session.get(url, timeout=(10, 40), headers={"User-Agent": "fi-platform/0.1 public-data-research"})
-        response.raise_for_status()
-        if len(response.content) > 20_000_000:
-            raise DataError("Annual response exceeds the 20 MB limit")
-        return response.content, response.url
+        with session.get(url, timeout=(10, 40), stream=True,
+                         headers={"User-Agent": "fi-platform public-data-research"}) as response:
+            response.raise_for_status()
+            payload = bytearray()
+            for chunk in response.iter_content(chunk_size=65536):
+                if len(payload) + len(chunk) > 20_000_000:
+                    raise DataError("Annual response exceeds the 20 MB limit")
+                payload.extend(chunk)
+            return bytes(payload), response.url
 
 
 def parse_xml(payload: bytes, rules: QualityRules, expected_year: int | None = None,

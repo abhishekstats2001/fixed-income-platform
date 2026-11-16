@@ -62,6 +62,9 @@ def tree_predict(dump,x):
     Leaf values already contain shrinkage/base score in this export format.
     """
     x=finite(x,2)
+    contract=dump.get('fi_feature_contract','raw-v1')
+    if contract not in ('raw-v1','bp-8dp-v2'):raise ValueError('Unknown feature contract')
+    if contract=='bp-8dp-v2':x=np.round(x,8)
     if dump.get('objective') not in ('regression','regression_l2') or dump.get('num_tree_per_iteration')!=1:
         raise ValueError('Only scalar regression tree dumps supported')
     if x.shape[1]!=dump['max_feature_idx']+1 or not dump.get('tree_info'):raise ValueError('Tree dimensions mismatch')
@@ -91,12 +94,47 @@ def loss_values(kind,y,p):
     raise ValueError('Unknown target')
 
 
+def xgboost_predict(dump,x):
+    """Independent scalar regression traversal of XGBoost's JSON arrays.
+
+    XGBoost compares float32 features with strict less-than numeric thresholds.
+    Categorical/vector outputs and missing features are explicitly unsupported.
+    """
+    import json
+    x=finite(x,2)
+    contract=dump.get('fi_feature_contract','raw-v1')
+    if contract not in ('raw-v1','bp-8dp-v2'):raise ValueError('Unknown feature contract')
+    if contract=='bp-8dp-v2':x=np.around(x,8)
+    x=x.astype(np.float32)
+    learner=dump['learner']
+    if learner['objective']['name']!='reg:squarederror':raise ValueError('Only scalar square-error regression supported')
+    params=learner['learner_model_param']
+    if int(params['num_feature'])!=x.shape[1] or int(params.get('num_target','1'))!=1:
+        raise ValueError('XGBoost feature/target dimensions mismatch')
+    base=json.loads(params['base_score'])
+    if isinstance(base,list):
+        if len(base)!=1:raise ValueError('Scalar base score required')
+        base=base[0]
+    # Native prediction accumulates in float32; mirror that arithmetic explicitly.
+    result=np.full(len(x),float(base),dtype=np.float32)
+    model=learner['gradient_booster']['model']
+    for tree in model['trees']:
+        if any(tree['split_type']):raise ValueError('Categorical tree not supported')
+        for i,row in enumerate(x):
+            node=0
+            while tree['left_children'][node]!=-1:
+                feature=tree['split_indices'][node];threshold=np.float32(tree['split_conditions'][node])
+                node=tree['left_children'][node] if row[feature]<threshold else tree['right_children'][node]
+            result[i]+=np.float32(tree['split_conditions'][node])
+    return result.astype(float)
+
+
 def metric(kind,y,p):
     value=float(np.mean(loss_values(kind,y,p)))
     return float(np.sqrt(value)) if kind=='mean' else value
 
 
-def feature_reference(panel,indices):
+def feature_reference(panel,indices,feature_contract='raw-v1'):
     """Rebuild six causal features directly from dated source vectors."""
     keys=list(panel.keys);j=keys.index(10.);k=keys.index(2.);rows=[];targets=[]
     for end in indices:
@@ -107,7 +145,16 @@ def feature_reference(panel,indices):
                      (panel.levels[end-1,j]-panel.levels[end-1,k])*10000,
                      float(np.sqrt(np.sum((delta[-20:]-delta[-20:].mean())**2)/19))])
         targets.append((panel.levels[end,j]-panel.levels[end-1,j])*10000)
-    return np.asarray(rows),np.asarray(targets)
+    if feature_contract not in ('raw-v1','bp-8dp-v2'):
+        raise ValueError('Unknown feature contract')
+    # Separate implementation of the documented decimal precision contract.
+    # Do not import the development feature builder here.
+    features=np.asarray(rows)
+    if feature_contract=='bp-8dp-v2':
+        from decimal import Decimal, ROUND_HALF_EVEN
+        features=np.array([[float(Decimal(str(v)).quantize(Decimal('0.00000001'),rounding=ROUND_HALF_EVEN))
+                            for v in row] for row in features])
+    return features,np.asarray(targets)
 
 
 def chronology(rows):
