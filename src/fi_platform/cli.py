@@ -26,6 +26,9 @@ def parser() -> argparse.ArgumentParser:
     app.add_argument("--rules", type=Path, help="QualityRules JSON; built-in defaults if omitted")
     app.add_argument("--calendar", type=Path, help="JSON list of explicitly expected publication dates; no weekday/holiday guessing")
     commands = app.add_subparsers(dest="command", required=True)
+    short_rates = commands.add_parser("short-rates", help="Synthetic Vasicek, CIR and Hull-White research study")
+    short_rates.add_argument("--request", type=Path, required=True)
+    short_rates.add_argument("--output", type=Path, required=True, help="New output directory")
     commands.add_parser("init-db", help="Apply ordered schema migrations, preserving existing observations")
     commands.add_parser("migrate", help="Apply ordered forward-only schema migrations")
     pricing = commands.add_parser("price", help="Price a dated bond or fixed/floating swap from an explicit JSON request")
@@ -94,6 +97,15 @@ def parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = parser().parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    if args.command == "short-rates":
+        from fi_platform.short_rates.service import run_request
+        try:
+            result = run_request(args.request,args.output)
+            print(json.dumps({'status':result['status'],'report':str(args.output/'report.json')}))
+            return 0 if result['status']=='completed' else 1
+        except (ValueError,TypeError,OSError) as exc:
+            logging.error('%s: %s',type(exc).__name__,exc)
+            return 1
     if args.command == "schema":
         def emit(sql, *multiparams, **params):
             print(str(sql.compile(dialect=mock.dialect)).strip() + ";\n")

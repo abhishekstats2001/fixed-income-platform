@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "preserved_baseline": "e17830eb06fcf7de462edc6220b88c01cf1b3093",
+  "unchanged_archived_files": 610,
+  "local_tests": {
+    "tests": 603,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_test_cases": 53,
+  "coverage_percent": 84.65698832906348,
+  "statement_coverage_percent": 88.82073605065295,
+  "branch_coverage_percent": 73.98580121703854,
+  "financial_reference_comparisons": 38,
+  "notebook_code_cells": 7,
+  "notebook_plots": 8,
+  "notebook_errors": 0,
+  "source_and_evidence_hashes_verified": true,
+  "publication_ci": "Verified separately on the published revision; see release receipt."
+}

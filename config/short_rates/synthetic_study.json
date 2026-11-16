@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "model_version": "1.0.0",
+  "parameter_source": "synthetic://phase1-model-development",
+  "data_label": "synthetic",
+  "measure": "Q",
+  "time_unit": "years",
+  "rate_unit": "decimal_continuous",
+  "seed": 20261116,
+  "paths": 12000,
+  "steps": 128,
+  "horizon": 5.0,
+  "initial_rate": 0.03,
+  "vasicek": {"kappa": 0.6, "theta": 0.04, "sigma": 0.015},
+  "cir": {"kappa": 0.6, "theta": 0.04, "sigma": 0.12},
+  "hull_white": {"a": 0.2, "sigma": 0.012},
+  "curve": {
+    "times": [0, 0.5, 1, 2, 3, 5, 7, 10, 20, 30],
+    "zero_rates": [0.03, 0.031, 0.032, 0.034, 0.035, 0.037, 0.038, 0.039, 0.04, 0.04]
+  }
+}

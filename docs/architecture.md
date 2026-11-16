@@ -57,3 +57,18 @@ ports. Compose health dependencies connect PostgreSQL → API → dashboard. The
 ephemeral GitHub ingestion runner persists raw/normalized evidence on the separate
 operations branch, not in a managed cloud PostgreSQL service. Source releases,
 operations snapshots and local OneDrive deliveries have separate lifecycles.
+
+## Model-development upgrade: Phase 1
+
+`short_rates` adds pure numerical Vasicek, CIR and Hull-White engines with explicit
+P/Q contracts. `ModelCurve` implements the existing `Curve` interface, so the dated
+pricing layer can reuse model discounts without duplicating financial calendars.
+The smooth Hull-White adapter owns its instantaneous-forward derivative contract.
+Estimation, Q price calibration and study orchestration remain separate modules.
+
+`short-rates` CLI -> synthetic JSON contract -> own numerical models -> immutable
+CSV/JSON evidence. A separate `validation/short_rates_reference.py` and
+`scripts/verify_short_rates.py` challenge prices with independent ODE/quadrature and
+installed QuantLib references. This path adds no SQL schema or application route.
+The [Phase 1 report](upgrade_phase1_report.md) maps implemented features, tests,
+learning material and later-phase integration boundaries.

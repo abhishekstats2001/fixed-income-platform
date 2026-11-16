@@ -1,6 +1,11 @@
 # Model-development learning guide: curriculum
 
-**Phase 0 status: curriculum designed; new model chapters are not yet delivered.**
+**Phase 1: foundations and the three short-rate model chapters are delivered.**
+Read [Brownian motion, Ito and measures](01_stochastic_foundations.md),
+[Vasicek](02_vasicek.md), [CIR](03_cir.md), and [Hull-White](04_hull_white.md).
+The [executed Phase 1 notebook](../../notebooks/10_Phase1_Short_Rate_Models.ipynb)
+contains visible simulation, pricing, calibration and uncertainty plots.
+Later-phase chapters in the curriculum below remain planned.
 This directory will grow alongside the implementation, with executed examples and
 worked derivations. The existing [Hinglish platform walkthrough](../project_walkthrough_hinglish.md)
 and [interview guide](../interview_guide.md) remain the guide to the current M1-M10

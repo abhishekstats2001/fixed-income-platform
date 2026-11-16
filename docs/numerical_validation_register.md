@@ -1,5 +1,10 @@
 # Calculation-level technical validation register
 
+The new short-rate upgrade has a separate [Phase 1 requirement/evidence
+map](upgrade_phase1_report.md#requirement-to-evidence-map), covering own Vasicek,
+CIR and Hull-White prices, state/integral simulations, P estimation and Q calibration.
+Its numerical references and acceptance scope supplement the original register below.
+
 This register closes the ambiguity between an implemented calculation, a passing
 behavioral test, a numerical reference and an externally approved model. Read it
 with [the original scope map](original_scope_acceptance.md). Methods, notation,

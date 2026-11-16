@@ -1,13 +1,28 @@
 # Fixed Income Quantitative Risk & Model Validation Platform
 
-## Model-development upgrade: Phase 0
+## Model-development upgrade: Phase 1
 
 The new stochastic-rate/derivatives upgrade has a
 [source-backed gap assessment](docs/upgrade_gap_assessment.md),
 [file-wise implementation plan](docs/upgrade_implementation_plan.md) and
 [learning curriculum](docs/model_development_learning_guide/README.md).
-Phase 0 is an audit and fresh baseline; the proposed new models are not yet
-implemented. Existing M1-M10 functionality and evidence remain preserved.
+Phase 0's historical audit is preserved. Phase 1 adds own Vasicek, CIR and
+Hull-White short-rate models, explicit P/Q estimation/calibration, independent
+technical references and synthetic comparison evidence. Read the
+[Phase 1 report and limitations](docs/upgrade_phase1_report.md) and open the
+[executed notebook with eight plots](notebooks/10_Phase1_Short_Rate_Models.ipynb)
+or download its [standalone HTML](notebooks/10_Phase1_Short_Rate_Models.html).
+Existing M1-M10 functionality remains preserved. New models are available through
+Python/CLI/notebooks; instrument-level rate options and application integration
+remain later upgrade phases.
+
+```text
+fi-data short-rates --request config/short_rates/synthetic_study.json --output artifacts/my_short_rate_study
+python scripts/verify_short_rates.py --output artifacts/my_short_rate_validation
+```
+
+Use a new output directory on every run. Examples are synthetic research, not
+live-market calibration or production approval.
 
 ## Open the dashboard on GitHub
 
