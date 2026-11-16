@@ -70,6 +70,9 @@ def browser_args(environment,port):
     import re
     if environment.get('CODESPACES')!='true':return []
     name=environment.get('CODESPACE_NAME','')
+    # GitHub SSH shells may identify Codespaces without supplying the editor's
+    # instance-name variable. Keep secure Streamlit defaults, not a startup crash.
+    if not name:return []
     domain=environment.get('GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN','app.github.dev')
     if not re.fullmatch(r'[a-z0-9-]+',name) or not re.fullmatch(r'[a-z0-9.-]+',domain):
         raise ValueError('Invalid Codespaces forwarded hostname')

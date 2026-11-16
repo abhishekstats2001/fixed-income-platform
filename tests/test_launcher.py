@@ -35,9 +35,13 @@ def test_codespaces_origin_is_exact_and_local_default_unchanged():
         '--browser.serverAddress=example-123-8501.app.github.dev','--browser.serverPort=443']
 
 
-@pytest.mark.parametrize('name',['','host/path','host\n--server.enableCORS=false'])
+@pytest.mark.parametrize('name',['host.name','host/path','host\n--server.enableCORS=false'])
 def test_invalid_forwarded_hostname_is_rejected(name):
     with pytest.raises(ValueError):launcher.browser_args({'CODESPACES':'true','CODESPACE_NAME':name},8501)
+
+
+def test_partial_ssh_environment_keeps_secure_defaults():
+    assert launcher.browser_args({'CODESPACES':'true'},8501)==[]
 
 
 def test_atomic_status_replacement(tmp_path):

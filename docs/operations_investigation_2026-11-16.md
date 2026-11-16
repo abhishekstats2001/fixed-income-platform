@@ -63,8 +63,15 @@ A Windows unit run also encountered a denied atomic file replacement. The writer
 now retries that same atomic operation for a bounded interval, without deleting
 the last good file or changing permissions. Fault-injection tests cover transient
 recovery and preservation of the previous file under persistent denial. These
-additional checks raise the collected suite to 536 tests; final pass/fail evidence
+additional checks, including the SSH environment case below, raise the collected
+suite to 537 tests; final pass/fail evidence
 is in the final revision's hosted JUnit receipt rather than inferred from this count.
+
+The actual Codespaces SSH shell also supplied `CODESPACES=true` without
+`CODESPACE_NAME`. A fresh manual launch previously rejected that partial environment.
+The launcher now retains Streamlit's secure defaults when the instance name is
+absent, while still rejecting malformed nonempty hostnames. Lifecycle hooks with
+the full editor environment continue to configure the exact forwarded hostname.
 
 An actual Codespaces provision/SSH/stop/resume test is distinct from these CI
 checks. Consult the final delivery's live receipt for its outcome and whether the
