@@ -1,12 +1,12 @@
 {
   "status": "fresh",
-  "checked_at": "2026-11-15T16:57:50.547800+00:00",
-  "code_revision": "5cdd2f0d1a6d4a2f1e1c9efe1ef4e44f75c10d9e",
-  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43738355520",
-  "run_id": "77c9c211-9865-471d-9ba3-103cfa3372e9",
+  "checked_at": "2026-11-16T08:56:50.890235+00:00",
+  "code_revision": "86eb07fb5a1723e74fe2313289a3ca2b1d7ef081",
+  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43835295186",
+  "run_id": "9631cbee-667e-4310-9a0a-849ebe1410ed",
   "ingestion": {
-    "run_id": "6b78b71e-67d7-439b-a0f2-9ddb427c7338",
-    "dataset_id": "00a5697bb05bf5538d91be5c0f3f7cb6574d99bf11d21fb7574de8c1be7c8f71",
+    "run_id": "fc993f10-d745-4d10-81e4-99e83c589618",
+    "dataset_id": "8171ae04c174091ab4e5357dd5ae3622abf4e008f8d8c48fc8c5e863b3efe138",
     "status": "completed",
     "source_rows": 218,
     "observations": 2180,
@@ -25,11 +25,11 @@
   "calendar": "QuantLib-1.44-US-GovernmentBond",
   "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
   "repeated_values_are_not_publication_lateness": true,
-  "finished_at": "2026-11-15T16:57:50.896747+00:00",
-  "snapshot": "snapshots/00a5697bb05bf5538d91be5c0f3f7cb6574d99bf11d21fb7574de8c1be7c8f71",
+  "finished_at": "2026-11-16T08:56:51.135764+00:00",
+  "snapshot": "snapshots/8171ae04c174091ab4e5357dd5ae3622abf4e008f8d8c48fc8c5e863b3efe138",
   "snapshot_sha256": {
-    "observations.csv": "9b847792dfc5d5891764d99b251099827b5b978bc3626ae4e85ee298bebb833f",
-    "findings.csv": "672c21762b813ae6b870526143e1e8b6cb359d72a6146f240f71a08b287b1a30",
-    "dataset.json": "326b6f7e14ca666d40a9e5cbaf630113f5003da9f4f3e50478e5b155a5bd3be7"
+    "observations.csv": "fdce94dfa1021900f23e5aba921715f32056470aafc94a391cbf6477857fef34",
+    "findings.csv": "fe219a7488c462b0b21a211ada5e35cb7aa84779385308fe785d500ebe5e827e",
+    "dataset.json": "9459e2b38230602567064d38ed5491eaa08b0c7f865ef05b761ec76155004190"
   }
 }
