@@ -1,5 +1,25 @@
 # Fixed Income Quantitative Risk & Model Validation Platform
 
+## Open the interactive dashboard
+
+### [Open my private dashboard](https://fixed-income-platform-jj4q7rp7xqpqhq76j-8501.app.github.dev)
+
+[Resume the existing Codespace](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j) · [Dashboard help](docs/github_dashboard.md) · [Jupyter notebooks](notebooks)
+
+Sign in with the GitHub account that has access to this repository. If the
+dashboard is unavailable, resume the existing Codespace above, then select
+**Ports → 8501 → Open in Browser**. Keep port visibility **Private**.
+The dashboard is available while its Codespace is running.
+
+[![Dashboard preview: click to open the interactive dashboard](artifacts/remediation/dashboard_overview.png)](https://fixed-income-platform-jj4q7rp7xqpqhq76j-8501.app.github.dev)
+
+*This image is a static preview; click it or the link above to use the interactive
+dashboard. The existing M1–M10 dashboard is available. New Phase 1–2 model controls
+are planned for Phase 4; their executed notebooks are available below.*
+
+For a first setup only, [create a new Codespace](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1).
+Read the [launch and usage guide](docs/github_dashboard.md) before creating another instance.
+
 ## Model-development upgrade: Phase 2
 
 Phase 2 adds Black-Scholes/Black-76, Greeks and implied volatility, CRR early
@@ -29,8 +49,8 @@ technical references and synthetic comparison evidence. Read the
 [executed notebook with eight plots](notebooks/10_Phase1_Short_Rate_Models.ipynb)
 or download its [standalone HTML](notebooks/10_Phase1_Short_Rate_Models.html).
 Existing M1-M10 functionality remains preserved. New models are available through
-Python/CLI/notebooks; instrument-level rate options and application integration
-remain later upgrade phases.
+Python/CLI/notebooks; Phase 2 adds instrument-level rate options, while application
+integration remains a later upgrade phase.
 
 ```text
 fi-data short-rates --request config/short_rates/synthetic_study.json --output artifacts/my_short_rate_study
@@ -39,22 +59,6 @@ python scripts/verify_short_rates.py --output artifacts/my_short_rate_validation
 
 Use a new output directory on every run. Examples are synthetic research, not
 live-market calibration or production approval.
-
-## Open the dashboard on GitHub
-
-[**Launch the private dashboard in GitHub Codespaces**](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1)
-
-Sign in to GitHub, create the codespace, and wait for its first-time installation.
-The dashboard starts automatically; open **Ports → 8501 → Open in Browser** if
-the browser tab does not open. Resume an existing instance from
-[your Codespaces](https://github.com/codespaces) instead of creating another.
-Keep port 8501 **Private**. This is an on-demand cloud session with GitHub usage
-quotas, not an always-on website. No local Python installation is needed.
-Read [browser launch, stopping and usage instructions](docs/github_dashboard.md).
-For startup repairs, verified checks and remaining external restrictions, read
-the [operational investigation](docs/operations_investigation_2026-11-16.md).
-
-![Actual dashboard overview; static preview, use the launch link for interactive controls](artifacts/remediation/dashboard_overview.png)
 
 ## Current application — release 0.13.0
 
