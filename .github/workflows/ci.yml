@@ -61,6 +61,8 @@ jobs:
             .tmp/coverage.json
             .tmp/remediation-ci/verification.json
           retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error
   compose-smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 15

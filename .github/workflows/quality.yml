@@ -27,6 +27,8 @@ jobs:
         with:
           name: security-${{ github.run_id }}
           path: |
-            .tmp/*audit.json
+            .tmp/dependency-audit.json
             .tmp/security-review.json
           retention-days: 30
+          include-hidden-files: true
+          if-no-files-found: error
