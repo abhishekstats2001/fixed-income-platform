@@ -11,7 +11,7 @@ import time
 import uuid
 
 import psutil
-from start_platform import healthy, ROOT
+from start_platform import healthy, assert_port_available, ROOT
 
 
 def main():
@@ -30,6 +30,25 @@ def main():
     def receipt():return json.loads((runtime/'services.json').read_text())
     checks=[]
     try:
+        if os.name!='nt':
+            with socket.socket() as listener:
+                listener.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1)
+                listener.bind(('127.0.0.1',0));listener.listen()
+                port=listener.getsockname()[1]
+                client=socket.create_connection(('127.0.0.1',port))
+                accepted,_=listener.accept()
+                accepted.shutdown(socket.SHUT_WR)
+                assert client.recv(1)==b''
+                client.close();accepted.close()
+            # Demonstrate the original false positive before checking the fix.
+            with socket.socket() as original_probe:
+                try:original_probe.bind(('127.0.0.1',port))
+                except OSError as exc:
+                    import errno
+                    assert exc.errno==errno.EADDRINUSE
+                else:raise AssertionError('TIME_WAIT regression was not reproduced')
+            assert_port_available(port)
+            checks.append('TIME_WAIT restart false positive reproduced and repaired')
         parent=subprocess.Popen(command,cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.PIPE,
                                 text=True,start_new_session=os.name!='nt')
         stdout,stderr=parent.communicate(timeout=120)

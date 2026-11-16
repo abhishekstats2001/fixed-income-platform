@@ -46,3 +46,33 @@ def test_atomic_status_replacement(tmp_path):
     launcher.atomic_json(path,{'status':'healthy'})
     assert json.loads(path.read_text())=={'status':'healthy'}
     assert not path.with_suffix('.tmp').exists()
+
+
+def test_active_unrelated_listener_remains_protected():
+    import socket
+    with socket.socket() as listener:
+        listener.bind(('127.0.0.1',0));listener.listen()
+        with pytest.raises(OSError):launcher.assert_port_available(listener.getsockname()[1])
+
+
+def test_transient_replacement_lock_recovers(tmp_path,monkeypatch):
+    path=tmp_path/'status.json';launcher.atomic_json(path,{'status':'previous'})
+    original=launcher.os.replace
+    calls=[]
+    def locked_once(source,target):
+        calls.append(1)
+        if len(calls)==1:raise PermissionError('Simulated transient file lock')
+        return original(source,target)
+    monkeypatch.setattr(launcher.os,'replace',locked_once)
+    monkeypatch.setattr(launcher.time,'sleep',lambda seconds:None)
+    launcher.atomic_json(path,{'status':'healthy'})
+    assert json.loads(path.read_text())=={'status':'healthy'}
+
+
+def test_persistent_replacement_failure_keeps_last_good_file(tmp_path,monkeypatch):
+    path=tmp_path/'status.json';launcher.atomic_json(path,{'status':'previous'})
+    def always_locked(source,target):raise PermissionError('Simulated persistent file lock')
+    monkeypatch.setattr(launcher.os,'replace',always_locked)
+    monkeypatch.setattr(launcher.time,'sleep',lambda seconds:None)
+    with pytest.raises(PermissionError):launcher.atomic_json(path,{'status':'partial'})
+    assert json.loads(path.read_text())=={'status':'previous'}

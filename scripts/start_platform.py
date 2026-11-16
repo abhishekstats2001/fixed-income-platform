@@ -57,6 +57,15 @@ def healthy(api_port,dashboard_port,token):
     except OSError:return False
 
 
+def assert_port_available(port):
+    import socket
+    with socket.socket() as sock:
+        # Match the POSIX server policy: TIME_WAIT is not a live listener.
+        # Do not enable Windows SO_REUSEADDR, which has different safety semantics.
+        if os.name!='nt':sock.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1)
+        sock.bind(('127.0.0.1',port))
+
+
 def browser_args(environment,port):
     import re
     if environment.get('CODESPACES')!='true':return []
@@ -71,7 +80,15 @@ def atomic_json(path,value):
     temporary=path.with_suffix('.tmp')
     temporary.write_text(json.dumps(value,indent=2),encoding='utf-8')
     if os.name!='nt':temporary.chmod(0o600)
-    temporary.replace(path)
+    # Antivirus/indexing on Windows can briefly deny replacement. Keep the last
+    # complete file intact; retry the atomic operation, never unlink the target.
+    for attempt in range(6):
+        try:
+            temporary.replace(path)
+            break
+        except PermissionError:
+            if attempt==5:raise
+            time.sleep(.05*(2**attempt))
 
 
 def main():
@@ -115,10 +132,8 @@ def run(args,runtime):
     env.update(FI_PROJECT_ROOT=str(ROOT),FI_APP_STATE=str(runtime),FI_API_TOKEN=settings['api_token'],
                FI_REVIEW_TOKEN=settings['review_token'],FI_API_URL=f'http://127.0.0.1:{args.api_port}')
     # Refuse occupied ports: never replace another running service.
-    import socket
     for port in (args.api_port,args.dashboard_port):
-        with socket.socket() as sock:
-            sock.bind(('127.0.0.1',port))
+        assert_port_available(port)
     flags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0
     processes=[]
     commands=[('api',[sys.executable,'-m','uvicorn','fi_platform.application.api:app','--host','127.0.0.1','--port',str(args.api_port)]),

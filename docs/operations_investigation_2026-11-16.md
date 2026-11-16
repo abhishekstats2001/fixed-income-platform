@@ -51,6 +51,21 @@ ensure calls, partial crash recovery, preserved credentials, unrelated-port
 refusal and stop/restart were exercised using isolated state and real processes.
 The separate HTTP acceptance checks and all nine notebook executions also passed.
 
+A subsequent run (`43851829598`) exposed a rapid-restart port-preflight failure:
+the plain bind treated a closed TCP connection's lingering state as an occupied
+server port. The POSIX probe now matches the application's `SO_REUSEADDR` policy;
+Windows does not enable that option because its sharing semantics differ. A
+deterministic closed-connection regression first reproduces the old bind failure,
+then verifies the repaired probe; a separate test still rejects a live unrelated
+listener. The final delivery records the subsequent execution result.
+
+A Windows unit run also encountered a denied atomic file replacement. The writer
+now retries that same atomic operation for a bounded interval, without deleting
+the last good file or changing permissions. Fault-injection tests cover transient
+recovery and preservation of the previous file under persistent denial. These
+additional checks raise the collected suite to 536 tests; final pass/fail evidence
+is in the final revision's hosted JUnit receipt rather than inferred from this count.
+
 An actual Codespaces provision/SSH/stop/resume test is distinct from these CI
 checks. Consult the final delivery's live receipt for its outcome and whether the
 owner's original workspace has actually received the repair. Do not infer a live
