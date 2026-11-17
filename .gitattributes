@@ -16,3 +16,4 @@ docs/specification/upgrade_master_engineering_prompt.txt -text
 config/short_rates/** -text
 config/options/** -text
 config/model_risk/** -text
+config/walk_forward/** -text

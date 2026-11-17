@@ -1,0 +1,25 @@
+{
+  "data": {
+    "history": {
+      "csv": "../../artifacts/history_audit/history_observations.csv",
+      "sha256": "4951e634c484432433967972bb853294fcc437c6786e661ee1a58d83697db1c5",
+      "calendar_dir": "../../artifacts/history_audit/reference_observed_dates"
+    },
+    "study_start": "2011-01-03",
+    "train_end": "2022-12-30",
+    "validation_end": "2023-12-29",
+    "test_end": "2025-12-31",
+    "feature_contract": "bp-8dp-v2"
+  },
+  "horizon_observations": 1,
+  "windows": {"window": "expanding", "min_train": 1000, "calibration_size": 126, "min_evaluation": 100},
+  "blocks": [
+    {"name": "validation_2018_2019", "stage": "validation", "start": "2018-01-01", "end": "2019-12-31"},
+    {"name": "validation_2020_2021", "stage": "validation", "start": "2020-01-01", "end": "2021-12-31"},
+    {"name": "validation_2022_2023", "stage": "validation", "start": "2022-01-01", "end": "2023-12-31"},
+    {"name": "test_2024", "stage": "test", "start": "2024-01-01", "end": "2024-12-31"},
+    {"name": "test_2025", "stage": "test", "start": "2025-01-01", "end": "2025-12-31"}
+  ],
+  "promotion": {"minimum_relative_gain": 0.01, "minimum_win_fraction": 0.6666666666666666, "maximum_fold_deterioration": 0.1, "near_tie_tolerance": 0.000001},
+  "credit_request": "../credit/study.json"
+}

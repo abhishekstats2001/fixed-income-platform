@@ -9,7 +9,7 @@ from .client import Client
 from .model_dashboard import MODEL_PAGES, render as render_model_page
 
 PAGES=['Overview','Market data','Yield curves','Pricing','Interest-rate risk','Market risk',
-       'Statistics','Machine learning','Validation','Exceptions','Credit risk', *MODEL_PAGES]
+       'Statistics','Machine learning','Validation','Exceptions','Credit risk', *MODEL_PAGES, 'Walk-forward research']
 
 
 def table(rows):
@@ -57,6 +57,7 @@ def main():
             st.info('ML arithmetic repair: bp-8dp-v2 replaces raw floating-point feature inputs. Predictive limitations remain visible; historical studies are not a newly unseen holdout.')
             st.subheader('Model-development upgrade')
             st.write('Open Short-rate models, Derivatives lab or Model portfolio risk in the sidebar. Each page includes a saved baseline, bounded scenario controls, graphs, evidence downloads and persistent run history.')
+            st.write('Phase 5: open Walk-forward research for chronological model comparisons, promotion decisions and separate credit selection/calibration evidence.')
         elif page in MODEL_PAGES:
             render_model_page(client,page)
         elif page=='Market data':
@@ -213,6 +214,9 @@ def main():
                     result=client.call('/v1/exceptions/preview',{'start':str(start),'end':str(end),'policy':{'jump_bps':jump,'z_threshold':z}})
                     table(result['result']['preview']['cases']);export(result,'exception_preview')
             export(response,'investigations')
+        elif page=='Walk-forward research':
+            from .walk_forward_dashboard import render
+            render(client)
         elif page=='Credit risk':
             response=client.call('/v1/reports/credit');report=response['result']
             st.warning('Every borrower and outcome is synthetic. Scores and expected losses are not approved for actual lending.')

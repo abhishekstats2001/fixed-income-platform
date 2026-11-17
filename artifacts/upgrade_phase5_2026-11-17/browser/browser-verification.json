@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "browser": "Microsoft Edge headless",
+  "checks": [
+    "React/Streamlit render",
+    "selected observation count",
+    "research status",
+    "module table",
+    "1 requested workspaces with two rendered Plotly charts each"
+  ],
+  "screenshot": "dashboard_overview.png",
+  "limitations": "Local synthetic baseline browser rendering; submission/reopening covered by AppTest, HTTP/container flows separately. No claim about a personal GitHub browser session.",
+  "model_pages": [
+    {
+      "page": "Walk-forward research",
+      "plot_count": 2,
+      "chart_titles": [
+        "<b><b>Chronological fold performance</b></b>",
+        "<b><b>Synthetic credit: retrospective test log loss</b></b>"
+      ],
+      "screenshot": "dashboard_walk_forward.png"
+    }
+  ]
+}

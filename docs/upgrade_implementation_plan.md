@@ -1,5 +1,12 @@
 # Upgrade implementation plan - Phase 0
 
+**Status update, 2026-11-17:** this remains the original Phase 0 plan below.
+Phases 1–4 have delivered their versioned research/application scope. Phase 5
+now has [chronological evaluation evidence](upgrade_phase5_report.md), a notebook,
+dashboard workspace and learning chapter. Phase 6 consolidated acceptance remains.
+The original prospective wording below is historical planning context, not the
+current implementation status.
+
 This is the proposed extension of release 0.13.0, based on the
 [source-backed gap assessment](upgrade_gap_assessment.md). The audited revision is
 `7bda31cd690f3c7341f9b2ec1373400275c4b27a`. **Phase 0 produces an audit, baseline and

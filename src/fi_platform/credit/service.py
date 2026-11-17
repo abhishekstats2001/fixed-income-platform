@@ -15,9 +15,14 @@ from .metrics import evaluate, reliability, rank_auc, loss_components, fit_loss_
 from .migration import fit_migration, project, backtest_migration
 
 
-def study(frame: pd.DataFrame, request: dict) -> dict:
+def study(frame: pd.DataFrame, request: dict, *, fitted_card=None, candidate_results=None) -> dict:
     parts=split_cohorts(frame,request['splits']);train=parts['train'];validation=parts['validation'];test=parts['test']
-    policy=ScorePolicy(**request['scorecard']);card,candidates=fit_scorecard(train,validation,policy)
+    policy=ScorePolicy(**request['scorecard'])
+    if fitted_card is None:
+        card,candidates=fit_scorecard(train,validation,policy)
+    else:
+        if candidate_results is None:raise ValueError('Candidate evidence required with supplied scorecard')
+        card,candidates=fitted_card,candidate_results
     components=fit_loss_components(train);migration=fit_migration(train,request['migration_smoothing'])
     prediction_parts=[];metrics=[];calibration=[]
     threshold=card['classification_threshold'];baseline=float(train.default_12m.mean())

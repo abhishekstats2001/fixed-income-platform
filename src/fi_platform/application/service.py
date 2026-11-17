@@ -30,6 +30,7 @@ from fi_platform.exceptions.ledger import initialize, export_ledger, review
 from fi_platform.credit.scorecard import score
 
 REPORTS = {
+    'walk-forward': 'artifacts/upgrade_phase5_2026-11-17/study/report.json',
     'market-risk': 'artifacts/m5_market_risk/study/report.json',
     'statistics': 'artifacts/m6_statistics/study/report.json',
     'machine-learning': 'artifacts/remediation_v2/ml/report.json',

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "preserved_baseline": "29d5f2f8c107816cf92ee7f260c0a452139611bc",
+  "unchanged_archived_files": 701,
+  "local_tests": {
+    "tests": 824,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_test_cases": 64,
+  "coverage_percent": 86.31918435289222,
+  "statement_coverage_percent": 90.35138248847926,
+  "branch_coverage_percent": 75.82458770614693,
+  "local_acceptance_checks": 287,
+  "candidate_reference_checks": 180,
+  "selected_reference_checks": 15,
+  "folds": 5,
+  "scored_model_target_fold_records": 270,
+  "forecast_rows": 107946,
+  "notebook_code_cells": 9,
+  "notebook_plots": 8,
+  "notebook_errors": 0,
+  "browser_rendered_pages": 1,
+  "source_and_evidence_hashes_verified": true,
+  "production_approved": false,
+  "publication_ci": "Separate exact-revision hosted receipts accompany the release."
+}

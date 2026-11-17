@@ -1,0 +1,65 @@
+{
+  "scope": "Upgrade Phase 5, distinct from original M1-M10",
+  "requirements": [
+    {
+      "requirement": "Shared expanding/rolling chronological folds with mature-label purging",
+      "implementation": "src/fi_platform/timeseries/walk_forward.py",
+      "evidence": "tests/test_walk_forward.py::test_information_time_purge_and_rolling",
+      "status": "implemented_and_tested"
+    },
+    {
+      "requirement": "Repeated validation and frozen test selection with baseline promotion",
+      "implementation": "src/fi_platform/ml/promotion.py",
+      "evidence": "study/report.json:selection and heldout_findings",
+      "status": "executed_research; all policy baselines retained"
+    },
+    {
+      "requirement": "Fit transforms/calibration only on allowed information; failed folds visible",
+      "implementation": "src/fi_platform/ml/walk_forward.py",
+      "evidence": "test_fold_predictions_do_not_see_future_targets_and_fit_failures_are_retained; study/report.json:folds and failures",
+      "status": "tested; zero failures in archived actual run"
+    },
+    {
+      "requirement": "Losses, residual/regime diagnostics, feature/seed stability, explainability",
+      "implementation": "src/fi_platform/ml/walk_forward.py",
+      "evidence": "study/report.json:folds, scores, references; notebook 14",
+      "status": "executed_research; descriptive noncausal"
+    },
+    {
+      "requirement": "Every selected model has reference coverage and a complete card",
+      "implementation": "src/fi_platform/validation/walk_forward.py",
+      "evidence": "study/report.json:selected_reference_checks and model_cards",
+      "status": "technically_checked; no organizational independence"
+    },
+    {
+      "requirement": "Credit regularization selection separated from sigmoid calibration",
+      "implementation": "src/fi_platform/credit/temporal.py",
+      "evidence": "credit mutation tests; study/report.json:credit.temporal_protocol",
+      "status": "executed on mature synthetic cohorts only"
+    },
+    {
+      "requirement": "Preserve credit discrimination/calibration and financial loss evidence",
+      "implementation": "src/fi_platform/credit/service.py",
+      "evidence": "study/report.json:credit.checks; credit_predictions.csv",
+      "status": "eight checks passed; PD underestimation and Brier deterioration retained"
+    },
+    {
+      "requirement": "Notebook, dashboard and learning explanation",
+      "implementation": "notebooks/14_Phase5_Walk_Forward.ipynb; application/walk_forward_dashboard.py",
+      "evidence": "execution receipt; browser/browser-verification.json; guide chapter 12",
+      "status": "executed locally; exact-revision deployment receipt follows publication"
+    },
+    {
+      "requirement": "Production or independent approval",
+      "implementation": null,
+      "evidence": "protocol restrictions",
+      "status": "not supplied or claimed"
+    },
+    {
+      "requirement": "Upgrade-wide consolidated acceptance and interview evidence",
+      "implementation": "Phase 6",
+      "evidence": "upgrade_implementation_plan.md",
+      "status": "next phase"
+    }
+  ]
+}

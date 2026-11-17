@@ -23,7 +23,22 @@ saved baselines, editable study controls, graphs and persistent run history.*
 For a first setup only, [create a new Codespace](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1).
 Read the [launch and usage guide](docs/github_dashboard.md) before creating another instance.
 
-## Model-development upgrade: Phase 4
+## Model-development upgrade: Phase 5
+
+Open **Walk-forward research** in the dashboard sidebar. Compare five chronological
+evaluation blocks, see why candidates did or did not earn baseline promotion,
+and inspect the separate synthetic credit selection/calibration cohorts.
+The declared policy retained all three forecast baselines; complex models remain
+research challengers. Previously inspected history is explicitly labelled.
+
+[Phase 5 results and evidence](docs/upgrade_phase5_report.md) ·
+[Walk-forward learning chapter](docs/model_development_learning_guide/12_walk_forward_and_credit_calibration.md) ·
+[Executed notebook: 8 plots](notebooks/14_Phase5_Walk_Forward.ipynb) ·
+[Standalone notebook HTML](notebooks/14_Phase5_Walk_Forward.html)
+
+[![Walk-forward research preview](artifacts/upgrade_phase5_2026-11-17/browser/dashboard_walk_forward.png)](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
+
+## Phase 4 application foundation
 
 The Phase 1–3 engines are now integrated with typed authenticated API requests,
 schema-v3 SQLite/PostgreSQL run metadata and three interactive workspaces.
@@ -39,8 +54,8 @@ New calculations preserve earlier results; reports and downloads carry hashes.
 
 This is a private, bounded synthetic research application. Archived numerical
 references validate their stated baseline inputs; they do not automatically
-certify every new parameter choice. Phase 5 walk-forward evaluation and Phase 6
-consolidated acceptance remain separate upgrade work.
+certify every new parameter choice. Phase 5 evidence is linked above; Phase 6
+consolidated upgrade acceptance remains.
 
 ## Phase 3 foundation
 

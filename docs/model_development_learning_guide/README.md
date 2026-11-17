@@ -16,7 +16,9 @@ and an editable rate/volatility scenario preview. Phase 4 adds the
 [application engineering chapter](11_model_application_engineering.md),
 [executed notebook](../../notebooks/13_Phase4_Model_Application.ipynb), persistent
 model runs and three dashboard workspaces.
-Later-phase chapters in the curriculum below remain planned.
+Phase 5 adds [walk-forward and credit calibration](12_walk_forward_and_credit_calibration.md)
+and the [executed eight-plot notebook](../../notebooks/14_Phase5_Walk_Forward.ipynb).
+Phase 6 consolidated curriculum and interview acceptance remain planned.
 This directory will grow alongside the implementation, with executed examples and
 worked derivations. The existing [Hinglish platform walkthrough](../project_walkthrough_hinglish.md)
 and [interview guide](../interview_guide.md) remain the guide to the current M1-M10

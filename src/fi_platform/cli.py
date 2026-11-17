@@ -26,6 +26,9 @@ def parser() -> argparse.ArgumentParser:
     app.add_argument("--rules", type=Path, help="QualityRules JSON; built-in defaults if omitted")
     app.add_argument("--calendar", type=Path, help="JSON list of explicitly expected publication dates; no weekday/holiday guessing")
     commands = app.add_subparsers(dest="command", required=True)
+    walk_forward = commands.add_parser("walk-forward", help="Phase 5 chronological statistical/ML and separated credit evaluation")
+    walk_forward.add_argument("--request", type=Path, required=True)
+    walk_forward.add_argument("--output", type=Path, required=True, help="New output directory")
     model_risk = commands.add_parser("model-risk", help="Phase 3 synthetic full-revaluation portfolio risk and validation")
     model_risk.add_argument("--request", type=Path, required=True)
     model_risk.add_argument("--output", type=Path, required=True, help="New output directory")
@@ -169,6 +172,11 @@ def main(argv: list[str] | None = None) -> int:
             from fi_platform.validation.service import run_request
             result = run_request(args.request,args.output)
             print(json.dumps({'status':result['status'],'module':'M8','report':str(args.output/'report.json'),'disposition':result['decision']['research_disposition']}))
+            return 0 if result['status']=='completed' else 1
+        if args.command == "walk-forward":
+            from fi_platform.ml.walk_forward import run_request
+            result = run_request(args.request,args.output)
+            print(json.dumps({'status':result['status'],'module':'Phase5','report':str(args.output/'report.json')}))
             return 0 if result['status']=='completed' else 1
         if args.command == "machine-learning":
             from fi_platform.ml.service import run_request
