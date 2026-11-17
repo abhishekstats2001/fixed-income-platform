@@ -16,13 +16,34 @@ is running; the direct link above is a shortcut for an already-running session.
 [![Dashboard preview: click to open the dashboard workspace](artifacts/remediation/dashboard_overview.png)](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
 
 *This image is a static preview; click it or the main link above to open the
-workspace, then its dashboard port. The existing M1–M10 dashboard is available. New Phase 1–2 model controls
+workspace, then its dashboard port. The existing M1–M10 dashboard is available. New Phase 1–3 model controls
 are planned for Phase 4; their executed notebooks are available below.*
 
 For a first setup only, [create a new Codespace](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1).
 Read the [launch and usage guide](docs/github_dashboard.md) before creating another instance.
 
-## Model-development upgrade: Phase 2
+## Model-development upgrade: Phase 3
+
+Supported Phase 1 models and Phase 2 rate options now connect to full portfolio
+repricing, curve/volatility/state sensitivities, stress scenarios, physical-factor
+VaR/ES, lagged replay and model validation. Read the
+[scope, support matrix and evidence report](docs/upgrade_phase3_report.md), open the
+[eleven-plot portfolio risk notebook](notebooks/12_Phase3_Portfolio_Risk.ipynb), or
+download its [standalone HTML](notebooks/12_Phase3_Portfolio_Risk.html).
+
+```text
+fi-data model-risk --request config/model_risk/synthetic_study.json --output artifacts/my_model_risk
+python scripts/verify_model_risk.py --output artifacts/my_model_risk_validation
+```
+
+The examples are synthetic frozen-date research. New-model SQL/API/dashboard
+integration remains **Phase 4**; the dashboard above still serves the original
+M1–M10 application. CIR option MC uncertainty is reported separately and is not
+silently used as deterministic portfolio VaR. Learn the details in chapters
+[09](docs/model_development_learning_guide/09_portfolio_revaluation_and_risk.md) and
+[10](docs/model_development_learning_guide/10_numerical_validation_and_governance.md).
+
+## Phase 2 foundation
 
 Phase 2 adds Black-Scholes/Black-76, Greeks and implied volatility, CRR early
 exercise, variance-reduced Monte Carlo, dated rate options using the Phase 1 models,
@@ -35,8 +56,9 @@ fi-data derivatives --request config/options/synthetic_study.json --output artif
 python scripts/verify_derivatives.py --output artifacts/my_derivatives_validation
 ```
 
-Use fresh output directories. Portfolio integration and new-model application
-controls remain later phases; synthetic research is not production approval.
+Use fresh output directories. Supported portfolio integration is delivered in
+Phase 3; new-model application controls remain Phase 4. Synthetic research is not
+production approval.
 
 ### Phase 1 foundation
 

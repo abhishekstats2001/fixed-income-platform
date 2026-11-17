@@ -86,3 +86,15 @@ compiler or add SQL/API/dashboard routes prematurely.
 `derivatives` CLI -> bounded synthetic request -> own models -> immutable numeric
 artifacts. Separate conditional integration/PDE references, financial benchmarks
 and notebook execution run in CI. See the [Phase 2 support/evidence map](upgrade_phase2_report.md).
+# Phase 3 research extension
+
+`risk.revaluation` invokes existing dated and Phase 2 option pricers for bounded
+frozen-date scenarios. The M5 exponential cash-flow compiler remains intact and is
+reconciled on overlapping instruments before nonlinear rate options are added.
+`market_risk.revaluation` requires labelled P-factor histories, reuses the existing
+VaR/ES routines and evaluates them with Q prices. Separate adapters distinguish
+linear-hat Black curve risk, smooth HW curve-refit risk and frozen-shift model-state
+risk. `validation.derivatives_risk` reuses M8 governance contracts with separate
+payoff/PDE/finite-difference references and explicit numerical budgets. Runs are
+immutable JSON/CSV with hashes. No SQL/API/dashboard schema change is made here;
+that integration is Phase 4. See [Phase 3 support/evidence](upgrade_phase3_report.md).

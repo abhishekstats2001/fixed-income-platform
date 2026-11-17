@@ -62,3 +62,9 @@ No enterprise production or organizational approval is inferred. Underperformanc
 retained rejected curves and documented synthetic-data limitations are legitimate
 research findings. Unknowns remain visible rather than being assigned a fabricated
 completion percentage.
+# Phase 3 option/model portfolio risk
+
+The [Phase 3 report](upgrade_phase3_report.md) maps supported instruments, shock
+policies, sixty executed numerical comparisons, uncertainty limitations and tests.
+Its references separate price, finite-difference, calibration, sampling and
+discretization budgets. It does not replace the original-scope register below.
