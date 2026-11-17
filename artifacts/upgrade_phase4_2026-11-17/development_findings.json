@@ -1,0 +1,25 @@
+{
+  "status": "resolved_in_verified_scope",
+  "findings": [
+    {
+      "issue": "Shared method cache could abandon an earlier SQL pool",
+      "fix": "Per-instance service ownership, API shutdown and dashboard cleanup; database rename regression"
+    },
+    {
+      "issue": "Numeric confidence grouping could display summed VaR bars",
+      "fix": "Categorical confidence traces and exact bar-value regression"
+    },
+    {
+      "issue": "Browser screenshot captured a transitioning previous page",
+      "fix": "Wait for selected workspace chart titles and two completed plots; visually inspected final captures"
+    },
+    {
+      "issue": "Local PostgreSQL was stopped, causing repeated connection waits",
+      "fix": "Restore existing project cluster and add fail-fast five-second preflight"
+    },
+    {
+      "issue": "Workspace temporary-directory permission failure in an existing monitoring test",
+      "fix": "Normal temporary-directory configuration passed; monitoring logic unchanged"
+    }
+  ]
+}

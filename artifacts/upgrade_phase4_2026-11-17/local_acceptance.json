@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "preserved_baseline": "9c6c889ba7e550eebfee2e900f845bf375b11371",
+  "unchanged_archived_files": 660,
+  "local_tests": {
+    "tests": 760,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_test_cases": 35,
+  "coverage_percent": 86.48828688797602,
+  "statement_coverage_percent": 90.64084831719687,
+  "branch_coverage_percent": 75.68,
+  "application_acceptance_checks": 28,
+  "notebook_code_cells": 8,
+  "notebook_plots": 5,
+  "notebook_errors": 0,
+  "browser_model_pages": 3,
+  "source_input_and_artifact_hashes_verified": true,
+  "publication_ci": "Separate exact-revision hosted receipts are delivered with the release."
+}

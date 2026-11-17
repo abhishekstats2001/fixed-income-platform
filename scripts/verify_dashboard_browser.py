@@ -14,7 +14,9 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--url',default='http://127.0.0.1:8501')
-    parser.add_argument('--output',type=Path,default=ROOT/'artifacts/remediation');args=parser.parse_args()
+    parser.add_argument('--output',type=Path,default=ROOT/'artifacts/remediation')
+    parser.add_argument('--models',action='store_true',help='Also render the three model workspaces')
+    args=parser.parse_args()
     edge=Path(r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
     if not edge.is_file():raise ValueError('Microsoft Edge is required for this optional Windows rendering check')
     port=9224;origin=f'http://127.0.0.1:{port}'
@@ -60,6 +62,31 @@ def main():
         receipt={'status':'passed','browser':'Microsoft Edge headless','checks':['React/Streamlit render',
                  'selected observation count','research status','module table'],
                  'screenshot':'dashboard_overview.png','limitations':'Overview rendering only; per-page interactions separately covered by AppTest.'}
+        if args.models:
+            receipt['model_pages']=[]
+            for name,slug,title in [('Short-rate models','short_rates','Model zero yields (decimal continuous rates)'),('Derivatives lab','derivatives','CRR lattice convergence'),('Model portfolio risk','portfolio_risk','Frozen-date loss VaR by method')]:
+                expression='Array.from(document.querySelectorAll("label")).find(x=>x.innerText.trim()==='+json.dumps(name)+')?.click()'
+                command('Runtime.evaluate',{'expression':expression})
+                deadline=time.monotonic()+45
+                while time.monotonic()<deadline:
+                    state=command('Runtime.evaluate',{'expression':'JSON.stringify({heading:document.querySelector("h1")?.innerText,text:document.body.innerText,titles:Array.from(document.querySelectorAll(".js-plotly-plot")).map(x=>x._fullLayout?.title?.text),plots:document.querySelectorAll(".js-plotly-plot").length,errors:document.querySelectorAll("[data-testid=stException]").length})','returnByValue':True})
+                    rendered=json.loads(state['result']['value'])
+                    # Sidebar has its own h1 and Plotly wraps titles in <b> markup.
+                    import re
+                    titles=[re.sub('<[^>]+>','',t or '') for t in rendered['titles']]
+                    if title in titles and 'Archived example loaded' in rendered['text'] and rendered['plots']==2 and rendered['errors']==0:break
+                    time.sleep(.25)
+                else:
+                    (ROOT/'.tmp/dashboard-model-render-debug.json').write_text(json.dumps(rendered,indent=2),encoding='utf-8')
+                    raise RuntimeError('Model workspace did not render: '+name)
+                command('Runtime.evaluate',{'expression':'document.querySelector(".js-plotly-plot").scrollIntoView({block:"center"})'})
+                time.sleep(.3)
+                screenshot=command('Page.captureScreenshot',{'format':'png','captureBeyondViewport':False})
+                filename='dashboard_'+slug+'.png'
+                (args.output/filename).write_bytes(base64.b64decode(screenshot['data']))
+                receipt['model_pages'].append({'page':name,'plot_count':rendered['plots'],'chart_titles':rendered['titles'],'screenshot':filename})
+            receipt['checks'].append('Three model pages with at least two rendered Plotly charts each')
+            receipt['limitations']='Local synthetic baseline browser rendering; submission/reopening covered by AppTest, HTTP/container flows separately. No claim about a personal GitHub browser session.'
         (args.output/'browser-verification.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
         print(json.dumps(receipt))
     finally:

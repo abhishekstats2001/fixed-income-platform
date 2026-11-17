@@ -39,10 +39,30 @@ def main():
     body.update(expected_version=event['version'],action='resolve',resolution='confirmed_synthetic_injection')
     assert call(path,body,review=True)['result']['status']=='resolved'
     assert call('/v1/reports/validation')['result']['decision']['live_approved'] is False
+    assert len(call('/v1/model-studies')['studies'])==3
+    for kind in ('short_rates','derivatives','portfolio_risk'):
+        baseline=call('/v1/model-studies/'+kind)
+        assert baseline['reference']['status']=='passed' and not baseline['live_approved']
+    model=call('/v1/model-runs',{'kind':'short_rates','paths':100,'steps':16})
+    assert model['status'] in ('completed','review_required'),model['error_code']
+    reopened=call('/v1/model-runs/'+model['run_id'])
+    assert reopened==model and model['calibration']['models']['hull_white']['objective']
+    artifact=call('/v1/model-runs/'+model['run_id']+'/artifacts/model_curves.csv')
+    import hashlib
+    assert hashlib.sha256(artifact['text'].encode()).hexdigest()==model['artifacts']['model_curves.csv']
+    try:call('/v1/model-runs',{'kind':'short_rates','paths':1000000})
+    except HTTPError as exc:assert exc.code==422
+    else:raise AssertionError('Unbounded model request accepted')
+    try:
+        with urlopen(args.api_url+'/v1/model-studies',timeout=10):pass
+    except HTTPError as exc:assert exc.code==401
+    else:raise AssertionError('Unauthenticated model access accepted')
     with urlopen(args.dashboard_url+'/_stcore/health',timeout=10) as response:assert response.status==200
     # These are measured smoke timings, not throughput/soak certification.
     receipt={'status':'passed','checks':['authenticated HTTP','selected data','bond price','rejected curve',
-             'review authentication','durable synthetic investigation','validation restriction','dashboard health'],
+             'review authentication','durable synthetic investigation','validation restriction','dashboard health',
+             'three model baselines','authenticated bounded model request','model computation and calibration metadata',
+             'durable model retrieval','model artifact integrity','model input rejection'],
              'timings':timings,'limitations':'Single-user acceptance and measured request timings; no load/HA certification.'}
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')

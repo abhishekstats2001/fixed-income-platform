@@ -22,6 +22,18 @@ class Client:
             return response.json()
         path=urlsplit(route);args={k:v[0] for k,v in parse_qs(path.query).items()};p=self.platform
         if path.path=='/v1/catalog':return p.catalog()
+        if path.path.startswith(('/v1/model-runs','/v1/model-studies')):
+            parts=path.path.strip('/').split('/')
+            models=p.model_runs()
+            if parts[1]=='model-studies':
+                if len(parts)==2:return models.catalog()
+                if len(parts)==3:return models.baseline(parts[2])
+                if len(parts)==5 and parts[3]=='artifacts':return models.baseline(parts[2],parts[4])
+            if parts[1]=='model-runs':
+                if len(parts)==2:return models.run(body) if body is not None else models.list(int(args.get('limit',20)))
+                if len(parts)==3:return models.get(parts[2])
+                if len(parts)==5 and parts[3]=='artifacts':return models.artifact(parts[2],parts[4])
+            raise ValueError('Unknown model application route')
         if path.path=='/v1/models':return p.model_inventory()
         if path.path=='/v1/modules':return p.inventory()
         if path.path=='/v1/market-data':return p.market_data(**args)

@@ -1,0 +1,191 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "unauthenticated_rejected",
+      "passed": true
+    },
+    {
+      "check": "three_registered_studies",
+      "passed": true
+    },
+    {
+      "check": "short_rates_typed_http_success",
+      "passed": true
+    },
+    {
+      "check": "short_rates_engine_completed",
+      "passed": true
+    },
+    {
+      "check": "short_rates_research_only",
+      "passed": true
+    },
+    {
+      "check": "short_rates_input_provenance",
+      "passed": true
+    },
+    {
+      "check": "short_rates_http_retrieval",
+      "passed": true
+    },
+    {
+      "check": "short_rates_report_hash",
+      "passed": true
+    },
+    {
+      "check": "short_rates_archived_reference_label",
+      "passed": true
+    },
+    {
+      "check": "derivatives_typed_http_success",
+      "passed": true
+    },
+    {
+      "check": "derivatives_engine_completed",
+      "passed": true
+    },
+    {
+      "check": "derivatives_research_only",
+      "passed": true
+    },
+    {
+      "check": "derivatives_input_provenance",
+      "passed": true
+    },
+    {
+      "check": "derivatives_http_retrieval",
+      "passed": true
+    },
+    {
+      "check": "derivatives_report_hash",
+      "passed": true
+    },
+    {
+      "check": "derivatives_archived_reference_label",
+      "passed": true
+    },
+    {
+      "check": "portfolio_risk_typed_http_success",
+      "passed": true
+    },
+    {
+      "check": "portfolio_risk_engine_completed",
+      "passed": true
+    },
+    {
+      "check": "portfolio_risk_research_only",
+      "passed": true
+    },
+    {
+      "check": "portfolio_risk_input_provenance",
+      "passed": true
+    },
+    {
+      "check": "portfolio_risk_http_retrieval",
+      "passed": true
+    },
+    {
+      "check": "portfolio_risk_report_hash",
+      "passed": true
+    },
+    {
+      "check": "portfolio_risk_archived_reference_label",
+      "passed": true
+    },
+    {
+      "check": "bounded_request_rejected",
+      "passed": true
+    },
+    {
+      "check": "no_path_input",
+      "passed": true
+    },
+    {
+      "check": "list_saved_runs",
+      "passed": true
+    },
+    {
+      "check": "schema_v3",
+      "passed": true
+    },
+    {
+      "check": "restart_retains_runs",
+      "passed": true
+    }
+  ],
+  "runs": [
+    {
+      "kind": "short_rates",
+      "status": "completed",
+      "run_id": "157f1b56-ab34-4d12-855f-535e8b7a66a7",
+      "seconds": 1.2588125000038417,
+      "artifacts": 8,
+      "config_sha256": "8d3e1244304abdde901e794e9c5cde220c98a943e420b51720c6da925954a21c"
+    },
+    {
+      "kind": "derivatives",
+      "status": "completed",
+      "run_id": "ac80cf57-0e30-45dc-8c67-33eba7b1ca72",
+      "seconds": 1.6408095999940997,
+      "artifacts": 7,
+      "config_sha256": "267ef573b5d33ae45b8d7e289d00ef080a1aee3139e84141a463579ca1d3e081"
+    },
+    {
+      "kind": "portfolio_risk",
+      "status": "completed",
+      "run_id": "b2acd727-22d3-4813-ab85-49cd1bfb3dbc",
+      "seconds": 11.2647200999927,
+      "artifacts": 7,
+      "config_sha256": "90fe1e28406648f09d34b783403e3a2a99e8b1143b2d1146958367683c182ca2"
+    }
+  ],
+  "source_revision": "9c6c889ba7e550eebfee2e900f845bf375b11371",
+  "working_tree_dirty": true,
+  "source_hashes": {
+    "src/fi_platform/application/api.py": "b606089f631b1c3d37ee3757117950012af5a492fed6545f5165c834f61795ca",
+    "src/fi_platform/application/service.py": "6b8ce82a5b7e0ade63cb9796bc955206de1b52c07d715058e6cc66eff38175de",
+    "src/fi_platform/application/client.py": "3979f22c3f0fe93db78f1c8bbbf1d2039fdaa6249b1904dd57eacb96d571572e",
+    "src/fi_platform/application/dashboard.py": "021a78cb6205af4e444182fa142b64362be5a01ed708c72d8b733172d996afed",
+    "src/fi_platform/application/model_contracts.py": "fe4b72e188a2e22ff1904b1db5bd3aadd643583f9afe6829bf81bda0f2f9ad0f",
+    "src/fi_platform/application/model_service.py": "8ea484561664f5585df2b9c5854f9007811bf9b0c27055308f2fa3f8fc259337",
+    "src/fi_platform/application/model_dashboard.py": "650541bffe16c7afc15b474ef435bd577e5b46f5ec82551c51f0bb8de61db957",
+    "src/fi_platform/model_storage.py": "7a59370dbca63f930f51733058d4acd964771f4c4b86a7a2ed9f8a956d28f6fc",
+    "src/fi_platform/migrations.py": "6ca2c28e0e7b88ba1236433abef5a9815ee1c92d9e87b85897ff14625a18c66d"
+  },
+  "limitations": [
+    "In-process HTTP acceptance; real network/container smoke is a separate CI job.",
+    "Synthetic scenarios and bounded synchronous execution, not load/HA certification.",
+    "Archived numerical references are not independent human approval or per-request revalidation."
+  ],
+  "evidence_sha256": {
+    "runs/derivatives/output/analytical_greeks.csv": "3caa764dc759e30d3ffc419a8aa6c43c9cf65ddfd3aaa47ed4ac87550f740e8b",
+    "runs/derivatives/output/monte_carlo.csv": "8ff9eeb59f271cfa3696d1bc73a2056792a80b41856d13c50d8cce10746633ba",
+    "runs/derivatives/output/rate_options.csv": "72dc82eda4f3572f9f05452ccba9fb2f94ee7953b616311f56152b3f4b93a16c",
+    "runs/derivatives/output/report.json": "eece499b870df10ae791f60742d0403fc43bde8f56907fffeb25e727fee0735e",
+    "runs/derivatives/output/surface_comparison.csv": "328b53f0c9e85563a6755a8363cfee57f9811db1c1ce7db99ebf970aa3e512dd",
+    "runs/derivatives/output/surface_quotes.csv": "9f8deff04979498a32e68b1be7ae56b11c5ec7630f112d9e412bc7ebe7e85aa6",
+    "runs/derivatives/output/tree_convergence.csv": "525118b823bc2ff2726ec222ed3835b5b465bf57a9c9e3e0c11cbdc4c001a6fb",
+    "runs/derivatives/request.json": "267ef573b5d33ae45b8d7e289d00ef080a1aee3139e84141a463579ca1d3e081",
+    "runs/derivatives/response.json": "a73889e3ef8fe0f2e2c8717845244dbbcd0526737035a21a5451c61b1b0afecf",
+    "runs/portfolio_risk/output/backtest.csv": "56549b0c5da9428e1daeae85f7d4e8b40a4d0b174f2a567a20e8cad7c299b5e4",
+    "runs/portfolio_risk/output/factor_history.csv": "c4fd49b4542c62c2fa8e5b932c60e31d01a8fc2e266c72fd0f7953bf2f4563fc",
+    "runs/portfolio_risk/output/historical_losses.csv": "93ff7b497df7119caec3183fd65fa66c01f092d579efe6f11578026490b7ecb5",
+    "runs/portfolio_risk/output/monte_carlo_losses.csv": "15660957ffbf39b53b619f1c1629786c935201bdbf64ced90228756f669b4428",
+    "runs/portfolio_risk/output/report.json": "8853c60132e57f8fbe9d8226b958a8aa92193ffdf106ee0d3df369b6c9a11dc3",
+    "runs/portfolio_risk/output/risk_forecasts.csv": "0a15feda0405e19ea38c1a23a9280360b8b25018b7b2660f5ba0c1b9439ad5d9",
+    "runs/portfolio_risk/output/stress.csv": "ee3f945405750b2db21bb021d3b78dc240ec5063467f2ed032d4b1001dfc9188",
+    "runs/portfolio_risk/request.json": "90fe1e28406648f09d34b783403e3a2a99e8b1143b2d1146958367683c182ca2",
+    "runs/portfolio_risk/response.json": "4ade73186e501100a56ba6954da0c2ea7210bb0d5a906914740a113331b75c21",
+    "runs/short_rates/output/cir_paths.csv": "94456b1903379c2e5c708449b203483b3c842c67ac96503df037d732eea237f5",
+    "runs/short_rates/output/cir_synthetic_history.csv": "45407cd662d1a3514b2e87d274ad25f130f8fcb176c2bc02672bfdf01cd31b1d",
+    "runs/short_rates/output/hull_white_paths.csv": "2915e764337d338cea86c1ec7b9b2c17b1e3aff60a38968b0a76c768e7ac6e80",
+    "runs/short_rates/output/model_curves.csv": "5aee4e7d5f4f2e79fc21c87fd35548fa6c3dec32ed1db4b6ca2dff56c3111135",
+    "runs/short_rates/output/parameter_sensitivities.csv": "8cbf9f06aab9e88e5fa428c185a1726eaf374d6226b8c7c78418dd537d734a22",
+    "runs/short_rates/output/report.json": "d33bcb055778224ae27cecc4d18a9a6ad7d43d39739bf593ee42cebfaf217bf5",
+    "runs/short_rates/output/vasicek_paths.csv": "ad7718aab3793ec75086ef6958869e6f9d08b79d895a2d832f710ced365525f3",
+    "runs/short_rates/output/vasicek_synthetic_history.csv": "b284f22a7a626f08b53d85a95dd11c5509475eda8279ab3398ea5622e929dfdf",
+    "runs/short_rates/request.json": "8d3e1244304abdde901e794e9c5cde220c98a943e420b51720c6da925954a21c",
+    "runs/short_rates/response.json": "aa08b48c2cf1669fde76a46e2dd610a9b27a09a6271aec0c1ca72bece0aebd0a"
+  }
+}

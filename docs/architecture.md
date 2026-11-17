@@ -98,3 +98,20 @@ risk. `validation.derivatives_risk` reuses M8 governance contracts with separate
 payoff/PDE/finite-difference references and explicit numerical budgets. Runs are
 immutable JSON/CSV with hashes. No SQL/API/dashboard schema change is made here;
 that integration is Phase 4. See [Phase 3 support/evidence](upgrade_phase3_report.md).
+
+## Phase 4 application integration
+
+The existing Streamlit client calls typed `/v1/model-studies` and `/v1/model-runs`
+routes, or the same local service. Strict request contracts select one of the
+three existing synthetic study engines. A per-instance service owns its SQL pool;
+shutdown/render completion releases it. Version-3 migration adds `model_runs`
+without changing the earlier data or exception tables.
+
+The execution path is authenticated request -> bounded typed config -> store lock
+-> committed running metadata -> existing engine -> immutable files and hashes
+-> committed terminal metadata -> verified retrieval -> dashboard plots/downloads.
+SQL holds small configuration/calibration/status records; files hold full numeric
+reports. Each shared artifact volume has a stable store ID. Isolation, rollback,
+failure, interruption and size policies are specified in the
+[Phase 4 report](upgrade_phase4_report.md). Existing 13:00 IST data ingestion is
+independent of these user-triggered studies.

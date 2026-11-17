@@ -5,6 +5,13 @@ processes run on GitHub's cloud machine; you use the browser and do not need to
 install the project on your laptop. The README image is a static preview only.
 GitHub Pages cannot run the Python application.
 
+The model-development upgrade adds **Short-rate models**, **Derivatives lab** and
+**Model portfolio risk** to the sidebar. Each page opens its saved phase baseline;
+use **Run and save study** for a new calculation and **Result to display** to
+reopen earlier runs. Details, supported controls and persistence limits are in
+the [Phase 4 report](upgrade_phase4_report.md). These user-triggered model studies
+are separate from the daily 13:00 IST Treasury ingestion workflow.
+
 ## Open the existing project dashboard
 
 Use [Open dashboard workspace](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)

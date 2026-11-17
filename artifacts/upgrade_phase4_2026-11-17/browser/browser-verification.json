@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "browser": "Microsoft Edge headless",
+  "checks": [
+    "React/Streamlit render",
+    "selected observation count",
+    "research status",
+    "module table",
+    "Three model pages with at least two rendered Plotly charts each"
+  ],
+  "screenshot": "dashboard_overview.png",
+  "limitations": "Local synthetic baseline browser rendering; submission/reopening covered by AppTest, HTTP/container flows separately. No claim about a personal GitHub browser session.",
+  "model_pages": [
+    {
+      "page": "Short-rate models",
+      "plot_count": 2,
+      "chart_titles": [
+        "<b>Model zero yields (decimal continuous rates)</b>",
+        "<b>First eight simulated short-rate paths</b>"
+      ],
+      "screenshot": "dashboard_short_rates.png"
+    },
+    {
+      "page": "Derivatives lab",
+      "plot_count": 2,
+      "chart_titles": [
+        "<b><b>CRR lattice convergence</b></b>",
+        "<b><b>Fixed synthetic volatility surface</b></b>"
+      ],
+      "screenshot": "dashboard_derivatives.png"
+    },
+    {
+      "page": "Model portfolio risk",
+      "plot_count": 2,
+      "chart_titles": [
+        "<b><b>Frozen-date loss VaR by method</b></b>",
+        "<b><b>Exact repricing versus Greek approximations</b></b>"
+      ],
+      "screenshot": "dashboard_portfolio_risk.png"
+    }
+  ]
+}

@@ -58,6 +58,8 @@ jobs:
         run: python scripts/verify_derivatives.py --output .tmp/derivatives-benchmarks
       - name: Verify Phase 3 model and option portfolio risk
         run: python scripts/verify_model_risk.py --output .tmp/model-risk-benchmarks
+      - name: Verify Phase 4 model application and persistent evidence
+        run: python scripts/verify_model_application.py --output .tmp/model-application-benchmarks
       - name: Retain regression and coverage evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -75,6 +77,7 @@ jobs:
             .tmp/short-rates-benchmarks/**
             .tmp/derivatives-benchmarks/**
             .tmp/model-risk-benchmarks/**
+            .tmp/model-application-benchmarks/**
           retention-days: 30
           include-hidden-files: true
           if-no-files-found: error
@@ -114,6 +117,8 @@ jobs:
         run: python -m pip install -r requirements-notebooks-lock.txt
       - name: Execute Phase 3 portfolio risk walkthrough in a fresh kernel
         run: python scripts/execute_walkthrough.py --notebook 12_Phase3_Portfolio_Risk.ipynb --minimum-plots 11 --output-dir .tmp/notebook-model-risk-ci
+      - name: Execute Phase 4 model application walkthrough in a fresh kernel
+        run: python scripts/execute_walkthrough.py --notebook 13_Phase4_Model_Application.ipynb --minimum-plots 5 --output-dir .tmp/notebook-model-application-ci
       - name: Execute Phase 2 derivatives walkthrough in a fresh kernel
         run: python scripts/execute_walkthrough.py --notebook 11_Phase2_Derivatives.ipynb --minimum-plots 9 --output-dir .tmp/notebook-derivatives-ci
       - name: Execute Phase 1 short-rate walkthrough in a fresh kernel

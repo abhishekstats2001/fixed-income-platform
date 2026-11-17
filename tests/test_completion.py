@@ -20,7 +20,7 @@ def test_upgrade_preserves_legacy_observations(tmp_path,xml_feed):
     upgrade(engine)
     assert summary(engine)['counts']==before
     with engine.connect() as conn:
-        assert list(conn.execute(select(versions.c.version).order_by(versions.c.version)).scalars())==[1,2]
+        assert list(conn.execute(select(versions.c.version).order_by(versions.c.version)).scalars())==[1,2,3]
     assert 'ix_observations_dataset_date' in {i['name'] for i in inspect(engine).get_indexes('observations')}
 
 

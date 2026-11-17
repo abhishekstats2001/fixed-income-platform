@@ -5,7 +5,7 @@ import psycopg
 from sqlalchemy import URL,select,text,func
 from fi_platform import database as db
 from fi_platform.history import write_json
-from fi_platform.migrations import upgrade,versions
+from fi_platform.migrations import upgrade,versions,LATEST
 from fi_platform.pipeline import ingest,summary
 
 
@@ -69,12 +69,12 @@ def main():
         conn.execute(text('SET LOCAL enable_bitmapscan=off'))
         sequential=conn.execute(text('EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) '+query),binds).scalar_one()
     write_json(out/'verification.json',{'server':server,'selected_datasets':len(ids),'identical_observations':len(pg_rows),
-        'schema_version':2,'initial_schema_version':current,'populated_schema_upgrade_from':max(current or 0,1),
+        'schema_version':LATEST,'initial_schema_version':current,'populated_schema_upgrade_from':max(current or 0,1),
         'migration_preserved_counts':before==after,'before':before,'after':after,
         'queries':plans,'date_lookup_index_plan':normal,'date_lookup_sequential_comparison':sequential,
         'timing_note':'One warm local execution, not a production latency SLA or statistically controlled benchmark.',
         'runtime':'127.0.0.1:55432; password-authenticated project-only cluster; no system service'})
-    print(json.dumps({'datasets':len(ids),'identical_rows':len(pg_rows),'query_rows':[p['row_count'] for p in plans],'schema_version':2}))
+    print(json.dumps({'datasets':len(ids),'identical_rows':len(pg_rows),'query_rows':[p['row_count'] for p in plans],'schema_version':LATEST}))
 
 
 if __name__=='__main__':

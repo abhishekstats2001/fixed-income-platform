@@ -16,13 +16,33 @@ is running; the direct link above is a shortcut for an already-running session.
 [![Dashboard preview: click to open the dashboard workspace](artifacts/remediation/dashboard_overview.png)](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
 
 *This image is a static preview; click it or the main link above to open the
-workspace, then its dashboard port. The existing M1–M10 dashboard is available. New Phase 1–3 model controls
-are planned for Phase 4; their executed notebooks are available below.*
+workspace, then its dashboard port. Alongside M1–M10, the sidebar now includes
+**Short-rate models**, **Derivatives lab** and **Model portfolio risk**, with
+saved baselines, editable study controls, graphs and persistent run history.*
 
 For a first setup only, [create a new Codespace](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1).
 Read the [launch and usage guide](docs/github_dashboard.md) before creating another instance.
 
-## Model-development upgrade: Phase 3
+## Model-development upgrade: Phase 4
+
+The Phase 1–3 engines are now integrated with typed authenticated API requests,
+schema-v3 SQLite/PostgreSQL run metadata and three interactive workspaces.
+Select **Run and save study**, then reopen it using **Result to display**.
+New calculations preserve earlier results; reports and downloads carry hashes.
+
+[Phase 4 scope and evidence](docs/upgrade_phase4_report.md) ·
+[Application engineering chapter](docs/model_development_learning_guide/11_model_application_engineering.md) ·
+[Executed application notebook](notebooks/13_Phase4_Model_Application.ipynb) ·
+[Standalone notebook HTML](notebooks/13_Phase4_Model_Application.html)
+
+[![Model portfolio risk workspace preview](artifacts/upgrade_phase4_2026-11-17/browser/dashboard_portfolio_risk.png)](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
+
+This is a private, bounded synthetic research application. Archived numerical
+references validate their stated baseline inputs; they do not automatically
+certify every new parameter choice. Phase 5 walk-forward evaluation and Phase 6
+consolidated acceptance remain separate upgrade work.
+
+## Phase 3 foundation
 
 Supported Phase 1 models and Phase 2 rate options now connect to full portfolio
 repricing, curve/volatility/state sensitivities, stress scenarios, physical-factor
@@ -37,8 +57,7 @@ python scripts/verify_model_risk.py --output artifacts/my_model_risk_validation
 ```
 
 The examples are synthetic frozen-date research. New-model SQL/API/dashboard
-integration remains **Phase 4**; the dashboard above still serves the original
-M1–M10 application. CIR option MC uncertainty is reported separately and is not
+integration is delivered in **Phase 4** above. CIR option MC uncertainty is reported separately and is not
 silently used as deterministic portfolio VaR. Learn the details in chapters
 [09](docs/model_development_learning_guide/09_portfolio_revaluation_and_risk.md) and
 [10](docs/model_development_learning_guide/10_numerical_validation_and_governance.md).
@@ -57,7 +76,7 @@ python scripts/verify_derivatives.py --output artifacts/my_derivatives_validatio
 ```
 
 Use fresh output directories. Supported portfolio integration is delivered in
-Phase 3; new-model application controls remain Phase 4. Synthetic research is not
+Phase 3; new-model application controls are delivered in Phase 4. Synthetic research is not
 production approval.
 
 ### Phase 1 foundation
@@ -73,8 +92,7 @@ technical references and synthetic comparison evidence. Read the
 [executed notebook with eight plots](notebooks/10_Phase1_Short_Rate_Models.ipynb)
 or download its [standalone HTML](notebooks/10_Phase1_Short_Rate_Models.html).
 Existing M1-M10 functionality remains preserved. New models are available through
-Python/CLI/notebooks; Phase 2 adds instrument-level rate options, while application
-integration remains a later upgrade phase.
+Python/CLI/notebooks and the Phase 4 application; Phase 2 supplies instrument-level rate options.
 
 ```text
 fi-data short-rates --request config/short_rates/synthetic_study.json --output artifacts/my_short_rate_study

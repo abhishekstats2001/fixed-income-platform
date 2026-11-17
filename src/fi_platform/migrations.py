@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from sqlalchemy import Column, DateTime, Integer, MetaData, String, Table, Text, Index, inspect, select, text
 from fi_platform import database as db
 
-LATEST = 2
+LATEST = 3
 versions = Table("schema_migrations", MetaData(),
     Column("version", Integer, primary_key=True),
     Column("applied_at", DateTime(timezone=True), nullable=False))
@@ -16,7 +16,7 @@ monitor_runs = Table("monitor_runs", MetaData(),
 
 
 def upgrade(engine, target=LATEST):
-    if target not in (1, 2):
+    if target not in (1, 2, 3):
         raise ValueError("Unsupported target schema version")
     with engine.begin() as conn:
         if engine.dialect.name == "postgresql":
@@ -45,4 +45,11 @@ def upgrade(engine, target=LATEST):
             monitor_runs.create(conn, checkfirst=True)
             conn.execute(text("CREATE INDEX IF NOT EXISTS ix_observations_dataset_date ON observations (dataset_id, observed_on)"))
             conn.execute(versions.insert().values(version=2, applied_at=datetime.now(timezone.utc)))
+        if current < 3 and target >= 3:
+            from fi_platform.model_storage import model_runs
+            # An unversioned collision is not silently adopted as a valid v3 table.
+            if inspect(conn).has_table('model_runs'):
+                raise ValueError('Unversioned model_runs table; reconcile before upgrade')
+            model_runs.create(conn)
+            conn.execute(versions.insert().values(version=3, applied_at=datetime.now(timezone.utc)))
     return {"schema_version": target, "backend": engine.dialect.name}

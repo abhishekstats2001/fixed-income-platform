@@ -6,9 +6,10 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 from .client import Client
+from .model_dashboard import MODEL_PAGES, render as render_model_page
 
 PAGES=['Overview','Market data','Yield curves','Pricing','Interest-rate risk','Market risk',
-       'Statistics','Machine learning','Validation','Exceptions','Credit risk']
+       'Statistics','Machine learning','Validation','Exceptions','Credit risk', *MODEL_PAGES]
 
 
 def table(rows):
@@ -54,6 +55,10 @@ def main():
             st.write('Explore the selected Treasury archive, compare eligible curves, calculate prices and risk, inspect model evidence, and review exception candidates. Every result carries its dataset and approval status.')
             table(client.call('/v1/modules')['result'])
             st.info('ML arithmetic repair: bp-8dp-v2 replaces raw floating-point feature inputs. Predictive limitations remain visible; historical studies are not a newly unseen holdout.')
+            st.subheader('Model-development upgrade')
+            st.write('Open Short-rate models, Derivatives lab or Model portfolio risk in the sidebar. Each page includes a saved baseline, bounded scenario controls, graphs, evidence downloads and persistent run history.')
+        elif page in MODEL_PAGES:
+            render_model_page(client,page)
         elif page=='Market data':
             a,b=st.columns(2)
             start=a.date_input('From',date(2025,1,2),min_value=date(2010,1,4),max_value=date(2025,12,31))
@@ -232,3 +237,5 @@ def main():
     except (ValueError,KeyError,TypeError,FileNotFoundError,PermissionError) as exc:
         st.error(str(exc))
         st.caption('The calculation was not accepted. Check inputs and setup; no substitute result has been generated.')
+    finally:
+        client.platform.close_model_runs()

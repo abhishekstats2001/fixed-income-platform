@@ -91,12 +91,26 @@ class Platform:
         self.state = Path(state or os.environ.get('FI_APP_STATE') or self.root/'.runtime/application').resolve()
         self.review_token = review_token if review_token is not None else os.environ.get('FI_REVIEW_TOKEN','')
         self.reviewer = reviewer or os.environ.get('FI_REVIEW_ACTOR','authenticated-local-owner')
+        self._model_runner = None
+        self._model_lock = Lock()
 
     def read(self, relative):
         # Callers use registry constants, never user-supplied filesystem paths.
         path = (self.root/relative).resolve()
         if not path.is_relative_to(self.root): raise ValueError('Path outside project')
         return json.loads(path.read_bytes())
+
+    def model_runs(self):
+        from .model_service import ModelRuns
+        with self._model_lock:
+            if self._model_runner is None:
+                self._model_runner = ModelRuns(self.root, self.state)
+            return self._model_runner
+
+    def close_model_runs(self):
+        with self._model_lock:
+            if self._model_runner is not None:
+                self._model_runner.engine.dispose()
 
     def envelope(self, result, *, dataset='treasury-history-2010-2025', as_of=None, evidence=None):
         return plain({'package_version':__version__,'use':'research_only','live_approved':False,

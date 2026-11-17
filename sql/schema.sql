@@ -93,3 +93,20 @@ CREATE TABLE monitor_runs (
 );
 
 CREATE INDEX ix_observations_dataset_date ON observations (dataset_id, observed_on);
+
+-- Schema version 3: metadata only; reports and numeric arrays are hashed files.
+CREATE TABLE model_runs (
+    run_id VARCHAR(36) PRIMARY KEY,
+    store_id VARCHAR(36) NOT NULL,
+    kind VARCHAR(30) NOT NULL CHECK (kind IN ('short_rates','derivatives','portfolio_risk')),
+    status VARCHAR(30) NOT NULL CHECK (status IN ('running','completed','review_required','failed','interrupted')),
+    created_at TIMESTAMP WITH TIME ZONE NOT NULL,
+    finished_at TIMESTAMP WITH TIME ZONE,
+    model_version VARCHAR(20) NOT NULL,
+    config_sha256 VARCHAR(64) NOT NULL,
+    config_json TEXT NOT NULL,
+    calibration_json TEXT NOT NULL,
+    artifacts_json TEXT NOT NULL,
+    error_code VARCHAR(50)
+);
+CREATE INDEX ix_model_runs_created ON model_runs (created_at, run_id);

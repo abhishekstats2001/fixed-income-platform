@@ -12,7 +12,10 @@ and [volatility surfaces](08_volatility_surfaces.md). The
 Continue with [portfolio revaluation and risk](09_portfolio_revaluation_and_risk.md)
 and [numerical validation and governance](10_numerical_validation_and_governance.md).
 The [Phase 3 notebook](../../notebooks/12_Phase3_Portfolio_Risk.ipynb) adds eleven plots
-and an editable rate/volatility scenario preview. New-model UI integration remains Phase 4.
+and an editable rate/volatility scenario preview. Phase 4 adds the
+[application engineering chapter](11_model_application_engineering.md),
+[executed notebook](../../notebooks/13_Phase4_Model_Application.ipynb), persistent
+model runs and three dashboard workspaces.
 Later-phase chapters in the curriculum below remain planned.
 This directory will grow alongside the implementation, with executed examples and
 worked derivations. The existing [Hinglish platform walkthrough](../project_walkthrough_hinglish.md)

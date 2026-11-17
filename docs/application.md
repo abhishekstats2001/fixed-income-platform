@@ -162,3 +162,15 @@ returns 409, reload the case and reassess against its latest version.
 
 Implementation references: [FastAPI testing](https://fastapi.tiangolo.com/tutorial/testing/),
 [Streamlit AppTest](https://docs.streamlit.io/develop/api-reference/app-testing/st.testing.v1.apptest).
+# Phase 4 model-study extension
+
+The original routes above remain supported. New model workspaces are
+**Short-rate models**, **Derivatives lab** and **Model portfolio risk**. Their
+controls execute the Phase 1–3 synthetic studies, save each run separately and
+provide verified report/CSV downloads. See the complete
+[typed routes, limits, persistence, recovery and support matrix](upgrade_phase4_report.md).
+
+The `/v1/model-studies` and `/v1/model-runs` routes require an explicitly configured
+`FI_API_TOKEN`; they fail closed with 503 when it is absent. Existing launcher and
+Compose credentials satisfy this requirement. Runtime results are private local
+or volume data; publication contains explicitly synthetic acceptance evidence.

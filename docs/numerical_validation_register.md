@@ -68,3 +68,11 @@ The [Phase 3 report](upgrade_phase3_report.md) maps supported instruments, shock
 policies, sixty executed numerical comparisons, uncertainty limitations and tests.
 Its references separate price, finite-difference, calibration, sampling and
 discretization budgets. It does not replace the original-scope register below.
+## Phase 4 application evidence
+
+Phase 4 reuses the existing numerical models; its 28 acceptance checks establish
+typed HTTP requests, actual computation, persistence, reopening and artifact
+integrity. They are engineering checks, not 28 new independent financial-price
+benchmarks. The earlier 38/135/60 Phase 1/2/3 numerical comparisons remain separate
+CI steps. See the [application scope and evidence report](upgrade_phase4_report.md)
+and [executed receipt](../artifacts/upgrade_phase4_2026-11-17/verification.json).
