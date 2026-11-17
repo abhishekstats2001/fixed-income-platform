@@ -1,0 +1,11 @@
+{
+  "dataset_id": "9e41f551e8d5399562f917a428cf6e3362daad5c5812c5b3684e9e1edefcfbea",
+  "expected_year": 2026,
+  "is_synthetic": false,
+  "parser_version": "treasury-xml-core-tenors-v2",
+  "raw_archive": "archive/raw/6018f66a592c3e98f703f13c94e00ad05c9dace4721fdfac88c60cfe851ce53e.xml",
+  "raw_sha256": "6018f66a592c3e98f703f13c94e00ad05c9dace4721fdfac88c60cfe851ce53e",
+  "rules_json": "{\"jump_bps\": 50.0, \"max_rate\": 0.3, \"min_rate\": -0.05, \"stale_run_length\": 5}",
+  "source_rows": 219,
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
+}
