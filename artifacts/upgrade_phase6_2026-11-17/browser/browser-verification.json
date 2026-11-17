@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "browser": "Microsoft Edge headless",
+  "checks": [
+    "React/Streamlit render",
+    "selected observation count",
+    "research status",
+    "module table",
+    "1 requested workspaces with expected rendered Plotly chart counts"
+  ],
+  "screenshot": "dashboard_overview.png",
+  "limitations": "Local synthetic baseline browser rendering; submission/reopening covered by AppTest, HTTP/container flows separately. No claim about a personal GitHub browser session.",
+  "model_pages": [
+    {
+      "page": "Project evidence",
+      "plot_count": 1,
+      "chart_titles": [
+        "<b><b>Archived check counts by family (different check types)</b></b>"
+      ],
+      "screenshot": "dashboard_project_evidence.png"
+    }
+  ]
+}

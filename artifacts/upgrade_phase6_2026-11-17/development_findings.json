@@ -1,0 +1,13 @@
+{
+  "resolved": [
+    {
+      "issue": "Git text line endings can differ between Windows and Linux",
+      "resolution": "Explicit UTF-8/LF contract for learning-document hashes, dedicated CRLF regression; numeric archives retain exact bytes"
+    }
+  ],
+  "retained": [
+    "Existing Starlette/httpx deprecation",
+    "Private-branch protection plan restriction",
+    "Scheduled run timestamp does not establish punctual 13:00 execution"
+  ]
+}

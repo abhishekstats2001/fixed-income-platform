@@ -17,6 +17,7 @@ def main():
     parser.add_argument('--output',type=Path,default=ROOT/'artifacts/remediation')
     parser.add_argument('--models',action='store_true',help='Also render the three model workspaces')
     parser.add_argument('--walk-forward',action='store_true',help='Render the Phase 5 research workspace')
+    parser.add_argument('--evidence',action='store_true',help='Render the final upgrade evidence workspace')
     args=parser.parse_args()
     edge=Path(r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
     if not edge.is_file():raise ValueError('Microsoft Edge is required for this optional Windows rendering check')
@@ -63,10 +64,11 @@ def main():
         receipt={'status':'passed','browser':'Microsoft Edge headless','checks':['React/Streamlit render',
                  'selected observation count','research status','module table'],
                  'screenshot':'dashboard_overview.png','limitations':'Overview rendering only; per-page interactions separately covered by AppTest.'}
-        if args.models or args.walk_forward:
+        if args.models or args.walk_forward or args.evidence:
             receipt['model_pages']=[]
             pages=[('Short-rate models','short_rates','Model zero yields (decimal continuous rates)'),('Derivatives lab','derivatives','CRR lattice convergence'),('Model portfolio risk','portfolio_risk','Frozen-date loss VaR by method')] if args.models else []
             if args.walk_forward:pages.append(('Walk-forward research','walk_forward','Chronological fold performance'))
+            if args.evidence:pages.append(('Project evidence','project_evidence','Archived check counts by family (different check types)'))
             for name,slug,title in pages:
                 expression='Array.from(document.querySelectorAll("label")).find(x=>x.innerText.trim()==='+json.dumps(name)+')?.click()'
                 command('Runtime.evaluate',{'expression':expression})
@@ -77,8 +79,9 @@ def main():
                     # Sidebar has its own h1 and Plotly wraps titles in <b> markup.
                     import re
                     titles=[re.sub('<[^>]+>','',t or '') for t in rendered['titles']]
-                    expected_text='Policy-selected model' if name=='Walk-forward research' else 'Archived example loaded'
-                    if title in titles and expected_text in rendered['text'] and rendered['plots']==2 and rendered['errors']==0:break
+                    expected_text='Mapped capability groups' if name=='Project evidence' else 'Policy-selected model' if name=='Walk-forward research' else 'Archived example loaded'
+                    expected_plots=1 if name=='Project evidence' else 2
+                    if title in titles and expected_text in rendered['text'] and rendered['plots']==expected_plots and rendered['errors']==0:break
                     time.sleep(.25)
                 else:
                     (ROOT/'.tmp/dashboard-model-render-debug.json').write_text(json.dumps(rendered,indent=2),encoding='utf-8')
@@ -89,7 +92,7 @@ def main():
                 filename='dashboard_'+slug+'.png'
                 (args.output/filename).write_bytes(base64.b64decode(screenshot['data']))
                 receipt['model_pages'].append({'page':name,'plot_count':rendered['plots'],'chart_titles':rendered['titles'],'screenshot':filename})
-            receipt['checks'].append(str(len(pages))+' requested workspaces with two rendered Plotly charts each')
+            receipt['checks'].append(str(len(pages))+' requested workspaces with expected rendered Plotly chart counts')
             receipt['limitations']='Local synthetic baseline browser rendering; submission/reopening covered by AppTest, HTTP/container flows separately. No claim about a personal GitHub browser session.'
         (args.output/'browser-verification.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
         print(json.dumps(receipt))

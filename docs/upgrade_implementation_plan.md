@@ -3,7 +3,9 @@
 **Status update, 2026-11-17:** this remains the original Phase 0 plan below.
 Phases 1–4 have delivered their versioned research/application scope. Phase 5
 now has [chronological evaluation evidence](upgrade_phase5_report.md), a notebook,
-dashboard workspace and learning chapter. Phase 6 consolidated acceptance remains.
+dashboard workspace and learning chapter. [Phase 6 consolidated acceptance](upgrade_phase6_report.md)
+now supplies the capability/limitations matrix, interview route, final regression
+and exact-revision release evidence. Research restrictions remain explicit.
 The original prospective wording below is historical planning context, not the
 current implementation status.
 

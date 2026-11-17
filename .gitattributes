@@ -17,3 +17,4 @@ config/short_rates/** -text
 config/options/** -text
 config/model_risk/** -text
 config/walk_forward/** -text
+config/validation/** -text

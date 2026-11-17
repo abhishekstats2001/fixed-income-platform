@@ -1,0 +1,1193 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "Completed numerical and credit checks",
+      "passed": true
+    },
+    {
+      "check": "Artifact digest credit_predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Artifact digest fold_scores.csv",
+      "passed": true
+    },
+    {
+      "check": "Artifact digest predictions.csv",
+      "passed": true
+    },
+    {
+      "check": "Artifact digest report.json",
+      "passed": true
+    },
+    {
+      "check": "Study matches current request bytes",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/zero_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/training_mean",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/last_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/linear_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/AR1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/AR5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/MA1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/MA2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/ARIMA111",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/training_up_rate",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/logistic_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/logistic_regression_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/constant_variance",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/rolling20",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/rolling60",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/EWMA094",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/GARCH11_normal",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/GARCH11_t",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/mean/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/linear_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/tree_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/tree_d5_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/forest_d4_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/forest_d8_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/xgboost_d2_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/xgboost_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/lightgbm_l7_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/direction/lightgbm_l15_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2018_2019/variance/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/zero_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/training_mean",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/last_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/linear_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/AR1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/AR5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/MA1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/MA2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/ARIMA111",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/training_up_rate",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/logistic_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/logistic_regression_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/constant_variance",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/rolling20",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/rolling60",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/EWMA094",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/GARCH11_normal",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/GARCH11_t",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/mean/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/linear_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/tree_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/tree_d5_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/forest_d4_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/forest_d8_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/xgboost_d2_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/xgboost_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/lightgbm_l7_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/direction/lightgbm_l15_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2020_2021/variance/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/zero_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/training_mean",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/last_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/linear_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/AR1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/AR5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/MA1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/MA2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/ARIMA111",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/training_up_rate",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/logistic_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/logistic_regression_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/constant_variance",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/rolling20",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/rolling60",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/EWMA094",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/GARCH11_normal",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/GARCH11_t",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/mean/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/linear_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/tree_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/tree_d5_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/forest_d4_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/forest_d8_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/xgboost_d2_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/xgboost_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/lightgbm_l7_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/direction/lightgbm_l15_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss validation_2022_2023/variance/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/zero_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/training_mean",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/last_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/linear_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/AR1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/AR5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/MA1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/MA2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/ARIMA111",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/training_up_rate",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/logistic_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/logistic_regression_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/constant_variance",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/rolling20",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/rolling60",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/EWMA094",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/GARCH11_normal",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/GARCH11_t",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/mean/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/linear_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/tree_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/tree_d5_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/forest_d4_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/forest_d8_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/xgboost_d2_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/xgboost_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/lightgbm_l7_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/direction/lightgbm_l15_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2024/variance/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/zero_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/training_mean",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/last_change",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/linear_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/AR1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/AR5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/MA1",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/MA2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/ARIMA111",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/training_up_rate",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/logistic_regression",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/logistic_regression_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/constant_variance",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/rolling20",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/rolling60",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/EWMA094",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/GARCH11_normal",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/GARCH11_t",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/mean/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/linear_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/tree_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/tree_d5_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/forest_d4_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/forest_d8_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/xgboost_d2_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/xgboost_d3_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/lightgbm_l7_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/direction/lightgbm_l15_sigmoid",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/linear",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/tree_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/tree_d5",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/forest_d4",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/forest_d8",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/xgboost_d2",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/xgboost_d3",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/lightgbm_l7",
+      "passed": true
+    },
+    {
+      "check": "Recomputed loss test_2025/variance/lightgbm_l15",
+      "passed": true
+    },
+    {
+      "check": "All feature origins precede target dates",
+      "passed": true
+    },
+    {
+      "check": "Parameter and calibration labels mature before origin",
+      "passed": true
+    },
+    {
+      "check": "Recomputed validation-only promotion matches",
+      "passed": true
+    },
+    {
+      "check": "Every selected model has a complete development card",
+      "passed": true
+    },
+    {
+      "check": "All selected models covered in all folds",
+      "passed": true
+    },
+    {
+      "check": "Every exported ML scoring reference passes",
+      "passed": true
+    },
+    {
+      "check": "Credit disjoint cohorts and frozen threshold",
+      "passed": true
+    },
+    {
+      "check": "Credit financial identities",
+      "passed": true
+    },
+    {
+      "check": "Test reuse and live-use restrictions explicit",
+      "passed": true
+    },
+    {
+      "check": "Cross-platform selection reproduced",
+      "passed": true
+    },
+    {
+      "check": "Same successful candidate coverage",
+      "passed": true
+    },
+    {
+      "check": "Fold losses reproduce within declared 0.1 percent tolerance",
+      "passed": true
+    },
+    {
+      "check": "Report denies unauthenticated requests",
+      "passed": true
+    },
+    {
+      "check": "Authenticated report serves Phase 5",
+      "passed": true
+    }
+  ],
+  "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+  "working_tree_dirty": true,
+  "source_hashes": {
+    "src/fi_platform/timeseries/walk_forward.py": "43a6ecb3651625389415999c97b53f002603bff06f4ab441b4414d1462252db5",
+    "src/fi_platform/ml/walk_forward.py": "0395e3319307315d98267fa9445a92675c474a766333f3b365595e3a7672c707",
+    "src/fi_platform/ml/promotion.py": "ade7bdafee912362b99aa1e96cedec7452f1a5a17fe2259e4b5548be4f7da13d",
+    "src/fi_platform/credit/temporal.py": "f68017f41e9725e0379b1872d6b1cb2fe91953af5c9da1198760a6073e82af25",
+    "src/fi_platform/credit/service.py": "16d2841bbbfe01b13edfca4715c0acdb1cf93c74d71ce2647543ac1abd0a7e5b",
+    "src/fi_platform/validation/walk_forward.py": "368803bc2811d1046e2c14532698f7ab5470d1ec81379b2765ad7e45d7f4923d",
+    "src/fi_platform/application/walk_forward_dashboard.py": "43b06b18a2ae90c2768706a771738da6d8e95524e1864268a66582d150295321",
+    "config/walk_forward/study.json": "83f2e5f13900d432e3453055c34a53098a0b744e9c6bfbe1bd7a70a880303d59",
+    "scripts/verify_walk_forward.py": "1519bb357960d6c5daa69788461edc5cfe56d9bec2e302f788131068cedb1c6e"
+  },
+  "recomputed_estimators": true,
+  "evidence_root": ".tmp\\phase6-benchmarks\\walk-forward-benchmarks\\study",
+  "evidence_sha256": {
+    "credit_predictions.csv": "93553ae91ca355439f88e778f6dc6612f5b905344c6662ec4dea3301e33202fc",
+    "fold_scores.csv": "7780232be893cd7e579fbd6e6d5008dbd233c18c7ec43d82f19dfbeee1ccf2bc",
+    "manifest.json": "6f33a73ffb886c61d3193b9ed724c8bdf0aaf206663685456a7014da5ca29675",
+    "predictions.csv": "0269b4de0d2b57f4b61dfbbbcae5cb66826f7148bd6b5b09ff7946b121fba2db",
+    "report.json": "9f3e747d6855c5d67a01cf05c7da628fc6bea7f6a41f4b10095dbc4eb0b7d07a"
+  },
+  "fold_count": 5,
+  "score_count": 270,
+  "prediction_count": 107946,
+  "selected_reference_checks": 15,
+  "candidate_reference_checks": 180,
+  "production_approved": false
+}

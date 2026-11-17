@@ -1,0 +1,19 @@
+{
+  "black_volatility": 0.25,
+  "data_label": "synthetic",
+  "discount_rate": 0.03,
+  "history_rows": 40,
+  "key_tenors_years": [
+    0.5,
+    1,
+    2,
+    5,
+    10
+  ],
+  "lookback": 20,
+  "projection_rate": 0.035,
+  "replay_stride": 10,
+  "schema_version": 1,
+  "seed": 20261117,
+  "simulations": 32
+}

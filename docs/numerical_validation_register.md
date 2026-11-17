@@ -76,3 +76,19 @@ integrity. They are engineering checks, not 28 new independent financial-price
 benchmarks. The earlier 38/135/60 Phase 1/2/3 numerical comparisons remain separate
 CI steps. See the [application scope and evidence report](upgrade_phase4_report.md)
 and [executed receipt](../artifacts/upgrade_phase4_2026-11-17/verification.json).
+
+## Phase 5 and final upgrade register
+
+Phase 5 adds 180 candidate scoring comparisons and 15 selected-model/fold reference
+checks. These use fitted parameters/state representations, so they do not establish
+independent optimizer validation. All policy-selected forecasts are baselines in
+the archived study. Credit financial/rank/calibration identities remain separate.
+The 287 local acceptance checks become 290 in a fresh cross-platform reproduction;
+many are loss/provenance checks, not distinct mathematical pricing benchmarks.
+
+The current [upgrade matrix](upgrade_capability_matrix.md) and
+[limitations register](upgrade_limitations.md) supplement the original 54-entry
+M6/M7/credit inventory; they do not silently reclassify its candidates as approved.
+Phase 6 checks named executed tests, fresh benchmark revisions and source/output
+hashes, 717 original archive files, learning materials and executed notebooks.
+Its teaching demo adds 12 bounded checks; it is not another production model.

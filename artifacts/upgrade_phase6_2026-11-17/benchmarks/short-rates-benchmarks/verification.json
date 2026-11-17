@@ -1,0 +1,783 @@
+{
+  "status": "passed",
+  "scope": "Phase 1 short-rate research models",
+  "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+  "working_tree_dirty": true,
+  "source_hashes": {
+    "src/fi_platform/short_rates/__init__.py": "1e761b08c0aea90746268ace34322fb8fdf92eae84ec7ec92255114e9ee21e0b",
+    "src/fi_platform/short_rates/calibration.py": "91483d8823e91c9d215c3395d1feecdeec285adf76d857af790ae0fc9e3103bb",
+    "src/fi_platform/short_rates/cir.py": "4c78f4a776bdb4c5ed865340ba35f39734f5e7e27a687d23ade62580306d3087",
+    "src/fi_platform/short_rates/contracts.py": "c60432e05e6f182445d1487bf9bc8a156a14277caab844d0a033182d0940c7ed",
+    "src/fi_platform/short_rates/estimation.py": "61c6994ae31d267ee2f4622063e0ba474e62d87b7f3ff296a17b23c86b939770",
+    "src/fi_platform/short_rates/hull_white.py": "64bbd21c603f67eb45082f49835c63cab97d94ab69ac69325bcf1fa2e3b72c8e",
+    "src/fi_platform/short_rates/initial_curve.py": "31323dd341dbb180e6c2db9d5b508a3333c8fdb33741e7772d0717532abdbb89",
+    "src/fi_platform/short_rates/service.py": "17e8d33595aeaf47f877a8a35ec83fb34b43320bdd25933ece289b3bf5546044",
+    "src/fi_platform/short_rates/vasicek.py": "db217f3087deb90e9eb1d0a43dfe84e70bf90ce89da5e44910fcb365a6ad315e"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "QuantLib": "1.44"
+  },
+  "checks": [
+    {
+      "check": "vasicek_riccati_0.1",
+      "actual": 0.9969752108862049,
+      "reference": 0.9969752108862048,
+      "absolute_error": 1.1102230246251565e-16,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quantlib_0.1",
+      "actual": 0.9969752108862049,
+      "reference": 0.9969752108862049,
+      "absolute_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quadrature_0.1",
+      "actual": 0.9969752108862049,
+      "reference": 0.9969752108862049,
+      "absolute_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_riccati_1.0",
+      "actual": 0.9680653330721319,
+      "reference": 0.9680653330721275,
+      "absolute_error": 4.440892098500626e-15,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quantlib_1.0",
+      "actual": 0.9680653330721319,
+      "reference": 0.9680653330721319,
+      "absolute_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quadrature_1.0",
+      "actual": 0.9680653330721319,
+      "reference": 0.9680653330721319,
+      "absolute_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_riccati_5.0",
+      "actual": 0.8324928449784433,
+      "reference": 0.8324928449783956,
+      "absolute_error": 4.773959005888173e-14,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quantlib_5.0",
+      "actual": 0.8324928449784433,
+      "reference": 0.8324928449784434,
+      "absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quadrature_5.0",
+      "actual": 0.8324928449784433,
+      "reference": 0.8324928449784433,
+      "absolute_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_riccati_10.0",
+      "actual": 0.6831585454138588,
+      "reference": 0.6831585454138045,
+      "absolute_error": 5.4289905904170155e-14,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quantlib_10.0",
+      "actual": 0.6831585454138588,
+      "reference": 0.6831585454138588,
+      "absolute_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quadrature_10.0",
+      "actual": 0.6831585454138588,
+      "reference": 0.6831585454138589,
+      "absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_riccati_30.0",
+      "actual": 0.3088994116962781,
+      "reference": 0.30889941169625446,
+      "absolute_error": 2.3647750424515834e-14,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quantlib_30.0",
+      "actual": 0.3088994116962781,
+      "reference": 0.30889941169627805,
+      "absolute_error": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_quadrature_30.0",
+      "actual": 0.3088994116962781,
+      "reference": 0.308899411696278,
+      "absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "cir_riccati_0.1",
+      "actual": 0.9969752441166949,
+      "reference": 0.9969752441166948,
+      "absolute_error": 1.1102230246251565e-16,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "cir_quantlib_0.1",
+      "actual": 0.9969752441166949,
+      "reference": 0.9969752441166946,
+      "absolute_error": 3.3306690738754696e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "cir_riccati_1.0",
+      "actual": 0.9680892387018846,
+      "reference": 0.9680892387018805,
+      "absolute_error": 4.107825191113079e-15,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "cir_quantlib_1.0",
+      "actual": 0.9680892387018846,
+      "reference": 0.9680892387018839,
+      "absolute_error": 6.661338147750939e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "cir_riccati_5.0",
+      "actual": 0.833351313653587,
+      "reference": 0.8333513136535436,
+      "absolute_error": 4.3298697960381105e-14,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "cir_quantlib_5.0",
+      "actual": 0.833351313653587,
+      "reference": 0.8333513136535874,
+      "absolute_error": 4.440892098500626e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "cir_riccati_10.0",
+      "actual": 0.6853309623405973,
+      "reference": 0.6853309623405476,
+      "absolute_error": 4.973799150320701e-14,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "cir_quantlib_10.0",
+      "actual": 0.6853309623405973,
+      "reference": 0.6853309623405974,
+      "absolute_error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "cir_riccati_30.0",
+      "actual": 0.3127236510662077,
+      "reference": 0.3127236510661895,
+      "absolute_error": 1.8207657603852567e-14,
+      "tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "check": "cir_quantlib_30.0",
+      "actual": 0.3127236510662077,
+      "reference": 0.3127236510662052,
+      "absolute_error": 2.4980018054066022e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "hull_white_backward_pde_0.0",
+      "actual": 0.8311042838521258,
+      "reference": 0.8311042836788647,
+      "absolute_error": 1.7326107215609454e-10,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "check": "hull_white_backward_pde_0.5",
+      "actual": 0.905381693676312,
+      "reference": 0.905381693515005,
+      "absolute_error": 1.6130707880535056e-10,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "check": "hull_white_backward_pde_1.0",
+      "actual": 0.6273135273484488,
+      "reference": 0.6273135275047612,
+      "absolute_error": 1.563124074621669e-10,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "check": "hull_white_ql_option_1.0",
+      "actual": 0.08435337691071887,
+      "reference": 0.08435337691071887,
+      "absolute_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "hull_white_ql_option_2.0",
+      "actual": 0.0030544726771910558,
+      "reference": 0.003054472677191028,
+      "absolute_error": 2.7755575615628914e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "hull_white_ql_option_3.0",
+      "actual": 0.10116108051683492,
+      "reference": 0.10116108051683492,
+      "absolute_error": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "check": "vasicek_mc_sampling_seed_13",
+      "actual": 0.832473121757786,
+      "reference": 0.8324928449784433,
+      "absolute_error": 1.972322065735277e-05,
+      "tolerance": 0.0006975763140489545,
+      "passed": true
+    },
+    {
+      "check": "hull_white_mc_sampling_seed_13",
+      "actual": 0.8311132463105152,
+      "reference": 0.8311042838521258,
+      "absolute_error": 8.962458389438765e-06,
+      "tolerance": 0.0009385135199068602,
+      "passed": true
+    },
+    {
+      "check": "vasicek_mc_sampling_seed_29",
+      "actual": 0.8324108409308459,
+      "reference": 0.8324928449784433,
+      "absolute_error": 8.200404759739488e-05,
+      "tolerance": 0.0006926576189047586,
+      "passed": true
+    },
+    {
+      "check": "hull_white_mc_sampling_seed_29",
+      "actual": 0.8309455774324521,
+      "reference": 0.8311042838521258,
+      "absolute_error": 0.00015870641967363763,
+      "tolerance": 0.0009321227916409167,
+      "passed": true
+    },
+    {
+      "check": "vasicek_mc_sampling_seed_71",
+      "actual": 0.832619078706433,
+      "reference": 0.8324928449784433,
+      "absolute_error": 0.00012623372798969967,
+      "tolerance": 0.0006962898300518819,
+      "passed": true
+    },
+    {
+      "check": "hull_white_mc_sampling_seed_71",
+      "actual": 0.831254746214818,
+      "reference": 0.8311042838521258,
+      "absolute_error": 0.00015046236269222746,
+      "tolerance": 0.0009370496693381971,
+      "passed": true
+    },
+    {
+      "check": "cir_finest_sampling_plus_declared_bias_budget",
+      "actual": 0.8324657435761069,
+      "reference": 0.833351313653587,
+      "absolute_error": 0.0008855700774800246,
+      "tolerance": 0.0023529087854702703,
+      "passed": true
+    }
+  ],
+  "monte_carlo": [
+    {
+      "model": "vasicek",
+      "seed": 13,
+      "price": 0.832473121757786,
+      "standard_error": 0.0001395152628097909,
+      "ci95": [
+        0.8321996768673852,
+        0.8327465666481868
+      ],
+      "paths": 60000,
+      "integration": "exact_joint_gaussian",
+      "sampling_interval_excludes_discretization_bias": true,
+      "analytic": 0.8324928449784433,
+      "covered_95": true
+    },
+    {
+      "model": "hull_white",
+      "seed": 13,
+      "price": 0.8311132463105152,
+      "standard_error": 0.00018770270398137204,
+      "ci95": [
+        0.8307453557709109,
+        0.8314811368501195
+      ],
+      "paths": 60000,
+      "integration": "exact_joint_gaussian",
+      "sampling_interval_excludes_discretization_bias": true,
+      "analytic": 0.8311042838521258,
+      "covered_95": true
+    },
+    {
+      "model": "vasicek",
+      "seed": 29,
+      "price": 0.8324108409308459,
+      "standard_error": 0.00013853152378095172,
+      "ci95": [
+        0.8321393241335118,
+        0.8326823577281801
+      ],
+      "paths": 60000,
+      "integration": "exact_joint_gaussian",
+      "sampling_interval_excludes_discretization_bias": true,
+      "analytic": 0.8324928449784433,
+      "covered_95": true
+    },
+    {
+      "model": "hull_white",
+      "seed": 29,
+      "price": 0.8309455774324521,
+      "standard_error": 0.00018642455832818336,
+      "ci95": [
+        0.830580192012295,
+        0.8313109628526092
+      ],
+      "paths": 60000,
+      "integration": "exact_joint_gaussian",
+      "sampling_interval_excludes_discretization_bias": true,
+      "analytic": 0.8311042838521258,
+      "covered_95": true
+    },
+    {
+      "model": "vasicek",
+      "seed": 71,
+      "price": 0.832619078706433,
+      "standard_error": 0.0001392579660103764,
+      "ci95": [
+        0.8323461381084925,
+        0.8328920193043736
+      ],
+      "paths": 60000,
+      "integration": "exact_joint_gaussian",
+      "sampling_interval_excludes_discretization_bias": true,
+      "analytic": 0.8324928449784433,
+      "covered_95": true
+    },
+    {
+      "model": "hull_white",
+      "seed": 71,
+      "price": 0.831254746214818,
+      "standard_error": 0.00018740993386763942,
+      "ci95": [
+        0.8308874294940923,
+        0.8316220629355436
+      ],
+      "paths": 60000,
+      "integration": "exact_joint_gaussian",
+      "sampling_interval_excludes_discretization_bias": true,
+      "analytic": 0.8311042838521258,
+      "covered_95": true
+    }
+  ],
+  "cir_grid_convergence": [
+    {
+      "steps": 8,
+      "price": 0.8326664171089453,
+      "analytic": 0.833351313653587,
+      "standard_error": 0.00046629592827319906,
+      "paired_difference_from_finest": 0.00020067353283831978,
+      "paired_difference_se": 6.929453593183095e-05
+    },
+    {
+      "steps": 32,
+      "price": 0.8324800663496947,
+      "analytic": 0.833351313653587,
+      "standard_error": 0.0004665561854364675,
+      "paired_difference_from_finest": 1.43227735878269e-05,
+      "paired_difference_se": 1.723801701776732e-05
+    },
+    {
+      "steps": 128,
+      "price": 0.8324724285802796,
+      "analytic": 0.833351313653587,
+      "standard_error": 0.0004665421073838928,
+      "paired_difference_from_finest": 6.685004172668624e-06,
+      "paired_difference_se": 3.7675827320305133e-06
+    },
+    {
+      "steps": 256,
+      "price": 0.8324657435761069,
+      "analytic": 0.833351313653587,
+      "standard_error": 0.00046658175709405405,
+      "paired_difference_from_finest": -3.7932620008026183e-19,
+      "paired_difference_se": 7.509072436773025e-19
+    }
+  ],
+  "parameter_recovery": [
+    {
+      "model": "vasicek",
+      "seed": 101,
+      "truth": {
+        "kappa": 0.6,
+        "theta": 0.04,
+        "sigma": 0.015
+      },
+      "estimated": {
+        "kappa": 0.5393844809615648,
+        "theta": 0.03985609447025363,
+        "sigma": 0.015153934078835168
+      },
+      "uncertainty": {
+        "standard_errors": [
+          0.11706402108806718,
+          0.0031413354506550197,
+          0.00023738181196916372
+        ],
+        "ci95_local": [
+          [
+            0.3099389996289531,
+            0.7688299622941764
+          ],
+          [
+            0.03369907698696979,
+            0.04601311195353747
+          ],
+          [
+            0.014688665727375608,
+            0.015619202430294729
+          ]
+        ],
+        "method": "observed_information_delta_method"
+      },
+      "at_boundary": false
+    },
+    {
+      "model": "vasicek",
+      "seed": 202,
+      "truth": {
+        "kappa": 0.6,
+        "theta": 0.04,
+        "sigma": 0.015
+      },
+      "estimated": {
+        "kappa": 0.4801665807163873,
+        "theta": 0.036523219609692306,
+        "sigma": 0.014773269600417176
+      },
+      "uncertainty": {
+        "standard_errors": [
+          0.11062988643867465,
+          0.0034408424555446193,
+          0.00023116993661299678
+        ],
+        "ci95_local": [
+          [
+            0.263332003296585,
+            0.6970011581361896
+          ],
+          [
+            0.029779168396824852,
+            0.04326727082255976
+          ],
+          [
+            0.014320176524655703,
+            0.01522636267617865
+          ]
+        ],
+        "method": "observed_information_delta_method"
+      },
+      "at_boundary": false
+    },
+    {
+      "model": "vasicek",
+      "seed": 303,
+      "truth": {
+        "kappa": 0.6,
+        "theta": 0.04,
+        "sigma": 0.015
+      },
+      "estimated": {
+        "kappa": 0.6464876505457869,
+        "theta": 0.04123486987591947,
+        "sigma": 0.014909078288086556
+      },
+      "uncertainty": {
+        "standard_errors": [
+          0.1284627775073146,
+          0.0025793412995801335,
+          0.0002340236040923273
+        ],
+        "ci95_local": [
+          [
+            0.3947006066314503,
+            0.8982746944601236
+          ],
+          [
+            0.03617936092874241,
+            0.04629037882309653
+          ],
+          [
+            0.014450392024065594,
+            0.015367764552107517
+          ]
+        ],
+        "method": "observed_information_delta_method"
+      },
+      "at_boundary": false
+    },
+    {
+      "model": "cir",
+      "seed": 101,
+      "truth": {
+        "kappa": 0.6,
+        "theta": 0.04,
+        "sigma": 0.12
+      },
+      "estimated": {
+        "kappa": 0.6152832000362299,
+        "theta": 0.03729451282842518,
+        "sigma": 0.12211400464165531
+      },
+      "uncertainty": {
+        "standard_errors": [
+          0.12548928940001206,
+          0.004282936097706609,
+          0.001918344241722906
+        ],
+        "ci95_local": [
+          [
+            0.3693241928122063,
+            0.8612422072602536
+          ],
+          [
+            0.028899958076920224,
+            0.04568906757993013
+          ],
+          [
+            0.11835404992787842,
+            0.12587395935543222
+          ]
+        ],
+        "method": "observed_information_delta_method"
+      },
+      "at_boundary": false
+    },
+    {
+      "model": "cir",
+      "seed": 202,
+      "truth": {
+        "kappa": 0.6,
+        "theta": 0.04,
+        "sigma": 0.12
+      },
+      "estimated": {
+        "kappa": 0.6594648423483729,
+        "theta": 0.03807024795203216,
+        "sigma": 0.11884675087532813
+      },
+      "uncertainty": {
+        "standard_errors": [
+          0.13068721075156026,
+          0.0039499005692039055,
+          0.0018685548755260884
+        ],
+        "ci95_local": [
+          [
+            0.4033179092753148,
+            0.915611775421431
+          ],
+          [
+            0.030328442836392508,
+            0.04581205306767182
+          ],
+          [
+            0.11518438331929699,
+            0.12250911843135927
+          ]
+        ],
+        "method": "observed_information_delta_method"
+      },
+      "at_boundary": false
+    },
+    {
+      "model": "cir",
+      "seed": 303,
+      "truth": {
+        "kappa": 0.6,
+        "theta": 0.04,
+        "sigma": 0.12
+      },
+      "estimated": {
+        "kappa": 0.5443050496561813,
+        "theta": 0.04106752275646679,
+        "sigma": 0.11977769795085715
+      },
+      "uncertainty": {
+        "standard_errors": [
+          0.11812158841152035,
+          0.004970485242246545,
+          0.00187878983292686
+        ],
+        "ci95_local": [
+          [
+            0.3127867363696014,
+            0.7758233629427612
+          ],
+          [
+            0.03132537168166356,
+            0.05080967383127002
+          ],
+          [
+            0.1160952698783205,
+            0.12346012602339379
+          ]
+        ],
+        "method": "observed_information_delta_method"
+      },
+      "at_boundary": false
+    }
+  ],
+  "weak_identification_control": {
+    "status": "completed",
+    "measure": "Q",
+    "model_id": "vasicek",
+    "parameters": {
+      "kappa": 0.5440556256768119,
+      "theta": 0.041240874359134316,
+      "sigma": 0.02919890063491363
+    },
+    "instruments": [
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "observed_prices": [
+      0.8324928449784433,
+      0.8324928449784433,
+      0.8324928449784433,
+      0.8324928449784433
+    ],
+    "fitted_prices": [
+      0.8324928449784511,
+      0.8324928449784511,
+      0.8324928449784511,
+      0.8324928449784511
+    ],
+    "residuals": [
+      7.771561172376096e-15,
+      7.771561172376096e-15,
+      7.771561172376096e-15,
+      7.771561172376096e-15
+    ],
+    "weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "objective": "sum((weight * price_residual)^2)",
+    "bounds": [
+      [
+        1e-05,
+        -0.5,
+        1e-05
+      ],
+      [
+        10.0,
+        0.5,
+        1.0
+      ]
+    ],
+    "starts": [
+      {
+        "start": [
+          0.2,
+          0.03,
+          0.02
+        ],
+        "optimizer_success": true,
+        "message": "`gtol` termination condition is satisfied.",
+        "parameters": [
+          0.5440556256768119,
+          0.041240874359134316,
+          0.02919890063491363
+        ],
+        "max_price_error": 7.771561172376096e-15,
+        "evaluations": 5
+      }
+    ],
+    "max_price_error": 7.771561172376096e-15,
+    "acceptance_tolerance": 1e-07,
+    "jacobian_rank": 1,
+    "jacobian_singular_values": [
+      5.481658835790677,
+      1.8983676169290993e-17,
+      1.0694792139147191e-33
+    ],
+    "jacobian_condition": 5.1255403232435215e+33,
+    "at_boundary": false,
+    "weak_identification": true,
+    "warnings": [
+      "Synthetic examples are not market calibration.",
+      "Fit tolerance and local Jacobian diagnostics do not establish global identification."
+    ]
+  },
+  "curve_fit_max_error": 1.1102230246251565e-16,
+  "limitations": [
+    "Fixed-seed sampling gates use 5 SE; 95% coverage is reported, not forced.",
+    "CIR finest-grid error includes a declared 2e-5 bias allowance, not a proof of zero bias.",
+    "Six synthetic parameter-recovery samples are a diagnostic, not an empirical coverage certification.",
+    "QuantLib model references use installed version; independent ODE and quadrature provide separate numerical approaches.",
+    "No live calibration quotes or independent human approval."
+  ],
+  "evidence_sha256": {
+    "numerical_benchmarks.csv": "2df2aed704384a21d25dfafe392c247697ed90e7b9fa069e72b2ee4411e2c35c",
+    "study/cir_paths.csv": "5cd0a14a9952cfb804f1ecb31daf62b541e7c2abe6d1e2e564d432145b8fb7a2",
+    "study/cir_synthetic_history.csv": "5a1b052ccb4f9d2c21f9e025bd19b2d7a2aba843948e04d80748d8022fc5dbfc",
+    "study/hull_white_paths.csv": "5f23e41436115530bd1fe50fc30b6906c6ef72e544862485b725d0ad410a3960",
+    "study/model_curves.csv": "5aee4e7d5f4f2e79fc21c87fd35548fa6c3dec32ed1db4b6ca2dff56c3111135",
+    "study/parameter_sensitivities.csv": "b00aa7599adbfe1127d0dfc67549bd5a40fae82804aef43c7c322fab550d3296",
+    "study/report.json": "eded10859c13902bee238d317ce91cc245a46883b38f9ab4cea727711da71445",
+    "study/vasicek_paths.csv": "ad0d8c320532b1eba6813dd704e0181d36aa559a96dfda7e7ee481d484b22710",
+    "study/vasicek_synthetic_history.csv": "aad49466a20b2cef5447125e6e016ff60e97806ead8c6bd09535e359a34dd6e8"
+  }
+}

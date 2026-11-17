@@ -1,0 +1,534 @@
+{
+  "status": "passed",
+  "scope": "Final upgrade research acceptance; hosted security/container/publication are separate release gates",
+  "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+  "working_tree_dirty": true,
+  "checks": [
+    {
+      "check": "All required named tests executed without failures/errors/skips",
+      "passed": true
+    },
+    {
+      "check": "Phase 5 regression test functions retained",
+      "passed": true
+    },
+    {
+      "check": "rates fresh benchmark/source/artifact evidence",
+      "passed": true
+    },
+    {
+      "check": "derivatives fresh benchmark/source/artifact evidence",
+      "passed": true
+    },
+    {
+      "check": "risk fresh benchmark/source/artifact evidence",
+      "passed": true
+    },
+    {
+      "check": "application fresh benchmark/source/artifact evidence",
+      "passed": true
+    },
+    {
+      "check": "temporal fresh benchmark/source/artifact evidence",
+      "passed": true
+    },
+    {
+      "check": "All prior archived bytes unchanged",
+      "passed": true
+    },
+    {
+      "check": "Eleven major chapters have twelve learning elements",
+      "passed": true
+    },
+    {
+      "check": "Saved inventory matches registry and archived evidence exactly",
+      "passed": true
+    },
+    {
+      "check": "10_Phase1_Short_Rate_Models executed notebook and HTML hashes",
+      "passed": true
+    },
+    {
+      "check": "11_Phase2_Derivatives executed notebook and HTML hashes",
+      "passed": true
+    },
+    {
+      "check": "12_Phase3_Portfolio_Risk executed notebook and HTML hashes",
+      "passed": true
+    },
+    {
+      "check": "13_Phase4_Model_Application executed notebook and HTML hashes",
+      "passed": true
+    },
+    {
+      "check": "14_Phase5_Walk_Forward executed notebook and HTML hashes",
+      "passed": true
+    },
+    {
+      "check": "15_Phase6_Interview_and_Evidence executed notebook and HTML hashes",
+      "passed": true
+    },
+    {
+      "check": "From-scratch interview numerical exercises",
+      "passed": true
+    },
+    {
+      "check": "Evidence endpoint rejects unauthenticated requests",
+      "passed": true
+    },
+    {
+      "check": "Authenticated evidence is the verified snapshot",
+      "passed": true
+    },
+    {
+      "check": "Measured combined coverage at least existing 80 percent gate",
+      "passed": true
+    }
+  ],
+  "executed_tests": {
+    "tests": 841,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 236.959
+  },
+  "new_tests_since_phase5": 17,
+  "coverage": {
+    "covered_lines": 6383,
+    "num_statements": 7074,
+    "percent_covered": 86.13770625381952,
+    "percent_covered_display": "86",
+    "missing_lines": 691,
+    "excluded_lines": 0,
+    "percent_statements_covered": 90.23183488832343,
+    "percent_statements_covered_display": "90",
+    "num_branches": 2744,
+    "num_partial_branches": 504,
+    "covered_branches": 2074,
+    "missing_branches": 670,
+    "percent_branches_covered": 75.58309037900875,
+    "percent_branches_covered_display": "76"
+  },
+  "capabilities": 23,
+  "benchmarks": [
+    {
+      "family": "rates",
+      "checks": 38,
+      "sha256": "9c906c7e12cd00115049bee9b679766943476f85a4c341aa85f1a0f4d266ce27",
+      "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+      "working_tree_dirty": true,
+      "fresh_execution": true
+    },
+    {
+      "family": "derivatives",
+      "checks": 135,
+      "sha256": "aadf83783b29a17f4a7269482b0183ecc9bb749134ae82943247e6b71d3a0d66",
+      "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+      "working_tree_dirty": true,
+      "fresh_execution": true
+    },
+    {
+      "family": "risk",
+      "checks": 60,
+      "sha256": "6894b0f8a388ab2377b381efe2d8e62fa40bde01e866e56ed9bab367438a1114",
+      "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+      "working_tree_dirty": true,
+      "fresh_execution": true
+    },
+    {
+      "family": "application",
+      "checks": 28,
+      "sha256": "6c15057203fa5513ebfcee4aa8cbc2f4708793f28c97fe64a2e2f0d7d090da9f",
+      "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+      "working_tree_dirty": true,
+      "fresh_execution": true
+    },
+    {
+      "family": "temporal",
+      "checks": 290,
+      "sha256": "26d4c149349d5fce343738ffb2984df2b08dc548da82cea73e7f2ca3b9771ceb",
+      "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+      "working_tree_dirty": true,
+      "fresh_execution": true
+    }
+  ],
+  "archive_preservation": {
+    "baseline_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+    "preserved_files": 717
+  },
+  "learning": [
+    {
+      "chapter": "02_vasicek.md",
+      "sections": 12,
+      "text_sha256_lf": "ba172771e3824501229395c960517df08f58ec9afe13020142aa1cccfba304da",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "03_cir.md",
+      "sections": 12,
+      "text_sha256_lf": "8403624db43e677ba18020ba45ccf570383cae177517cb492005eb52ff69e26f",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "04_hull_white.md",
+      "sections": 12,
+      "text_sha256_lf": "ac72b06547627836c2e06326af852ef09127271675c156c6638b82a21e9a863f",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "05_black_scholes_black76.md",
+      "sections": 12,
+      "text_sha256_lf": "63f6fa6e38e9d316a32e8bc3c078af50a2d08c0c3b68d4f54adc8df27d0022e9",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "06_trees_and_monte_carlo.md",
+      "sections": 12,
+      "text_sha256_lf": "e632ba3a910bd3e15c5a1777c665b87de243217a5c15f9329f65bfdcf884bb46",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "07_rate_options.md",
+      "sections": 12,
+      "text_sha256_lf": "894e8691bc83b68b6d9bb3bbed77b9edb79e476f98cc33644e2a08e53ea2a2b1",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "08_volatility_surfaces.md",
+      "sections": 12,
+      "text_sha256_lf": "1e1a45b4fe30f56434ad8150cff948fa70e7d220a84a79f6606106f4aec57e6c",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "09_portfolio_revaluation_and_risk.md",
+      "sections": 12,
+      "text_sha256_lf": "d22f2f3fd6b7ae9afc9c997725e5eacbd08823eeacbc41e6697b590d2f1366ba",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "10_numerical_validation_and_governance.md",
+      "sections": 12,
+      "text_sha256_lf": "7a9f9b6694884579899d8dcce6923ea0e49eb0b1f018e5cd62e78c5ae11fa7f1",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "11_model_application_engineering.md",
+      "sections": 12,
+      "text_sha256_lf": "e1b423e1d43c51d786106e23aa42e3995af6517ec53ccb6b4f53b82d4bffae6b",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "12_walk_forward_and_credit_calibration.md",
+      "sections": 12,
+      "text_sha256_lf": "1bf411e08e4b0d4fd5d7305ee63c4398c74b644d3910f67c5795345bea2d529e",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    }
+  ],
+  "notebooks": [
+    {
+      "notebook": "10_Phase1_Short_Rate_Models.ipynb",
+      "code_cells": 7,
+      "plots": 8,
+      "errors": 0
+    },
+    {
+      "notebook": "11_Phase2_Derivatives.ipynb",
+      "code_cells": 10,
+      "plots": 9,
+      "errors": 0
+    },
+    {
+      "notebook": "12_Phase3_Portfolio_Risk.ipynb",
+      "code_cells": 13,
+      "plots": 11,
+      "errors": 0
+    },
+    {
+      "notebook": "13_Phase4_Model_Application.ipynb",
+      "code_cells": 8,
+      "plots": 5,
+      "errors": 0
+    },
+    {
+      "notebook": "14_Phase5_Walk_Forward.ipynb",
+      "code_cells": 9,
+      "plots": 8,
+      "errors": 0
+    },
+    {
+      "notebook": "15_Phase6_Interview_and_Evidence.ipynb",
+      "code_cells": 8,
+      "plots": 4,
+      "errors": 0
+    }
+  ],
+  "interview_exercises": {
+    "status": "passed",
+    "checks": [
+      {
+        "check": "OU integral bond 1.0",
+        "actual": 0.9680653330721319,
+        "reference": 0.9680653330721319,
+        "absolute_error": 0.0,
+        "tolerance": 1e-11,
+        "passed": true
+      },
+      {
+        "check": "OU integral bond 3.0",
+        "actual": 0.8996342438200006,
+        "reference": 0.8996342438200005,
+        "absolute_error": 1.1102230246251565e-16,
+        "tolerance": 1e-11,
+        "passed": true
+      },
+      {
+        "check": "OU integral bond 5.0",
+        "actual": 0.8324928449784433,
+        "reference": 0.8324928449784433,
+        "absolute_error": 0.0,
+        "tolerance": 1e-11,
+        "passed": true
+      },
+      {
+        "check": "OU integral bond 10.0",
+        "actual": 0.6831585454138588,
+        "reference": 0.6831585454138589,
+        "absolute_error": 1.1102230246251565e-16,
+        "tolerance": 1e-11,
+        "passed": true
+      },
+      {
+        "check": "OU state derivative",
+        "actual": -1.3184091113727092,
+        "reference": -1.3184091113162402,
+        "absolute_error": 5.646905165690441e-11,
+        "tolerance": 1e-08,
+        "passed": true
+      },
+      {
+        "check": "Black76 direct expectation formula",
+        "actual": 10.960965144907263,
+        "reference": 10.960965144907245,
+        "absolute_error": 1.7763568394002505e-14,
+        "tolerance": 1e-11,
+        "passed": true
+      },
+      {
+        "check": "Black76 discounted forward parity",
+        "actual": 2.867992445499299,
+        "reference": 2.8679924454992998,
+        "absolute_error": 8.881784197001252e-16,
+        "tolerance": 1e-11,
+        "passed": true
+      },
+      {
+        "check": "Black76 Gaussian payoff integration",
+        "actual": 10.960965144907263,
+        "reference": 10.96096514490724,
+        "absolute_error": 2.3092638912203256e-14,
+        "tolerance": 1e-09,
+        "passed": true
+      },
+      {
+        "check": "Declared 5-SE sampling gate 1000",
+        "actual": 11.398304227140233,
+        "reference": 10.960965144907263,
+        "absolute_error": 0.43733908223297036,
+        "tolerance": 2.789556207575672,
+        "passed": true
+      },
+      {
+        "check": "Declared 5-SE sampling gate 5000",
+        "actual": 11.094201015799607,
+        "reference": 10.960965144907263,
+        "absolute_error": 0.133235870892344,
+        "tolerance": 1.22739442060918,
+        "passed": true
+      },
+      {
+        "check": "Declared 5-SE sampling gate 20000",
+        "actual": 11.008172971835652,
+        "reference": 10.960965144907263,
+        "absolute_error": 0.047207826928389096,
+        "tolerance": 0.6137688624639617,
+        "passed": true
+      },
+      {
+        "check": "Underperforming challenger is not promoted",
+        "actual": 3.0,
+        "reference": 3.0,
+        "absolute_error": 0.0,
+        "tolerance": 0,
+        "passed": true
+      }
+    ],
+    "curves": [
+      {
+        "maturity": 1.0,
+        "derived_price": 0.9680653330721319,
+        "engine_price": 0.9680653330721319,
+        "mean_integral": 0.03248019393490044,
+        "variance_integral": 4.8985589824949806e-05
+      },
+      {
+        "maturity": 3.0,
+        "derived_price": 0.8996342438200005,
+        "engine_price": 0.8996342438200006,
+        "mean_integral": 0.10608831480369312,
+        "variance_integral": 0.0006426415783536739
+      },
+      {
+        "maturity": 5.0,
+        "derived_price": 0.8324928449784433,
+        "engine_price": 0.8324928449784433,
+        "mean_integral": 0.18416311780613107,
+        "variance_integral": 0.001664932042341036
+      },
+      {
+        "maturity": 10.0,
+        "derived_price": 0.6831585454138589,
+        "engine_price": 0.6831585454138588,
+        "mean_integral": 0.38337464586961106,
+        "variance_integral": 0.004692660866924121
+      }
+    ],
+    "monte_carlo": [
+      {
+        "paths": 1000,
+        "estimate": 11.398304227140233,
+        "standard_error": 0.5579112415151344,
+        "lower95": 10.30479819377057,
+        "upper95": 12.491810260509897,
+        "analytical": 10.960965144907263,
+        "covers95": true
+      },
+      {
+        "paths": 5000,
+        "estimate": 11.094201015799607,
+        "standard_error": 0.24547888412183602,
+        "lower95": 10.613062402920809,
+        "upper95": 11.575339628678405,
+        "analytical": 10.960965144907263,
+        "covers95": true
+      },
+      {
+        "paths": 20000,
+        "estimate": 11.008172971835652,
+        "standard_error": 0.12275377249279233,
+        "lower95": 10.76757557774978,
+        "upper95": 11.248770365921525,
+        "analytical": 10.960965144907263,
+        "covers95": true
+      }
+    ],
+    "black76": {
+      "call": 10.960965144907263,
+      "put": 8.092972699407964,
+      "parity_rhs": 2.8679924454992998
+    },
+    "promotion": {
+      "mean": {
+        "selected_model": "zero_change",
+        "baseline": "zero_change",
+        "baseline_loss": 1.0,
+        "disposition": "policy_baseline",
+        "candidates": [
+          {
+            "model": "complex_challenger",
+            "complete_folds": true,
+            "eligible": false,
+            "complexity": 4,
+            "loss": 1.05,
+            "relative_gain": -0.050000000000000044,
+            "winning_folds": 0,
+            "worst_relative_deterioration": 0.050000000000000044
+          }
+        ],
+        "policy": {
+          "minimum_relative_gain": 0.01,
+          "minimum_win_fraction": 0.6666666666666666,
+          "maximum_fold_deterioration": 0.1,
+          "near_tie_tolerance": 1e-06
+        },
+        "production_approved": false
+      },
+      "direction": {
+        "selected_model": "training_up_rate",
+        "baseline": "training_up_rate",
+        "baseline_loss": 1.0,
+        "disposition": "policy_baseline",
+        "candidates": [
+          {
+            "model": "complex_challenger",
+            "complete_folds": true,
+            "eligible": false,
+            "complexity": 4,
+            "loss": 1.05,
+            "relative_gain": -0.050000000000000044,
+            "winning_folds": 0,
+            "worst_relative_deterioration": 0.050000000000000044
+          }
+        ],
+        "policy": {
+          "minimum_relative_gain": 0.01,
+          "minimum_win_fraction": 0.6666666666666666,
+          "maximum_fold_deterioration": 0.1,
+          "near_tie_tolerance": 1e-06
+        },
+        "production_approved": false
+      },
+      "variance": {
+        "selected_model": "rolling60",
+        "baseline": "rolling60",
+        "baseline_loss": 1.0,
+        "disposition": "policy_baseline",
+        "candidates": [
+          {
+            "model": "complex_challenger",
+            "complete_folds": true,
+            "eligible": false,
+            "complexity": 4,
+            "loss": 1.05,
+            "relative_gain": -0.050000000000000044,
+            "winning_folds": 0,
+            "worst_relative_deterioration": 0.050000000000000044
+          }
+        ],
+        "policy": {
+          "minimum_relative_gain": 0.01,
+          "minimum_win_fraction": 0.6666666666666666,
+          "maximum_fold_deterioration": 0.1,
+          "near_tie_tolerance": 1e-06
+        },
+        "production_approved": false
+      }
+    },
+    "limitations": "Teaching exercise on synthetic inputs. 95% coverage is reported, not forced; 5-SE is a separate fixed-seed regression gate. Same project authorship; no human independent approval."
+  },
+  "source_hashes": {
+    "src/fi_platform/validation/upgrade_acceptance.py": "0d08acb43ad9d60e4f50fd899ec20c2779315b7cec4ff4b8053633cd7645aaba",
+    "scripts/verify_upgrade_acceptance.py": "d3795bdd4d69bb5e38aab5002c76bcee8f43497585a8146b240397f87ae6c7fb",
+    "scripts/interview_demo.py": "e9b28eae8a581802c489be6c5830999ecf5a9e1abe379823777586fb01a329af",
+    "src/fi_platform/application/evidence_dashboard.py": "d5a3f33931333cc6955f788e910cf85e874875d31b92854bae7bf1e339c5ba6f",
+    "src/fi_platform/application/dashboard.py": "62c2e1247d8a7c720df6be7bf60eefe3f485d5a6c8f7afc9bbf142b5abb15338",
+    "src/fi_platform/application/service.py": "5b5031fe58e7f295c36cbc07f3e29c21739cd89b466e67959a2a241a86450153",
+    "config/validation/upgrade_acceptance.json": "7823780edb1ac5f5f21494779693695d6d629699917eb963c8b36422fff56026",
+    "config/validation/upgrade_archive_baseline.json": "4c7e4768358c4edd25b4e62d0fb6749c78cd15b514f11006da57437310eb0bc3"
+  },
+  "junit_sha256": "210d7e6cac8d22417f9008fd07d5a8e5abdcedb9e101be2b473a5e6306d7c232",
+  "coverage_sha256": "7569e79be28f1a60a7e939e9170a851c46efd576b55590144a6f06d1f5ecb151",
+  "production_ready": false,
+  "organizationally_independent_approval": false,
+  "release_gates": "Exact-revision CI job conclusions, security/advisory reports, deployed Codespace and published asset hashes must also be verified; this local/CI script does not manufacture them."
+}

@@ -1,0 +1,1622 @@
+[
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "zero_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "training_mean",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "last_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "linear_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "AR1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "AR5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "MA1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "MA2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "ARIMA111",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "training_up_rate",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "logistic_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "logistic_regression_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "constant_variance",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "rolling20",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "rolling60",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "EWMA094",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "GARCH11_normal",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "GARCH11_t",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "mean",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "linear_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "tree_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "tree_d5_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "forest_d4_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "forest_d8_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "xgboost_d2_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "xgboost_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "lightgbm_l7_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "direction",
+    "model": "lightgbm_l15_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2018_2019",
+    "category": "variance",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "zero_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "training_mean",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "last_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "linear_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "AR1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "AR5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "MA1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "MA2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "ARIMA111",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "training_up_rate",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "logistic_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "logistic_regression_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "constant_variance",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "rolling20",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "rolling60",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "EWMA094",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "GARCH11_normal",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "GARCH11_t",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "mean",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "linear_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "tree_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "tree_d5_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "forest_d4_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "forest_d8_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "xgboost_d2_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "xgboost_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "lightgbm_l7_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "direction",
+    "model": "lightgbm_l15_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2020_2021",
+    "category": "variance",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "zero_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "training_mean",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "last_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "linear_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "AR1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "AR5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "MA1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "MA2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "ARIMA111",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "training_up_rate",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "logistic_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "logistic_regression_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "constant_variance",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "rolling20",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "rolling60",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "EWMA094",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "GARCH11_normal",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "GARCH11_t",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "mean",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "linear_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "tree_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "tree_d5_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "forest_d4_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "forest_d8_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "xgboost_d2_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "xgboost_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "lightgbm_l7_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "direction",
+    "model": "lightgbm_l15_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "validation_2022_2023",
+    "category": "variance",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "zero_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "training_mean",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "last_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "linear_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "AR1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "AR5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "MA1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "MA2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "ARIMA111",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "training_up_rate",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "logistic_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "logistic_regression_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "constant_variance",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "rolling20",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "rolling60",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "EWMA094",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "GARCH11_normal",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "GARCH11_t",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "mean",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "linear_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "tree_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "tree_d5_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "forest_d4_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "forest_d8_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "xgboost_d2_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "xgboost_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "lightgbm_l7_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "direction",
+    "model": "lightgbm_l15_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2024",
+    "category": "variance",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "zero_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "training_mean",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "last_change",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "linear_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "AR1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "AR5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "MA1",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "MA2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "ARIMA111",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "training_up_rate",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "logistic_regression",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "logistic_regression_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "constant_variance",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "rolling20",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "rolling60",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "EWMA094",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "GARCH11_normal",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "GARCH11_t",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "mean",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "linear_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "tree_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "tree_d5_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "forest_d4_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "forest_d8_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "xgboost_d2_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "xgboost_d3_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "lightgbm_l7_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "direction",
+    "model": "lightgbm_l15_sigmoid",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "linear",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "tree_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "tree_d5",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "forest_d4",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "forest_d8",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "xgboost_d2",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "xgboost_d3",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "lightgbm_l7",
+    "relative_difference": 0.0
+  },
+  {
+    "fold": "test_2025",
+    "category": "variance",
+    "model": "lightgbm_l15",
+    "relative_difference": 0.0
+  }
+]

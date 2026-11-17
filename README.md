@@ -23,7 +23,24 @@ saved baselines, editable study controls, graphs and persistent run history.*
 For a first setup only, [create a new Codespace](https://codespaces.new/abhishekstats2001/fixed-income-platform?quickstart=1).
 Read the [launch and usage guide](docs/github_dashboard.md) before creating another instance.
 
-## Model-development upgrade: Phase 5
+## Final model-development upgrade: Phase 6
+
+Open **Project evidence** in the dashboard sidebar for the complete capability
+map, exact source/test references and validation boundaries. The final interview
+notebook derives small examples independently and shows both numerical results
+and limitations. Research delivery is distinct from live-use approval.
+
+[Final acceptance report](docs/upgrade_phase6_report.md) ·
+[Capability and evidence matrix](docs/upgrade_capability_matrix.md) ·
+[Interview walkthrough](docs/upgrade_interview_walkthrough.md) ·
+[Executed interview notebook](notebooks/15_Phase6_Interview_and_Evidence.ipynb) ·
+[Notebook HTML](notebooks/15_Phase6_Interview_and_Evidence.html) ·
+[Limitations](docs/upgrade_limitations.md) ·
+[Reproduce the release](docs/upgrade_reproduction.md)
+
+[![Project evidence workspace](artifacts/upgrade_phase6_2026-11-17/browser/dashboard_project_evidence.png)](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
+
+## Phase 5 chronological research
 
 Open **Walk-forward research** in the dashboard sidebar. Compare five chronological
 evaluation blocks, see why candidates did or did not earn baseline promotion,
@@ -54,8 +71,8 @@ New calculations preserve earlier results; reports and downloads carry hashes.
 
 This is a private, bounded synthetic research application. Archived numerical
 references validate their stated baseline inputs; they do not automatically
-certify every new parameter choice. Phase 5 evidence is linked above; Phase 6
-consolidated upgrade acceptance remains.
+certify every new parameter choice. Phase 5 evidence and the Phase 6 consolidated
+upgrade acceptance are linked above; all live-use restrictions remain explicit.
 
 ## Phase 3 foundation
 

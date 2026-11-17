@@ -1,4 +1,4 @@
-# As-built architecture — release 0.13.0
+# As-built architecture — model-development upgrade
 
 ```mermaid
 flowchart TD
@@ -115,3 +115,49 @@ reports. Each shared artifact volume has a stable store ID. Isolation, rollback,
 failure, interruption and size policies are specified in the
 [Phase 4 report](upgrade_phase4_report.md). Existing 13:00 IST data ingestion is
 independent of these user-triggered studies.
+
+## Phase 5 chronological research
+
+`timeseries.walk_forward` derives training/calibration boundaries from observation
+and label-maturity dates. `ml.walk_forward` reuses M6 statistical and M7 estimator
+engines under the `bp-8dp-v2` feature contract. `ml.promotion` freezes model identity
+using validation folds; later refits may use already mature history. Model failures,
+diagnostics, calibration and prediction evidence remain explicit JSON/CSV artifacts.
+`credit.temporal` separates regularization selection from sigmoid calibration on
+synthetic mature cohorts; original credit scoring remains versioned separately.
+
+The registered `/v1/reports/walk-forward` route serves saved research through the
+existing authenticated service and **Walk-forward research** workspace. It does
+not trigger expensive fitting when a browser page loads. Read-only reports have
+source hashes; newly executed bounded model studies retain the stronger persisted
+run/artifact lifecycle described above.
+
+## Phase 6 evidence and release boundary
+
+```mermaid
+flowchart LR
+    Spec[Hashed upgrade specification] --> Registry[Capability / source / named-test registry]
+    Registry --> Snapshot[Archived capability evidence snapshot]
+    Archive[717 preserved archive hashes] --> Gate[Final acceptance verifier]
+    Tests[Current executed JUnit and coverage] --> Gate
+    Bench[Five fresh benchmark families] --> Gate
+    Guide[Learning chapters and executed notebooks] --> Gate
+    Registry --> Gate
+    Snapshot --> Report[Authenticated Project evidence workspace]
+    Gate --> Release[Exact-revision CI and private release receipts]
+    Security[Dependency / history scan / container jobs] --> Release
+    Release --> Delivery[Source and evidence ZIP / local OneDrive hashes]
+```
+
+`validation.upgrade_acceptance` validates artifact paths, receipts, test execution,
+archive preservation and notebook hashes. The new snapshot is a versioned research
+inventory; it does not pretend that current CI or external approval follows from
+its existence. Hosted release checks require matching revision and a clean tree.
+`scripts/interview_demo.py` is a bounded teaching example, not a production pricer
+or substitute for numerical benchmark adapters. No new database schema, data
+provider, web framework or numerical dependency is introduced in Phase 6.
+
+Archive and numeric evidence hashes compare exact bytes. Learning-document
+content hashes use an explicit UTF-8/LF text contract so Git's Windows CRLF
+checkout convention does not create false content mismatches. Tests challenge
+this distinction; archived data are never normalized to make checks pass.

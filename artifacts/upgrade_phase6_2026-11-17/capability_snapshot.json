@@ -1,0 +1,782 @@
+{
+  "schema_version": 1,
+  "scope": "Model-development upgrade, separate from original M1-M10 acceptance",
+  "status": "research_capabilities_with_restrictions",
+  "capabilities": [
+    {
+      "id": "A1.1",
+      "capability": "Vasicek exact/Euler simulation and bond/yield/forward pricing",
+      "phase": 1,
+      "source_files": [
+        "src/fi_platform/short_rates/vasicek.py",
+        "src/fi_platform/short_rates/contracts.py"
+      ],
+      "test_selectors": [
+        "tests/test_short_rates_models.py::test_vasicek_independent_prices_and_limits",
+        "tests/test_short_rates_models.py::test_joint_gaussian_mc_prices_and_moments",
+        "tests/test_short_rates_models.py::test_euler_stochastic_discrete_moments_and_joint_integral_covariance",
+        "tests/test_short_rates_models.py::test_state_greeks_and_existing_dated_curve_integration"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/02_vasicek.md"
+      ],
+      "benchmark": "rates",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Gaussian rates; exact joint rate/integral; Euler comparison",
+      "technical_validation": "Riccati integration, Gaussian quadrature, QuantLib, moments, finite differences",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Negative rates possible",
+        "Synthetic Q inputs; no market calibration claim"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "A1.2",
+      "capability": "Vasicek parameter estimation and calibration",
+      "phase": 1,
+      "source_files": [
+        "src/fi_platform/short_rates/estimation.py",
+        "src/fi_platform/short_rates/calibration.py"
+      ],
+      "test_selectors": [
+        "tests/test_short_rates_estimation.py::test_physical_likelihood_recovery_with_uncertainty",
+        "tests/test_short_rates_estimation.py::test_synthetic_bond_calibration_and_poor_fit",
+        "tests/test_short_rates_estimation.py::test_optimizer_success_is_not_price_acceptance_and_repeated_quotes_not_identification"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/02_vasicek.md"
+      ],
+      "benchmark": "rates",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Separate P transition likelihood and Q price fitting",
+      "technical_validation": "Synthetic recovery, residual and rank/starting-point diagnostics",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Local uncertainty; weak identification remains possible"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "A2.1",
+      "capability": "CIR positivity, exact states, bonds and discount-integration convergence",
+      "phase": 1,
+      "source_files": [
+        "src/fi_platform/short_rates/cir.py"
+      ],
+      "test_selectors": [
+        "tests/test_short_rates_models.py::test_cir_boundaries_and_riccati",
+        "tests/test_short_rates_models.py::test_cir_zero_df_atom_from_positive_initial_state",
+        "tests/test_short_rates_models.py::test_quantlib_bond_reference"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/03_cir.md"
+      ],
+      "benchmark": "rates",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Noncentral chi-square states, zero-df atom, nonnegative state domains",
+      "technical_validation": "Riccati and QuantLib price references; boundary and grid studies",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Integrated discount is approximate",
+        "Extreme sampling domains rejected"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "A2.2",
+      "capability": "CIR estimation/calibration and stability",
+      "phase": 1,
+      "source_files": [
+        "src/fi_platform/short_rates/estimation.py",
+        "src/fi_platform/short_rates/calibration.py"
+      ],
+      "test_selectors": [
+        "tests/test_short_rates_estimation.py::test_physical_likelihood_recovery_with_uncertainty",
+        "tests/test_short_rates_estimation.py::test_synthetic_bond_calibration_and_poor_fit",
+        "tests/test_short_rates_estimation.py::test_invalid_estimation_and_calibration"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/03_cir.md"
+      ],
+      "benchmark": "rates",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Strictly positive observed states for likelihood estimation",
+      "technical_validation": "Synthetic parameter recovery and calibration residual gates",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Observed-zero likelihood estimation not implemented",
+        "Synthetic calibration only"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "A3",
+      "capability": "Hull-White initial curve, drift, simulation and option calibration",
+      "phase": 1,
+      "source_files": [
+        "src/fi_platform/short_rates/hull_white.py",
+        "src/fi_platform/short_rates/initial_curve.py",
+        "src/fi_platform/short_rates/calibration.py"
+      ],
+      "test_selectors": [
+        "tests/test_short_rates_models.py::test_hull_white_initial_fit_pde_and_drift",
+        "tests/test_short_rates_models.py::test_hull_white_quantlib_flat_curve_and_options",
+        "tests/test_short_rates_models.py::test_hull_white_bond_option_joint_discount_mc"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/04_hull_white.md"
+      ],
+      "benchmark": "rates",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Supported smooth initial discount curves; curve fit separate from option-volatility fit",
+      "technical_validation": "Backward PDE, independent integration, QuantLib and MC",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Gaussian negative rates",
+        "Curve extrapolation/domain restrictions"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "A4",
+      "capability": "Three-model comparison and sensitivity",
+      "phase": 1,
+      "source_files": [
+        "src/fi_platform/short_rates/service.py"
+      ],
+      "test_selectors": [
+        "tests/test_short_rates_estimation.py::test_study_contract_cli_and_immutable_output"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/04_hull_white.md"
+      ],
+      "benchmark": "rates",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Assumptions, positivity, tractability, calibration, numerical tradeoffs",
+      "technical_validation": "Executed comparison CSV and the separate model benchmarks",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "No universal speed or live-market superiority claim"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "B1",
+      "capability": "Black-Scholes price, Greeks, parity, IV and boundaries",
+      "phase": 2,
+      "source_files": [
+        "src/fi_platform/pricing/options/black_scholes.py",
+        "src/fi_platform/pricing/options/implied_vol.py"
+      ],
+      "test_selectors": [
+        "tests/test_options.py::test_formulas_quantlib_quadrature_and_parity",
+        "tests/test_options.py::test_bs_greek_bump_ladder",
+        "tests/test_options.py::test_implied_vol_round_trip",
+        "tests/test_options.py::test_iv_bounds_and_unidentifiable_cases"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/05_black_scholes_black76.md"
+      ],
+      "benchmark": "derivatives",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "European spot calls/puts; continuous deterministic carry",
+      "technical_validation": "Lognormal payoff integration, QuantLib and finite-difference ladders",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "No stochastic volatility or exotic payoff claim"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "B2",
+      "capability": "Black-76 forward price, Greeks and stable limits",
+      "phase": 2,
+      "source_files": [
+        "src/fi_platform/pricing/options/black76.py",
+        "src/fi_platform/pricing/options/contracts.py"
+      ],
+      "test_selectors": [
+        "tests/test_options.py::test_black_greek_conventions",
+        "tests/test_options.py::test_tiny_vol_atm_and_underflow_tails_preserve_bounds_and_parity"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/05_black_scholes_black76.md"
+      ],
+      "benchmark": "derivatives",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Unshifted nonnegative forward/strike; explicit discount horizon",
+      "technical_validation": "Payoff integration, parity and Greek finite differences",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Normal/shifted Black not implemented"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "B3",
+      "capability": "CRR European/American tree, delta and exercise",
+      "phase": 2,
+      "source_files": [
+        "src/fi_platform/pricing/options/binomial.py"
+      ],
+      "test_selectors": [
+        "tests/test_options.py::test_crr_convergence_delta_and_american",
+        "tests/test_options.py::test_tree_hand_two_step_and_exercise_conditions"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/06_trees_and_monte_carlo.md"
+      ],
+      "benchmark": "derivatives",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Constant r/q/vol; bounded grid and valid Q probabilities",
+      "technical_validation": "Hand two-step tree, analytical convergence and exercise identities",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "No path-dependent or Bermudan rate-option model"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "B4",
+      "capability": "GBM Monte Carlo, confidence intervals and variance reduction",
+      "phase": 2,
+      "source_files": [
+        "src/fi_platform/pricing/options/monte_carlo.py"
+      ],
+      "test_selectors": [
+        "tests/test_options.py::test_mc_fixed_seeds_and_variance_reduction",
+        "tests/test_options.py::test_antithetic_se_uses_pairs_and_invalid_mc"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/06_trees_and_monte_carlo.md"
+      ],
+      "benchmark": "derivatives",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "European terminal payoff; antithetic and independent-pilot controls",
+      "technical_validation": "Analytical prices, fixed-seed sampling gates, estimator unit checks",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Nine of 72 archived nominal 95% intervals miss; retained",
+        "No path-dependent/early-exercise MC"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "B5.1",
+      "capability": "Dated Black caplets/floorlets and European swaptions",
+      "phase": 2,
+      "source_files": [
+        "src/fi_platform/pricing/rate_options.py"
+      ],
+      "test_selectors": [
+        "tests/test_rate_options_surface.py::test_dated_black_parity_fixings_and_dual_curves",
+        "tests/test_rate_options_surface.py::test_caplet_quantlib_engines",
+        "tests/test_rate_options_surface.py::test_dated_swaption_quantlib_black_and_hull_white"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/07_rate_options.md"
+      ],
+      "benchmark": "derivatives",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Separate projection/discount curves for Black; required known fixings",
+      "technical_validation": "QuantLib, dated payoff and parity references",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Cash-settled/Bermudan swaptions not implemented"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "B5.2",
+      "capability": "Model-based rate options and sensitivity",
+      "phase": 2,
+      "source_files": [
+        "src/fi_platform/pricing/rate_options.py",
+        "src/fi_platform/validation/options_reference.py"
+      ],
+      "test_selectors": [
+        "tests/test_rate_options_surface.py::test_gaussian_caplet_exchange_against_integrated_payoff",
+        "tests/test_rate_options_surface.py::test_jamshidian_mc_and_parity",
+        "tests/test_rate_options_surface.py::test_cir_pde_reference_semigroup_and_grid_convergence",
+        "tests/test_rate_options_surface.py::test_mc_finite_bump_sensitivity_reports_sampling_error"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/07_rate_options.md"
+      ],
+      "benchmark": "derivatives",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Vasicek/HW analytic under support gates; three-model conditional MC",
+      "technical_validation": "Separate Gaussian integration, CIR PDE and MC; shared validated bond prices",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Single model curve for model valuation",
+        "Positive-coefficient Jamshidian restrictions",
+        "CIR finite-domain/grid and sampling errors"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "B6",
+      "capability": "Research implied-volatility surface",
+      "phase": 2,
+      "source_files": [
+        "src/fi_platform/pricing/volatility_surface.py"
+      ],
+      "test_selectors": [
+        "tests/test_rate_options_surface.py::test_surface_reproduction_and_diagnostics",
+        "tests/test_rate_options_surface.py::test_surface_reports_bad_quotes_and_rejects_domains"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/08_volatility_surfaces.md"
+      ],
+      "benchmark": "derivatives",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Strike/expiry rectangular total variance; linear/PCHIP comparison",
+      "technical_validation": "Quote reproduction and finite-grid financial inequalities",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Finite-grid checks are not a global arbitrage certificate",
+        "No live quote calibration or swaption cube"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "C1",
+      "capability": "Integrated model/option portfolio Greeks and scenarios",
+      "phase": 3,
+      "source_files": [
+        "src/fi_platform/risk/revaluation.py"
+      ],
+      "test_selectors": [
+        "tests/test_revaluation_risk.py::test_generic_adapter_reconciles_legacy_compiler_and_m4",
+        "tests/test_revaluation_risk.py::test_signed_option_hedge_hessian_and_taylor_error",
+        "tests/test_revaluation_risk.py::test_hw_curve_refit_is_distinct_from_frozen_shift_state"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/09_portfolio_revaluation_and_risk.md"
+      ],
+      "benchmark": "risk",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Existing DV01/duration/convexity preserved; supported nonlinear full repricing",
+      "technical_validation": "Independent payoff integrals and bump ladders; legacy reconciliation",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Frozen versus refitted curve risk differ",
+        "CIR option portfolio VaR unsupported"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "C2",
+      "capability": "VaR/ES, stress, replay and exception diagnostics",
+      "phase": 3,
+      "source_files": [
+        "src/fi_platform/market_risk/revaluation.py"
+      ],
+      "test_selectors": [
+        "tests/test_model_risk_validation.py::test_factor_forecast_reuses_loss_positive_tail_metrics",
+        "tests/test_model_risk_validation.py::test_full_revaluation_var_exposes_option_nonlinearity_and_attribution",
+        "tests/test_model_risk_validation.py::test_replay_is_strictly_lagged_and_future_mutation_cannot_change_forecasts"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/09_portfolio_revaluation_and_risk.md"
+      ],
+      "benchmark": "risk",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "P-factor scenarios and Q valuation; strictly lagged synthetic replay",
+      "technical_validation": "Tail metrics, accounting and future-mutation tests",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Sparse replay not a full operational backtest",
+        "No actual trading P&L"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "C3",
+      "capability": "Calibration, numerical budgets and governance",
+      "phase": 3,
+      "source_files": [
+        "src/fi_platform/validation/derivatives_risk.py",
+        "src/fi_platform/validation/revaluation_reference.py"
+      ],
+      "test_selectors": [
+        "tests/test_model_risk_validation.py::test_calibration_residual_acceptance_is_separate_from_identification"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/10_numerical_validation_and_governance.md"
+      ],
+      "benchmark": "risk",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Model cards, retained findings and explicit no-live-approval decision",
+      "technical_validation": "Separate price, derivative, sampling, discretization and fit budgets",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Technical references share some inputs/functions and authorship"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "D1",
+      "capability": "Typed interfaces, bounded execution and authentication",
+      "phase": 4,
+      "source_files": [
+        "src/fi_platform/application/model_contracts.py",
+        "src/fi_platform/application/model_service.py",
+        "src/fi_platform/application/api.py"
+      ],
+      "test_selectors": [
+        "tests/test_model_application.py::test_strict_domain_and_resource_contracts",
+        "tests/test_model_application.py::test_api_authentication_is_required_even_without_environment_token",
+        "tests/test_model_application.py::test_http_retrieval_and_download_use_same_persisted_run"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/11_model_application_engineering.md"
+      ],
+      "benchmark": "application",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Existing FastAPI/Streamlit, three bounded study engines",
+      "technical_validation": "HTTP execution and rejection checks, not financial benchmark independence",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "No enterprise SSO/RBAC or throughput certification"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "D2",
+      "capability": "Persisted runs, migrations and reproducible artifacts",
+      "phase": 4,
+      "source_files": [
+        "src/fi_platform/model_storage.py",
+        "src/fi_platform/migrations.py",
+        "src/fi_platform/application/model_service.py"
+      ],
+      "test_selectors": [
+        "tests/test_model_application.py::test_real_engine_run_is_persisted_and_reopened",
+        "tests/test_model_application.py::test_sqlite_upgrade_transaction_and_rollback",
+        "tests/test_model_application.py::test_postgres_upgrade_rollback_and_model_persistence",
+        "tests/test_model_application.py::test_artifact_tampering_and_unregistered_names_rejected"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/11_model_application_engineering.md"
+      ],
+      "benchmark": "application",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Schema v3 small SQL metadata plus bounded immutable artifacts",
+      "technical_validation": "SQLite/PostgreSQL migration, transaction and hash tests",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Coordinated metadata/artifact backup required",
+        "Hashes not administrator-proof signatures"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "D3",
+      "capability": "Failures, locks, interruption and structured logging",
+      "phase": 4,
+      "source_files": [
+        "src/fi_platform/application/model_service.py"
+      ],
+      "test_selectors": [
+        "tests/test_model_application.py::test_failure_is_durable_and_does_not_expose_exception",
+        "tests/test_model_application.py::test_lock_and_crash_recovery_do_not_claim_success",
+        "tests/test_model_application.py::test_separate_artifact_stores_cannot_recover_each_others_runs"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/11_model_application_engineering.md"
+      ],
+      "benchmark": "application",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Shared-volume synchronous run lifecycle",
+      "technical_validation": "Failure injection and store isolation checks",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "No distributed worker queue, HA or automatic recovery approval"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "E1",
+      "capability": "Chronological folds, overlap purge and forecast isolation",
+      "phase": 5,
+      "source_files": [
+        "src/fi_platform/timeseries/walk_forward.py",
+        "src/fi_platform/ml/walk_forward.py"
+      ],
+      "test_selectors": [
+        "tests/test_walk_forward.py::test_information_time_purge_and_rolling",
+        "tests/test_walk_forward.py::test_fold_predictions_do_not_see_future_targets_and_fit_failures_are_retained"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/12_walk_forward_and_credit_calibration.md"
+      ],
+      "benchmark": "temporal",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "One-step full study; expanding/rolling fold builder; overlapping direct-target tests",
+      "technical_validation": "Information-time and future-mutation tests",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Previously inspected test period",
+        "Full multistep ARIMA/GARCH study not implemented"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "E2",
+      "capability": "Baseline promotion and hyperparameter discipline",
+      "phase": 5,
+      "source_files": [
+        "src/fi_platform/ml/promotion.py"
+      ],
+      "test_selectors": [
+        "tests/test_walk_forward.py::test_promotion_consistency_not_single_winning_fold",
+        "tests/test_walk_forward.py::test_selection_rejects_contaminated_scores",
+        "tests/test_walk_forward.py::test_promotion_failed_fold_not_fallback_and_complexity_tie"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/12_walk_forward_and_credit_calibration.md"
+      ],
+      "benchmark": "temporal",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Three predeclared validation folds and two retrospective test blocks",
+      "technical_validation": "Validation-only gates; duplicate/test score and failure rejection",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "All complex candidates remain challengers in archived run"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "E3",
+      "capability": "Residual/regime, feature/seed, calibration and explanations",
+      "phase": 5,
+      "source_files": [
+        "src/fi_platform/ml/walk_forward.py",
+        "src/fi_platform/validation/walk_forward.py"
+      ],
+      "test_selectors": [
+        "tests/test_walk_forward.py::test_every_ml_candidate_has_independent_scoring_adapter",
+        "tests/test_walk_forward.py::test_arima_manual_filter_and_future_outcome_mutation"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/12_walk_forward_and_credit_calibration.md"
+      ],
+      "benchmark": "temporal",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "RMSE/MAE/Brier/logloss/QLIKE, regimes, two forest seeds, SHAP/PDP",
+      "technical_validation": "Separate fitted-parameter scoring and Kalman arithmetic",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Scoring reference is not independent optimizer validation",
+        "Noncausal, bounded explanation samples"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    },
+    {
+      "id": "E4",
+      "capability": "Credit selection/calibration, discrimination and financial loss",
+      "phase": 5,
+      "source_files": [
+        "src/fi_platform/credit/temporal.py",
+        "src/fi_platform/credit/service.py"
+      ],
+      "test_selectors": [
+        "tests/test_walk_forward.py::test_credit_calibration_labels_cannot_select_regularization",
+        "tests/test_walk_forward.py::test_credit_test_labels_cannot_change_frozen_card",
+        "tests/test_walk_forward.py::test_credit_preserves_financial_and_scoring_checks"
+      ],
+      "documentation": [
+        "docs/model_development_learning_guide/12_walk_forward_and_credit_calibration.md"
+      ],
+      "benchmark": "temporal",
+      "implementation": "implemented_in_stated_scope",
+      "supported_scope": "Mature disjoint synthetic cohorts; PD/LGD/CCF/EAD/EL and migration",
+      "technical_validation": "Label mutation, score/rank and financial identities",
+      "organizational_independence": false,
+      "production_ready": false,
+      "limitations": [
+        "Synthetic borrowers only",
+        "PD underestimation and worsened calibrated Brier retained"
+      ],
+      "tested": "Archived executed evidence; current-release regression is a separate gate",
+      "independently_validated": "Technical method described in technical_validation; no external approval"
+    }
+  ],
+  "benchmarks": [
+    {
+      "family": "rates",
+      "receipt": "artifacts/upgrade_phase1_2026-11-16/verification.json",
+      "checks": 38,
+      "sha256": "a8946bc43796405a80557a9973d7dbb36d395e1315dc83df4c0856cf979452b0",
+      "source_revision": "e17830eb06fcf7de462edc6220b88c01cf1b3093",
+      "working_tree_dirty": true
+    },
+    {
+      "family": "derivatives",
+      "receipt": "artifacts/upgrade_phase2_2026-11-16/verification.json",
+      "checks": 135,
+      "sha256": "498d1636c6a15e7807422ceb152b6b1e9e3c51da681cd75dc872cb18b91d0b41",
+      "source_revision": "cad8704bfc4c38aeea3e09e7c3b6c9a00956936c",
+      "working_tree_dirty": true
+    },
+    {
+      "family": "risk",
+      "receipt": "artifacts/upgrade_phase3_2026-11-17/verification.json",
+      "checks": 60,
+      "sha256": "34adf9e205d181d2b2fd92f2acc99943bc084aaab3be0c6b5a175f0af3d05d90",
+      "source_revision": "55e032d85aa3fb1271e1470852f863148c6a59aa",
+      "working_tree_dirty": true
+    },
+    {
+      "family": "application",
+      "receipt": "artifacts/upgrade_phase4_2026-11-17/verification.json",
+      "checks": 28,
+      "sha256": "764dbc591ddd95494d57ae5b268b90ccb25af82b19e4704a2a5ea8d95be2348a",
+      "source_revision": "9c6c889ba7e550eebfee2e900f845bf375b11371",
+      "working_tree_dirty": true
+    },
+    {
+      "family": "temporal",
+      "receipt": "artifacts/upgrade_phase5_2026-11-17/acceptance/verification.json",
+      "checks": 287,
+      "sha256": "4e3082b9cf4c33430ca8eaea1969f1f51fca3b11c1e9bc2b72dc49b792d0305f",
+      "source_revision": "29d5f2f8c107816cf92ee7f260c0a452139611bc",
+      "working_tree_dirty": true
+    }
+  ],
+  "specification_sha256": "d6556634c94372d8959ed9522e07d0aeed1f573759bfb20084ef66f44355969d",
+  "registry_sha256": "7823780edb1ac5f5f21494779693695d6d629699917eb963c8b36422fff56026",
+  "learning": [
+    {
+      "chapter": "02_vasicek.md",
+      "sections": 12,
+      "text_sha256_lf": "ba172771e3824501229395c960517df08f58ec9afe13020142aa1cccfba304da",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "03_cir.md",
+      "sections": 12,
+      "text_sha256_lf": "8403624db43e677ba18020ba45ccf570383cae177517cb492005eb52ff69e26f",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "04_hull_white.md",
+      "sections": 12,
+      "text_sha256_lf": "ac72b06547627836c2e06326af852ef09127271675c156c6638b82a21e9a863f",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "05_black_scholes_black76.md",
+      "sections": 12,
+      "text_sha256_lf": "63f6fa6e38e9d316a32e8bc3c078af50a2d08c0c3b68d4f54adc8df27d0022e9",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "06_trees_and_monte_carlo.md",
+      "sections": 12,
+      "text_sha256_lf": "e632ba3a910bd3e15c5a1777c665b87de243217a5c15f9329f65bfdcf884bb46",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "07_rate_options.md",
+      "sections": 12,
+      "text_sha256_lf": "894e8691bc83b68b6d9bb3bbed77b9edb79e476f98cc33644e2a08e53ea2a2b1",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "08_volatility_surfaces.md",
+      "sections": 12,
+      "text_sha256_lf": "1e1a45b4fe30f56434ad8150cff948fa70e7d220a84a79f6606106f4aec57e6c",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "09_portfolio_revaluation_and_risk.md",
+      "sections": 12,
+      "text_sha256_lf": "d22f2f3fd6b7ae9afc9c997725e5eacbd08823eeacbc41e6697b590d2f1366ba",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "10_numerical_validation_and_governance.md",
+      "sections": 12,
+      "text_sha256_lf": "7a9f9b6694884579899d8dcce6923ea0e49eb0b1f018e5cd62e78c5ae11fa7f1",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "11_model_application_engineering.md",
+      "sections": 12,
+      "text_sha256_lf": "e1b423e1d43c51d786106e23aa42e3995af6517ec53ccb6b4f53b82d4bffae6b",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    },
+    {
+      "chapter": "12_walk_forward_and_credit_calibration.md",
+      "sections": 12,
+      "text_sha256_lf": "1bf411e08e4b0d4fd5d7305ee63c4398c74b644d3910f67c5795345bea2d529e",
+      "hash_contract": "UTF-8 text with normalized LF line endings",
+      "assessment": "Structural evidence only; learner understanding is not certified"
+    }
+  ],
+  "archive_preservation": {
+    "baseline_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+    "preserved_files": 717
+  },
+  "release_evidence": "Final exact-revision tests, security/container CI and publication receipts are in the Phase 6 release; this inventory does not claim those jobs ran merely because it exists.",
+  "production_ready": false,
+  "organizational_independence": false
+}

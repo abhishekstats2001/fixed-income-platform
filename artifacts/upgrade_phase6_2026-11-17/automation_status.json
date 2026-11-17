@@ -1,0 +1,179 @@
+{
+  "observed_at_utc": "2026-11-17T11:35:00.281843+00:00",
+  "configured_cron_utc": "30 7 * * *",
+  "configured_local_time": "13:00 Asia/Kolkata every day",
+  "scheduled_event": {
+    "conclusion": "success",
+    "createdAt": "2026-11-16T17:16:13Z",
+    "databaseId": 43916587217,
+    "event": "schedule",
+    "headSha": "e17830eb06fcf7de462edc6220b88c01cf1b3093",
+    "jobs": [
+      {
+        "completedAt": "2026-11-16T17:17:25Z",
+        "conclusion": "success",
+        "databaseId": 133472251874,
+        "name": "ingest",
+        "startedAt": "2026-11-16T17:16:16Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-11-16T17:16:23Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-11-16T17:16:17Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:16:32Z",
+            "conclusion": "success",
+            "name": "Check out project code",
+            "number": 2,
+            "startedAt": "2026-11-16T17:16:23Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:16:33Z",
+            "conclusion": "success",
+            "name": "Restore durable operation history",
+            "number": 3,
+            "startedAt": "2026-11-16T17:16:32Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:16:49Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "number": 4,
+            "startedAt": "2026-11-16T17:16:33Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:17:16Z",
+            "conclusion": "success",
+            "name": "Install pinned runtime",
+            "number": 5,
+            "startedAt": "2026-11-16T17:16:49Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:17:18Z",
+            "conclusion": "success",
+            "name": "Fetch, validate and prepare snapshot",
+            "number": 6,
+            "startedAt": "2026-11-16T17:17:16Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:17:19Z",
+            "conclusion": "success",
+            "name": "Persist data and failure receipts",
+            "number": 7,
+            "startedAt": "2026-11-16T17:17:18Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:17:21Z",
+            "conclusion": "success",
+            "name": "Upload recoverable run package",
+            "number": 8,
+            "startedAt": "2026-11-16T17:17:19Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:17:21Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "number": 14,
+            "startedAt": "2026-11-16T17:17:21Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:17:21Z",
+            "conclusion": "success",
+            "name": "Post Restore durable operation history",
+            "number": 15,
+            "startedAt": "2026-11-16T17:17:21Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:17:22Z",
+            "conclusion": "success",
+            "name": "Post Check out project code",
+            "number": 16,
+            "startedAt": "2026-11-16T17:17:21Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-16T17:17:22Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 17,
+            "startedAt": "2026-11-16T17:17:22Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43916587217/job/133472251874"
+      }
+    ],
+    "status": "completed",
+    "url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43916587217"
+  },
+  "run_receipt": {
+    "status": "fresh",
+    "checked_at": "2026-11-16T17:17:17.769231+00:00",
+    "code_revision": "e17830eb06fcf7de462edc6220b88c01cf1b3093",
+    "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/43916587217",
+    "run_id": "dd9c88e4-b477-4883-9eae-b69991a3a41b",
+    "ingestion": {
+      "run_id": "b2851f80-e9f6-4564-90e4-c07b91c53c1a",
+      "dataset_id": "8171ae04c174091ab4e5357dd5ae3622abf4e008f8d8c48fc8c5e863b3efe138",
+      "status": "completed",
+      "source_rows": 218,
+      "observations": 2180,
+      "valid_observations": 2180,
+      "start_date": "2026-01-02",
+      "end_date": "2026-11-13",
+      "findings": {
+        "stale_candidate": 2
+      },
+      "synthetic": false
+    },
+    "expected_latest_date": "2026-11-13",
+    "latest_complete_date": "2026-11-13",
+    "missing_expected_dates": [],
+    "future_dates": [],
+    "calendar": "QuantLib-1.44-US-GovernmentBond",
+    "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
+    "repeated_values_are_not_publication_lateness": true,
+    "finished_at": "2026-11-16T17:17:18.359586+00:00",
+    "snapshot": "snapshots/8171ae04c174091ab4e5357dd5ae3622abf4e008f8d8c48fc8c5e863b3efe138",
+    "snapshot_sha256": {
+      "observations.csv": "fdce94dfa1021900f23e5aba921715f32056470aafc94a391cbf6477857fef34",
+      "findings.csv": "fe219a7488c462b0b21a211ada5e35cb7aa84779385308fe785d500ebe5e827e",
+      "dataset.json": "9459e2b38230602567064d38ed5491eaa08b0c7f865ef05b761ec76155004190"
+    },
+    "cloud_finished_at": "2026-11-16T17:17:18.382198+00:00"
+  },
+  "dataset": {
+    "dataset_id": "8171ae04c174091ab4e5357dd5ae3622abf4e008f8d8c48fc8c5e863b3efe138",
+    "raw_sha256": "0fa037f1b2dda7e5d991774e8bb84c6e27c7680484e40e1f914e07f560c2dda2",
+    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "parser_version": "treasury-xml-core-tenors-v2",
+    "rules_json": "{\"jump_bps\": 50.0, \"max_rate\": 0.3, \"min_rate\": -0.05, \"stale_run_length\": 5}",
+    "is_synthetic": false,
+    "expected_year": 2026,
+    "source_rows": 218,
+    "raw_archive": "archive/raw/0fa037f1b2dda7e5d991774e8bb84c6e27c7680484e40e1f914e07f560c2dda2.xml"
+  },
+  "snapshot_export_and_canonical_metadata_digests_verified": true,
+  "scheduled_created_at_ist": "2026-11-16T22:46:13+05:30",
+  "operations_branch_revision_at_check": "4ae4bec33c3b7bf6f2e17c3c9ffc59b66d48b96c",
+  "branch_protection": {
+    "protected": false,
+    "protection_endpoint_status": 403,
+    "reason": "Current private repository plan requires upgrade for this feature; no visibility/protection change made"
+  },
+  "limitations": "Observed successful scheduled execution is not a 13:00 punctuality or 24/7 guarantee. No November 17 scheduled event was returned at this audit. Dashboard Codespace availability is separate."
+}

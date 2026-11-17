@@ -18,9 +18,12 @@ and an editable rate/volatility scenario preview. Phase 4 adds the
 model runs and three dashboard workspaces.
 Phase 5 adds [walk-forward and credit calibration](12_walk_forward_and_credit_calibration.md)
 and the [executed eight-plot notebook](../../notebooks/14_Phase5_Walk_Forward.ipynb).
-Phase 6 consolidated curriculum and interview acceptance remain planned.
-This directory will grow alongside the implementation, with executed examples and
-worked derivations. The existing [Hinglish platform walkthrough](../project_walkthrough_hinglish.md)
+Phase 6 adds the [interview route and readiness rubric](../upgrade_interview_walkthrough.md),
+[independent exercise notebook](../../notebooks/15_Phase6_Interview_and_Evidence.ipynb)
+and [upgrade evidence matrix](../upgrade_capability_matrix.md). Major chapters 02–12
+contain the twelve requested elements. Structural acceptance and executed examples
+do not certify personal mathematical mastery; complete the independent exercises.
+The existing [Hinglish platform walkthrough](../project_walkthrough_hinglish.md)
 and [interview guide](../interview_guide.md) remain the guide to the current M1-M10
 application. They do not claim to teach newly unimplemented models.
 

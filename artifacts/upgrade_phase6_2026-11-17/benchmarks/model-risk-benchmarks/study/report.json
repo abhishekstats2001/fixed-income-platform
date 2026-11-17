@@ -1,0 +1,4382 @@
+{
+  "schema_version": 1,
+  "model_version": "1.0.0",
+  "status": "completed",
+  "created_at_utc": "2026-11-17T11:25:25.347441+00:00",
+  "source_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+  "working_tree_dirty": true,
+  "config": {
+    "schema_version": 1,
+    "data_label": "synthetic",
+    "seed": 20261117,
+    "history_rows": 180,
+    "simulations": 1024,
+    "lookback": 120,
+    "replay_stride": 10,
+    "key_tenors_years": [
+      0.5,
+      1,
+      2,
+      5,
+      10
+    ],
+    "discount_rate": 0.03,
+    "projection_rate": 0.035,
+    "black_volatility": 0.25
+  },
+  "config_sha256": "cdc80c55fe70dc348602b2de7d8e5b2503ff47666e083e01cbdf2103880bbd4f",
+  "source_hashes": {
+    "src/fi_platform/risk/upgrade.py": "ca3026fb35b0f6e2bb55b623ca89ad41852dd799f1adbb759091eefd2658dc16",
+    "src/fi_platform/risk/revaluation.py": "8194d03d8857a574e8175dff5c8317de5091dd55cd4ab48ef08b4e717fdb420d",
+    "src/fi_platform/market_risk/revaluation.py": "c453772a3412b9f00ce65178bd034fa402b4a08ab0c0a7ab259554b0d0e6b3a5",
+    "src/fi_platform/validation/derivatives_risk.py": "5b3629473130899c9f7b756554e8b69a0c5225d6997b8d7092511ca141f2c7cc"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "QuantLib": "1.44"
+  },
+  "curve_risk": {
+    "valuation_date": "2026-11-17",
+    "currency": "USD",
+    "factor_names": [
+      "joint_zero_0.5y",
+      "joint_zero_1y",
+      "joint_zero_2y",
+      "joint_zero_5y",
+      "joint_zero_10y",
+      "black_volatility"
+    ],
+    "base_value": 66131.65287262031,
+    "gross_absolute_value": 147504.31470625981,
+    "delta_per_decimal_factor": [
+      -969.1043394559529,
+      -232933.34188558816,
+      152163.92606959288,
+      399294.1647696658,
+      278770.99410105986,
+      6850.752777172246
+    ],
+    "hessian_per_decimal_factors": [
+      [
+        480.56826926767826,
+        0.0003637978807091713,
+        0.0,
+        0.0003637978807091713,
+        0.0,
+        0.0
+      ],
+      [
+        0.0003637978807091713,
+        3407252.100691949,
+        -4597985.345289146,
+        -4236496.992589878,
+        -1013796.6660522579,
+        -16908.30439173396
+      ],
+      [
+        0.0,
+        -4597985.345289146,
+        8621791.369017728,
+        649201.024776147,
+        150006.63125306345,
+        10006.599477847543
+      ],
+      [
+        0.0003637978807091713,
+        -4236496.992589878,
+        649201.024776147,
+        17240789.389975928,
+        3283137.7775096367,
+        21797.50761825971
+      ],
+      [
+        0.0,
+        -1013796.6660522579,
+        150006.63125306345,
+        3283137.7775096367,
+        571637.1612379589,
+        7680.426363663172
+      ],
+      [
+        0.0,
+        -16908.30439173396,
+        10006.599477847543,
+        21797.50761825971,
+        7680.426363663172,
+        -307.61109715626844
+      ]
+    ],
+    "rate_dv01_down": {
+      "joint_zero_0.5y": 0.09691043394559529,
+      "joint_zero_1y": 23.293334188558816,
+      "joint_zero_2y": -15.216392606959289,
+      "joint_zero_5y": -39.92941647696658,
+      "joint_zero_10y": -27.877099410105988
+    },
+    "vega_per_vol_point": 68.50752777172247,
+    "positions": [
+      {
+        "name": "fixed_bond",
+        "base_value": 104506.33239815381,
+        "delta": [
+          -969.1043394559529,
+          -3389.5783626212506,
+          -19551.581776613602,
+          -456006.3938895473,
+          -240.67741011094768,
+          0.0
+        ],
+        "hessian": [
+          [
+            480.56826926767826,
+            0.0003637978807091713,
+            0.0,
+            0.0003637978807091713,
+            0.0,
+            0.0
+          ],
+          [
+            0.0003637978807091713,
+            3033.3540053106844,
+            1070.6287866923958,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1070.6287866923958,
+            33639.58967383951,
+            22001.975594321266,
+            0.0,
+            0.0
+          ],
+          [
+            0.0003637978807091713,
+            0.0,
+            22001.975594321266,
+            2239705.852116458,
+            1203.3870007144287,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1203.3870007144287,
+            0.6592017598450184,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "name": "payer_swap",
+        "base_value": 272.6845880520177,
+        "delta": [
+          0.0,
+          -97447.82352634502,
+          14118.664405523305,
+          436801.26610470325,
+          104938.06093594685,
+          0.0
+        ],
+        "hessian": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            97399.17804836296,
+            672.3264505126281,
+            -0.00027284841053187847,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            672.3264505126281,
+            -27220.778792980127,
+            -14764.588922844268,
+            -9.094947017729282e-05,
+            0.0
+          ],
+          [
+            0.0,
+            -0.00027284841053187847,
+            -14764.588922844268,
+            -2072128.2129670726,
+            -503226.6188663925,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -9.094947017729282e-05,
+            -503226.6188663925,
+            -127588.88842654414,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "name": "short_zero",
+        "base_value": -40522.550509800385,
+        "delta": [
+          0.0,
+          0.0,
+          0.0,
+          170016.84069808107,
+          113863.06072956359,
+          0.0
+        ],
+        "hessian": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -713324.4202123024,
+            -477725.0594997895,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -477725.0594997895,
+            -319940.28540793806,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "name": "caplet",
+        "base_value": 340.3361112208376,
+        "delta": [
+          0.0,
+          -54193.55947771777,
+          107555.39256281736,
+          296.30952174073855,
+          0.0,
+          1328.5414807173765
+        ],
+        "hessian": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            4521955.436638337,
+            -8922337.500821697,
+            -24582.02833395262,
+            0.0,
+            -16916.3754223689
+          ],
+          [
+            0.0,
+            -8922337.500821697,
+            17605802.917137224,
+            48500.98739126451,
+            0.0,
+            31134.816688052066
+          ],
+          [
+            0.0,
+            -24582.02833395262,
+            48500.98739126451,
+            133.62576396502845,
+            0.0,
+            85.75898348794907
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -16916.3754223689,
+            31134.816688052066,
+            85.75898348794907,
+            0.0,
+            -81.80219151654455
+          ]
+        ]
+      },
+      {
+        "name": "short_floorlet",
+        "base_value": -163.78040701937613,
+        "delta": [
+          0.0,
+          -21659.90433817967,
+          43589.66172561622,
+          120.07597876632303,
+          0.0,
+          -664.2707403587025
+        ],
+        "hessian": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2212222.4982183524,
+            4461437.374396837,
+            12291.014118659405,
+            0.0,
+            8458.187711113396
+          ],
+          [
+            0.0,
+            4461437.374396837,
+            -8998437.255360158,
+            -24787.684255755947,
+            0.0,
+            -15567.408344097088
+          ],
+          [
+            0.0,
+            12291.014118659405,
+            -24787.684255755947,
+            -68.28867356034607,
+            0.0,
+            -42.87949181502881
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            8458.187711113396,
+            -15567.408344097088,
+            -42.87949181502881,
+            0.0,
+            40.90109572985057
+          ]
+        ]
+      },
+      {
+        "name": "payer_swaption",
+        "base_value": 1698.6306920134073,
+        "delta": [
+          0.0,
+          -56242.47618072445,
+          6451.789152249603,
+          248066.06635592174,
+          60210.54984566035,
+          6186.482036813572
+        ],
+        "hessian": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            997086.6302182912,
+            -138828.17410149073,
+            -4224205.978101736,
+            -1013796.6660522579,
+            -8450.116680478459
+          ],
+          [
+            0.0,
+            -138828.17410149073,
+            8006.89635980234,
+            618250.3349691614,
+            150006.63134401292,
+            -5560.808866107435
+          ],
+          [
+            0.0,
+            -4224205.978101736,
+            618250.3349691614,
+            17786470.83394844,
+            4262886.068875104,
+            21754.62812658679
+          ],
+          [
+            0.0,
+            -1013796.6660522579,
+            150006.63134401292,
+            4262886.068875104,
+            1019165.6758706813,
+            7680.426363663172
+          ],
+          [
+            0.0,
+            -8450.116680478459,
+            -5560.808866107435,
+            21754.62812658679,
+            7680.426363663172,
+            -266.71000136957446
+          ]
+        ]
+      }
+    ],
+    "bump_ladder": [
+      {
+        "scale": 4.0,
+        "bumps": [
+          0.0004,
+          0.0004,
+          0.0004,
+          0.0004,
+          0.0004,
+          0.004
+        ],
+        "delta": [
+          -969.1043454040482,
+          -232930.80142986384,
+          152143.83700693698,
+          399267.9919807478,
+          278770.61924547545,
+          6850.744912741031
+        ],
+        "diagonal_gamma": [
+          480.56945161079057,
+          3406957.301239899,
+          8617267.952411287,
+          17238873.58005225,
+          571631.4241169584,
+          -307.5816300377454
+        ]
+      },
+      {
+        "scale": 2.0,
+        "bumps": [
+          0.0002,
+          0.0002,
+          0.0002,
+          0.0002,
+          0.0002,
+          0.002
+        ],
+        "delta": [
+          -969.1043406564859,
+          -232932.83362302513,
+          152159.90272801157,
+          399288.9287886227,
+          278770.91912893037,
+          6850.751204425073
+        ],
+        "diagonal_gamma": [
+          480.5693606613204,
+          3407193.139140219,
+          8620886.68647587,
+          17240406.261466037,
+          571636.0163376066,
+          -307.605201818717
+        ]
+      },
+      {
+        "scale": 1.0,
+        "bumps": [
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.001
+        ],
+        "delta": [
+          -969.1043394559529,
+          -232933.34188558816,
+          152163.92606959288,
+          399294.1647696658,
+          278770.99410105986,
+          6850.752777172246
+        ],
+        "diagonal_gamma": [
+          480.56826926767826,
+          3407252.100691949,
+          8621791.369017728,
+          17240789.389975928,
+          571637.1612379589,
+          -307.61109715626844
+        ]
+      },
+      {
+        "scale": 0.5,
+        "bumps": [
+          5e-05,
+          5e-05,
+          5e-05,
+          5e-05,
+          5e-05,
+          0.0005
+        ],
+        "delta": [
+          -969.1043391649146,
+          -232933.46896418964,
+          152164.93233756354,
+          399295.4738761631,
+          278771.01284469746,
+          6850.753170346906
+        ],
+        "diagonal_gamma": [
+          480.56826926767826,
+          3407266.8352223444,
+          8622017.50258009,
+          17240885.107867144,
+          571637.4648727651,
+          -307.6125725556267
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "parallel_up_25bp",
+        "shocks": [
+          0.0025,
+          0.0025,
+          0.0025,
+          0.0025,
+          0.0025,
+          0.0
+        ],
+        "exact_pnl": 1544.2640208930375,
+        "linear_pnl": 1490.8165967881862,
+        "quadratic_pnl": 1548.0356075690086,
+        "position_pnl": {
+          "fixed_bond": -1193.1560914751026,
+          "payer_swap": 1136.187252820595,
+          "short_zero": 703.5211263862147,
+          "caplet": 147.05402711413774,
+          "short_floorlet": 48.210772190907875,
+          "payer_swaption": 702.4469338562847
+        },
+        "linear_error": -53.44742410485128,
+        "quadratic_error": 3.7715866759710934
+      },
+      {
+        "name": "parallel_down_25bp",
+        "shocks": [
+          -0.0025,
+          -0.0025,
+          -0.0025,
+          -0.0025,
+          -0.0025,
+          0.0
+        ],
+        "exact_pnl": -1430.5012962847993,
+        "linear_pnl": -1490.8165967881862,
+        "quadratic_pnl": -1433.5975860073638,
+        "position_pnl": {
+          "fixed_bond": 1207.6901007941196,
+          "payer_swap": -1155.9637300375543,
+          "short_zero": -715.9509114145185,
+          "caplet": -120.13736172829522,
+          "short_floorlet": -62.589852205326395,
+          "payer_swaption": -583.5495416932245
+        },
+        "linear_error": -60.31530050338688,
+        "quadratic_error": -3.0962897225645065
+      },
+      {
+        "name": "steepener",
+        "shocks": [
+          -0.0025,
+          -0.00125,
+          0.0,
+          0.0012499999999999998,
+          0.0025,
+          0.0
+        ],
+        "exact_pnl": 1525.8218632203032,
+        "linear_pnl": 1489.634629420357,
+        "quadratic_pnl": 1527.601226426704,
+        "position_pnl": {
+          "fixed_bond": -562.1961462341278,
+          "payer_swap": 926.6531752886021,
+          "short_zero": 494.14113934958004,
+          "caplet": 71.61705214022743,
+          "short_floorlet": 25.510722087191766,
+          "payer_swaption": 570.0959205888296
+        },
+        "linear_error": -36.18723379994617,
+        "quadratic_error": 1.7793632064008307
+      },
+      {
+        "name": "vol_up_5_points",
+        "shocks": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.05
+        ],
+        "exact_pnl": 342.09275302767395,
+        "linear_pnl": 342.53763885861235,
+        "quadratic_pnl": 342.153124987167,
+        "position_pnl": {
+          "fixed_bond": 0.0,
+          "payer_swap": 0.0,
+          "short_zero": 0.0,
+          "caplet": 66.31777012676952,
+          "short_floorlet": -33.15888506338479,
+          "payer_swaption": 308.9338679642892
+        },
+        "linear_error": 0.4448858309384036,
+        "quadratic_error": 0.06037195949306806
+      },
+      {
+        "name": "combined_small",
+        "shocks": [
+          0.0005,
+          0.0005,
+          0.0005,
+          0.0005,
+          0.0005,
+          0.005
+        ],
+        "exact_pnl": 334.67699396511205,
+        "linear_pnl": 332.4170832434985,
+        "quadratic_pnl": 334.758439108687,
+        "position_pnl": {
+          "fixed_bond": -239.78822035672783,
+          "payer_swap": 228.80995417576742,
+          "short_zero": 141.69164811821247,
+          "caplet": 34.033308381881,
+          "short_floorlet": 7.4043901514612855,
+          "payer_swaption": 162.52591349451768
+        },
+        "linear_error": -2.2599107216135508,
+        "quadratic_error": 0.08144514357496746
+      },
+      {
+        "name": "combined_stress",
+        "shocks": [
+          0.005,
+          0.005,
+          0.005,
+          0.005,
+          0.005,
+          0.1
+        ],
+        "exact_pnl": 3808.6224632009703,
+        "linear_pnl": 3666.708471293597,
+        "quadratic_pnl": 3905.3345734651234,
+        "position_pnl": {
+          "fixed_bond": -2371.9558913284854,
+          "payer_swap": 2252.8964720401946,
+          "short_zero": 1394.828264041571,
+          "caplet": 442.5246790083681,
+          "short_floorlet": 21.297865166346696,
+          "payer_swaption": 2069.0310742729753
+        },
+        "linear_error": -141.9139919073732,
+        "quadratic_error": 96.71211026415313
+      }
+    ],
+    "policy": "Additive continuous-zero hat shocks; Black vol frozen except explicit common additive vol factor; no quote recalibration.",
+    "limitations": [
+      "Frozen valuation date; no theta/carry/settlement or trading P&L.",
+      "Finite-difference truncation/roundoff and interpolation/model risk remain.",
+      "Full repricing is primary; Taylor approximations can fail for large shocks or payoff kinks."
+    ],
+    "live_risk_approved": false
+  },
+  "market_risk": {
+    "models": [
+      {
+        "method": "historical",
+        "horizon_observations": 1,
+        "var": 503.42043918024217,
+        "expected_shortfall": 614.0718883591384,
+        "confidence": 0.95,
+        "observations": 180,
+        "effective_tail_observations": 9.0,
+        "sparse_tail": true,
+        "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+        "positions": [
+          {
+            "name": "fixed_bond",
+            "standalone_var": 346.42120315047214,
+            "standalone_es": 466.66270236447514,
+            "portfolio_es_contribution": -482.84152222273406
+          },
+          {
+            "name": "payer_swap",
+            "standalone_var": 391.67350018920115,
+            "standalone_es": 471.7615809791243,
+            "portfolio_es_contribution": 471.7615809791243
+          },
+          {
+            "name": "short_zero",
+            "standalone_var": 228.9696102003145,
+            "standalone_es": 285.24616370286174,
+            "portfolio_es_contribution": 285.24616370286174
+          },
+          {
+            "name": "caplet",
+            "standalone_var": 42.47586457021896,
+            "standalone_es": 53.86288060049217,
+            "portfolio_es_contribution": 51.71368498982194
+          },
+          {
+            "name": "short_floorlet",
+            "standalone_var": 18.299803376144524,
+            "standalone_es": 24.219846199138363,
+            "portfolio_es_contribution": 20.84188863787292
+          },
+          {
+            "name": "payer_swaption",
+            "standalone_var": 214.355947253242,
+            "standalone_es": 267.35009227219155,
+            "portfolio_es_contribution": 267.35009227219155
+          }
+        ],
+        "es_allocation_error": 0.0,
+        "sum_standalone_var": 1242.1959287395932,
+        "sum_standalone_es": 1569.1032661182833
+      },
+      {
+        "method": "monte_carlo",
+        "horizon_observations": 1,
+        "var": 464.55131310872343,
+        "expected_shortfall": 570.9255325914271,
+        "confidence": 0.95,
+        "observations": 1024,
+        "effective_tail_observations": 51.200000000000045,
+        "sparse_tail": false,
+        "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+        "positions": [
+          {
+            "name": "fixed_bond",
+            "standalone_var": 353.3311475458322,
+            "standalone_es": 468.07627664758127,
+            "portfolio_es_contribution": -438.0717790378957
+          },
+          {
+            "name": "payer_swap",
+            "standalone_var": 360.7845780237931,
+            "standalone_es": 434.20978949800764,
+            "portfolio_es_contribution": 428.7824191001889
+          },
+          {
+            "name": "short_zero",
+            "standalone_var": 223.07861783100816,
+            "standalone_es": 266.82197541411,
+            "portfolio_es_contribution": 262.8914129765018
+          },
+          {
+            "name": "caplet",
+            "standalone_var": 45.892293946481516,
+            "standalone_es": 57.75842196496136,
+            "portfolio_es_contribution": 55.07563011435944
+          },
+          {
+            "name": "short_floorlet",
+            "standalone_var": 20.2507551784378,
+            "standalone_es": 26.242332612867777,
+            "portfolio_es_contribution": 23.821354068734387
+          },
+          {
+            "name": "payer_swaption",
+            "standalone_var": 197.74991143375132,
+            "standalone_es": 241.1940386888403,
+            "portfolio_es_contribution": 238.4264953695381
+          }
+        ],
+        "es_allocation_error": -1.1368683772161603e-13,
+        "sum_standalone_var": 1201.087303959304,
+        "sum_standalone_es": 1494.3028348263683
+      },
+      {
+        "method": "parametric",
+        "var": 472.76261493885573,
+        "expected_shortfall": 592.8633920772876,
+        "confidence": 0.95,
+        "loss_mean": 0.0,
+        "loss_standard_deviation": 287.41926162455036,
+        "horizon_observations": 1,
+        "positions": [
+          {
+            "name": "fixed_bond",
+            "var_contribution": -360.38295578699893,
+            "es_contribution": -451.93476570128655,
+            "standalone_var": 370.1382180439246,
+            "standalone_es": 464.1682581338312
+          },
+          {
+            "name": "payer_swap",
+            "var_contribution": 354.7895855678083,
+            "es_contribution": 444.9204537897528,
+            "standalone_var": 357.51053854756714,
+            "standalone_es": 448.33263859939836
+          },
+          {
+            "name": "short_zero",
+            "var_contribution": 216.62741697208205,
+            "es_contribution": 271.6595204119936,
+            "standalone_var": 218.97116931271506,
+            "standalone_es": 274.598680402545
+          },
+          {
+            "name": "caplet",
+            "var_contribution": 43.021710514611385,
+            "es_contribution": 53.95096063583286,
+            "standalone_var": 46.09133818284991,
+            "standalone_es": 57.80039757162263
+          },
+          {
+            "name": "short_floorlet",
+            "var_contribution": 17.433643335411887,
+            "es_contribution": 21.86249207847083,
+            "standalone_var": 19.2821922122213,
+            "standalone_es": 24.18064694709899
+          },
+          {
+            "name": "payer_swaption",
+            "var_contribution": 201.27321433594105,
+            "es_contribution": 252.404730862524,
+            "standalone_var": 202.92675040024534,
+            "standalone_es": 254.47833179675263
+          }
+        ],
+        "covariance_diagnostics": {
+          "minimum_eigenvalue": 5.300584789551131e-09,
+          "maximum_eigenvalue": 8.577573971088568e-06,
+          "numerical_rank": 6,
+          "roundoff_negative_eigenvalues_clipped": 0
+        },
+        "assumption": "Delta-normal; iid daily Gaussian factor increments; mean scales h, covariance scales h."
+      },
+      {
+        "method": "historical",
+        "horizon_observations": 1,
+        "var": 681.6052867070666,
+        "expected_shortfall": 688.0199331563022,
+        "confidence": 0.99,
+        "observations": 180,
+        "effective_tail_observations": 1.8000000000000016,
+        "sparse_tail": true,
+        "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+        "positions": [
+          {
+            "name": "fixed_bond",
+            "standalone_var": 565.813316407759,
+            "standalone_es": 580.9710770691938,
+            "portfolio_es_contribution": -533.0173323843546
+          },
+          {
+            "name": "payer_swap",
+            "standalone_var": 516.6186252999232,
+            "standalone_es": 519.7176268058372,
+            "portfolio_es_contribution": 519.7176268058372
+          },
+          {
+            "name": "short_zero",
+            "standalone_var": 314.27467273650836,
+            "standalone_es": 324.7793913905754,
+            "portfolio_es_contribution": 324.7793913905754
+          },
+          {
+            "name": "caplet",
+            "standalone_var": 64.50197784342976,
+            "standalone_es": 65.23965828371843,
+            "portfolio_es_contribution": 62.25562103334797
+          },
+          {
+            "name": "short_floorlet",
+            "standalone_var": 27.242493734510987,
+            "standalone_es": 28.810678067272338,
+            "portfolio_es_contribution": 26.97212506008446
+          },
+          {
+            "name": "payer_swaption",
+            "standalone_var": 294.9145037763267,
+            "standalone_es": 296.18072641425385,
+            "portfolio_es_contribution": 287.3125012508118
+          }
+        ],
+        "es_allocation_error": 1.1368683772161603e-13,
+        "sum_standalone_var": 1783.365589798458,
+        "sum_standalone_es": 1815.699158030851
+      },
+      {
+        "method": "monte_carlo",
+        "horizon_observations": 1,
+        "var": 652.4220233209248,
+        "expected_shortfall": 732.3336602884002,
+        "confidence": 0.99,
+        "observations": 1024,
+        "effective_tail_observations": 10.240000000000009,
+        "sparse_tail": true,
+        "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+        "positions": [
+          {
+            "name": "fixed_bond",
+            "standalone_var": 560.0504217447306,
+            "standalone_es": 642.7731000861253,
+            "portfolio_es_contribution": -572.7048562685397
+          },
+          {
+            "name": "payer_swap",
+            "standalone_var": 494.03360553449056,
+            "standalone_es": 559.1313435502954,
+            "portfolio_es_contribution": 557.8000102154001
+          },
+          {
+            "name": "short_zero",
+            "standalone_var": 292.14947802596,
+            "standalone_es": 342.13572545353935,
+            "portfolio_es_contribution": 341.07749695968687
+          },
+          {
+            "name": "caplet",
+            "standalone_var": 65.03452557241775,
+            "standalone_es": 76.48202388696413,
+            "portfolio_es_contribution": 69.90697232003636
+          },
+          {
+            "name": "short_floorlet",
+            "standalone_var": 30.19621395637995,
+            "standalone_es": 34.700008764043716,
+            "portfolio_es_contribution": 31.415506382575806
+          },
+          {
+            "name": "payer_swaption",
+            "standalone_var": 270.89466655053957,
+            "standalone_es": 309.864044811068,
+            "portfolio_es_contribution": 304.83853067924076
+          }
+        ],
+        "es_allocation_error": 0.0,
+        "sum_standalone_var": 1712.3589113845183,
+        "sum_standalone_es": 1965.0862465520358
+      },
+      {
+        "method": "parametric",
+        "var": 668.6371882386609,
+        "expected_shortfall": 766.0339032830432,
+        "confidence": 0.99,
+        "loss_mean": 0.0,
+        "loss_standard_deviation": 287.41926162455036,
+        "horizon_observations": 1,
+        "positions": [
+          {
+            "name": "fixed_bond",
+            "var_contribution": -509.6964917112188,
+            "es_contribution": -583.9411864956788,
+            "standalone_var": 523.4935452850195,
+            "standalone_es": 599.7479812550085
+          },
+          {
+            "name": "payer_swap",
+            "var_contribution": 501.7856814695477,
+            "es_contribution": 574.8780518777523,
+            "standalone_var": 505.6339771939271,
+            "standalone_es": 579.2869077514426
+          },
+          {
+            "name": "short_zero",
+            "var_contribution": 306.3802898170159,
+            "es_contribution": 351.00902765484017,
+            "standalone_var": 309.69510347919885,
+            "standalone_es": 354.8066920578431
+          },
+          {
+            "name": "caplet",
+            "var_contribution": 60.84642618246749,
+            "es_contribution": 69.7095916429078,
+            "standalone_var": 65.18785917267138,
+            "standalone_es": 74.68341738551756
+          },
+          {
+            "name": "short_floorlet",
+            "var_contribution": 24.6567344629251,
+            "es_contribution": 28.248345851960405,
+            "standalone_var": 27.271172416043367,
+            "standalone_es": 31.243614654454323
+          },
+          {
+            "name": "payer_swaption",
+            "var_contribution": 284.66454801792344,
+            "es_contribution": 326.13007275126114,
+            "standalone_var": 287.0031756288031,
+            "standalone_es": 328.80935543041744
+          }
+        ],
+        "covariance_diagnostics": {
+          "minimum_eigenvalue": 5.300584789551131e-09,
+          "maximum_eigenvalue": 8.577573971088568e-06,
+          "numerical_rank": 6,
+          "roundoff_negative_eigenvalues_clipped": 0
+        },
+        "assumption": "Delta-normal; iid daily Gaussian factor increments; mean scales h, covariance scales h."
+      }
+    ],
+    "monte_carlo": {
+      "seed": 20261118,
+      "simulations": 1024,
+      "horizon_observations": 1,
+      "mean_policy": "zero",
+      "covariance_diagnostics": {
+        "minimum_eigenvalue": 5.300584789551131e-09,
+        "maximum_eigenvalue": 8.577573971088568e-06,
+        "numerical_rank": 6,
+        "roundoff_negative_eigenvalues_clipped": 0
+      },
+      "distribution": "iid Gaussian physical factor increments; includes curve/state/vol factors as named; not Q pricing paths"
+    },
+    "historical_assumption": "Equal-weight overlapping observed h-step rate changes; frozen-date full repricing; no sqrt(h) historical scaling.",
+    "pnl_definition": "Loss = minus frozen-date hypothetical risk-only P&L; no passage of time, carry, cash-flow settlement or trading.",
+    "factor_names": [
+      "joint_zero_0.5y",
+      "joint_zero_1y",
+      "joint_zero_2y",
+      "joint_zero_5y",
+      "joint_zero_10y",
+      "black_volatility"
+    ],
+    "scenario_measure": "P",
+    "valuation_measure": "Q",
+    "data_label": "synthetic",
+    "source": "synthetic://fixed-seed-level-slope-vol",
+    "pricing_policy": "Additive continuous-zero hat shocks; Black vol frozen except explicit common additive vol factor; no quote recalibration.",
+    "history_start": "2024-01-01",
+    "history_end": "2024-06-28",
+    "factor_contract": "Additive decimal curve/state/volatility changes in named order; horizon counts observations, not calendar days.",
+    "scenario_rejection": "Any out-of-domain scenario aborts the request; no clipping, fallback model or discarded draws.",
+    "live_risk_approved": false
+  },
+  "backtest": {
+    "rows": [
+      {
+        "date": "2024-04-30",
+        "forecast_as_of": "2024-04-29",
+        "training_start": "2024-01-01",
+        "training_end": "2024-04-29",
+        "method": "historical",
+        "confidence": 0.95,
+        "var": 501.400782261401,
+        "expected_shortfall": 621.6112010397862,
+        "realized_loss": -165.45670571860558,
+        "exception": false,
+        "sequence_index": 120,
+        "quantile_loss": 33.34287439900036,
+        "es_tail_residual": -120.21041877838525
+      },
+      {
+        "date": "2024-04-30",
+        "forecast_as_of": "2024-04-29",
+        "training_start": "2024-01-01",
+        "training_end": "2024-04-29",
+        "method": "monte_carlo",
+        "confidence": 0.95,
+        "var": 445.66655880355205,
+        "expected_shortfall": 559.6869814520562,
+        "realized_loss": -165.45670571860558,
+        "exception": false,
+        "sequence_index": 120,
+        "quantile_loss": 30.556163226107905,
+        "es_tail_residual": -114.02042264850417
+      },
+      {
+        "date": "2024-04-30",
+        "forecast_as_of": "2024-04-29",
+        "training_start": "2024-01-01",
+        "training_end": "2024-04-29",
+        "method": "parametric",
+        "confidence": 0.95,
+        "var": 476.14424870371056,
+        "expected_shortfall": 597.1040972456822,
+        "realized_loss": -165.45670571860558,
+        "exception": false,
+        "sequence_index": 120,
+        "quantile_loss": 32.08004772111583,
+        "es_tail_residual": -120.95984854197161
+      },
+      {
+        "date": "2024-05-10",
+        "forecast_as_of": "2024-05-09",
+        "training_start": "2024-01-11",
+        "training_end": "2024-05-09",
+        "method": "historical",
+        "confidence": 0.95,
+        "var": 554.6638683394103,
+        "expected_shortfall": 642.9299660005771,
+        "realized_loss": 139.99815219185584,
+        "exception": false,
+        "sequence_index": 130,
+        "quantile_loss": 20.73328580737774,
+        "es_tail_residual": -88.26609766116678
+      },
+      {
+        "date": "2024-05-10",
+        "forecast_as_of": "2024-05-09",
+        "training_start": "2024-01-11",
+        "training_end": "2024-05-09",
+        "method": "monte_carlo",
+        "confidence": 0.95,
+        "var": 433.85001502243534,
+        "expected_shortfall": 587.6875390800851,
+        "realized_loss": 139.99815219185584,
+        "exception": false,
+        "sequence_index": 130,
+        "quantile_loss": 14.69259314152899,
+        "es_tail_residual": -153.83752405764977
+      },
+      {
+        "date": "2024-05-10",
+        "forecast_as_of": "2024-05-09",
+        "training_start": "2024-01-11",
+        "training_end": "2024-05-09",
+        "method": "parametric",
+        "confidence": 0.95,
+        "var": 482.21478550260065,
+        "expected_shortfall": 604.7167952987746,
+        "realized_loss": 139.99815219185584,
+        "exception": false,
+        "sequence_index": 130,
+        "quantile_loss": 17.110831665537255,
+        "es_tail_residual": -122.50200979617398
+      },
+      {
+        "date": "2024-05-20",
+        "forecast_as_of": "2024-05-19",
+        "training_start": "2024-01-21",
+        "training_end": "2024-05-19",
+        "method": "historical",
+        "confidence": 0.95,
+        "var": 501.400782261401,
+        "expected_shortfall": 619.8486690045305,
+        "realized_loss": -105.42626437164475,
+        "exception": false,
+        "sequence_index": 140,
+        "quantile_loss": 30.341352331652313,
+        "es_tail_residual": -118.44788674312952
+      },
+      {
+        "date": "2024-05-20",
+        "forecast_as_of": "2024-05-19",
+        "training_start": "2024-01-21",
+        "training_end": "2024-05-19",
+        "method": "monte_carlo",
+        "confidence": 0.95,
+        "var": 453.4095548978408,
+        "expected_shortfall": 578.5316124711039,
+        "realized_loss": -105.42626437164475,
+        "exception": false,
+        "sequence_index": 140,
+        "quantile_loss": 27.941790963474304,
+        "es_tail_residual": -125.12205757326313
+      },
+      {
+        "date": "2024-05-20",
+        "forecast_as_of": "2024-05-19",
+        "training_start": "2024-01-21",
+        "training_end": "2024-05-19",
+        "method": "parametric",
+        "confidence": 0.95,
+        "var": 482.79244131629196,
+        "expected_shortfall": 605.4411989938563,
+        "realized_loss": -105.42626437164475,
+        "exception": false,
+        "sequence_index": 140,
+        "quantile_loss": 29.41093528439686,
+        "es_tail_residual": -122.64875767756439
+      },
+      {
+        "date": "2024-05-30",
+        "forecast_as_of": "2024-05-29",
+        "training_start": "2024-01-31",
+        "training_end": "2024-05-29",
+        "method": "historical",
+        "confidence": 0.95,
+        "var": 534.4805961195812,
+        "expected_shortfall": 619.8486690045305,
+        "realized_loss": 503.42043918024217,
+        "exception": false,
+        "sequence_index": 150,
+        "quantile_loss": 1.5530078469669504,
+        "es_tail_residual": -85.36807288494936
+      },
+      {
+        "date": "2024-05-30",
+        "forecast_as_of": "2024-05-29",
+        "training_start": "2024-01-31",
+        "training_end": "2024-05-29",
+        "method": "monte_carlo",
+        "confidence": 0.95,
+        "var": 487.0065102661474,
+        "expected_shortfall": 615.5905132003242,
+        "realized_loss": 503.42043918024217,
+        "exception": true,
+        "sequence_index": 150,
+        "quantile_loss": 15.593232468390015,
+        "es_tail_residual": 199.69457534771806
+      },
+      {
+        "date": "2024-05-30",
+        "forecast_as_of": "2024-05-29",
+        "training_start": "2024-01-31",
+        "training_end": "2024-05-29",
+        "method": "parametric",
+        "confidence": 0.95,
+        "var": 485.5855073838226,
+        "expected_shortfall": 608.9438165248689,
+        "realized_loss": 503.42043918024217,
+        "exception": true,
+        "sequence_index": 150,
+        "quantile_loss": 16.943185206598617,
+        "es_tail_residual": 233.34032678734525
+      },
+      {
+        "date": "2024-06-09",
+        "forecast_as_of": "2024-06-08",
+        "training_start": "2024-02-10",
+        "training_end": "2024-06-08",
+        "method": "historical",
+        "confidence": 0.95,
+        "var": 534.4805961195812,
+        "expected_shortfall": 619.8486690045305,
+        "realized_loss": -1.2540729727802216,
+        "exception": false,
+        "sequence_index": 160,
+        "quantile_loss": 26.786733454618094,
+        "es_tail_residual": -85.36807288494936
+      },
+      {
+        "date": "2024-06-09",
+        "forecast_as_of": "2024-06-08",
+        "training_start": "2024-02-10",
+        "training_end": "2024-06-08",
+        "method": "monte_carlo",
+        "confidence": 0.95,
+        "var": 504.09109983191854,
+        "expected_shortfall": 612.8326908607471,
+        "realized_loss": -1.2540729727802216,
+        "exception": false,
+        "sequence_index": 160,
+        "quantile_loss": 25.267258640234964,
+        "es_tail_residual": -108.74159102882857
+      },
+      {
+        "date": "2024-06-09",
+        "forecast_as_of": "2024-06-08",
+        "training_start": "2024-02-10",
+        "training_end": "2024-06-08",
+        "method": "parametric",
+        "confidence": 0.95,
+        "var": 503.31262371937333,
+        "expected_shortfall": 631.17433558527,
+        "realized_loss": -1.2540729727802216,
+        "exception": false,
+        "sequence_index": 160,
+        "quantile_loss": 25.2283348346077,
+        "es_tail_residual": -127.86171186589667
+      },
+      {
+        "date": "2024-06-19",
+        "forecast_as_of": "2024-06-18",
+        "training_start": "2024-02-20",
+        "training_end": "2024-06-18",
+        "method": "historical",
+        "confidence": 0.95,
+        "var": 485.45080727150685,
+        "expected_shortfall": 601.1054689574489,
+        "realized_loss": 33.68277966961517,
+        "exception": false,
+        "sequence_index": 170,
+        "quantile_loss": 22.588401380094602,
+        "es_tail_residual": -115.65466168594207
+      },
+      {
+        "date": "2024-06-19",
+        "forecast_as_of": "2024-06-18",
+        "training_start": "2024-02-20",
+        "training_end": "2024-06-18",
+        "method": "monte_carlo",
+        "confidence": 0.95,
+        "var": 465.35512224244127,
+        "expected_shortfall": 591.7518025365828,
+        "realized_loss": 33.68277966961517,
+        "exception": false,
+        "sequence_index": 170,
+        "quantile_loss": 21.583617128641325,
+        "es_tail_residual": -126.3966802941415
+      },
+      {
+        "date": "2024-06-19",
+        "forecast_as_of": "2024-06-18",
+        "training_start": "2024-02-20",
+        "training_end": "2024-06-18",
+        "method": "parametric",
+        "confidence": 0.95,
+        "var": 481.069048237864,
+        "expected_shortfall": 603.2799945456336,
+        "realized_loss": 33.68277966961517,
+        "exception": false,
+        "sequence_index": 170,
+        "quantile_loss": 22.36931342841246,
+        "es_tail_residual": -122.21094630776958
+      }
+    ],
+    "summaries": [
+      {
+        "method": "historical",
+        "confidence": 0.95,
+        "observations": 6,
+        "exceptions": 0,
+        "expected_exceptions": 0.30000000000000027,
+        "exception_rate": 0.0,
+        "kupiec_unconditional_coverage": {
+          "statistic": 0.6155195326506069,
+          "p_value": 0.4327171451180195,
+          "degrees_of_freedom": 1
+        },
+        "exact_binomial_p_value": 1.0,
+        "exception_rate_95pct_interval": [
+          0.0,
+          0.4592581264399005
+        ],
+        "christoffersen_independence": null,
+        "conditional_coverage": null,
+        "transition_counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independence_status": "not estimable: one previous-state class has no observations",
+        "sparse_sample_warning": true,
+        "interpretation": "Small p-values are evidence against the null; large p-values do not establish model validity. No regulatory approval.",
+        "mean_quantile_loss": 22.55760920328501,
+        "mean_es_tail_residual": -102.21920177308705
+      },
+      {
+        "method": "parametric",
+        "confidence": 0.95,
+        "observations": 6,
+        "exceptions": 1,
+        "expected_exceptions": 0.30000000000000027,
+        "exception_rate": 0.16666666666666666,
+        "kupiec_unconditional_coverage": {
+          "statistic": 1.0976629845878296,
+          "p_value": 0.2947795541152118,
+          "degrees_of_freedom": 1
+        },
+        "exact_binomial_p_value": 0.2649081093750002,
+        "exception_rate_95pct_interval": [
+          0.0042107445144894725,
+          0.6412345789976748
+        ],
+        "christoffersen_independence": null,
+        "conditional_coverage": null,
+        "transition_counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independence_status": "not estimable: one previous-state class has no observations",
+        "sparse_sample_warning": true,
+        "interpretation": "Small p-values are evidence against the null; large p-values do not establish model validity. No regulatory approval.",
+        "mean_quantile_loss": 23.857108023444784,
+        "mean_es_tail_residual": -63.807157900338495
+      },
+      {
+        "method": "monte_carlo",
+        "confidence": 0.95,
+        "observations": 6,
+        "exceptions": 1,
+        "expected_exceptions": 0.30000000000000027,
+        "exception_rate": 0.16666666666666666,
+        "kupiec_unconditional_coverage": {
+          "statistic": 1.0976629845878296,
+          "p_value": 0.2947795541152118,
+          "degrees_of_freedom": 1
+        },
+        "exact_binomial_p_value": 0.2649081093750002,
+        "exception_rate_95pct_interval": [
+          0.0042107445144894725,
+          0.6412345789976748
+        ],
+        "christoffersen_independence": null,
+        "conditional_coverage": null,
+        "transition_counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "independence_status": "not estimable: one previous-state class has no observations",
+        "sparse_sample_warning": true,
+        "interpretation": "Small p-values are evidence against the null; large p-values do not establish model validity. No regulatory approval.",
+        "mean_quantile_loss": 22.605775928062915,
+        "mean_es_tail_residual": -71.40395004244485
+      }
+    ],
+    "lookback": 120,
+    "stride": 10,
+    "forecast_count": 6,
+    "valuation_date": "2026-11-17",
+    "interpretation": "Strictly lagged synthetic/public factor replay on one frozen-date portfolio. No time roll, cash-flow lifecycle or actual trading returns. Nonadjacent forecasts are excluded from transition tests; ES residual is descriptive.",
+    "live_risk_approved": false
+  },
+  "hull_white_curve_risk": {
+    "valuation_date": "2026-11-17",
+    "currency": "USD",
+    "factor_names": [
+      "hw_cubic_zero_0.5y",
+      "hw_cubic_zero_1y",
+      "hw_cubic_zero_2y",
+      "hw_cubic_zero_5y",
+      "hw_cubic_zero_10y"
+    ],
+    "base_value": 62357.03907011557,
+    "gross_absolute_value": 148073.0672276265,
+    "delta_per_decimal_factor": [
+      -161778.2767198956,
+      222779.3983957352,
+      -346883.95422536164,
+      577353.4939247794,
+      162141.2264507403
+    ],
+    "hessian_per_decimal_factors": [
+      [
+        395560.3887305869,
+        -294099.40428166697,
+        1162127.338756136,
+        -3470522.924990149,
+        -263604.89194701135
+      ],
+      [
+        -294099.40428166697,
+        1779455.887327685,
+        -4321603.068877522,
+        2963478.212193848,
+        77496.27910271776
+      ],
+      [
+        1162127.338756136,
+        -4321603.068877522,
+        9860865.442902876,
+        -9673231.190640053,
+        -725031.0549743233
+      ],
+      [
+        -3470522.924990149,
+        2963478.212193848,
+        -9673231.190640053,
+        31309693.922148082,
+        2532502.5200885423
+      ],
+      [
+        -263604.89194701135,
+        77496.27910271776,
+        -725031.0549743233,
+        2532502.5200885423,
+        133369.11313501786
+      ]
+    ],
+    "rate_dv01_down": {
+      "hw_cubic_zero_0.5y": 16.17782767198956,
+      "hw_cubic_zero_1y": -22.27793983957352,
+      "hw_cubic_zero_2y": 34.68839542253617,
+      "hw_cubic_zero_5y": -57.735349392477936,
+      "hw_cubic_zero_10y": -16.21412264507403
+    },
+    "vega_per_vol_point": null,
+    "positions": [
+      {
+        "name": "fixed_bond",
+        "base_value": 104506.33239815381,
+        "delta": [
+          -7757.010196728515,
+          14985.086896485882,
+          -32609.352244689944,
+          -455492.5458112848,
+          716.4852190180682
+        ],
+        "hessian": [
+          [
+            8319.53511806205,
+            -20139.68041865155,
+            25722.434656927362,
+            12115.342178731225,
+            -743.3529390254989
+          ],
+          [
+            -20139.68041865155,
+            53782.29834605008,
+            -65360.481676179916,
+            -30902.35586569179,
+            1896.3455659104511
+          ],
+          [
+            25722.434656927362,
+            -65360.481676179916,
+            103772.58440712467,
+            39122.77679773979,
+            -2443.4575607301667
+          ],
+          [
+            12115.342178731225,
+            -30902.35586569179,
+            39122.77679773979,
+            2243745.0010329485,
+            -1416.1989383865148
+          ],
+          [
+            -743.3529390254989,
+            1896.3455659104511,
+            -2443.4575607301667,
+            -1416.1989383865148,
+            89.8377038538456
+          ]
+        ]
+      },
+      {
+        "name": "payer_swap",
+        "base_value": -2001.9724720092418,
+        "delta": [
+          -76326.23782161318,
+          98666.60112602403,
+          -215197.3001497663,
+          598038.505220411,
+          60498.365822959386
+        ],
+        "hessian": [
+          [
+            -87468.183846795,
+            222152.04471649486,
+            -258111.41122176195,
+            543213.9647837175,
+            59809.03201816545
+          ],
+          [
+            222152.04471649486,
+            -469299.9296821654,
+            658388.5019608715,
+            -1385205.8347310957,
+            -152512.04463311296
+          ],
+          [
+            -258111.41122176195,
+            658388.5019608715,
+            -777061.1218802514,
+            1577981.0885760526,
+            174353.7223774183
+          ],
+          [
+            543213.9647837175,
+            -1385205.8347310957,
+            1577981.0885760526,
+            -3888156.8896613317,
+            -403471.09547838045
+          ],
+          [
+            59809.03201816545,
+            -152512.04463311296,
+            174353.7223774183,
+            -403471.09547838045,
+            -43314.663525961805
+          ]
+        ]
+      },
+      {
+        "name": "short_zero",
+        "base_value": -40522.55050980039,
+        "delta": [
+          -59190.591443875746,
+          150936.01113527257,
+          -172310.39300550037,
+          279224.98996395007,
+          85219.89910273987
+        ],
+        "hessian": [
+          [
+            -86458.67565064691,
+            220469.63131288067,
+            -251690.82273350796,
+            407859.13242871175,
+            124479.23872969113
+          ],
+          [
+            220469.63131288067,
+            -562197.5506073795,
+            641811.6101485793,
+            -1040040.8080386114,
+            -317422.0644723391
+          ],
+          [
+            -251690.82273350796,
+            641811.6101485793,
+            -732699.9351789709,
+            1187323.2844664017,
+            362372.9038736201
+          ],
+          [
+            407859.13242871175,
+            -1040040.8080386114,
+            1187323.2844664017,
+            -1924029.5769122895,
+            -587216.8747373507
+          ],
+          [
+            124479.23872969113,
+            -317422.0644723391,
+            362372.9038736201,
+            -587216.8747373507,
+            -179219.49620358646
+          ]
+        ]
+      },
+      {
+        "name": "caplet",
+        "base_value": 192.06376838560996,
+        "delta": [
+          611.6126208790718,
+          -31545.677952755963,
+          60901.552985285714,
+          55.155799570201225,
+          -5.332325166449436
+        ],
+        "hessian": [
+          [
+            1422.5027172187765,
+            -73456.13315834498,
+            141479.9664487987,
+            128.16104018043006,
+            -12.390411541218782
+          ],
+          [
+            -73456.13315834498,
+            3793232.634353671,
+            -7305869.62552664,
+            -6618.121442869551,
+            639.8236948257363
+          ],
+          [
+            141479.9664487987,
+            -7305869.62552664,
+            14072440.2763567,
+            12746.70770428088,
+            -1232.319515764857
+          ],
+          [
+            128.16104018043006,
+            -6618.121442869551,
+            12746.70770428088,
+            11.544230460458493,
+            -1.1164488000758865
+          ],
+          [
+            -12.390411541218782,
+            639.8236948257363,
+            -1232.319515764857,
+            -1.1164488000758865,
+            0.10662404292816063
+          ]
+        ]
+      },
+      {
+        "name": "short_floorlet",
+        "base_value": -333.49109694582035,
+        "delta": [
+          678.8510386550684,
+          -34720.69076187608,
+          68101.60860116668,
+          61.62057786980313,
+          -5.9573237027166215
+        ],
+        "hessian": [
+          [
+            -712.9084281132236,
+            36286.38223176495,
+            -71821.18268787008,
+            -64.95343001233778,
+            6.280031072947168
+          ],
+          [
+            36286.38223176495,
+            -1846896.133588416,
+            3655794.0690585156,
+            3306.180460072028,
+            -319.63307947080466
+          ],
+          [
+            -71821.18268787008,
+            3655794.0690585156,
+            -7235862.968872198,
+            -6543.425415372894,
+            632.6021150471206
+          ],
+          [
+            -64.95343001233778,
+            3306.180460072028,
+            -6543.425415372894,
+            -5.916899681324139,
+            0.5722043283640232
+          ],
+          [
+            6.280031072947168,
+            -319.63307947080466,
+            632.6021150471206,
+            0.5722043283640232,
+            -0.054086513046058826
+          ]
+        ]
+      },
+      {
+        "name": "payer_swaption",
+        "base_value": 516.6569823316084,
+        "delta": [
+          -19794.900917212315,
+          24458.06795258477,
+          -55770.07041185737,
+          155465.76817426312,
+          15717.765954892115
+        ],
+        "hessian": [
+          [
+            560458.1188208612,
+            -679411.6489658109,
+            1576548.35429355,
+            -4433774.571991478,
+            -447143.6993753741
+          ],
+          [
+            -679411.6489658109,
+            810834.5685059248,
+            -1906367.1428426686,
+            5422939.151812045,
+            545213.8520269045
+          ],
+          [
+            1576548.35429355,
+            -1906367.1428426686,
+            4430276.608070471,
+            -12483861.622769155,
+            -1258714.5062639138
+          ],
+          [
+            -4433774.571991478,
+            5422939.151812045,
+            -12483861.622769155,
+            34878129.760357976,
+            3524607.2334871315
+          ],
+          [
+            -447143.6993753741,
+            545213.8520269045,
+            -1258714.5062639138,
+            3524607.2334871315,
+            355813.3826231824
+          ]
+        ]
+      }
+    ],
+    "bump_ladder": [
+      {
+        "scale": 4.0,
+        "bumps": [
+          0.0004,
+          0.0004,
+          0.0004,
+          0.0004,
+          0.0004
+        ],
+        "delta": [
+          -161778.4672623502,
+          222777.18542519395,
+          -346870.7396495033,
+          577449.3663380924,
+          162141.33381248487
+        ],
+        "diagonal_gamma": [
+          395557.5891408713,
+          1779251.9169574913,
+          9857844.993538655,
+          31299697.518172204,
+          133368.04861339144
+        ]
+      },
+      {
+        "scale": 2.0,
+        "bumps": [
+          0.0002,
+          0.0002,
+          0.0002,
+          0.0002,
+          0.0002
+        ],
+        "delta": [
+          -161778.31482874686,
+          222778.9557117713,
+          -346881.3089304216,
+          577372.6791446146,
+          162141.24792337074
+        ],
+        "diagonal_gamma": [
+          395559.83440848754,
+          1779415.0936012445,
+          9860261.152782355,
+          31307694.2332394,
+          133368.90328048414
+        ]
+      },
+      {
+        "scale": 1.0,
+        "bumps": [
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001
+        ],
+        "delta": [
+          -161778.2767198956,
+          222779.3983957352,
+          -346883.95422536164,
+          577353.4939247794,
+          162141.2264507403
+        ],
+        "diagonal_gamma": [
+          395560.3887305869,
+          1779455.887327685,
+          9860865.442902876,
+          31309693.922148082,
+          133369.11313501786
+        ]
+      },
+      {
+        "scale": 0.5,
+        "bumps": [
+          5e-05,
+          5e-05,
+          5e-05,
+          5e-05,
+          5e-05
+        ],
+        "delta": [
+          -161778.26719208751,
+          222779.50907445475,
+          -346884.61573513306,
+          577348.6967808069,
+          162141.2210823428
+        ],
+        "diagonal_gamma": [
+          395560.50716100796,
+          1779466.0592699074,
+          9861016.506681608,
+          31310193.868910115,
+          133369.11174519628
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "parallel_up_25bp",
+        "shocks": [
+          0.0025,
+          0.0025,
+          0.0025,
+          0.0025,
+          0.0025
+        ],
+        "exact_pnl": 1198.9707008760079,
+        "linear_pnl": 1134.029719564994,
+        "quadratic_pnl": 1194.823370762198,
+        "position_pnl": {
+          "fixed_bond": -1193.1560914751026,
+          "payer_swap": 1154.2746405984308,
+          "short_zero": 703.5211263862147,
+          "caplet": 86.0355765629096,
+          "short_floorlet": 79.33218523769659,
+          "payer_swaption": 368.9632635658588
+        },
+        "linear_error": -64.94098131101396,
+        "quadratic_error": -4.147330113809858
+      },
+      {
+        "name": "steepener",
+        "shocks": [
+          -0.0025,
+          -0.00125,
+          0.0,
+          0.0012499999999999998,
+          0.0025
+        ],
+        "exact_pnl": 1297.6842920990075,
+        "linear_pnl": 1253.0163773378947,
+        "quadratic_pnl": 1295.1354941932882,
+        "position_pnl": {
+          "fixed_bond": -565.1539068900456,
+          "payer_swap": 962.4784288133051,
+          "short_zero": 518.0475227217685,
+          "caplet": 40.76026826123169,
+          "short_floorlet": 40.40255368584155,
+          "payer_swaption": 301.1494255069065
+        },
+        "linear_error": -44.6679147611128,
+        "quadratic_error": -2.5487979057193115
+      }
+    ],
+    "policy": "Natural cubic zero-node shocks; refit deterministic HW shift and initial r=f(0); freeze a/sigma. Not option-quote recalibration or linear-hat key risk.",
+    "limitations": [
+      "Frozen valuation date; no theta/carry/settlement or trading P&L.",
+      "Finite-difference truncation/roundoff and interpolation/model risk remain.",
+      "Full repricing is primary; Taylor approximations can fail for large shocks or payoff kinks."
+    ],
+    "live_risk_approved": false
+  },
+  "state_risks": {
+    "vasicek": {
+      "valuation_date": "2026-11-17",
+      "currency": "USD",
+      "factor_names": [
+        "initial_short_rate"
+      ],
+      "base_value": 66016.91282553847,
+      "gross_absolute_value": 143990.1372137195,
+      "delta_per_decimal_factor": [
+        140073.70678427262
+      ],
+      "hessian_per_decimal_factors": [
+        [
+          2666420.4122937466
+        ]
+      ],
+      "rate_dv01_down": {
+        "initial_short_rate": -14.007370678427263
+      },
+      "vega_per_vol_point": null,
+      "positions": [
+        {
+          "name": "fixed_bond",
+          "base_value": 101999.59507555768,
+          "delta": [
+            -208396.5032438573
+          ],
+          "hessian": [
+            [
+              437878.23524326086
+            ]
+          ]
+        },
+        {
+          "name": "payer_swap",
+          "base_value": 1038.441327797107,
+          "delta": [
+            131972.48195430802
+          ],
+          "hessian": [
+            [
+              -406774.3393534329
+            ]
+          ]
+        },
+        {
+          "name": "short_zero",
+          "base_value": -38775.39882525344,
+          "delta": [
+            91056.56786272448
+          ],
+          "hessian": [
+            [
+              -213828.83787737228
+            ]
+          ]
+        },
+        {
+          "name": "caplet",
+          "base_value": 371.537740783458,
+          "delta": [
+            25260.903178954093
+          ],
+          "hessian": [
+            [
+              1092495.9464887253
+            ]
+          ]
+        },
+        {
+          "name": "short_floorlet",
+          "base_value": -211.21336883707917,
+          "delta": [
+            14161.816649923367
+          ],
+          "hessian": [
+            [
+              -605382.4781304229
+            ]
+          ]
+        },
+        {
+          "name": "payer_swaption",
+          "base_value": 1593.950875490752,
+          "delta": [
+            86018.44038221997
+          ],
+          "hessian": [
+            [
+              2362031.8859229884
+            ]
+          ]
+        }
+      ],
+      "bump_ladder": [
+        {
+          "scale": 4.0,
+          "bumps": [
+            0.0004
+          ],
+          "delta": [
+            140071.9486954192
+          ],
+          "diagonal_gamma": [
+            2666325.9726104727
+          ]
+        },
+        {
+          "scale": 2.0,
+          "bumps": [
+            0.0002
+          ],
+          "delta": [
+            140073.355150759
+          ],
+          "diagonal_gamma": [
+            2666401.520327355
+          ]
+        },
+        {
+          "scale": 1.0,
+          "bumps": [
+            0.0001
+          ],
+          "delta": [
+            140073.70678427262
+          ],
+          "diagonal_gamma": [
+            2666420.4122937466
+          ]
+        },
+        {
+          "scale": 0.5,
+          "bumps": [
+            5e-05
+          ],
+          "delta": [
+            140073.79469418823
+          ],
+          "diagonal_gamma": [
+            2666425.1939791935
+          ]
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "state_up_25bp",
+          "shocks": [
+            0.0025
+          ],
+          "exact_pnl": 358.3221479480419,
+          "linear_pnl": 350.18426696068155,
+          "quadratic_pnl": 358.51683074909954,
+          "position_pnl": {
+            "fixed_bond": -519.6253047814971,
+            "payer_swap": 328.66264569129635,
+            "short_zero": 226.9745081804649,
+            "caplet": 66.55949211026285,
+            "short_floorlet": 33.51638887174548,
+            "payer_swaption": 222.2344178757694
+          },
+          "linear_error": -8.137880987360347,
+          "quadratic_error": 0.19468280105763824
+        },
+        {
+          "name": "state_down_25bp",
+          "shocks": [
+            -0.0025
+          ],
+          "exact_pnl": -341.6815379000882,
+          "linear_pnl": -350.18426696068155,
+          "quadratic_pnl": -341.85170317226357,
+          "position_pnl": {
+            "fixed_bond": 522.3620502296108,
+            "payer_swap": -331.20499296083835,
+            "short_zero": -228.3109422442867,
+            "caplet": -59.74219387111708,
+            "short_floorlet": -37.29462915639871,
+            "payer_swaption": -207.49082989705812
+          },
+          "linear_error": -8.502729060593367,
+          "quadratic_error": -0.1701652721753817
+        }
+      ],
+      "policy": "Initial short-rate state shock; Q parameters and HW deterministic shift frozen. This is not a parallel market-curve shift.",
+      "limitations": [
+        "Frozen valuation date; no theta/carry/settlement or trading P&L.",
+        "Finite-difference truncation/roundoff and interpolation/model risk remain.",
+        "Full repricing is primary; Taylor approximations can fail for large shocks or payoff kinks."
+      ],
+      "live_risk_approved": false
+    },
+    "cir": {
+      "valuation_date": "2026-11-17",
+      "currency": "USD",
+      "factor_names": [
+        "initial_short_rate"
+      ],
+      "base_value": 64481.636714588465,
+      "gross_absolute_value": 141546.05374616123,
+      "delta_per_decimal_factor": [
+        -12879.259789369826
+      ],
+      "hessian_per_decimal_factors": [
+        [
+          -49715.57282260619
+        ]
+      ],
+      "rate_dv01_down": {
+        "initial_short_rate": 1.2879259789369826
+      },
+      "vega_per_vol_point": null,
+      "positions": [
+        {
+          "name": "fixed_bond",
+          "base_value": 101509.69811802746,
+          "delta": [
+            -151630.74489159044
+          ],
+          "hessian": [
+            [
+              230988.80774341524
+            ]
+          ]
+        },
+        {
+          "name": "payer_swap",
+          "base_value": 1504.147112347393,
+          "delta": [
+            76580.04477561917
+          ],
+          "hessian": [
+            [
+              -180391.20914181694
+            ]
+          ]
+        },
+        {
+          "name": "short_zero",
+          "base_value": -38532.208515786384,
+          "delta": [
+            62171.44032660144
+          ],
+          "hessian": [
+            [
+              -100313.17142420448
+            ]
+          ]
+        }
+      ],
+      "bump_ladder": [
+        {
+          "scale": 4.0,
+          "bumps": [
+            0.0004
+          ],
+          "delta": [
+            -12879.256368426024
+          ],
+          "diagonal_gamma": [
+            -49715.57276576277
+          ]
+        },
+        {
+          "scale": 2.0,
+          "bumps": [
+            0.0002
+          ],
+          "delta": [
+            -12879.259104920493
+          ],
+          "diagonal_gamma": [
+            -49715.569366526324
+          ]
+        },
+        {
+          "scale": 1.0,
+          "bumps": [
+            0.0001
+          ],
+          "delta": [
+            -12879.259789369826
+          ],
+          "diagonal_gamma": [
+            -49715.57282260619
+          ]
+        },
+        {
+          "scale": 0.5,
+          "bumps": [
+            5e-05
+          ],
+          "delta": [
+            -12879.259960536729
+          ],
+          "diagonal_gamma": [
+            -49715.57355020195
+          ]
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "state_up_25bp",
+          "shocks": [
+            0.0025
+          ],
+          "exact_pnl": -32.35315531166634,
+          "linear_pnl": -32.198149473424564,
+          "quadratic_pnl": -32.35351063849521,
+          "position_pnl": {
+            "fixed_bond": -378.35594426325406,
+            "payer_swap": 190.8872463922271,
+            "short_zero": 155.11554255936062
+          },
+          "linear_error": 0.15500583824177738,
+          "quadratic_error": -0.0003553268288669642
+        },
+        {
+          "name": "state_down_25bp",
+          "shocks": [
+            -0.0025
+          ],
+          "exact_pnl": 32.04243212862457,
+          "linear_pnl": 32.198149473424564,
+          "quadratic_pnl": 32.04278830835392,
+          "position_pnl": {
+            "fixed_bond": 379.7996260875807,
+            "payer_swap": -192.0146932409716,
+            "short_zero": -155.7425007179845
+          },
+          "linear_error": 0.15571734479999577,
+          "quadratic_error": 0.0003561797293514246
+        }
+      ],
+      "policy": "Initial short-rate state shock; Q parameters and HW deterministic shift frozen. This is not a parallel market-curve shift.",
+      "limitations": [
+        "Frozen valuation date; no theta/carry/settlement or trading P&L.",
+        "Finite-difference truncation/roundoff and interpolation/model risk remain.",
+        "Full repricing is primary; Taylor approximations can fail for large shocks or payoff kinks."
+      ],
+      "live_risk_approved": false
+    },
+    "hull_white": {
+      "valuation_date": "2026-11-17",
+      "currency": "USD",
+      "factor_names": [
+        "initial_short_rate"
+      ],
+      "base_value": 62357.03907011554,
+      "gross_absolute_value": 148073.06722762654,
+      "delta_per_decimal_factor": [
+        199352.50396123918
+      ],
+      "hessian_per_decimal_factors": [
+        [
+          5797750.141792335
+        ]
+      ],
+      "rate_dv01_down": {
+        "initial_short_rate": -19.93525039612392
+      },
+      "vega_per_vol_point": null,
+      "positions": [
+        {
+          "name": "fixed_bond",
+          "base_value": 104506.33239815383,
+          "delta": [
+            -308226.01424719323
+          ],
+          "hessian": [
+            [
+              944670.572062023
+            ]
+          ]
+        },
+        {
+          "name": "payer_swap",
+          "base_value": -2001.9724720092836,
+          "delta": [
+            244632.96781853386
+          ],
+          "hessian": [
+            [
+              -1055644.9962678016
+            ]
+          ]
+        },
+        {
+          "name": "short_zero",
+          "base_value": -40522.5505098004,
+          "delta": [
+            152703.79126544867
+          ],
+          "hessian": [
+            [
+              -575443.7152063474
+            ]
+          ]
+        },
+        {
+          "name": "caplet",
+          "base_value": 192.06376838560996,
+          "delta": [
+            22210.97111939784
+          ],
+          "hessian": [
+            [
+              1860910.4363491724
+            ]
+          ]
+        },
+        {
+          "name": "short_floorlet",
+          "base_value": -333.49109694582035,
+          "delta": [
+            25337.001825796506
+          ],
+          "hessian": [
+            [
+              -1023562.8137934327
+            ]
+          ]
+        },
+        {
+          "name": "payer_swaption",
+          "base_value": 516.6569823316048,
+          "delta": [
+            62693.786179255534
+          ],
+          "hessian": [
+            [
+              5646820.658648721
+            ]
+          ]
+        }
+      ],
+      "bump_ladder": [
+        {
+          "scale": 4.0,
+          "bumps": [
+            0.0004
+          ],
+          "delta": [
+            199359.40979095915
+          ],
+          "diagonal_gamma": [
+            5797414.473306617
+          ]
+        },
+        {
+          "scale": 2.0,
+          "bumps": [
+            0.0002
+          ],
+          "delta": [
+            199353.88525901132
+          ],
+          "diagonal_gamma": [
+            5797683.003743259
+          ]
+        },
+        {
+          "scale": 1.0,
+          "bumps": [
+            0.0001
+          ],
+          "delta": [
+            199352.50396123918
+          ],
+          "diagonal_gamma": [
+            5797750.141792335
+          ]
+        },
+        {
+          "scale": 0.5,
+          "bumps": [
+            5e-05
+          ],
+          "delta": [
+            199352.15862642223
+          ],
+          "diagonal_gamma": [
+            5797766.921955371
+          ]
+        }
+      ],
+      "scenarios": [
+        {
+          "name": "state_up_25bp",
+          "shocks": [
+            0.0025
+          ],
+          "exact_pnl": 517.1704154991314,
+          "linear_pnl": 498.381259903098,
+          "quadratic_pnl": 516.4992290961991,
+          "position_pnl": {
+            "fixed_bond": -767.6205569905433,
+            "payer_swap": 608.2934801431966,
+            "short_zero": 379.9668413518448,
+            "caplet": 61.49427444216303,
+            "short_floorlet": 60.068597600922374,
+            "payer_swaption": 174.96777895154787
+          },
+          "linear_error": -18.789155596033424,
+          "quadratic_error": -0.6711864029323351
+        },
+        {
+          "name": "state_down_25bp",
+          "shocks": [
+            -0.0025
+          ],
+          "exact_pnl": -481.02158085385645,
+          "linear_pnl": -498.381259903098,
+          "quadratic_pnl": -480.26329070999697,
+          "position_pnl": {
+            "fixed_bond": 773.5247779016208,
+            "payer_swap": -614.8913051191121,
+            "short_zero": -383.5633911334662,
+            "caplet": -49.89126073723881,
+            "short_floorlet": -66.45202800917099,
+            "payer_swaption": -139.74837375648923
+          },
+          "linear_error": -17.35967904924155,
+          "quadratic_error": 0.7582901438594831
+        }
+      ],
+      "policy": "Initial short-rate state shock; Q parameters and HW deterministic shift frozen. This is not a parallel market-curve shift.",
+      "limitations": [
+        "Frozen valuation date; no theta/carry/settlement or trading P&L.",
+        "Finite-difference truncation/roundoff and interpolation/model risk remain.",
+        "Full repricing is primary; Taylor approximations can fail for large shocks or payoff kinks."
+      ],
+      "live_risk_approved": false
+    }
+  },
+  "state_market_risk": {
+    "vasicek": {
+      "models": [
+        {
+          "method": "historical",
+          "horizon_observations": 1,
+          "var": 134.3582798278543,
+          "expected_shortfall": 174.70694996613534,
+          "confidence": 0.95,
+          "observations": 180,
+          "effective_tail_observations": 9.0,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 213.80480137074483,
+              "standalone_es": 271.48003402092337,
+              "portfolio_es_contribution": -263.54353112672425
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 127.96553526529533,
+              "standalone_es": 167.0012869394011,
+              "portfolio_es_contribution": 167.0012869394011
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 88.26055697977426,
+              "standalone_es": 115.17080488562996,
+              "portfolio_es_contribution": 115.17080488562996
+            },
+            {
+              "name": "caplet",
+              "standalone_var": 23.94539867244248,
+              "standalone_es": 31.013426964175984,
+              "portfolio_es_contribution": 31.013426964175984
+            },
+            {
+              "name": "short_floorlet",
+              "standalone_var": 13.995097537009656,
+              "standalone_es": 18.377775665364673,
+              "portfolio_es_contribution": 18.377775665364673
+            },
+            {
+              "name": "payer_swaption",
+              "standalone_var": 82.1649366020024,
+              "standalone_es": 106.68718663828787,
+              "portfolio_es_contribution": 106.68718663828787
+            }
+          ],
+          "es_allocation_error": 0.0,
+          "sum_standalone_var": 550.136326427269,
+          "sum_standalone_es": 709.730515113783
+        },
+        {
+          "method": "monte_carlo",
+          "horizon_observations": 1,
+          "var": 132.02460032938893,
+          "expected_shortfall": 171.7399099014343,
+          "confidence": 0.95,
+          "observations": 512,
+          "effective_tail_observations": 25.600000000000023,
+          "sparse_tail": false,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 187.30906281454372,
+              "standalone_es": 238.00424547466466,
+              "portfolio_es_contribution": -259.08040035500323
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 125.71876824112223,
+              "standalone_es": 164.1734433077113,
+              "portfolio_es_contribution": 164.1734433077113
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 86.71145360274386,
+              "standalone_es": 113.22043687418758,
+              "portfolio_es_contribution": 113.22043687418758
+            },
+            {
+              "name": "caplet",
+              "standalone_var": 23.534407005169555,
+              "standalone_es": 30.485315342266432,
+              "portfolio_es_contribution": 30.485315342266432
+            },
+            {
+              "name": "short_floorlet",
+              "standalone_var": 13.744850854746687,
+              "standalone_es": 18.068001959948642,
+              "portfolio_es_contribution": 18.068001959948642
+            },
+            {
+              "name": "payer_swaption",
+              "standalone_var": 80.74385296321134,
+              "standalone_es": 104.87311277232348,
+              "portfolio_es_contribution": 104.87311277232348
+            }
+          ],
+          "es_allocation_error": -8.526512829121202e-14,
+          "sum_standalone_var": 517.7623954815374,
+          "sum_standalone_es": 668.8245557311021
+        },
+        {
+          "method": "parametric",
+          "var": 141.97041326586742,
+          "expected_shortfall": 178.03662583240094,
+          "confidence": 0.95,
+          "loss_mean": 0.0,
+          "loss_standard_deviation": 86.31188267432135,
+          "horizon_observations": 1,
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "var_contribution": -211.21835330778873,
+              "es_contribution": -264.8763363558903,
+              "standalone_var": 211.21835330778873,
+              "standalone_es": 264.8763363558903
+            },
+            {
+              "name": "payer_swap",
+              "var_contribution": 133.75949157703752,
+              "es_contribution": 167.7397987765005,
+              "standalone_var": 133.75949157703752,
+              "standalone_es": 167.7397987765005
+            },
+            {
+              "name": "short_zero",
+              "var_contribution": 92.28954431792026,
+              "es_contribution": 115.73481186676717,
+              "standalone_var": 92.28954431792026,
+              "standalone_es": 115.73481186676717
+            },
+            {
+              "name": "caplet",
+              "var_contribution": 25.60295537340519,
+              "es_contribution": 32.10713895353926,
+              "standalone_var": 25.602955373405194,
+              "standalone_es": 32.10713895353927
+            },
+            {
+              "name": "short_floorlet",
+              "var_contribution": 14.353578616160435,
+              "es_contribution": 17.99996665964268,
+              "standalone_var": 14.353578616160435,
+              "standalone_es": 17.99996665964268
+            },
+            {
+              "name": "payer_swaption",
+              "var_contribution": 87.18319668913276,
+              "es_contribution": 109.33124593184165,
+              "standalone_var": 87.18319668913274,
+              "standalone_es": 109.33124593184164
+            }
+          ],
+          "covariance_diagnostics": {
+            "minimum_eigenvalue": 3.796889309193564e-07,
+            "maximum_eigenvalue": 3.796889309193564e-07,
+            "numerical_rank": 1,
+            "roundoff_negative_eigenvalues_clipped": 0
+          },
+          "assumption": "Delta-normal; iid daily Gaussian factor increments; mean scales h, covariance scales h."
+        },
+        {
+          "method": "historical",
+          "horizon_observations": 1,
+          "var": 206.40775108705512,
+          "expected_shortfall": 214.15965748233634,
+          "confidence": 0.99,
+          "observations": 180,
+          "effective_tail_observations": 1.8000000000000016,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 320.6721937568218,
+              "standalone_es": 323.5790378136088,
+              "portfolio_es_contribution": -323.99366801284
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 197.7683329255724,
+              "standalone_es": 205.333775785385,
+              "portfolio_es_contribution": 205.333775785385
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 136.37868659522792,
+              "standalone_es": 141.59267768545638,
+              "portfolio_es_contribution": 141.59267768545638
+            },
+            {
+              "name": "caplet",
+              "standalone_var": 36.54711665117287,
+              "standalone_es": 37.89202632016111,
+              "portfolio_es_contribution": 37.89202632016111
+            },
+            {
+              "name": "short_floorlet",
+              "standalone_var": 21.849928914885567,
+              "standalone_es": 22.711289483867812,
+              "portfolio_es_contribution": 22.711289483867812
+            },
+            {
+              "name": "payer_swaption",
+              "standalone_var": 125.9289185322807,
+              "standalone_es": 130.62355622030606,
+              "portfolio_es_contribution": 130.62355622030606
+            }
+          ],
+          "es_allocation_error": 2.842170943040401e-14,
+          "sum_standalone_var": 839.1451773759612,
+          "sum_standalone_es": 861.7323633087851
+        },
+        {
+          "method": "monte_carlo",
+          "horizon_observations": 1,
+          "var": 191.44292708093198,
+          "expected_shortfall": 225.4976252582198,
+          "confidence": 0.99,
+          "observations": 512,
+          "effective_tail_observations": 5.1200000000000045,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 260.9251968683384,
+              "standalone_es": 303.55823322155004,
+              "portfolio_es_contribution": -341.61686707869524
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 183.19973997415764,
+              "standalone_es": 216.51591033658218,
+              "portfolio_es_contribution": 216.51591033658218
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 126.33744786919124,
+              "standalone_es": 149.296731771376,
+              "portfolio_es_contribution": 149.296731771376
+            },
+            {
+              "name": "caplet",
+              "standalone_var": 33.94367887899159,
+              "standalone_es": 39.83631339129914,
+              "portfolio_es_contribution": 39.83631339129914
+            },
+            {
+              "name": "short_floorlet",
+              "standalone_var": 20.19774161945449,
+              "standalone_es": 24.005326254875946,
+              "portfolio_es_contribution": 24.005326254875946
+            },
+            {
+              "name": "payer_swaption",
+              "standalone_var": 116.85685880231927,
+              "standalone_es": 137.46021058278177,
+              "portfolio_es_contribution": 137.46021058278177
+            }
+          ],
+          "es_allocation_error": -2.842170943040401e-14,
+          "sum_standalone_var": 741.4606640124526,
+          "sum_standalone_es": 870.6727255584651
+        },
+        {
+          "method": "parametric",
+          "var": 200.79146476386995,
+          "expected_shortfall": 230.03965708842006,
+          "confidence": 0.99,
+          "loss_mean": 0.0,
+          "loss_standard_deviation": 86.31188267432135,
+          "horizon_observations": 1,
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "var_contribution": -298.73014785313677,
+              "es_contribution": -342.24453143425603,
+              "standalone_var": 298.73014785313677,
+              "standalone_es": 342.24453143425603
+            },
+            {
+              "name": "payer_swap",
+              "var_contribution": 189.1786015268369,
+              "es_contribution": 216.73521170273904,
+              "standalone_var": 189.1786015268369,
+              "standalone_es": 216.73521170273904
+            },
+            {
+              "name": "short_zero",
+              "var_contribution": 130.52686372957484,
+              "es_contribution": 149.53999667510377,
+              "standalone_var": 130.52686372957484,
+              "standalone_es": 149.53999667510377
+            },
+            {
+              "name": "caplet",
+              "var_contribution": 36.21074837672526,
+              "es_contribution": 41.48536965599053,
+              "standalone_var": 36.21074837672527,
+              "standalone_es": 41.48536965599054
+            },
+            {
+              "name": "short_floorlet",
+              "var_contribution": 20.30054015229894,
+              "es_contribution": 23.257608588275257,
+              "standalone_var": 20.30054015229894,
+              "standalone_es": 23.257608588275257
+            },
+            {
+              "name": "payer_swaption",
+              "var_contribution": 123.30485883157077,
+              "es_contribution": 141.2660019005675,
+              "standalone_var": 123.30485883157075,
+              "standalone_es": 141.26600190056746
+            }
+          ],
+          "covariance_diagnostics": {
+            "minimum_eigenvalue": 3.796889309193564e-07,
+            "maximum_eigenvalue": 3.796889309193564e-07,
+            "numerical_rank": 1,
+            "roundoff_negative_eigenvalues_clipped": 0
+          },
+          "assumption": "Delta-normal; iid daily Gaussian factor increments; mean scales h, covariance scales h."
+        }
+      ],
+      "monte_carlo": {
+        "seed": 20261120,
+        "simulations": 512,
+        "horizon_observations": 1,
+        "mean_policy": "zero",
+        "covariance_diagnostics": {
+          "minimum_eigenvalue": 3.796889309193564e-07,
+          "maximum_eigenvalue": 3.796889309193564e-07,
+          "numerical_rank": 1,
+          "roundoff_negative_eigenvalues_clipped": 0
+        },
+        "distribution": "iid Gaussian physical factor increments; includes curve/state/vol factors as named; not Q pricing paths"
+      },
+      "historical_assumption": "Equal-weight overlapping observed h-step rate changes; frozen-date full repricing; no sqrt(h) historical scaling.",
+      "pnl_definition": "Loss = minus frozen-date hypothetical risk-only P&L; no passage of time, carry, cash-flow settlement or trading.",
+      "factor_names": [
+        "initial_short_rate"
+      ],
+      "scenario_measure": "P",
+      "valuation_measure": "Q",
+      "data_label": "synthetic",
+      "source": "synthetic://fixed-seed-level-slope-vol",
+      "pricing_policy": "Initial short-rate state shock; Q parameters and HW deterministic shift frozen. This is not a parallel market-curve shift.",
+      "history_start": "2024-01-01",
+      "history_end": "2024-06-28",
+      "factor_contract": "Additive decimal curve/state/volatility changes in named order; horizon counts observations, not calendar days.",
+      "scenario_rejection": "Any out-of-domain scenario aborts the request; no clipping, fallback model or discarded draws.",
+      "live_risk_approved": false
+    },
+    "cir": {
+      "models": [
+        {
+          "method": "historical",
+          "horizon_observations": 1,
+          "var": 13.253961357335356,
+          "expected_shortfall": 16.84429052429954,
+          "confidence": 0.95,
+          "observations": 180,
+          "effective_tail_observations": 9.0,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 155.61201274198538,
+              "standalone_es": 197.60644956561896,
+              "portfolio_es_contribution": 197.60644956561896
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 74.22880200476357,
+              "standalone_es": 96.86092880231445,
+              "portfolio_es_contribution": -99.74466262582226
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 60.24094568006694,
+              "standalone_es": 78.59887156009547,
+              "portfolio_es_contribution": -81.01749641549718
+            }
+          ],
+          "es_allocation_error": -1.7763568394002505e-14,
+          "sum_standalone_var": 290.0817604268159,
+          "sum_standalone_es": 373.06624992802887
+        },
+        {
+          "method": "monte_carlo",
+          "horizon_observations": 1,
+          "var": 11.607068001940206,
+          "expected_shortfall": 14.760557981681684,
+          "confidence": 0.95,
+          "observations": 512,
+          "effective_tail_observations": 25.600000000000023,
+          "sparse_tail": false,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 136.3227951224835,
+              "standalone_es": 173.23227409117496,
+              "portfolio_es_contribution": 173.23227409117496
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 72.92597267107158,
+              "standalone_es": 95.22063092558483,
+              "portfolio_es_contribution": -87.44700221531855
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 59.18399727441283,
+              "standalone_es": 77.26771435232051,
+              "portfolio_es_contribution": -71.02471389417474
+            }
+          ],
+          "es_allocation_error": -1.2434497875801753e-14,
+          "sum_standalone_var": 268.4327650679679,
+          "sum_standalone_es": 345.7206193690803
+        },
+        {
+          "method": "parametric",
+          "var": 13.053654942332136,
+          "expected_shortfall": 16.36980992906641,
+          "confidence": 0.95,
+          "loss_mean": 0.0,
+          "loss_standard_deviation": 7.936058703609653,
+          "horizon_observations": 1,
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "var_contribution": 153.68394262046797,
+              "es_contribution": 192.72586420896658,
+              "standalone_var": 153.68394262046797,
+              "standalone_es": 192.72586420896658
+            },
+            {
+              "name": "payer_swap",
+              "var_contribution": -77.61699789566786,
+              "es_contribution": -97.33484670997686,
+              "standalone_var": 77.61699789566786,
+              "standalone_es": 97.33484670997686
+            },
+            {
+              "name": "short_zero",
+              "var_contribution": -63.01328978246797,
+              "es_contribution": -79.02120756992332,
+              "standalone_var": 63.01328978246797,
+              "standalone_es": 79.02120756992332
+            }
+          ],
+          "covariance_diagnostics": {
+            "minimum_eigenvalue": 3.796889309193564e-07,
+            "maximum_eigenvalue": 3.796889309193564e-07,
+            "numerical_rank": 1,
+            "roundoff_negative_eigenvalues_clipped": 0
+          },
+          "assumption": "Delta-normal; iid daily Gaussian factor increments; mean scales h, covariance scales h."
+        },
+        {
+          "method": "historical",
+          "horizon_observations": 1,
+          "var": 19.909161799689173,
+          "expected_shortfall": 20.090475964620254,
+          "confidence": 0.99,
+          "observations": 180,
+          "effective_tail_observations": 1.8000000000000016,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 233.42718486695958,
+              "standalone_es": 235.54412455834807,
+              "portfolio_es_contribution": 235.54412455834807
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 114.69725092563749,
+              "standalone_es": 119.08234457200805,
+              "portfolio_es_contribution": -118.88292078808686
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 93.06523451951944,
+              "standalone_es": 96.62119089056714,
+              "portfolio_es_contribution": -96.57072780564097
+            }
+          ],
+          "es_allocation_error": -1.4210854715202004e-14,
+          "sum_standalone_var": 441.1896703121165,
+          "sum_standalone_es": 451.24766002092326
+        },
+        {
+          "method": "monte_carlo",
+          "horizon_observations": 1,
+          "var": 16.18589825628078,
+          "expected_shortfall": 18.842482125696876,
+          "confidence": 0.99,
+          "observations": 512,
+          "effective_tail_observations": 5.1200000000000045,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 189.9197384512372,
+              "standalone_es": 220.96467742227287,
+              "portfolio_es_contribution": 220.96467742227287
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 106.252329187133,
+              "standalone_es": 125.56165688240674,
+              "portfolio_es_contribution": -111.52853459403426
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 86.21654695399047,
+              "standalone_es": 101.87365806304045,
+              "portfolio_es_contribution": -90.59366070254174
+            }
+          ],
+          "es_allocation_error": 0.0,
+          "sum_standalone_var": 382.3886145923607,
+          "sum_standalone_es": 448.3999923677201
+        },
+        {
+          "method": "parametric",
+          "var": 18.46203329340563,
+          "expected_shortfall": 21.151296510359547,
+          "confidence": 0.99,
+          "loss_mean": 0.0,
+          "loss_standard_deviation": 7.936058703609653,
+          "horizon_observations": 1,
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "var_contribution": 217.3581328643586,
+              "es_contribution": 249.0195009449096,
+              "standalone_var": 217.3581328643586,
+              "standalone_es": 249.0195009449096
+            },
+            {
+              "name": "payer_swap",
+              "var_contribution": -109.77520132212135,
+              "es_contribution": -125.76555332493885,
+              "standalone_var": 109.77520132212135,
+              "standalone_es": 125.76555332493885
+            },
+            {
+              "name": "short_zero",
+              "var_contribution": -89.12089824883162,
+              "es_contribution": -102.10265110961119,
+              "standalone_var": 89.12089824883162,
+              "standalone_es": 102.10265110961119
+            }
+          ],
+          "covariance_diagnostics": {
+            "minimum_eigenvalue": 3.796889309193564e-07,
+            "maximum_eigenvalue": 3.796889309193564e-07,
+            "numerical_rank": 1,
+            "roundoff_negative_eigenvalues_clipped": 0
+          },
+          "assumption": "Delta-normal; iid daily Gaussian factor increments; mean scales h, covariance scales h."
+        }
+      ],
+      "monte_carlo": {
+        "seed": 20261120,
+        "simulations": 512,
+        "horizon_observations": 1,
+        "mean_policy": "zero",
+        "covariance_diagnostics": {
+          "minimum_eigenvalue": 3.796889309193564e-07,
+          "maximum_eigenvalue": 3.796889309193564e-07,
+          "numerical_rank": 1,
+          "roundoff_negative_eigenvalues_clipped": 0
+        },
+        "distribution": "iid Gaussian physical factor increments; includes curve/state/vol factors as named; not Q pricing paths"
+      },
+      "historical_assumption": "Equal-weight overlapping observed h-step rate changes; frozen-date full repricing; no sqrt(h) historical scaling.",
+      "pnl_definition": "Loss = minus frozen-date hypothetical risk-only P&L; no passage of time, carry, cash-flow settlement or trading.",
+      "factor_names": [
+        "initial_short_rate"
+      ],
+      "scenario_measure": "P",
+      "valuation_measure": "Q",
+      "data_label": "synthetic",
+      "source": "synthetic://fixed-seed-level-slope-vol",
+      "pricing_policy": "Initial short-rate state shock; Q parameters and HW deterministic shift frozen. This is not a parallel market-curve shift.",
+      "history_start": "2024-01-01",
+      "history_end": "2024-06-28",
+      "factor_contract": "Additive decimal curve/state/volatility changes in named order; horizon counts observations, not calendar days.",
+      "scenario_rejection": "Any out-of-domain scenario aborts the request; no clipping, fallback model or discarded draws.",
+      "live_risk_approved": false
+    },
+    "hull_white": {
+      "models": [
+        {
+          "method": "historical",
+          "horizon_observations": 1,
+          "var": 190.33643413435576,
+          "expected_shortfall": 247.14760713582714,
+          "confidence": 0.95,
+          "observations": 180,
+          "effective_tail_observations": 9.0,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 316.0686999704776,
+              "standalone_es": 401.2724300232933,
+              "portfolio_es_contribution": -390.0327680151952
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 237.34708961272372,
+              "standalone_es": 309.81086292538,
+              "portfolio_es_contribution": 309.81086292538
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 148.1166569144334,
+              "standalone_es": 193.3208289477447,
+              "portfolio_es_contribution": 193.3208289477447
+            },
+            {
+              "name": "caplet",
+              "standalone_var": 20.642151706735746,
+              "standalone_es": 26.559702397501752,
+              "portfolio_es_contribution": 26.559702397501752
+            },
+            {
+              "name": "short_floorlet",
+              "standalone_var": 25.00592381190046,
+              "standalone_es": 32.81971223439466,
+              "portfolio_es_contribution": 32.81971223439466
+            },
+            {
+              "name": "payer_swaption",
+              "standalone_var": 58.08984611494219,
+              "standalone_es": 74.6692686460012,
+              "portfolio_es_contribution": 74.6692686460012
+            }
+          ],
+          "es_allocation_error": -2.842170943040401e-14,
+          "sum_standalone_var": 805.2703681312131,
+          "sum_standalone_es": 1038.4528051743155
+        },
+        {
+          "method": "monte_carlo",
+          "horizon_observations": 1,
+          "var": 187.0448076080876,
+          "expected_shortfall": 242.94999782182492,
+          "confidence": 0.95,
+          "observations": 512,
+          "effective_tail_observations": 25.600000000000023,
+          "sparse_tail": false,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 276.9169013553328,
+              "standalone_es": 351.81795969566207,
+              "portfolio_es_contribution": -383.4283115229284
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 233.17740399438844,
+              "standalone_es": 304.56561154801443,
+              "portfolio_es_contribution": 304.56561154801443
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 145.51523490691034,
+              "standalone_es": 190.04759536439838,
+              "portfolio_es_contribution": 190.04759536439838
+            },
+            {
+              "name": "caplet",
+              "standalone_var": 20.294933592000433,
+              "standalone_es": 26.105931888918427,
+              "portfolio_es_contribution": 26.105931888918427
+            },
+            {
+              "name": "short_floorlet",
+              "standalone_var": 24.55943112230642,
+              "standalone_es": 32.265940269441025,
+              "portfolio_es_contribution": 32.265940269441025
+            },
+            {
+              "name": "payer_swaption",
+              "standalone_var": 57.115723526912234,
+              "standalone_es": 73.39323027398109,
+              "portfolio_es_contribution": 73.39323027398109
+            }
+          ],
+          "es_allocation_error": 0.0,
+          "sum_standalone_var": 757.5796284978506,
+          "sum_standalone_es": 978.1962690404155
+        },
+        {
+          "method": "parametric",
+          "var": 202.05189127000628,
+          "expected_shortfall": 253.3812231524695,
+          "confidence": 0.95,
+          "loss_mean": 0.0,
+          "loss_standard_deviation": 122.83882769829427,
+          "horizon_observations": 1,
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "var_contribution": -312.39963321138003,
+              "es_contribution": -391.7617433716776,
+              "standalone_var": 312.39963321138003,
+              "standalone_es": 391.7617433716776
+            },
+            {
+              "name": "payer_swap",
+              "var_contribution": 247.94548767915114,
+              "es_contribution": 310.93364456225174,
+              "standalone_var": 247.94548767915114,
+              "standalone_es": 310.93364456225174
+            },
+            {
+              "name": "short_zero",
+              "var_contribution": 154.77151887333827,
+              "es_contribution": 194.08972870680296,
+              "standalone_var": 154.77151887333827,
+              "standalone_es": 194.08972870680296
+            },
+            {
+              "name": "caplet",
+              "var_contribution": 22.511724871488923,
+              "es_contribution": 28.230611192781613,
+              "standalone_var": 22.511724871488923,
+              "standalone_es": 28.230611192781613
+            },
+            {
+              "name": "short_floorlet",
+              "var_contribution": 25.680084454866783,
+              "es_contribution": 32.203861933356606,
+              "standalone_var": 25.680084454866783,
+              "standalone_es": 32.203861933356606
+            },
+            {
+              "name": "payer_swaption",
+              "var_contribution": 63.542708602541204,
+              "es_contribution": 79.68512012895417,
+              "standalone_var": 63.542708602541204,
+              "standalone_es": 79.68512012895417
+            }
+          ],
+          "covariance_diagnostics": {
+            "minimum_eigenvalue": 3.796889309193564e-07,
+            "maximum_eigenvalue": 3.796889309193564e-07,
+            "numerical_rank": 1,
+            "roundoff_negative_eigenvalues_clipped": 0
+          },
+          "assumption": "Delta-normal; iid daily Gaussian factor increments; mean scales h, covariance scales h."
+        },
+        {
+          "method": "historical",
+          "horizon_observations": 1,
+          "var": 291.7320451795494,
+          "expected_shortfall": 302.61396343731985,
+          "confidence": 0.99,
+          "observations": 180,
+          "effective_tail_observations": 1.8000000000000016,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 473.93399862801016,
+              "standalone_es": 478.22689409909066,
+              "portfolio_es_contribution": -479.55759432214506
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 366.93474150427573,
+              "standalone_es": 380.9852963645252,
+              "portfolio_es_contribution": 380.9852963645252
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 228.953045967246,
+              "standalone_es": 237.71624264047404,
+              "portfolio_es_contribution": 237.71624264047404
+            },
+            {
+              "name": "caplet",
+              "standalone_var": 31.16506050083194,
+              "standalone_es": 32.272725048891786,
+              "portfolio_es_contribution": 32.272725048891786
+            },
+            {
+              "name": "short_floorlet",
+              "standalone_var": 39.00709573212566,
+              "standalone_es": 40.54066026958827,
+              "portfolio_es_contribution": 40.54066026958827
+            },
+            {
+              "name": "payer_swaption",
+              "standalone_var": 87.56079164770648,
+              "standalone_es": 90.65663343598567,
+              "portfolio_es_contribution": 90.65663343598567
+            }
+          ],
+          "es_allocation_error": 5.684341886080802e-14,
+          "sum_standalone_var": 1227.554733980196,
+          "sum_standalone_es": 1260.3984518585555
+        },
+        {
+          "method": "monte_carlo",
+          "horizon_observations": 1,
+          "var": 270.70753970551857,
+          "expected_shortfall": 318.4773529585881,
+          "confidence": 0.99,
+          "observations": 512,
+          "effective_tail_observations": 5.1200000000000045,
+          "sparse_tail": true,
+          "quantile": "inverse empirical CDF; ES fractional tail-mass integral; ties shared",
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "standalone_var": 385.6849355970335,
+              "standalone_es": 448.6566091920858,
+              "portfolio_es_contribution": -505.6730293300645
+            },
+            {
+              "name": "payer_swap",
+              "standalone_var": 339.8814643269452,
+              "standalone_es": 401.7641642949206,
+              "portfolio_es_contribution": 401.7641642949206
+            },
+            {
+              "name": "short_zero",
+              "standalone_var": 212.07920275812648,
+              "standalone_es": 250.672697777677,
+              "portfolio_es_contribution": 250.672697777677
+            },
+            {
+              "name": "caplet",
+              "standalone_var": 29.010837510475056,
+              "standalone_es": 33.84234799486116,
+              "portfolio_es_contribution": 33.84234799486116
+            },
+            {
+              "name": "short_floorlet",
+              "standalone_var": 36.06433187204567,
+              "standalone_es": 42.8404109563924,
+              "portfolio_es_contribution": 42.8404109563924
+            },
+            {
+              "name": "payer_swaption",
+              "standalone_var": 81.53575381321082,
+              "standalone_es": 95.03076126480143,
+              "portfolio_es_contribution": 95.03076126480143
+            }
+          ],
+          "es_allocation_error": 0.0,
+          "sum_standalone_var": 1084.2565258778368,
+          "sum_standalone_es": 1272.8069914807384
+        },
+        {
+          "method": "parametric",
+          "var": 285.76584566559603,
+          "expected_shortfall": 327.3917903921021,
+          "confidence": 0.99,
+          "loss_mean": 0.0,
+          "loss_standard_deviation": 122.83882769829427,
+          "horizon_observations": 1,
+          "positions": [
+            {
+              "name": "fixed_bond",
+              "var_contribution": -441.8327629063091,
+              "es_contribution": -506.1921202124986,
+              "standalone_var": 441.8327629063091,
+              "standalone_es": 506.1921202124986
+            },
+            {
+              "name": "payer_swap",
+              "var_contribution": 350.6740348741257,
+              "es_contribution": 401.75479982240734,
+              "standalone_var": 350.6740348741257,
+              "standalone_es": 401.75479982240734
+            },
+            {
+              "name": "short_zero",
+              "var_contribution": 218.8963127134746,
+              "es_contribution": 250.78173902334126,
+              "standalone_var": 218.8963127134746,
+              "standalone_es": 250.78173902334126
+            },
+            {
+              "name": "caplet",
+              "var_contribution": 31.83876208659486,
+              "es_contribution": 36.476540081687624,
+              "standalone_var": 31.83876208659486,
+              "standalone_es": 36.476540081687624
+            },
+            {
+              "name": "short_floorlet",
+              "var_contribution": 36.31983350852355,
+              "es_contribution": 41.61034462114572,
+              "standalone_var": 36.31983350852355,
+              "standalone_es": 41.61034462114572
+            },
+            {
+              "name": "payer_swaption",
+              "var_contribution": 89.86966538918635,
+              "es_contribution": 102.96048705601876,
+              "standalone_var": 89.86966538918635,
+              "standalone_es": 102.96048705601876
+            }
+          ],
+          "covariance_diagnostics": {
+            "minimum_eigenvalue": 3.796889309193564e-07,
+            "maximum_eigenvalue": 3.796889309193564e-07,
+            "numerical_rank": 1,
+            "roundoff_negative_eigenvalues_clipped": 0
+          },
+          "assumption": "Delta-normal; iid daily Gaussian factor increments; mean scales h, covariance scales h."
+        }
+      ],
+      "monte_carlo": {
+        "seed": 20261120,
+        "simulations": 512,
+        "horizon_observations": 1,
+        "mean_policy": "zero",
+        "covariance_diagnostics": {
+          "minimum_eigenvalue": 3.796889309193564e-07,
+          "maximum_eigenvalue": 3.796889309193564e-07,
+          "numerical_rank": 1,
+          "roundoff_negative_eigenvalues_clipped": 0
+        },
+        "distribution": "iid Gaussian physical factor increments; includes curve/state/vol factors as named; not Q pricing paths"
+      },
+      "historical_assumption": "Equal-weight overlapping observed h-step rate changes; frozen-date full repricing; no sqrt(h) historical scaling.",
+      "pnl_definition": "Loss = minus frozen-date hypothetical risk-only P&L; no passage of time, carry, cash-flow settlement or trading.",
+      "factor_names": [
+        "initial_short_rate"
+      ],
+      "scenario_measure": "P",
+      "valuation_measure": "Q",
+      "data_label": "synthetic",
+      "source": "synthetic://fixed-seed-level-slope-vol",
+      "pricing_policy": "Initial short-rate state shock; Q parameters and HW deterministic shift frozen. This is not a parallel market-curve shift.",
+      "history_start": "2024-01-01",
+      "history_end": "2024-06-28",
+      "factor_contract": "Additive decimal curve/state/volatility changes in named order; horizon counts observations, not calendar days.",
+      "scenario_rejection": "Any out-of-domain scenario aborts the request; no clipping, fallback model or discarded draws.",
+      "live_risk_approved": false
+    }
+  },
+  "parameter_sensitivities": {
+    "vasicek": {
+      "dP_dr0": 25260.9040721353,
+      "d2P_dr02": 1092499.113042322,
+      "dv01_down": -2.5260904072135304,
+      "bump": 1e-05,
+      "held_fixed": "Initial state bumps freeze Q parameters and deterministic HW shift; parameter bumps refit HW shift to the same initial curve",
+      "dP_dkappa": 25.47949221593626,
+      "dP_dtheta": 20770.472023234273,
+      "dP_dsigma": 25502.615998247315
+    },
+    "hull_white": {
+      "dP_dr0": 22210.86565102581,
+      "d2P_dr02": 1860917.2829542328,
+      "dv01_down": -2.2210865651025813,
+      "bump": 1e-05,
+      "held_fixed": "Initial state bumps freeze Q parameters and deterministic HW shift; parameter bumps refit HW shift to the same initial curve",
+      "dP_da": -324.97330235706556,
+      "dP_dsigma": 28302.12564509201
+    }
+  },
+  "cir_mc_sensitivities": [
+    {
+      "parameter": "initial_rate",
+      "bump": 0.002,
+      "sensitivity": 0.2280674394464664,
+      "standard_error": 0.026518226950777723,
+      "ci95": [
+        0.17609266968908266,
+        0.28004220920385015
+      ],
+      "independent_seeds": [
+        20261127,
+        20261128
+      ],
+      "up_price": 0.005506922111630793,
+      "down_price": 0.004594652353844928,
+      "paths_per_side": 12000,
+      "definition": "Central finite-bump derivative; independent up/down streams; HW parameter bumps refit the same initial curve",
+      "warning": "CI includes sampling error only, excluding finite-difference truncation, CIR integration bias and model error"
+    },
+    {
+      "parameter": "sigma",
+      "bump": 0.006,
+      "sensitivity": 0.023330838051620947,
+      "standard_error": 0.00883547403605727,
+      "ci95": [
+        0.006013627154609947,
+        0.04064804894863194
+      ],
+      "independent_seeds": [
+        20261127,
+        20261128
+      ],
+      "up_price": 0.005163212191168152,
+      "down_price": 0.004883242134548701,
+      "paths_per_side": 12000,
+      "definition": "Central finite-bump derivative; independent up/down streams; HW parameter bumps refit the same initial curve",
+      "warning": "CI includes sampling error only, excluding finite-difference truncation, CIR integration bias and model error"
+    }
+  ],
+  "calibrations": {
+    "vasicek": {
+      "status": "completed",
+      "measure": "Q",
+      "model_id": "vasicek",
+      "parameters": {
+        "kappa": 0.40000000000000874,
+        "theta": 0.03999999999999966,
+        "sigma": 0.014999999999996086
+      },
+      "instruments": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        5.0,
+        10.0,
+        20.0
+      ],
+      "observed_prices": [
+        0.9924085700912224,
+        0.9846547338667196,
+        0.9687681926086531,
+        0.9360733231958782,
+        0.9029590768250773,
+        0.8377422650140911,
+        0.6900444496766619,
+        0.4659945099943916
+      ],
+      "fitted_prices": [
+        0.9924085700912224,
+        0.9846547338667196,
+        0.9687681926086531,
+        0.9360733231958782,
+        0.9029590768250773,
+        0.8377422650140911,
+        0.6900444496766616,
+        0.4659945099943911
+      ],
+      "residuals": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -3.3306690738754696e-16,
+        -4.996003610813204e-16
+      ],
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "objective": "sum((weight * price_residual)^2)",
+      "bounds": [
+        [
+          1e-05,
+          -0.5,
+          1e-05
+        ],
+        [
+          10.0,
+          0.5,
+          1.0
+        ]
+      ],
+      "starts": [
+        {
+          "start": [
+            0.2,
+            0.03,
+            0.01
+          ],
+          "optimizer_success": true,
+          "message": "`gtol` termination condition is satisfied.",
+          "parameters": [
+            0.40000000000000874,
+            0.03999999999999966,
+            0.014999999999996086
+          ],
+          "max_price_error": 4.996003610813204e-16,
+          "evaluations": 25
+        },
+        {
+          "start": [
+            0.8,
+            0.05,
+            0.15
+          ],
+          "optimizer_success": true,
+          "message": "`gtol` termination condition is satisfied.",
+          "parameters": [
+            0.39999999999710695,
+            0.04000000000010009,
+            0.015000000000941103
+          ],
+          "max_price_error": 1.1213252548714081e-14,
+          "evaluations": 35
+        }
+      ],
+      "max_price_error": 4.996003610813204e-16,
+      "acceptance_tolerance": 1e-07,
+      "jacobian_rank": 3,
+      "jacobian_singular_values": [
+        10.08091860518654,
+        0.082763239745423,
+        0.003662550976555963
+      ],
+      "jacobian_condition": 2752.4309339896245,
+      "at_boundary": false,
+      "weak_identification": false,
+      "warnings": [
+        "Synthetic examples are not market calibration.",
+        "Fit tolerance and local Jacobian diagnostics do not establish global identification."
+      ]
+    },
+    "cir": {
+      "status": "completed",
+      "measure": "Q",
+      "model_id": "cir",
+      "parameters": {
+        "kappa": 0.5999999999882056,
+        "theta": 0.04000000000023411,
+        "sigma": 0.12000000001616888
+      },
+      "instruments": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        5.0,
+        10.0,
+        20.0
+      ],
+      "observed_prices": [
+        0.9923519492039787,
+        0.984449280868333,
+        0.9680892387018846,
+        0.9341909271929779,
+        0.8999652328232299,
+        0.833351313653587,
+        0.6853309623405973,
+        0.46295260685939166
+      ],
+      "fitted_prices": [
+        0.9923519492039782,
+        0.9844492808683313,
+        0.9680892387018801,
+        0.934190927192972,
+        0.8999652328232269,
+        0.8333513136535917,
+        0.6853309623406058,
+        0.4629526068593935
+      ],
+      "residuals": [
+        -5.551115123125783e-16,
+        -1.7763568394002505e-15,
+        -4.440892098500626e-15,
+        -5.88418203051333e-15,
+        -2.9976021664879227e-15,
+        4.773959005888173e-15,
+        8.43769498715119e-15,
+        1.8318679906315083e-15
+      ],
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "objective": "sum((weight * price_residual)^2)",
+      "bounds": [
+        [
+          1e-05,
+          1e-06,
+          1e-05
+        ],
+        [
+          10.0,
+          0.5,
+          1.0
+        ]
+      ],
+      "starts": [
+        {
+          "start": [
+            0.2,
+            0.03,
+            0.01
+          ],
+          "optimizer_success": true,
+          "message": "`gtol` termination condition is satisfied.",
+          "parameters": [
+            0.6000000000882286,
+            0.03999999999824979,
+            0.11999999987961915
+          ],
+          "max_price_error": 4.574118861455645e-14,
+          "evaluations": 82
+        },
+        {
+          "start": [
+            0.8,
+            0.05,
+            0.15
+          ],
+          "optimizer_success": true,
+          "message": "`gtol` termination condition is satisfied.",
+          "parameters": [
+            0.5999999999882056,
+            0.04000000000023411,
+            0.12000000001616888
+          ],
+          "max_price_error": 8.43769498715119e-15,
+          "evaluations": 70
+        }
+      ],
+      "max_price_error": 8.43769498715119e-15,
+      "acceptance_tolerance": 1e-07,
+      "jacobian_rank": 3,
+      "jacobian_singular_values": [
+        10.589407653742203,
+        0.01888134222766992,
+        0.000554143022855913
+      ],
+      "jacobian_condition": 19109.520858292275,
+      "at_boundary": false,
+      "weak_identification": false,
+      "warnings": [
+        "Synthetic examples are not market calibration.",
+        "Fit tolerance and local Jacobian diagnostics do not establish global identification."
+      ]
+    },
+    "hull_white": {
+      "status": "completed",
+      "measure": "Q",
+      "model_id": "hull_white",
+      "parameters": {
+        "a": 0.19999999999999268,
+        "sigma": 0.011999999999999775
+      },
+      "instruments": [
+        [
+          1.0,
+          4.0,
+          0.9
+        ],
+        [
+          2.0,
+          7.0,
+          0.8
+        ],
+        [
+          3.0,
+          10.0,
+          0.7
+        ],
+        [
+          1.0,
+          9.0,
+          0.8
+        ],
+        [
+          4.0,
+          8.0,
+          0.9
+        ]
+      ],
+      "observed_prices": [
+        0.017021784878136215,
+        0.057901162770056414,
+        0.10116108051683492,
+        0.007853732248843226,
+        0.009672252859267594
+      ],
+      "fitted_prices": [
+        0.017021784878136215,
+        0.057901162770056414,
+        0.10116108051683492,
+        0.007853732248843281,
+        0.009672252859267594
+      ],
+      "residuals": [
+        0.0,
+        0.0,
+        0.0,
+        5.551115123125783e-17,
+        0.0
+      ],
+      "weights": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "objective": "sum((weight * price_residual)^2)",
+      "bounds": [
+        [
+          1e-05,
+          1e-05
+        ],
+        [
+          10.0,
+          1.0
+        ]
+      ],
+      "starts": [
+        {
+          "start": [
+            0.1,
+            0.008
+          ],
+          "optimizer_success": true,
+          "message": "`gtol` termination condition is satisfied.",
+          "parameters": [
+            0.1999999997905632,
+            0.011999999992003504
+          ],
+          "max_price_error": 2.027711332175386e-12,
+          "evaluations": 6
+        },
+        {
+          "start": [
+            0.5,
+            0.025
+          ],
+          "optimizer_success": true,
+          "message": "`gtol` termination condition is satisfied.",
+          "parameters": [
+            0.19999999999999268,
+            0.011999999999999775
+          ],
+          "max_price_error": 5.551115123125783e-17,
+          "evaluations": 9
+        }
+      ],
+      "max_price_error": 5.551115123125783e-17,
+      "acceptance_tolerance": 1e-07,
+      "jacobian_rank": 2,
+      "jacobian_singular_values": [
+        1.697632457308773,
+        0.010206379312219646
+      ],
+      "jacobian_condition": 166.33052773928097,
+      "at_boundary": false,
+      "weak_identification": false,
+      "warnings": [
+        "Synthetic examples are not market calibration.",
+        "Fit tolerance and local Jacobian diagnostics do not establish global identification."
+      ]
+    }
+  },
+  "validation": {
+    "status": "completed",
+    "registry": [
+      {
+        "model_id": "vasicek",
+        "version": "1.0.0",
+        "objective": "Transparent research pricing and quantitative risk",
+        "conceptual_framework": "Gaussian OU short rate and affine bonds",
+        "mathematical_assumptions": "Negative rates; Q parameters need market calibration",
+        "data_selection": "Labelled synthetic cases; original public archives preserved",
+        "feature_engineering": "Explicit dates, measures, decimal factors and named scenario order",
+        "parameter_estimation": "P historical estimation is separate from Q pricing parameters",
+        "calibration": "Price residuals, starts, bounds and local identification diagnostics; synthetic only",
+        "implementation": "Own production formulas/adapters; reuse documented conventions and numerical primitives",
+        "outputs": "Prices, sensitivities, scenario P&L, VaR/ES and evidence with declared budgets",
+        "intended_use": "Research demonstration and interview explanation",
+        "prohibited_use": "Live trading, regulatory or independent human approval claims",
+        "limitations": "Negative rates; Q parameters need market calibration",
+        "development_role": "Project model implementation",
+        "validation_role": "Separate technical challenge methods under the same project ownership: Gaussian conditional integration and QuantLib"
+      },
+      {
+        "model_id": "cir",
+        "version": "1.0.0",
+        "objective": "Transparent research pricing and quantitative risk",
+        "conceptual_framework": "Square-root nonnegative short rate and affine bonds",
+        "mathematical_assumptions": "MC discount-integration bias; CIR options excluded from deterministic VaR",
+        "data_selection": "Labelled synthetic cases; original public archives preserved",
+        "feature_engineering": "Explicit dates, measures, decimal factors and named scenario order",
+        "parameter_estimation": "P historical estimation is separate from Q pricing parameters",
+        "calibration": "Price residuals, starts, bounds and local identification diagnostics; synthetic only",
+        "implementation": "Own production formulas/adapters; reuse documented conventions and numerical primitives",
+        "outputs": "Prices, sensitivities, scenario P&L, VaR/ES and evidence with declared budgets",
+        "intended_use": "Research demonstration and interview explanation",
+        "prohibited_use": "Live trading, regulatory or independent human approval claims",
+        "limitations": "MC discount-integration bias; CIR options excluded from deterministic VaR",
+        "development_role": "Project model implementation",
+        "validation_role": "Separate technical challenge methods under the same project ownership: Separate bounded backward PDE, refinement and MC comparisons"
+      },
+      {
+        "model_id": "hull_white",
+        "version": "1.0.0",
+        "objective": "Transparent research pricing and quantitative risk",
+        "conceptual_framework": "Curve-fitted shifted OU model",
+        "mathematical_assumptions": "Curve fit is not volatility calibration; smooth curves required",
+        "data_selection": "Labelled synthetic cases; original public archives preserved",
+        "feature_engineering": "Explicit dates, measures, decimal factors and named scenario order",
+        "parameter_estimation": "P historical estimation is separate from Q pricing parameters",
+        "calibration": "Price residuals, starts, bounds and local identification diagnostics; synthetic only",
+        "implementation": "Own production formulas/adapters; reuse documented conventions and numerical primitives",
+        "outputs": "Prices, sensitivities, scenario P&L, VaR/ES and evidence with declared budgets",
+        "intended_use": "Research demonstration and interview explanation",
+        "prohibited_use": "Live trading, regulatory or independent human approval claims",
+        "limitations": "Curve fit is not volatility calibration; smooth curves required",
+        "development_role": "Project model implementation",
+        "validation_role": "Separate technical challenge methods under the same project ownership: Gaussian conditional integration, QuantLib and initial-curve identities"
+      },
+      {
+        "model_id": "black_scholes_black76",
+        "version": "1.0.0",
+        "objective": "Transparent research pricing and quantitative risk",
+        "conceptual_framework": "Lognormal European payoff and Greeks",
+        "mathematical_assumptions": "Unshifted positive-underlying assumptions; no jumps or stochastic basis",
+        "data_selection": "Labelled synthetic cases; original public archives preserved",
+        "feature_engineering": "Explicit dates, measures, decimal factors and named scenario order",
+        "parameter_estimation": "P historical estimation is separate from Q pricing parameters",
+        "calibration": "Price residuals, starts, bounds and local identification diagnostics; synthetic only",
+        "implementation": "Own production formulas/adapters; reuse documented conventions and numerical primitives",
+        "outputs": "Prices, sensitivities, scenario P&L, VaR/ES and evidence with declared budgets",
+        "intended_use": "Research demonstration and interview explanation",
+        "prohibited_use": "Live trading, regulatory or independent human approval claims",
+        "limitations": "Unshifted positive-underlying assumptions; no jumps or stochastic basis",
+        "development_role": "Project model implementation",
+        "validation_role": "Separate technical challenge methods under the same project ownership: Normal-payoff quadrature, QuantLib, parity and finite differences"
+      },
+      {
+        "model_id": "crr",
+        "version": "1.0.0",
+        "objective": "Transparent research pricing and quantitative risk",
+        "conceptual_framework": "Risk-neutral backward induction with early exercise",
+        "mathematical_assumptions": "Lattice oscillation; invalid transition probabilities rejected",
+        "data_selection": "Labelled synthetic cases; original public archives preserved",
+        "feature_engineering": "Explicit dates, measures, decimal factors and named scenario order",
+        "parameter_estimation": "P historical estimation is separate from Q pricing parameters",
+        "calibration": "Price residuals, starts, bounds and local identification diagnostics; synthetic only",
+        "implementation": "Own production formulas/adapters; reuse documented conventions and numerical primitives",
+        "outputs": "Prices, sensitivities, scenario P&L, VaR/ES and evidence with declared budgets",
+        "intended_use": "Research demonstration and interview explanation",
+        "prohibited_use": "Live trading, regulatory or independent human approval claims",
+        "limitations": "Lattice oscillation; invalid transition probabilities rejected",
+        "development_role": "Project model implementation",
+        "validation_role": "Separate technical challenge methods under the same project ownership: European analytic limits and hand two-step fixture"
+      },
+      {
+        "model_id": "option_mc",
+        "version": "1.0.0",
+        "objective": "Transparent research pricing and quantitative risk",
+        "conceptual_framework": "Discounted exact-GBM terminal payoff estimation",
+        "mathematical_assumptions": "Normal CI approximate; rare payoff and sampling error remain",
+        "data_selection": "Labelled synthetic cases; original public archives preserved",
+        "feature_engineering": "Explicit dates, measures, decimal factors and named scenario order",
+        "parameter_estimation": "P historical estimation is separate from Q pricing parameters",
+        "calibration": "Price residuals, starts, bounds and local identification diagnostics; synthetic only",
+        "implementation": "Own production formulas/adapters; reuse documented conventions and numerical primitives",
+        "outputs": "Prices, sensitivities, scenario P&L, VaR/ES and evidence with declared budgets",
+        "intended_use": "Research demonstration and interview explanation",
+        "prohibited_use": "Live trading, regulatory or independent human approval claims",
+        "limitations": "Normal CI approximate; rare payoff and sampling error remain",
+        "development_role": "Project model implementation",
+        "validation_role": "Separate technical challenge methods under the same project ownership: Analytical prices, fixed-seed comparisons and pair-level SE checks"
+      },
+      {
+        "model_id": "volatility_surface",
+        "version": "1.0.0",
+        "objective": "Transparent research pricing and quantitative risk",
+        "conceptual_framework": "Bounded strike-expiry total-variance interpolation",
+        "mathematical_assumptions": "Finite-grid checks are not a global arbitrage proof",
+        "data_selection": "Labelled synthetic cases; original public archives preserved",
+        "feature_engineering": "Explicit dates, measures, decimal factors and named scenario order",
+        "parameter_estimation": "P historical estimation is separate from Q pricing parameters",
+        "calibration": "Price residuals, starts, bounds and local identification diagnostics; synthetic only",
+        "implementation": "Own production formulas/adapters; reuse documented conventions and numerical primitives",
+        "outputs": "Prices, sensitivities, scenario P&L, VaR/ES and evidence with declared budgets",
+        "intended_use": "Research demonstration and interview explanation",
+        "prohibited_use": "Live trading, regulatory or independent human approval claims",
+        "limitations": "Finite-grid checks are not a global arbitrage proof",
+        "development_role": "Project model implementation",
+        "validation_role": "Separate technical challenge methods under the same project ownership: Quote reproduction, sampled arbitrage diagnostics and negative controls"
+      },
+      {
+        "model_id": "revaluation_risk",
+        "version": "1.0.0",
+        "objective": "Transparent research pricing and quantitative risk",
+        "conceptual_framework": "Frozen-date full repricing and physical-factor VaR/ES",
+        "mathematical_assumptions": "No carry/trading P&L; Gaussian delta-normal approximation may miss nonlinear tails",
+        "data_selection": "Labelled synthetic cases; original public archives preserved",
+        "feature_engineering": "Explicit dates, measures, decimal factors and named scenario order",
+        "parameter_estimation": "P historical estimation is separate from Q pricing parameters",
+        "calibration": "Price residuals, starts, bounds and local identification diagnostics; synthetic only",
+        "implementation": "Own production formulas/adapters; reuse documented conventions and numerical primitives",
+        "outputs": "Prices, sensitivities, scenario P&L, VaR/ES and evidence with declared budgets",
+        "intended_use": "Research demonstration and interview explanation",
+        "prohibited_use": "Live trading, regulatory or independent human approval claims",
+        "limitations": "No carry/trading P&L; Gaussian delta-normal approximation may miss nonlinear tails",
+        "development_role": "Project model implementation",
+        "validation_role": "Separate technical challenge methods under the same project ownership: Legacy compiler reconciliation, separate references, FD ladders and accounting"
+      }
+    ],
+    "checks": [
+      {
+        "check": "joint_legacy_pnl_max_error",
+        "actual": 6.195932655828074e-11,
+        "reference": 0.0,
+        "error": 6.195932655828074e-11,
+        "tolerance": 1e-06,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 0.0,
+        "budget": "accounting",
+        "status": "pass"
+      },
+      {
+        "check": "joint_legacy_dv01_max_error",
+        "actual": 1.851946592796594e-06,
+        "reference": 0.0,
+        "error": 1.851946592796594e-06,
+        "tolerance": 0.001,
+        "absolute_tolerance": 0.001,
+        "relative_tolerance": 0.0,
+        "budget": "finite_difference",
+        "status": "pass"
+      },
+      {
+        "check": "discount_legacy_pnl_max_error",
+        "actual": 2.630429207783891e-11,
+        "reference": 0.0,
+        "error": 2.630429207783891e-11,
+        "tolerance": 1e-06,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 0.0,
+        "budget": "accounting",
+        "status": "pass"
+      },
+      {
+        "check": "discount_legacy_dv01_max_error",
+        "actual": 1.851946592796594e-06,
+        "reference": 0.0,
+        "error": 1.851946592796594e-06,
+        "tolerance": 0.001,
+        "absolute_tolerance": 0.001,
+        "relative_tolerance": 0.0,
+        "budget": "finite_difference",
+        "status": "pass"
+      },
+      {
+        "check": "projection_legacy_pnl_max_error",
+        "actual": 6.411937647499144e-11,
+        "reference": 0.0,
+        "error": 6.411937647499144e-11,
+        "tolerance": 1e-06,
+        "absolute_tolerance": 1e-06,
+        "relative_tolerance": 0.0,
+        "budget": "accounting",
+        "status": "pass"
+      },
+      {
+        "check": "projection_legacy_dv01_max_error",
+        "actual": 6.888129864819349e-08,
+        "reference": 0.0,
+        "error": 6.888129864819349e-08,
+        "tolerance": 0.001,
+        "absolute_tolerance": 0.001,
+        "relative_tolerance": 0.0,
+        "budget": "finite_difference",
+        "status": "pass"
+      },
+      {
+        "check": "historical0.95_es_allocation",
+        "actual": 0.0,
+        "reference": 0.0,
+        "error": 0.0,
+        "tolerance": 1e-08,
+        "absolute_tolerance": 1e-08,
+        "relative_tolerance": 0.0,
+        "budget": "accounting",
+        "status": "pass"
+      },
+      {
+        "check": "monte_carlo0.95_es_allocation",
+        "actual": -1.1368683772161603e-13,
+        "reference": 0.0,
+        "error": 1.1368683772161603e-13,
+        "tolerance": 1e-08,
+        "absolute_tolerance": 1e-08,
+        "relative_tolerance": 0.0,
+        "budget": "accounting",
+        "status": "pass"
+      },
+      {
+        "check": "historical0.99_es_allocation",
+        "actual": 1.1368683772161603e-13,
+        "reference": 0.0,
+        "error": 1.1368683772161603e-13,
+        "tolerance": 1e-08,
+        "absolute_tolerance": 1e-08,
+        "relative_tolerance": 0.0,
+        "budget": "accounting",
+        "status": "pass"
+      },
+      {
+        "check": "monte_carlo0.99_es_allocation",
+        "actual": 0.0,
+        "reference": 0.0,
+        "error": 0.0,
+        "tolerance": 1e-08,
+        "absolute_tolerance": 1e-08,
+        "relative_tolerance": 0.0,
+        "budget": "accounting",
+        "status": "pass"
+      },
+      {
+        "check": "vasicek_accepted_calibration",
+        "actual": 1.0,
+        "reference": 1.0,
+        "error": 0.0,
+        "tolerance": 0.0,
+        "absolute_tolerance": 0.0,
+        "relative_tolerance": 0.0,
+        "budget": "calibration",
+        "status": "pass"
+      },
+      {
+        "check": "cir_accepted_calibration",
+        "actual": 1.0,
+        "reference": 1.0,
+        "error": 0.0,
+        "tolerance": 0.0,
+        "absolute_tolerance": 0.0,
+        "relative_tolerance": 0.0,
+        "budget": "calibration",
+        "status": "pass"
+      },
+      {
+        "check": "hull_white_accepted_calibration",
+        "actual": 1.0,
+        "reference": 1.0,
+        "error": 0.0,
+        "tolerance": 0.0,
+        "absolute_tolerance": 0.0,
+        "relative_tolerance": 0.0,
+        "budget": "calibration",
+        "status": "pass"
+      }
+    ],
+    "calibration_diagnostics": {
+      "vasicek": {
+        "status": "accepted_research_fit",
+        "residual_mean": -1.0408340855860843e-16,
+        "residual_rmse": 2.1228933251263786e-16,
+        "residual_max": 4.996003610813204e-16,
+        "acceptance_tolerance": 1e-07,
+        "successful_starts": 2,
+        "total_starts": 2,
+        "parameter_range_across_successful_starts": [
+          2.9017899194627716e-12,
+          1.0042661147124932e-13,
+          9.450166343905053e-13
+        ],
+        "weak_identification": false,
+        "at_boundary": false,
+        "interpretation": "Residual acceptance and local identification are separate. Parameter range includes poor-fit optimizer successes; inspect their residuals before interpreting dispersion."
+      },
+      "cir": {
+        "status": "accepted_research_fit",
+        "residual_mean": -7.632783294297951e-17,
+        "residual_rmse": 4.529561976345751e-15,
+        "residual_max": 8.43769498715119e-15,
+        "acceptance_tolerance": 1e-07,
+        "successful_starts": 2,
+        "total_starts": 2,
+        "parameter_range_across_successful_starts": [
+          1.0002298989064684e-10,
+          1.984322428594254e-12,
+          1.3654972985666092e-10
+        ],
+        "weak_identification": false,
+        "at_boundary": false,
+        "interpretation": "Residual acceptance and local identification are separate. Parameter range includes poor-fit optimizer successes; inspect their residuals before interpreting dispersion."
+      },
+      "hull_white": {
+        "status": "accepted_research_fit",
+        "residual_mean": 1.1102230246251566e-17,
+        "residual_rmse": 2.482534153247273e-17,
+        "residual_max": 5.551115123125783e-17,
+        "acceptance_tolerance": 1e-07,
+        "successful_starts": 2,
+        "total_starts": 2,
+        "parameter_range_across_successful_starts": [
+          2.0942947376312304e-10,
+          7.996270312560227e-12
+        ],
+        "weak_identification": false,
+        "at_boundary": false,
+        "interpretation": "Residual acceptance and local identification are separate. Parameter range includes poor-fit optimizer successes; inspect their residuals before interpreting dispersion."
+      }
+    },
+    "monitoring": {
+      "status": "review_required",
+      "parameters": [
+        {
+          "parameter": "a",
+          "previous": 0.2,
+          "current": 0.205,
+          "relative_change": 0.024999999999999883,
+          "threshold": 0.25,
+          "absolute_floor": 1e-06,
+          "alert": false
+        },
+        {
+          "parameter": "sigma",
+          "previous": 0.012,
+          "current": 0.017,
+          "relative_change": 0.41666666666666674,
+          "threshold": 0.25,
+          "absolute_floor": 1e-06,
+          "alert": true
+        }
+      ],
+      "interpretation": "Synthetic snapshot comparison; thresholds are diagnostics, never approval or automatic recalibration."
+    },
+    "findings": [
+      {
+        "finding_id": "M8-e558b7121f6e",
+        "model_id": "revaluation_risk",
+        "category": "scope",
+        "severity": "high",
+        "status": "recorded_research_restriction",
+        "description": "No independent human approval or prospective trading outcomes.",
+        "evidence": "Synthetic frozen-date valuation and replay",
+        "recommendation": "Obtain independent review and prospective operational evidence before production use.",
+        "owner_role": "model research owner",
+        "human_independent_signoff": false,
+        "closure": "Not automatically closed by a passing software test."
+      },
+      {
+        "finding_id": "M8-e1cf5f0dd0a1",
+        "model_id": "cir",
+        "category": "numerical",
+        "severity": "medium",
+        "status": "recorded_research_restriction",
+        "description": "CIR option sampling error is separate from integration bias; MC option VaR is unsupported.",
+        "evidence": "Phase 2 PDE/integration study and Phase 3 rejection gate",
+        "recommendation": "Use grid and sampling budgets; do not rank noisy prices as exact scenario P&L.",
+        "owner_role": "model research owner",
+        "human_independent_signoff": false,
+        "closure": "Not automatically closed by a passing software test."
+      },
+      {
+        "finding_id": "M8-7557c78b9876",
+        "model_id": "hull_white",
+        "category": "monitoring",
+        "severity": "medium",
+        "status": "recorded_research_restriction",
+        "description": "Synthetic parameter snapshot breached the declared threshold.",
+        "evidence": "Parameter monitoring rows",
+        "recommendation": "Review synthetic drift; do not automatically promote or recalibrate.",
+        "owner_role": "model research owner",
+        "human_independent_signoff": false,
+        "closure": "Not automatically closed by a passing software test."
+      }
+    ],
+    "decision": {
+      "technical_checks": "passed",
+      "research_disposition": "research_only_with_restrictions",
+      "material_findings": 1,
+      "live_approved": false,
+      "organizational_independence": "not_established",
+      "reason": "Separate reference code provides technical challenge. The same project/developer supplies both roles; no external independent validator or human approval is claimed."
+    },
+    "validation_protocol": "Separate equations/methods and predeclared deterministic, sampling, discretization and calibration budgets; reference code shares numerical primitives and project ownership."
+  },
+  "live_risk_approved": false,
+  "limitations": [
+    "Synthetic physical factor scenarios and Q pricing assumptions; not market calibration or actual trading P&L.",
+    "CIR options remain separate sampling/integration diagnostics, excluded from deterministic portfolio VaR.",
+    "HW curve shocks refit deterministic shift only; a/sigma are frozen. Cubic node risk differs from linear-hat key risk.",
+    "Short sparse replay cannot certify coverage or independence. No independent human approval.",
+    "New model API/SQL/dashboard integration remains Phase 4."
+  ],
+  "artifact_sha256": {
+    "backtest.csv": "9332537ff9e2ef7d7ad530d876cc837fe8597ac65b55b7228928fb09c5d4e44c",
+    "factor_history.csv": "426327e389f8905305c3f16246ce31c72c1e5ff7d7b668d4e9d02ea482c29454",
+    "historical_losses.csv": "8163ce4f58bb62292ab82232c6fd4a9eee267fd96e6def600d92ad3b2a962e88",
+    "monte_carlo_losses.csv": "1c0a36e61d986234c78b1af8cb2bbe8abdd8e7048b86328580334eb35a8002bc",
+    "risk_forecasts.csv": "ba4acf19f5a5940bc0483e7076e55afdf1d7ec06602c4be293ee34b1e0b8d596",
+    "stress.csv": "ee3f945405750b2db21bb021d3b78dc240ec5063467f2ed032d4b1001dfc9188"
+  }
+}
