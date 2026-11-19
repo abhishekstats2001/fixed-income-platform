@@ -10,7 +10,7 @@ Notebook: [14_Phase5_Walk_Forward.ipynb](https://github.com/abhishekstats2001/fi
 
 ## 1. Is milestone/phase mein kya banaya aur kyun
 
-Phase5 one lucky validation split se methodology improve karta hai. Three chronological validation blocks and two retrospective test blocks evaluate the same candidate family. Complex model tabhi promote hota hai jab aggregate gain, fold wins and worst-fold deterioration gates pass hon. No candidate pass ho toh baseline deliberately retained.
+Phase 5 one lucky validation split se methodology improve karta hai. Three chronological validation blocks and two retrospective test blocks evaluate the same candidate family. Complex model tabhi promote hota hai jab aggregate gain, fold wins and worst-fold deterioration gates pass hon. No candidate pass ho toh baseline deliberately retained.
 
 Credit regularisation selection and probability calibration disjoint cohorts use karte hain. Saved study read-only notebook promotion decision recompute karta hai; it does not secretly refit all models on every chart. Full expensive refit has separate CLI/CI evidence.
 
@@ -28,7 +28,7 @@ Origin is forecast information time; target_end label maturity. Training/calibra
 
 ### Promotion gates
 
-Minimum pooled relative gain1%, wins at least2/3 validation folds, maximum relative deterioration10%; near ties prefer simpler model. Multiple gates jointly matter.
+Minimum pooled relative gain 1%, wins at least 2/3 validation folds, maximum relative deterioration 10%; near ties prefer simpler model. Multiple gates jointly matter.
 
 ### Frozen selection
 
@@ -48,13 +48,13 @@ Previously inspected history not untouched holdout. Full statistical study one-s
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Five folds,270 model/target/fold score rows and107946 forecasts. Validation blocks2018-19,2020-21,2022-23; tests2024 and2025. Counts are scores/forecasts, not separate independent models.
+Five folds,270 model/target/fold score rows and 107946 forecasts. Validation blocks 2018-19,2020-21,2022-23; tests 2024 and 2025. Counts are scores/forecasts, not separate independent models.
 
 Final selected models:mean zero_change;direction training_up_rate;variance rolling60. Complex candidates failed declared promotion; this is defensible negative research result.
 
-Credit train7680, selection960, calibration960, test3840. Calibrated logloss.248714 improves prevalence.273613; Brier.067254 worsens raw.067156. Ranking AUC.724917 unchanged.
+Credit train 7680, selection 960, calibration 960, test3840. Calibrated logloss.248714 improves prevalence.273613; Brier.067254 worsens raw.067156. Ranking AUC.724917 unchanged.
 
-Mean PD6.1143% versus default7.6823%; predicted defaults234.79 versus295 actual synthetic. Underestimation remains restriction.
+Mean PD 6.1143% versus default7.6823%; predicted defaults 234.79 versus 295 actual synthetic. Underestimation remains restriction.
 
 Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.
 
@@ -64,7 +64,7 @@ PDF mein long code/table lines wrap ho sakti hain; indented > is a visual contin
 
 ### Cell 2: Phase 5: walk-forward forecasting and separate credit calibration
 
-Cell ka kaam / result ka meaning: Verifiesfull saved study manifest andallreferenceflags before plotting. Counts are folds/scores, not independentresearch approvals.
+Cell ka kaam / result ka meaning: Verifies full saved study manifest and all reference flags before plotting. Counts are folds/scores, not independent research approvals.
 
 # Phase 5: walk-forward forecasting and separate credit calibration
 
@@ -149,11 +149,11 @@ full estimator study with `fi-data walk-forward` and the versioned JSON config.
 4                      249  2024-12-31
 ```
 
-> Interpretation / interview mein bolne layak: Verifiesfull saved study manifest andallreferenceflags before plotting. Counts are folds/scores, not independentresearch approvals.
+> Interpretation / interview mein bolne layak: Verifies full saved study manifest and all reference flags before plotting. Counts are folds/scores, not independent research approvals.
 
 ### Cell 4: Information available at each refit
 
-Cell ka kaam / result ka meaning: Training/calibration/evaluation timeline makes information boundaries visible. Rows use actualdates, not invented equallyspacedmarketdays.
+Cell ka kaam / result ka meaning: Training/calibration/evaluation timeline makes information boundaries visible. Rows use actual dates, not invented equally spaced market days.
 
 ## Information available at each refit
 
@@ -192,11 +192,11 @@ semantics have separate tests. 2025 refitting can use mature 2024 observations.
 
 ![P5 / cell4 / original saved PNG](assets/14_Phase5_Walk_Forward_cell04_output00.png)
 
-> Interpretation / interview mein bolne layak: Training/calibration/evaluation timeline makes information boundaries visible. Rows use actualdates, not invented equallyspacedmarketdays.
+> Interpretation / interview mein bolne layak: Training/calibration/evaluation timeline makes information boundaries visible. Rows use actual dates, not invented equally spaced market days.
 
 ### Cell 6: Mean, direction and variance forecasts
 
-Cell ka kaam / result ka meaning: RMSEbyfold reveals regime variation; samecandidate can win2025 andlose earlierfolds. Testtable does not drive promotion.
+Cell ka kaam / result ka meaning: RMSE by fold reveals regime variation; same candidate can win 2025 and lose earlier folds. Test table does not drive promotion.
 
 ## Mean, direction and variance forecasts
 
@@ -239,11 +239,11 @@ test_2025             4.893693   4.884376  4.867577    4.886423     4.889954
 
 ![P5 / cell6 / original saved PNG](assets/14_Phase5_Walk_Forward_cell06_output01.png)
 
-> Interpretation / interview mein bolne layak: RMSEbyfold reveals regime variation; samecandidate can win2025 andlose earlierfolds. Testtable does not drive promotion.
+> Interpretation / interview mein bolne layak: RMSE by fold reveals regime variation; same candidate can win 2025 and lose earlier folds. Test table does not drive promotion.
 
 ### Cell 7
 
-Cell ka kaam / result ka meaning: Directionlogloss comparebaseline withraw/calibrated variants. Sigmoid calibration can worsen out-of-period probabilities.
+Cell ka kaam / result ka meaning: Direction logloss compare baseline with raw/calibrated variants. Sigmoid calibration can worsen out-of-period probabilities.
 
 ```python
 001 | category='direction';metric='log_loss'
@@ -287,11 +287,11 @@ test_2025                     0.690527
 
 ![P5 / cell7 / original saved PNG](assets/14_Phase5_Walk_Forward_cell07_output01.png)
 
-> Interpretation / interview mein bolne layak: Directionlogloss comparebaseline withraw/calibrated variants. Sigmoid calibration can worsen out-of-period probabilities.
+> Interpretation / interview mein bolne layak: Direction logloss compare baseline with raw/calibrated variants. Sigmoid calibration can worsen out-of-period probabilities.
 
 ### Cell 8
 
-Cell ka kaam / result ka meaning: Variance linear loss98.389352 in oneearlyfold is preserved; instability matters even if anotherfoldlookscompetitive.
+Cell ka kaam / result ka meaning: Variance linear loss98.389352 in one early fold is preserved; instability matters even if another fold looks competitive.
 
 ```python
 001 | category='variance';metric='qlike'
@@ -327,11 +327,11 @@ test_2025                   4.113895     4.124896   4.167842   4.115281
 
 ![P5 / cell8 / original saved PNG](assets/14_Phase5_Walk_Forward_cell08_output01.png)
 
-> Interpretation / interview mein bolne layak: Variance linear loss98.389352 in oneearlyfold is preserved; instability matters even if anotherfoldlookscompetitive.
+> Interpretation / interview mein bolne layak: Variance linear loss98.389352 in one early fold is preserved; instability matters even if another fold looks competitive.
 
 ### Cell 10: Promotion is a policy decision, not a leaderboard
 
-Cell ka kaam / result ka meaning: Recompute promotionusing validation only andassertmatch. Baselinesretained because candidatesfail jointgates; topgainchart alone insufficient.
+Cell ka kaam / result ka meaning: Recompute promotion using validation only and assert match. Baselines retained because candidates fail joint gates; top gain chart alone insufficient.
 
 ## Promotion is a policy decision, not a leaderboard
 
@@ -390,11 +390,11 @@ record, not an after-the-fact replacement chosen using test results.
 
 ![P5 / cell10 / original saved PNG](assets/14_Phase5_Walk_Forward_cell10_output01.png)
 
-> Interpretation / interview mein bolne layak: Recompute promotionusing validation only andassertmatch. Baselinesretained because candidatesfail jointgates; topgainchart alone insufficient.
+> Interpretation / interview mein bolne layak: Recompute promotion using validation only and assert match. Baselines retained because candidates fail joint gates; top gain chart alone insufficient.
 
 ### Cell 12: Feature and seed stability
 
-Cell ka kaam / result ka meaning: Twoforestseeds andfoldimportance compare limitedstability. Impurityimportance is model-specific andnotcausal; two seeds not exhaustive robustness.
+Cell ka kaam / result ka meaning: Two forest seeds and fold importance compare limited stability. Impurity importance is model-specific and not causal; two seeds not exhaustive robustness.
 
 ## Feature and seed stability
 
@@ -463,11 +463,11 @@ training-defined volatility-regime diagnostics.
 
 ![P5 / cell12 / original saved PNG](assets/14_Phase5_Walk_Forward_cell12_output01.png)
 
-> Interpretation / interview mein bolne layak: Twoforestseeds andfoldimportance compare limitedstability. Impurityimportance is model-specific andnotcausal; two seeds not exhaustive robustness.
+> Interpretation / interview mein bolne layak: Two forest seeds and fold importance compare limited stability. Impurity importance is model-specific and not causal; two seeds not exhaustive robustness.
 
 ### Cell 14: Synthetic credit: selection and calibration use different borrowers
 
-Cell ka kaam / result ka meaning: Credit selection960/calibration960 disjoint. Calibratedlogloss improvesbaseline butBrier worsensraw; AUC unchanged because ranking preserved.
+Cell ka kaam / result ka meaning: Credit selection 960/calibration 960 disjoint. Calibrated logloss improves baseline but Brier worsens raw; AUC unchanged because ranking preserved.
 
 ## Synthetic credit: selection and calibration use different borrowers
 
@@ -532,11 +532,11 @@ training_prevalence       0.076823
 
 ![P5 / cell14 / original saved PNG](assets/14_Phase5_Walk_Forward_cell14_output02.png)
 
-> Interpretation / interview mein bolne layak: Credit selection960/calibration960 disjoint. Calibratedlogloss improvesbaseline butBrier worsensraw; AUC unchanged because ranking preserved.
+> Interpretation / interview mein bolne layak: Credit selection 960/calibration 960 disjoint. Calibrated logloss improves baseline but Brier worsens raw; AUC unchanged because ranking preserved.
 
 ### Cell 16: Calibration limits remain visible
 
-Cell ka kaam / result ka meaning: PD 6.1143% under observed7.6823%;EL under realised synthetic loss retained. Endmessage aboutPhase6 is historical notebook text; Phase6 now delivered.
+Cell ka kaam / result ka meaning: PD 6.1143% under observed 7.6823%;EL under realised synthetic loss retained. End message about Phase 6 is historical notebook text; Phase 6 now delivered.
 
 ## Calibration limits remain visible
 
@@ -607,7 +607,7 @@ are technical challenge by the same project, not independent organizational revi
 No live trading/lending approval. Phase 6 upgrade-wide consolidation remains.
 ```
 
-> Interpretation / interview mein bolne layak: PD 6.1143% under observed7.6823%;EL under realised synthetic loss retained. Endmessage aboutPhase6 is historical notebook text; Phase6 now delivered.
+> Interpretation / interview mein bolne layak: PD 6.1143% under observed 7.6823%;EL under realised synthetic loss retained. End message about Phase 6 is historical notebook text; Phase 6 now delivered.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -615,7 +615,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### build_folds
 
-> Algorithm ko samjho: Evaluationtarget dates select block; earlier labels eligible only if matured by evaluation origin. Reserve lastcalibration size matured rows; training labels also mature before calibration origin. Purgedboundary counts explicit; test blocks orderedafter validation.
+> Algorithm ko samjho: Evaluation target dates select block; earlier labels eligible only if matured by evaluation origin. Reserve last calibration size matured rows; training labels also mature before calibration origin. Purged boundary counts explicit; test blocks ordered after validation.
 
 Source: [src/fi_platform/timeseries/walk_forward.py#L23](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/timeseries/walk_forward.py#L23). Exact source lines 23-61.
 
@@ -741,7 +741,7 @@ Source: [src/fi_platform/timeseries/walk_forward.py#L23](https://github.com/abhi
 
 ### promote
 
-> Algorithm ko samjho: Reject non-validation/duplicate/invalidscores. Weighted pooled loss compares against complete baseline folds; require gain,winning fraction andworst fold gates. Eligible near-ties prefer lower complexity; no eligible candidate means baseline, not error.
+> Algorithm ko samjho: Reject non-validation/duplicate/invalid scores. Weighted pooled loss compares against complete baseline folds; require gain,winning fraction and worst fold gates. Eligible near-ties prefer lower complexity; no eligible candidate means baseline, not error.
 
 Source: [src/fi_platform/ml/promotion.py#L17](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/ml/promotion.py#L17). Exact source lines 17-58.
 
@@ -876,7 +876,7 @@ Source: [src/fi_platform/ml/promotion.py#L17](https://github.com/abhishekstats20
 
 ### fit_temporal
 
-> Algorithm ko samjho: Maturevalidation split at2021-06-30 into selection andcalibration. Training bins frozen;C chosen only selection log loss; calibration sigmoid fits laterdisjoint labels. Test outcomes cannot modify card; protocol recordscounts andpreviousinspection.
+> Algorithm ko samjho: Mature validation split at 2021-06-30 into selection and calibration. Training bins frozen;C chosen only selection log loss; calibration sigmoid fits later disjoint labels. Test outcomes cannot modify card; protocol records counts and previous inspection.
 
 Source: [src/fi_platform/credit/temporal.py#L10](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/credit/temporal.py#L10). Exact source lines 10-42.
 
@@ -1018,7 +1018,7 @@ Is guide ke assumptions, vintage, validation scope aur unsupported boundaries st
 
 Pehle khud solve karo. Checkpoint: (baseline pooled loss-candidate pooled loss)/abs(baseline pooled loss), guarded near zero.
 
-### Exercise 2: Candidate wins1/3 folds with2% pooled gain?
+### Exercise 2: Candidate wins1/3 folds with 2% pooled gain?
 
 Pehle khud solve karo. Checkpoint: Fails2/3 consistency gate even if pooled gain exceeds1%.
 

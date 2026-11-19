@@ -211,7 +211,7 @@ Blank numbered lines above: readability only; no calculation or state change.
 
 ### Cell 6: 2. Tumhare controls
 
-Cell ka kaam / result ka meaning: Date and shock controls later fresh calculations ko affect karte hain. Saved65-date study and fixed Treasury benchmark in controls se automatically change nahi hote.
+Cell ka kaam / result ka meaning: Date and shock controls later fresh calculations ko affect karte hain. Saved 65-date study and fixed Treasury benchmark in controls se automatically change nahi hote.
 
 ## 2. Tumhare controls
 
@@ -240,11 +240,11 @@ Start with `2025-12-31`, then try `2020-03-16` or `2022-12-30`.
 
 Is cell ka saved visible output nahi; imports/controls/variables later cells ko state supply karte hain. No output does not mean no execution.
 
-> Interpretation / interview mein bolne layak: Date and shock controls later fresh calculations ko affect karte hain. Saved65-date study and fixed Treasury benchmark in controls se automatically change nahi hote.
+> Interpretation / interview mein bolne layak: Date and shock controls later fresh calculations ko affect karte hain. Saved 65-date study and fixed Treasury benchmark in controls se automatically change nahi hote.
 
 ### Cell 8: 3. M1 — data actually kya hai?
 
-Cell ka kaam / result ka meaning: Assertions selected versions and unique date/tenor keys verify karte hain. Saved40020 total mein40010 valid rates hain; missing10 ko zero values nahi maana gaya. FRED reconciliation historical evidence hai.
+Cell ka kaam / result ka meaning: Assertions selected versions and unique date/tenor keys verify karte hain. Saved 40020 total mein 40010 valid rates hain; missing 10 ko zero values nahi maana gaya. FRED reconciliation historical evidence hai.
 
 ## 3. M1 — data actually kya hai?
 
@@ -323,7 +323,7 @@ Largest reference difference (bp)      0.0
 9  2010-01-04           360  0.0465          valid           4.65
 ```
 
-> Interpretation / interview mein bolne layak: Assertions selected versions and unique date/tenor keys verify karte hain. Saved40020 total mein40010 valid rates hain; missing10 ko zero values nahi maana gaya. FRED reconciliation historical evidence hai.
+> Interpretation / interview mein bolne layak: Assertions selected versions and unique date/tenor keys verify karte hain. Saved 40020 total mein 40010 valid rates hain; missing 10 ko zero values nahi maana gaya. FRED reconciliation historical evidence hai.
 
 ### Cell 10: Quality ko hide nahi karna
 
@@ -393,7 +393,7 @@ Independent rule-calendar audit; not formal Treasury calendar certification.
 
 ### Cell 12: 4. Historical yields ka graph
 
-Cell ka kaam / result ka meaning: 2Y/10Y/30Y series rate regimes aur curve relation dikhati hain; percent scale decimal storage se100x hai. Historical graph future forecast nahi.
+Cell ka kaam / result ka meaning: 2Y/10Y/30Y series rate regimes aur curve relation dikhati hain; percent scale decimal storage se 100x hai. Historical graph future forecast nahi.
 
 ## 4. Historical yields ka graph
 
@@ -430,7 +430,7 @@ The vertical axis is **percent**, not decimal rates. This is a historical plot, 
 
 ![M1 / cell12 / original saved PNG](assets/01_M1_M2_Interactive_Walkthrough_cell12_output00.png)
 
-> Interpretation / interview mein bolne layak: 2Y/10Y/30Y series rate regimes aur curve relation dikhati hain; percent scale decimal storage se100x hai. Historical graph future forecast nahi.
+> Interpretation / interview mein bolne layak: 2Y/10Y/30Y series rate regimes aur curve relation dikhati hain; percent scale decimal storage se 100x hai. Historical graph future forecast nahi.
 
 ### Cell 14: 5. Ek date ke actual inputs database se lo
 

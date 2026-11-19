@@ -14,7 +14,7 @@ Notebook: [07_M8_Model_Validation_Walkthrough.ipynb](https://github.com/abhishek
 
 M8 ka kaam model develop karna hi nahi, usko challenge karna hai. Registry objective, estimator, role aur assumptions record karti hai. Independent calculation paths numerical outputs compare karte hain; residual, sensitivity aur drift reports statistical restrictions retain karte hain.
 
-Yeh notebook historical M7 selection ka legacy validation walkthrough hai. Repaired current ML validation artifacts/remediation_v2/validation mein hai, aur upgrade Phase5 scoring references additional models cover karte hain. Numerical reference independence ko external human approval samajhna galat hoga.
+Yeh notebook historical M7 selection ka legacy validation walkthrough hai. Repaired current ML validation artifacts/remediation_v2/validation mein hai, aur upgrade Phase 5 scoring references additional models cover karte hain. Numerical reference independence ko external human approval samajhna galat hoga.
 
 ## 2. Input se output tak flow
 
@@ -54,7 +54,7 @@ Legacy checks, test outcomes, quarterly residual diagnostics and monthly drift f
 
 PSI default.25, conditional-shift threshold.5, trailing window63 and minimum40 observations. Insufficient January window ko evaluated-pass nahi label kiya.
 
-Current ML repair and Phase5 add scoring coverage, but shared fitted parameters mean optimizer training independently reimplemented for every estimator nahi hua. No external organizational signoff.
+Current ML repair and Phase 5 add scoring coverage, but shared fitted parameters mean optimizer training independently reimplemented for every estimator nahi hua. No external organizational signoff.
 
 Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.
 
@@ -64,7 +64,7 @@ PDF mein long code/table lines wrap ho sakti hain; indented > is a visual contin
 
 ### Cell 2: M8 — Model development, validation and monitoring
 
-Cell ka kaam / result ka meaning: Validation service uses project implementation; this notebook is preserved legacyM8 evidence. Repaired current reports are separate.
+Cell ka kaam / result ka meaning: Validation service uses project implementation; this notebook is preserved legacy M8 evidence. Repaired current reports are separate.
 
 # M8 — Model development, validation and monitoring
 
@@ -124,11 +124,11 @@ organizational independence or human signoff is claimed. See
 Project: <PROJECT_ROOT>
 ```
 
-> Interpretation / interview mein bolne layak: Validation service uses project implementation; this notebook is preserved legacyM8 evidence. Repaired current reports are separate.
+> Interpretation / interview mein bolne layak: Validation service uses project implementation; this notebook is preserved legacy M8 evidence. Repaired current reports are separate.
 
 ### Cell 4: Editable monitoring policy
 
-Cell ka kaam / result ka meaning: Thresholds.25PSI/.5conditional effect and63/40 observations control retrospective review flags. Request change does not confer human approval.
+Cell ka kaam / result ka meaning: Thresholds.25PSI/.5conditional effect and 63/40 observations control retrospective review flags. Request change does not confer human approval.
 
 ## Editable monitoring policy
 
@@ -208,7 +208,7 @@ remain the frozen M7 selection plus an explicit OLS challenger.
 }
 ```
 
-> Interpretation / interview mein bolne layak: Thresholds.25PSI/.5conditional effect and63/40 observations control retrospective review flags. Request change does not confer human approval.
+> Interpretation / interview mein bolne layak: Thresholds.25PSI/.5conditional effect and 63/40 observations control retrospective review flags. Request change does not confer human approval.
 
 ### Cell 6: Separate numerical challenge
 
@@ -305,7 +305,7 @@ that can cross discrete split thresholds.
 
 ### Cell 8: Out-of-sample performance and loss-difference uncertainty
 
-Cell ka kaam / result ka meaning: Model/baseline test loss andHAC difference intervals evaluate statistical usefulness. Correct arithmetic can coexist with poor held-out prediction.
+Cell ka kaam / result ka meaning: Model/baseline test loss and HAC difference intervals evaluate statistical usefulness. Correct arithmetic can coexist with poor held-out prediction.
 
 ## Out-of-sample performance and loss-difference uncertainty
 
@@ -384,7 +384,7 @@ intervals are exploratory and do not adjust for all research selection.
 3  Generalization gap can reflect regime changes ...
 ```
 
-> Interpretation / interview mein bolne layak: Model/baseline test loss andHAC difference intervals evaluate statistical usefulness. Correct arithmetic can coexist with poor held-out prediction.
+> Interpretation / interview mein bolne layak: Model/baseline test loss and HAC difference intervals evaluate statistical usefulness. Correct arithmetic can coexist with poor held-out prediction.
 
 ### Cell 10: Backtesting and stability across quarters
 
@@ -631,7 +631,7 @@ M7-VARIANCE-OLS                            6
 
 ### Cell 20: Parameter stability and shadow refits
 
-Cell ka kaam / result ka meaning: Shadow refits use past252 available outcomes and fixed anchor. They diagnose changing coefficients/behavior without replacing official forecasts.
+Cell ka kaam / result ka meaning: Shadow refits use past 252 available outcomes and fixed anchor. They diagnose changing coefficients/behavior without replacing official forecasts.
 
 ## Parameter stability and shadow refits
 
@@ -695,7 +695,7 @@ These shadow models never replace surveillance or final-test forecasts.
 95             True
 ```
 
-> Interpretation / interview mein bolne layak: Shadow refits use past252 available outcomes and fixed anchor. They diagnose changing coefficients/behavior without replacing official forecasts.
+> Interpretation / interview mein bolne layak: Shadow refits use past 252 available outcomes and fixed anchor. They diagnose changing coefficients/behavior without replacing official forecasts.
 
 ### Cell 22: Findings and disposition
 
@@ -877,7 +877,7 @@ Source: [src/fi_platform/validation/reference.py#L30](https://github.com/abhishe
 
 ### psi
 
-> Algorithm ko samjho: Reference-defined bins include unbounded tails; half-count smoothing prevents log0. Current/reference proportions yield sum((q-p)*log(q/p)). Heuristic threshold triggers investigation, not proof of changed conditional law.
+> Algorithm ko samjho: Reference-defined bins include unbounded tails; half-count smoothing prevents log 0. Current/reference proportions yield sum((q-p)*log(q/p)). Heuristic threshold triggers investigation, not proof of changed conditional law.
 
 Source: [src/fi_platform/validation/monitoring.py#L7](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/validation/monitoring.py#L7). Exact source lines 7-17.
 

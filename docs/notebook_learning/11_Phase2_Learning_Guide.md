@@ -10,7 +10,7 @@ Notebook: [11_Phase2_Derivatives.ipynb](https://github.com/abhishekstats2001/fix
 
 ## 1. Is milestone/phase mein kya banaya aur kyun
 
-Phase2 spot/forward option formulas, trees, Monte Carlo, supported interest-rate options and volatility interpolation add karta hai. Har engine ke conventions matter karte hain: spot versus forward, discount factor, expiry, exercise style, units and payoff.
+Phase 2 spot/forward option formulas, trees, Monte Carlo, supported interest-rate options and volatility interpolation add karta hai. Har engine ke conventions matter karte hain: spot versus forward, discount factor, expiry, exercise style, units and payoff.
 
 Notebook small Black-Scholes examples fresh compute karta hai; larger tree/MC/PDE/calibration studies saved evidence se read hote hain. A deliberately invalid volatility surface ka failed diagnostic successful negative control hai, hidden project failure nahi.
 
@@ -40,7 +40,7 @@ u=exp(sigma sqrt(dt)),d=1/u,risk-neutral p=(exp((r-q)dt)-d)/(u-d). Backward Amer
 
 ### MC uncertainty
 
-SE uses effective independent samples; antithetic pair average is one unit. Control-variate pilot cost extra. Nominal95% interval and5SE regression tolerance are different.
+SE uses effective independent samples; antithetic pair average is one unit. Control-variate pilot cost extra. Nominal 95% interval and 5SE regression tolerance are different.
 
 ### Surface
 
@@ -48,9 +48,9 @@ Total variance sigma^2*T interpolated over strike/expiry. Sampled monotonicity/c
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Canonical BS call S=K100,T1,r5%,vol20% is about10.450584; inverse solver recovers20%. Separate notebook spot plots use r3%,q1%, so prices intentionally differ.
+Canonical BS call S=K100,T1,r5%,vol 20% is about 10.450584; inverse solver recovers 20%. Separate notebook spot plots use r3%,q1%, so prices intentionally differ.
 
-Saved Phase2 has135 numerical checks. MC nominal95% coverage63/72 retained; not all intervals must cover analytic value, and observed count should not be rewritten as100%.
+Saved Phase 2 has 135 numerical checks. MC nominal95% coverage 63/72 retained; not all intervals must cover analytic value, and observed count should not be rewritten as 100%.
 
 Deliberately declining total-variance surface reports failed calendar checks. Valid sample grids have no detected listed violations, which still does not certify all strikes/expiries.
 
@@ -62,7 +62,7 @@ PDF mein long code/table lines wrap ho sakti hain; indented > is a visual contin
 
 ### Cell 2: Phase 2 — Derivatives pricing laboratory
 
-Cell ka kaam / result ka meaning: Saved135 checks supplemented by fresh canonical BS price and impliedvol inversion. Canonicalr5% differs from nextchart r3%,q1%; prices not comparable without inputs.
+Cell ka kaam / result ka meaning: Saved 135 checks supplemented by fresh canonical BS price and implied vol inversion. Canonical r5% differs from next chart r3%,q1%; prices not comparable without inputs.
 
 # Phase 2 — Derivatives pricing laboratory
 
@@ -156,11 +156,11 @@ Fresh canonical call: 10.450583572185575
 Recovered implied volatility: 0.20000000000002327
 ```
 
-> Interpretation / interview mein bolne layak: Saved135 checks supplemented by fresh canonical BS price and impliedvol inversion. Canonicalr5% differs from nextchart r3%,q1%; prices not comparable without inputs.
+> Interpretation / interview mein bolne layak: Saved 135 checks supplemented by fresh canonical BS price and implied vol inversion. Canonical r5% differs from next chart r3%,q1%; prices not comparable without inputs.
 
 ### Cell 4: 1. Payoff aur price alag cheezein hain
 
-Cell ka kaam / result ka meaning: Call/put value versus spot includes timevalue. Immediate callintrinsic not same discounted forward lowerbound; graph comparison is illustrative.
+Cell ka kaam / result ka meaning: Call/put value versus spot includes time value. Immediate call intrinsic not same discounted forward lower bound; graph comparison is illustrative.
 
 ## 1. Payoff aur price alag cheezein hain
 The option price includes time value. Calls/puts below use the same contract,
@@ -196,11 +196,11 @@ continuous carry and volatility. Curves are calculated afresh in this kernel.
 
 ![P2 / cell4 / original saved PNG](assets/11_Phase2_Derivatives_cell04_output00.png)
 
-> Interpretation / interview mein bolne layak: Call/put value versus spot includes timevalue. Immediate callintrinsic not same discounted forward lowerbound; graph comparison is illustrative.
+> Interpretation / interview mein bolne layak: Call/put value versus spot includes time value. Immediate call intrinsic not same discounted forward lower bound; graph comparison is illustrative.
 
 ### Cell 6: 2. Greeks: kis input ko bump kiya?
 
-Cell ka kaam / result ka meaning: Delta/gamma/vega/theta use different derivativeunits. Vega scaled.01 to onevol point; theta per year, not per day.
+Cell ka kaam / result ka meaning: Delta/gamma/vega/theta use different derivative units. Vega scaled.01 to one vol point; theta per year, not per day.
 
 ## 2. Greeks: kis input ko bump kiya?
 Delta/gamma here are spot Greeks. Vega is shown per one volatility percentage point;
@@ -230,7 +230,7 @@ theta is annual calendar decay. These are not the same held-fixed conventions as
 
 ![P2 / cell6 / original saved PNG](assets/11_Phase2_Derivatives_cell06_output00.png)
 
-> Interpretation / interview mein bolne layak: Delta/gamma/vega/theta use different derivativeunits. Vega scaled.01 to onevol point; theta per year, not per day.
+> Interpretation / interview mein bolne layak: Delta/gamma/vega/theta use different derivative units. Vega scaled.01 to one vol point; theta per year, not per day.
 
 ### Cell 8: 3. CRR convergence aur American exercise
 
@@ -353,7 +353,7 @@ The plot fixes seed 17 and varies main path count. Control methods also use a se
 
 ### Cell 12: 5. Confidence interval misses ko hide nahi karna
 
-Cell ka kaam / result ka meaning: Actual95% coverage63/72 is retained. Sampling miss is possible; declared wider testtolerance not re-labelled95% confidence.
+Cell ka kaam / result ka meaning: Actual 95% coverage 63/72 is retained. Sampling miss is possible; declared wider test tolerance not re-labelled 95% confidence.
 
 ## 5. Confidence interval misses ko hide nahi karna
 All fixed-seed experiments remain in the report. The study observed 63/72 displayed
@@ -398,11 +398,11 @@ The separate regression gate uses 5 SE and does not certify nominal 95% coverage
 Actual coverage count: 63 / 72
 ```
 
-> Interpretation / interview mein bolne layak: Actual95% coverage63/72 is retained. Sampling miss is possible; declared wider testtolerance not re-labelled95% confidence.
+> Interpretation / interview mein bolne layak: Actual 95% coverage 63/72 is retained. Sampling miss is possible; declared wider test tolerance not re-labelled 95% confidence.
 
 ### Cell 14: 6. Dated rate options
 
-Cell ka kaam / result ka meaning: Rate-optionMC uses model discounting and supported payoffs. CIR analytic column missing means no closed-form baseline used there, not zero price.
+Cell ka kaam / result ka meaning: Rate-option MC uses model discounting and supported payoffs. CIR analytic column missing means no closed-form baseline used there, not zero price.
 
 ## 6. Dated rate options
 The Gaussian analytic/MC comparisons use identical fixing, accrual and payment dates.
@@ -466,11 +466,11 @@ not a ranking of model quality. All prices here are per unit notional.
 5  exact_joint_gaussian
 ```
 
-> Interpretation / interview mein bolne layak: Rate-optionMC uses model discounting and supported payoffs. CIR analytic column missing means no closed-form baseline used there, not zero price.
+> Interpretation / interview mein bolne layak: Rate-option MC uses model discounting and supported payoffs. CIR analytic column missing means no closed-form baseline used there, not zero price.
 
 ### Cell 16: 7. CIR numerical reference: resolution matters
 
-Cell ka kaam / result ka meaning: PDE gridrefinement is independent numerical comparison for CIR. Griderror and Monte CarloSE separate uncertainty sources.
+Cell ka kaam / result ka meaning: PDE grid refinement is independent numerical comparison for CIR. Grid error and Monte Carlo SE separate uncertainty sources.
 
 ## 7. CIR numerical reference: resolution matters
 The independent backward PDE grid uses upwind drift and a reflecting remote boundary.
@@ -507,11 +507,11 @@ MC interval excludes its own discount-integration bias.
 
 ![P2 / cell16 / original saved PNG](assets/11_Phase2_Derivatives_cell16_output00.png)
 
-> Interpretation / interview mein bolne layak: PDE gridrefinement is independent numerical comparison for CIR. Griderror and Monte CarloSE separate uncertainty sources.
+> Interpretation / interview mein bolne layak: PDE grid refinement is independent numerical comparison for CIR. Grid error and Monte Carlo SE separate uncertainty sources.
 
 ### Cell 18: 8. Volatility surface aur interpolation sensitivity
 
-Cell ka kaam / result ka meaning: Linear/PCHIP interpolation differences show modelchoice sensitivity betweenquotes. Zero sampledviolations finite grid only, not global proof.
+Cell ka kaam / result ka meaning: Linear/PCHIP interpolation differences show model choice sensitivity between quotes. Zero sampled violations finite grid only, not global proof.
 
 ## 8. Volatility surface aur interpolation sensitivity
 Quotes come from a synthetic two-lognormal mixture with a common flat forward 100.
@@ -564,11 +564,11 @@ strike_convexity_violations            0      0
 calendar_violations                    0      0
 ```
 
-> Interpretation / interview mein bolne layak: Linear/PCHIP interpolation differences show modelchoice sensitivity betweenquotes. Zero sampledviolations finite grid only, not global proof.
+> Interpretation / interview mein bolne layak: Linear/PCHIP interpolation differences show model choice sensitivity between quotes. Zero sampled violations finite grid only, not global proof.
 
 ### Cell 20: 9. Bad quotes must stay visibly bad
 
-Cell ka kaam / result ka meaning: Deliberately bad surface failscalendar consistency. assert failed verifies negativecontrol; fixing it to pass would defeat the test.
+Cell ka kaam / result ka meaning: Deliberately bad surface fails calendar consistency. assert failed verifies negative control; fixing it to pass would defeat the test.
 
 ## 9. Bad quotes must stay visibly bad
 Positive volatilities alone are insufficient. The intentionally inconsistent grid
@@ -627,7 +627,7 @@ below has falling undiscounted calls across maturity at the same strike.
   'Explicit flat-vol extrapolation is a scenario assumption, not observed quotes.']}
 ```
 
-> Interpretation / interview mein bolne layak: Deliberately bad surface failscalendar consistency. assert failed verifies negativecontrol; fixing it to pass would defeat the test.
+> Interpretation / interview mein bolne layak: Deliberately bad surface fails calendar consistency. assert failed verifies negative control; fixing it to pass would defeat the test.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -653,7 +653,7 @@ Source: [src/fi_platform/pricing/options/black_scholes.py#L16](https://github.co
 
 ### crr
 
-> Algorithm ko samjho: Terminal lattice payoff rolls backward risk-neutral expectation discounted eachdt. American branch max(continuation,intrinsic); first layer difference estimatesdelta. Invalid p outside[0,1] rejected instead of clipped.
+> Algorithm ko samjho: Terminal lattice payoff rolls backward risk-neutral expectation discounted each dt. American branch max(continuation,intrinsic); first layer difference estimates delta. Invalid p outside [0,1] rejected instead of clipped.
 
 Source: [src/fi_platform/pricing/options/binomial.py#L6](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/pricing/options/binomial.py#L6). Exact source lines 6-30.
 
@@ -773,7 +773,7 @@ Source: [src/fi_platform/validation/options_reference.py#L7](https://github.com/
 
 ### greeks
 
-> Algorithm ko samjho: Differentiate smooth Black formula with spot/rate/dividend/vol/expiry held fixed asnamed. At expiry/ATM zero-vol kink some derivatives undefined and returned unavailable. Vega perdecimalvol, theta per year distinguish unit conversion.
+> Algorithm ko samjho: Differentiate smooth Black formula with spot/rate/dividend/vol/expiry held fixed as named. At expiry/ATM zero-vol kink some derivatives undefined and returned unavailable. Vega per decimal vol, theta per year distinguish unit conversion.
 
 Source: [src/fi_platform/pricing/options/black_scholes.py#L21](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/pricing/options/black_scholes.py#L21). Exact source lines 21-39.
 
@@ -983,7 +983,7 @@ Source: [src/fi_platform/pricing/options/implied_vol.py#L9](https://github.com/a
 
 ### european_mc
 
-> Algorithm ko samjho: Terminal GBM sample generates lognormal payoff; discounted mean estimate. Antithetic pair average is independent unit; separate pilot estimates control variate coefficient. Main sampleSE from actual independent units and confidence interval explicit.
+> Algorithm ko samjho: Terminal GBM sample generates lognormal payoff; discounted mean estimate. Antithetic pair average is independent unit; separate pilot estimates control variate coefficient. Main sample SE from actual independent units and confidence interval explicit.
 
 Source: [src/fi_platform/pricing/options/monte_carlo.py#L6](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/pricing/options/monte_carlo.py#L6). Exact source lines 6-34.
 
@@ -1079,7 +1079,7 @@ Source: [src/fi_platform/pricing/options/monte_carlo.py#L6](https://github.com/a
 
 ### model_price
 
-> Algorithm ko samjho: Dispatch instrument and model through declared support matrix. Gaussian caplet bond-exchange/Jamshidian cases analytic; supported conditionalMC returnsSE/integration details. Invalid conventions/unsupported product rejected. CIRMC needs discount integration control.
+> Algorithm ko samjho: Dispatch instrument and model through declared support matrix. Gaussian caplet bond-exchange/Jamshidian cases analytic; supported conditional MC returns SE/integration details. Invalid conventions/unsupported product rejected. CIR MC needs discount integration control.
 
 Source: [src/fi_platform/pricing/rate_options.py#L135](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/pricing/rate_options.py#L135). Exact source lines 135-187.
 
@@ -1247,7 +1247,7 @@ Source: [src/fi_platform/pricing/rate_options.py#L135](https://github.com/abhish
 
 ### VolatilitySurface
 
-> Algorithm ko samjho: Validate rectangular strike/expiry dimensions and positivevol; interpolate totalvariance with linear/PCHIP. Extrapolation policy explicit. Sample call price inequalities compare bounds,monotonicity,convexity andcalendar; finite grid checks not global arbitrage construction.
+> Algorithm ko samjho: Validate rectangular strike/expiry dimensions and positive vol; interpolate total variance with linear/PCHIP. Extrapolation policy explicit. Sample call price inequalities compare bounds,monotonicity,convexity and calendar; finite grid checks not global arbitrage construction.
 
 Source: [src/fi_platform/pricing/volatility_surface.py#L8](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/pricing/volatility_surface.py#L8). Exact source lines 8-58.
 
@@ -1403,7 +1403,7 @@ Source: [src/fi_platform/pricing/volatility_surface.py#L8](https://github.com/ab
 
 ### 1. Vega units?
 
-Analytical vega per1.0 decimal volatility; multiply.01 for one percentage point. Rate bp and vol point not same unit.
+Analytical vega per 1.0 decimal volatility; multiply.01 for one percentage point. Rate bp and vol point not same unit.
 
 ### 2. American call vs European?
 
@@ -1435,7 +1435,7 @@ Is guide ke assumptions, vintage, validation scope aur unsupported boundaries st
 
 Pehle khud solve karo. Checkpoint: BS:C-P=S exp(-qT)-K exp(-rT); Black76:C-P=D(F-K).
 
-### Exercise 2: N paths4x karo SE kya expected?
+### Exercise 2: N paths 4x karo SE kya expected?
 
 Pehle khud solve karo. Checkpoint: Approximately half under iid finite variance; path-independent bias unchanged.
 

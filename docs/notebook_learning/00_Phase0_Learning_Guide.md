@@ -8,9 +8,9 @@ Frozen financial source revision: 586e1a37b34731b63170f885308bdbc9ddf7e885. Orig
 
 ## 1. Is milestone/phase mein kya banaya aur kyun
 
-Phase0 mein new model likhne se pehle existing platform samjha gaya. Original M1-M10 aur new upgrade prompt different scopes hain. Audit ka purpose working code reuse karna, duplication avoid karna aur actual missing numerical capabilities identify karna tha.
+Phase 0 mein new model likhne se pehle existing platform samjha gaya. Original M1-M10 aur new upgrade prompt different scopes hain. Audit ka purpose working code reuse karna, duplication avoid karna aur actual missing numerical capabilities identify karna tha.
 
-Phase0 ka original executable notebook nahi hai. Is guide mein audit evidence, reproducible read-only inventory exercise aur relevant inspection code explained hai. Koi fake historical notebook execution ya new Phase0 model result invent nahi kiya gaya.
+Phase 0 ka original executable notebook nahi hai. Is guide mein audit evidence, reproducible read-only inventory exercise aur relevant inspection code explained hai. Koi fake historical notebook execution ya new Phase 0 model result invent nahi kiya gaya.
 
 ## 2. Input se output tak flow
 
@@ -46,9 +46,9 @@ Unavailable market quotes ke liye labelled synthetic calibration permitted; fitt
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Phase0 audited baseline7bda31c:820 tracked files,72 application Python and23 test files inventoried. Fresh suite550 passed,0 failures/errors/skips; coverage83.7129%. Yeh historical Phase0 count hai, final Phase6 count841 nahi.
+Phase 0 audited baseline 7bda31c:820 tracked files,72 application Python and 23 test files inventoried. Fresh suite 550 passed,0 failures/errors/skips; coverage 83.7129%. Yeh historical Phase 0 count hai, final Phase 6 count 841 nahi.
 
-Existing M1-M10 already delivered foundation the; Vasicek/CIR/Hull-White, options/trees/optionMC and research volatility surface new upgrade capabilities identify hue.
+Existing M1-M10 already delivered foundation the; Vasicek/CIR/Hull-White, options/trees/option MC and research volatility surface new upgrade capabilities identify hue.
 
 Existing credit metrics were preserved; improvement protocol separation par focused. One train/validation/test split full multi-fold walk-forward nahi tha.
 
@@ -87,7 +87,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### contained
 
-> Algorithm ko samjho: Resolve path against root and reject missing/outside-root targets. Audit helper isread-only. It is modernPhase6 guard usedhere to teachPhase0 inspection discipline.
+> Algorithm ko samjho: Resolve path against root and reject missing/outside-root targets. Audit helper is read-only. It is modern Phase 6 guard used here to teach Phase 0 inspection discipline.
 
 Source: [src/fi_platform/validation/upgrade_acceptance.py#L22](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/validation/upgrade_acceptance.py#L22). Exact source lines 22-25.
 
@@ -108,7 +108,7 @@ Source: [src/fi_platform/validation/upgrade_acceptance.py#L22](https://github.co
 
 ### junit_results
 
-> Algorithm ko samjho: Parse actualJUnit; require nonzero test cases andzero failures/errors/skips withconsistent counts. Collect executed testfile/function identities for requirement mapping.
+> Algorithm ko samjho: Parse actual JUnit; require nonzero test cases and zero failures/errors/skips with consistent counts. Collect executed test file/function identities for requirement mapping.
 
 Source: [src/fi_platform/validation/upgrade_acceptance.py#L63](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/validation/upgrade_acceptance.py#L63). Exact source lines 63-74.
 
@@ -157,21 +157,21 @@ Source: [src/fi_platform/validation/upgrade_acceptance.py#L63](https://github.co
 
 Working modules and tests already useful baseline the. Extension reduces regression and preserves financial conventions.
 
-### 2. Audit mein550 pass ka implication?
+### 2. Audit mein 550 pass ka implication?
 
 Executed baseline cases pass; missing upgrade models or production readiness not established.
 
-### 3. M5 MC aur optionMC same?
+### 3. M5 MC aur option MC same?
 
-M5 distribution of portfolio risk-factor shocks; optionMC risk-neutral process/payoff estimator. Shared Monte Carlo label equal financial purpose nahi.
+M5 distribution of portfolio risk-factor shocks; option MC risk-neutral process/payoff estimator. Shared Monte Carlo label equal financial purpose nahi.
 
 ### 4. Source inventory proof of correctness?
 
 No, structure and coverage evidence hai. Formula/numerical validation later required.
 
-### 5. Phase0 notebook kahan?
+### 5. Phase 0 notebook kahan?
 
-Original Phase0 audit docs/JSON hain. This PDF covers them; read-only teaching example is new illustration, not historical run.
+Original Phase 0 audit docs/JSON hain. This PDF covers them; read-only teaching example is new illustration, not historical run.
 
 ### Evidence kahan dikhaoge?
 

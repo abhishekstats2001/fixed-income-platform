@@ -212,7 +212,7 @@ Yield and curve scenarios are separate calculations.
 
 ### Cell 5
 
-Cell ka kaam / result ka meaning: Yield DV01~436.24 means approximate436 currency loss per+1bp. Exact loss differs slightly because derivative and finite scenario are not identical.
+Cell ka kaam / result ka meaning: Yield DV01~436.24 means approximate 436 currency loss per+1bp. Exact loss differs slightly because derivative and finite scenario are not identical.
 
 ```python
 001 | yr = report['yield']
@@ -250,7 +250,7 @@ Cell ka kaam / result ka meaning: Yield DV01~436.24 means approximate436 currenc
 DV01 finite-difference error: 2.0619207703020948e-05
 ```
 
-> Interpretation / interview mein bolne layak: Yield DV01~436.24 means approximate436 currency loss per+1bp. Exact loss differs slightly because derivative and finite scenario are not identical.
+> Interpretation / interview mein bolne layak: Yield DV01~436.24 means approximate 436 currency loss per+1bp. Exact loss differs slightly because derivative and finite scenario are not identical.
 
 ### Cell 7: Duration and convexity: local approximation versus repricing
 
@@ -381,7 +381,7 @@ The central difference uses prices at `y+h` and `y-h`. Smaller bumps initially r
 
 ### Cell 11: Key-rate risk: where on the curve is the exposure?
 
-Cell ka kaam / result ka meaning: Key DV01 concentration near5Y follows cash-flow exposure. Tiny negative first key comes from settlement-relative discount ratio; total analytical keys reconcile to448.654733.
+Cell ka kaam / result ka meaning: Key DV01 concentration near 5Y follows cash-flow exposure. Tiny negative first key comes from settlement-relative discount ratio; total analytical keys reconcile to 448.654733.
 
 ## Key-rate risk: where on the curve is the exposure?
 
@@ -451,7 +451,7 @@ Analytical key-sum error: 5.684341886080802e-14
 
 ![M4 / cell11 / original saved PNG](assets/03_M4_Interest_Rate_Risk_Walkthrough_cell11_output02.png)
 
-> Interpretation / interview mein bolne layak: Key DV01 concentration near5Y follows cash-flow exposure. Tiny negative first key comes from settlement-relative discount ratio; total analytical keys reconcile to448.654733.
+> Interpretation / interview mein bolne layak: Key DV01 concentration near 5Y follows cash-flow exposure. Tiny negative first key comes from settlement-relative discount ratio; total analytical keys reconcile to 448.654733.
 
 ### Cell 13: Parallel shifts, steepeners and flatteners
 
@@ -656,7 +656,7 @@ Cell ka kaam / result ka meaning: Channel totals reconcile position sums to nume
 
 ### Cell 18: Archived Treasury integration and acceptance evidence
 
-Cell ka kaam / result ka meaning: Archived evidence12 yield,60 key and33 swap comparisons is separate from fresh notebook controls. Stored Treasury risk retains no-live approval and unchanged input hash.
+Cell ka kaam / result ka meaning: Archived evidence 12 yield,60 key and 33 swap comparisons is separate from fresh notebook controls. Stored Treasury risk retains no-live approval and unchanged input hash.
 
 ## Archived Treasury integration and acceptance evidence
 
@@ -710,7 +710,7 @@ Live risk approved: False
 Archived inputs unchanged during benchmark: True
 ```
 
-> Interpretation / interview mein bolne layak: Archived evidence12 yield,60 key and33 swap comparisons is separate from fresh notebook controls. Stored Treasury risk retains no-live approval and unchanged input hash.
+> Interpretation / interview mein bolne layak: Archived evidence 12 yield,60 key and 33 swap comparisons is separate from fresh notebook controls. Stored Treasury risk retains no-live approval and unchanged input hash.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -718,7 +718,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### yield_risk
 
-> Algorithm ko samjho: Cash-flow PV weights w_i=PV_i/P. Periodic Dmod=sum(w_i*t_i/(1+y/f)); convexity=sum(w_i*t_i*(t_i+1/f)/(1+y/f)^2). Delta=-P*Dmod, gamma=P*C. Analytical derivatives ko central repricing and exact1bp move challenge karte hain.
+> Algorithm ko samjho: Cash-flow PV weights w_i=PV_i/P. Periodic Dmod=sum(w_i*t_i/(1+y/f)); convexity=sum(w_i*t_i*(t_i+1/f)/(1+y/f)^2). Delta=-P*Dmod, gamma=P*C. Analytical derivatives ko central repricing and exact 1bp move challenge karte hain.
 
 Source: [src/fi_platform/risk/bonds.py#L9](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/risk/bonds.py#L9). Exact source lines 9-42.
 
@@ -829,7 +829,7 @@ Source: [src/fi_platform/risk/bonds.py#L9](https://github.com/abhishekstats2001/
 
 ### central_risk
 
-> Algorithm ko samjho: Base P(0), upP(h), downP(-h) evaluate. Delta=(up-down)/(2h), gamma=(up-2base+down)/h^2. h is bump_bps*.0001; DV01=-delta*.0001. Finite result and bump checks numerical misuse reject karte hain.
+> Algorithm ko samjho: Base P(0), up P(h), down P(-h) evaluate. Delta=(up-down)/(2h), gamma=(up-2base+down)/h^2. h is bump_bps*.0001; DV01=-delta*.0001. Finite result and bump checks numerical misuse reject karte hain.
 
 Source: [src/fi_platform/risk/shocks.py#L57](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/risk/shocks.py#L57). Exact source lines 57-70.
 
@@ -880,7 +880,7 @@ Source: [src/fi_platform/risk/shocks.py#L57](https://github.com/abhishekstats200
 
 ### bond_curve_scenario
 
-> Algorithm ko samjho: bp vector decimal convert; exact shockedcurve repricing; linear delta dotmoves; quadratic adds0.5*moves^T*Hessian*moves. Exact minus approximate discrepancy output mein retained.
+> Algorithm ko samjho: bp vector decimal convert; exact shocked curve repricing; linear delta dot moves; quadratic adds 0.5*moves^T*Hessian*moves. Exact minus approximate discrepancy output mein retained.
 
 Source: [src/fi_platform/risk/bonds.py#L92](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/risk/bonds.py#L92). Exact source lines 92-101.
 

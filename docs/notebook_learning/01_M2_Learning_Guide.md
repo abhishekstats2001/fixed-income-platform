@@ -54,7 +54,7 @@ Same date held-out 5Y errors: linear/cubic +1.5 bp, NS -2.449298 bp, NSS -1.1362
 
 A hypothetical $100 payment in 10 years ka LINEAR PV 65.691015 tha; +25 bp input-par shock/refit ke baad 64.075758, loss 1.615257. Yeh coupon Treasury ka market quote nahi.
 
-65-date saved study mein several models/dates review-required rahe. Closure review ne four problematic dates ka rejection retain kiya. Treasury benchmark clean price 99.781736 per100 aur accrued 0.092720 per1000 matching quote conventions par reconcile hote hain.
+65-date saved study mein several models/dates review-required rahe. Closure review ne four problematic dates ka rejection retain kiya. Treasury benchmark clean price 99.781736 per 100 aur accrued 0.092720 per 1000 matching quote conventions par reconcile hote hain.
 
 Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.
 
@@ -213,7 +213,7 @@ Blank numbered lines above: readability only; no calculation or state change.
 
 ### Cell 6: 2. Tumhare controls
 
-Cell ka kaam / result ka meaning: Date and shock controls later fresh calculations ko affect karte hain. Saved65-date study and fixed Treasury benchmark in controls se automatically change nahi hote.
+Cell ka kaam / result ka meaning: Date and shock controls later fresh calculations ko affect karte hain. Saved 65-date study and fixed Treasury benchmark in controls se automatically change nahi hote.
 
 ## 2. Tumhare controls
 
@@ -242,7 +242,7 @@ Start with `2025-12-31`, then try `2020-03-16` or `2022-12-30`.
 
 Is cell ka saved visible output nahi; imports/controls/variables later cells ko state supply karte hain. No output does not mean no execution.
 
-> Interpretation / interview mein bolne layak: Date and shock controls later fresh calculations ko affect karte hain. Saved65-date study and fixed Treasury benchmark in controls se automatically change nahi hote.
+> Interpretation / interview mein bolne layak: Date and shock controls later fresh calculations ko affect karte hain. Saved 65-date study and fixed Treasury benchmark in controls se automatically change nahi hote.
 
 ### Cell 14: 5. Ek date ke actual inputs database se lo
 
@@ -348,7 +348,7 @@ Dataset ID: 4315ec17009d3c852855a5fbb0937a67ccaf8fe60e545ab5591c735541d3897a
 
 ### Cell 16: 6. Bootstrap — par quotes se discount factors
 
-Cell ka kaam / result ka meaning: Ten real quotes61 discount nodes mein map hoti hain because semiannual gaps conventionally filled hain. Node count extra observed market information nahi. D(0.25) near.990908 makes short cash flow near par.
+Cell ka kaam / result ka meaning: Ten real quotes 61 discount nodes mein map hoti hain because semiannual gaps conventionally filled hain. Node count extra observed market information nahi. D(0.25) near.990908 makes short cash flow near par.
 
 ## 6. Bootstrap — par quotes se discount factors
 
@@ -401,7 +401,7 @@ The continuous zero rate is `z(t) = -log(DF(t)) / t`.
 10 observed quotes -> 61 discount nodes under the documented gap-fill convention.
 ```
 
-> Interpretation / interview mein bolne layak: Ten real quotes61 discount nodes mein map hoti hain because semiannual gaps conventionally filled hain. Node count extra observed market information nahi. D(0.25) near.990908 makes short cash flow near par.
+> Interpretation / interview mein bolne layak: Ten real quotes 61 discount nodes mein map hoti hain because semiannual gaps conventionally filled hain. Node count extra observed market information nahi. D(0.25) near.990908 makes short cash flow near par.
 
 ### Cell 18: 7. Four models fit karo
 
@@ -708,7 +708,7 @@ NSS                3.73               3.718637   -1.136295
 
 ### Cell 26: 11. Experiment — rates ko shock do
 
-Cell ka kaam / result ka meaning: Input par shock converted by/10000 and all curves refitted. +25bp rates par positive future payment PV falls; zero shift need not be25bp everywhere. Chosen shock controls only this fresh scenario.
+Cell ka kaam / result ka meaning: Input par shock converted by/10000 and all curves refitted. +25bp rates par positive future payment PV falls; zero shift need not be 25bp everywhere. Chosen shock controls only this fresh scenario.
 
 ## 11. Experiment — rates ko shock do
 
@@ -810,11 +810,11 @@ NS                3.782997e+00
 NSS               2.851525e+00
 ```
 
-> Interpretation / interview mein bolne layak: Input par shock converted by/10000 and all curves refitted. +25bp rates par positive future payment PV falls; zero shift need not be25bp everywhere. Chosen shock controls only this fresh scenario.
+> Interpretation / interview mein bolne layak: Input par shock converted by/10000 and all curves refitted. +25bp rates par positive future payment PV falls; zero shift need not be 25bp everywhere. Chosen shock controls only this fresh scenario.
 
 ### Cell 28: 12. Saved 65-date validation study
 
-Cell ka kaam / result ka meaning: Read-only archived65-date summaries compare holdout errors and gate decisions. Lower aggregate NSS error does not erase weak identification/rejected dates. NONE means no method accepted, not missing software.
+Cell ka kaam / result ka meaning: Read-only archived 65-date summaries compare holdout errors and gate decisions. Lower aggregate NSS error does not erase weak identification/rejected dates. NONE means no method accepted, not missing software.
 
 ## 12. Saved 65-date validation study
 
@@ -891,7 +891,7 @@ NSS                          29                     36
 
 ![M2 / cell28 / original saved PNG](assets/01_M1_M2_Interactive_Walkthrough_cell28_output01.png)
 
-> Interpretation / interview mein bolne layak: Read-only archived65-date summaries compare holdout errors and gate decisions. Lower aggregate NSS error does not erase weak identification/rejected dates. NONE means no method accepted, not missing software.
+> Interpretation / interview mein bolne layak: Read-only archived 65-date summaries compare holdout errors and gate decisions. Lower aggregate NSS error does not erase weak identification/rejected dates. NONE means no method accepted, not missing software.
 
 ### Cell 30: Stable quotes aur stable parameters alag cheezein hain
 
@@ -1642,7 +1642,7 @@ Pehle khud solve karo. Checkpoint: Ordinary positive cash flows ka PV usually in
 
 ### Exercise 3: 5Y held-out procedure notebook dekhe bina likho.
 
-Pehle khud solve karo. Checkpoint: Mask 5Y; comparison on remaining quotes; model par_yield(5); subtract observed omitted quote; multiply difference by10000.
+Pehle khud solve karo. Checkpoint: Mask 5Y; comparison on remaining quotes; model par_yield(5); subtract observed omitted quote; multiply difference by 10000.
 
 Mastery check: bina notebook dekhe purpose explain karo; inputs/units identify karo; one critical formula derive karo; one line change ka expected effect predict karo; output se one valid conclusion aur one forbidden claim bolo. Suggested answers practice material hain, assessment of your personal readiness nahi.
 

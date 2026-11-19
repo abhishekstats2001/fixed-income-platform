@@ -10,7 +10,7 @@ Notebook: [13_Phase4_Model_Application.ipynb](https://github.com/abhishekstats20
 
 ## 1. Is milestone/phase mein kya banaya aur kyun
 
-Phase4 models ko repeatable application workflow mein expose karta hai: typed bounded requests, authenticated endpoints, immutable hashed artifacts and SQL metadata. User same saved run reopen kar sakta hai; result provenance configuration aur model version se linked hai.
+Phase 4 models ko repeatable application workflow mein expose karta hai: typed bounded requests, authenticated endpoints, immutable hashed artifacts and SQL metadata. User same saved run reopen kar sakta hai; result provenance configuration aur model version se linked hai.
 
 Notebook first saved three application runs inspect karta hai; phir disposable temporary state mein real FastAPI TestClient run create/reopen karta hai. It does not need your production token or modify personal investigation state. Visible isolated-notebook-demo string a disposable test credential hai.
 
@@ -48,11 +48,11 @@ Artifact manifest byte integrity checks. Saved baseline reference count user-sel
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Phase4 saved acceptance28 application checks. Three archived execution timings approximately1.26s short rates,1.64s derivatives and11.26s risk; these measured examples throughput SLA nahi.
+Phase 4 saved acceptance28 application checks. Three archived execution timings approximately 1.26s short rates,1.64s derivatives and 11.26s risk; these measured examples throughput SLA nahi.
 
-Notebook unauthenticated GET401, authenticated study POST200, invalid boolean request422, restored response equality and reopen through fresh Platform object verify karta hai.
+Notebook unauthenticated GET 401, authenticated study POST 200, invalid boolean request 422, restored response equality and reopen through fresh Platform object verify karta hai.
 
-Stored BS call8.827321/put6.866891 reflect that study configuration; Phase2 canonical call different inputs use karta hai. live_approved remainsFalse.
+Stored BS call 8.827321/put 6.866891 reflect that study configuration; Phase 2 canonical call different inputs use karta hai. live_approved remainsFalse.
 
 Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.
 
@@ -62,7 +62,7 @@ PDF mein long code/table lines wrap ho sakti hain; indented > is a visual contin
 
 ### Cell 2: Phase 4: models in the application
 
-Cell ka kaam / result ka meaning: Savedreceipt status andeach outputSHA checkedbefore reading. Allruns listed belong to archivedapplication experiment, not freshAPI calls yet.
+Cell ka kaam / result ka meaning: Saved receipt status and each output SHA checked before reading. All runs listed belong to archived application experiment, not fresh API calls yet.
 
 # Phase 4: models in the application
 
@@ -132,11 +132,11 @@ runtime. Synthetic research only; application success is not independent model a
 2          7  90fe1e28406648f09d34b783403e3a2a99e8b1143b2d11...
 ```
 
-> Interpretation / interview mein bolne layak: Savedreceipt status andeach outputSHA checkedbefore reading. Allruns listed belong to archivedapplication experiment, not freshAPI calls yet.
+> Interpretation / interview mein bolne layak: Saved receipt status and each output SHA checked before reading. All runs listed belong to archived application experiment, not fresh API calls yet.
 
 ### Cell 4: The completed request path
 
-Cell ka kaam / result ka meaning: Runtime bars measure recorded configuration/environment; not latencySLA or maximumthroughput capacity.
+Cell ka kaam / result ka meaning: Runtime bars measure recorded configuration/environment; not latency SLA or maximum throughput capacity.
 
 ## The completed request path
 
@@ -168,11 +168,11 @@ The timings below are single-machine acceptance observations, not a latency SLA.
 
 ![P4 / cell4 / original saved PNG](assets/13_Phase4_Model_Application_cell04_output00.png)
 
-> Interpretation / interview mein bolne layak: Runtime bars measure recorded configuration/environment; not latencySLA or maximumthroughput capacity.
+> Interpretation / interview mein bolne layak: Runtime bars measure recorded configuration/environment; not latency SLA or maximum throughput capacity.
 
 ### Cell 6: Short-rate model results
 
-Cell ka kaam / result ka meaning: Curves reopened fromsavedCSV show persistence throughapplication. Reading artifact is not recalibrating model.
+Cell ka kaam / result ka meaning: Curves reopened from saved CSV show persistence through application. Reading artifact is not recalibrating model.
 
 ## Short-rate model results
 
@@ -206,11 +206,11 @@ Hull–White fits its supplied initial curve; Vasicek/CIR use their stated Q par
 
 ![P4 / cell6 / original saved PNG](assets/13_Phase4_Model_Application_cell06_output00.png)
 
-> Interpretation / interview mein bolne layak: Curves reopened fromsavedCSV show persistence throughapplication. Reading artifact is not recalibrating model.
+> Interpretation / interview mein bolne layak: Curves reopened from saved CSV show persistence through application. Reading artifact is not recalibrating model.
 
 ### Cell 7
 
-Cell ka kaam / result ka meaning: Residuals near machineprecision in syntheticfit do not establish unique parameters or live quote fit. weak identification column read alongside residual.
+Cell ka kaam / result ka meaning: Residuals near machine precision in synthetic fit do not establish unique parameters or live quote fit. weak identification column read alongside residual.
 
 ```python
 001 | rates = json.loads((OUT/'runs/short_rates/output/report.json').read_bytes())
@@ -258,11 +258,11 @@ Cell ka kaam / result ka meaning: Residuals near machineprecision in syntheticfi
 
 ![P4 / cell7 / original saved PNG](assets/13_Phase4_Model_Application_cell07_output01.png)
 
-> Interpretation / interview mein bolne layak: Residuals near machineprecision in syntheticfit do not establish unique parameters or live quote fit. weak identification column read alongside residual.
+> Interpretation / interview mein bolne layak: Residuals near machine precision in synthetic fit do not establish unique parameters or live quote fit. weak identification column read alongside residual.
 
 ### Cell 9: Derivatives and portfolio results
 
-Cell ka kaam / result ka meaning: PersistedBS call/put andGreeks reflect configuredexample. Compare values only with same S,K,T,r,q,vol inputs.
+Cell ka kaam / result ka meaning: Persisted BS call/put and Greeks reflect configured example. Compare values only with same S,K,T,r,q,vol inputs.
 
 ## Derivatives and portfolio results
 
@@ -307,11 +307,11 @@ forecasts are frozen-date hypothetical research, not actual returns.
 
 ![P4 / cell9 / original saved PNG](assets/13_Phase4_Model_Application_cell09_output01.png)
 
-> Interpretation / interview mein bolne layak: PersistedBS call/put andGreeks reflect configuredexample. Compare values only with same S,K,T,r,q,vol inputs.
+> Interpretation / interview mein bolne layak: Persisted BS call/put and Greeks reflect configured example. Compare values only with same S,K,T,r,q,vol inputs.
 
 ### Cell 10
 
-Cell ka kaam / result ka meaning: Shortapplicationriskbudget can produce sparsehistoricaltails whereVaR=ES. Equalnumbers not universalrisk identity.
+Cell ka kaam / result ka meaning: Short application risk budget can produce sparse historical tails where VaR=ES. Equal numbers not universal risk identity.
 
 ```python
 001 | forecasts = pd.read_csv(OUT/'runs/portfolio_risk/output/risk_forecasts.csv')
@@ -350,11 +350,11 @@ Cell ka kaam / result ka meaning: Shortapplicationriskbudget can produce sparseh
 
 ![P4 / cell10 / original saved PNG](assets/13_Phase4_Model_Application_cell10_output01.png)
 
-> Interpretation / interview mein bolne layak: Shortapplicationriskbudget can produce sparsehistoricaltails whereVaR=ES. Equalnumbers not universalrisk identity.
+> Interpretation / interview mein bolne layak: Short application risk budget can produce sparse historical tails where VaR=ES. Equal numbers not universal risk identity.
 
 ### Cell 12: Try a bounded request and reopen it
 
-Cell ka kaam / result ka meaning: Boundedfreshrequest uses initial rate.03,100 paths,16steps. These controls only subsequent isolatedAPI demonstration.
+Cell ka kaam / result ka meaning: Bounded fresh request uses initial rate.03,100 paths,16 steps. These controls only subsequent isolated API demonstration.
 
 ## Try a bounded request and reopen it
 
@@ -381,11 +381,11 @@ is removed after database connections are closed. Original archives are untouche
 
 Is cell ka saved visible output nahi; imports/controls/variables later cells ko state supply karte hain. No output does not mean no execution.
 
-> Interpretation / interview mein bolne layak: Boundedfreshrequest uses initial rate.03,100 paths,16steps. These controls only subsequent isolatedAPI demonstration.
+> Interpretation / interview mein bolne layak: Bounded fresh request uses initial rate.03,100 paths,16 steps. These controls only subsequent isolated API demonstration.
 
 ### Cell 13
 
-Cell ka kaam / result ka meaning: TestClient exercises401 withoutauth,200 validrun,422 booleanpaths,GET equality andfreshPlatform reopen. Temporarytest credential is publicly labelled dummy, not your actual secret. Resources close in finally.
+Cell ka kaam / result ka meaning: TestClient exercises401 without auth,200 valid run,422 boolean paths,GET equality and fresh Platform reopen. Temporary test credential is publicly labelled dummy, not your actual secret. Resources close in finally.
 
 ```python
 001 | from tempfile import TemporaryDirectory
@@ -488,7 +488,7 @@ Cell ka kaam / result ka meaning: TestClient exercises401 withoutauth,200 validr
 0                     422
 ```
 
-> Interpretation / interview mein bolne layak: TestClient exercises401 withoutauth,200 validrun,422 booleanpaths,GET equality andfreshPlatform reopen. Temporarytest credential is publicly labelled dummy, not your actual secret. Resources close in finally.
+> Interpretation / interview mein bolne layak: TestClient exercises401 without auth,200 valid run,422 boolean paths,GET equality and fresh Platform reopen. Temporary test credential is publicly labelled dummy, not your actual secret. Resources close in finally.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -496,7 +496,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### ModelRuns.config
 
-> Algorithm ko samjho: Typed request validates bounded controls before allocation. Defaultversioned syntheticconfig loaded; permitted user fields update it. Initialcurve shift is explicit supported transformation, not arbitrary JSON execution.
+> Algorithm ko samjho: Typed request validates bounded controls before allocation. Default versioned synthetic config loaded; permitted user fields update it. Initial curve shift is explicit supported transformation, not arbitrary JSON execution.
 
 Source: [src/fi_platform/application/model_service.py#L84](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/application/model_service.py#L84). Exact source lines 84-93.
 
@@ -535,7 +535,7 @@ Source: [src/fi_platform/application/model_service.py#L84](https://github.com/ab
 
 ### ModelRuns._read
 
-> Algorithm ko samjho: Only registered basename allowed; resolved path must remain inrun output folder. Size andSHA checkbefore decode prevent serving unregistered or altered artifact bytes.
+> Algorithm ko samjho: Only registered basename allowed; resolved path must remain in run output folder. Size and SHA check before decode prevent serving unregistered or altered artifact bytes.
 
 Source: [src/fi_platform/application/model_service.py#L125](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/application/model_service.py#L125). Exact source lines 125-132.
 
@@ -598,7 +598,7 @@ Source: [src/fi_platform/application/model_service.py#L169](https://github.com/a
 
 ### ModelRuns._run_locked
 
-> Algorithm ko samjho: Under lock, mark abandoned running rows interrupted; enforce storage/retention limits; create UUID/request hash andrunning metadata. Engine executes to new folder; artifacts enumerated/hashed and finalstatus persisted. Failure remainsfailed with sanitized error code andno fake successful result.
+> Algorithm ko samjho: Under lock, mark abandoned running rows interrupted; enforce storage/retention limits; create UUID/request hash and running metadata. Engine executes to new folder; artifacts enumerated/hashed and final status persisted. Failure remains failed with sanitized error code and no fake successful result.
 
 Source: [src/fi_platform/application/model_service.py#L177](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/application/model_service.py#L177). Exact source lines 177-223.
 
@@ -760,7 +760,7 @@ Do not assume config hash means automatic memoization; inspect recorded run sema
 
 Metadata alone full run reproduction/retrieval sufficient nahi; both synchronized snapshot needed.
 
-### 4. 401 and422 prove secure?
+### 4. 401 and 422 prove secure?
 
 They verify specific access/input behaviors, not enterprise security certification.
 

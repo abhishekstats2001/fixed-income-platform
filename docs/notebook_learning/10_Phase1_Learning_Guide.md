@@ -10,9 +10,9 @@ Notebook: [10_Phase1_Short_Rate_Models.ipynb](https://github.com/abhishekstats20
 
 ## 1. Is milestone/phase mein kya banaya aur kyun
 
-Phase1 deterministic yield-curve interpolation se stochastic model development ki taraf badhta hai. Short rate r(t) random process hai; bond price Q measure mein expected exp(-integral r ds) hai. Historical P estimation aur pricing Q calibration ka purpose separate hai.
+Phase 1 deterministic yield-curve interpolation se stochastic model development ki taraf badhta hai. Short rate r(t) random process hai; bond price Q measure mein expected exp(-integral r ds) hai. Historical P estimation aur pricing Q calibration ka purpose separate hai.
 
-Notebook saved calibration/reference evidence read karta hai, aur100 paths with128 steps fresh simulate karta hai. Conditional mean line theoretical expectation hai, ek realised sample path nahi. Synthetic initial curve and synthetic rate histories explicitly labelled hain.
+Notebook saved calibration/reference evidence read karta hai, aur100 paths with 128 steps fresh simulate karta hai. Conditional mean line theoretical expectation hai, ek realised sample path nahi. Synthetic initial curve and synthetic rate histories explicitly labelled hain.
 
 ## 2. Input se output tak flow
 
@@ -32,7 +32,7 @@ Exact transition avoids state-discretisation bias for this SDE. Euler is compari
 
 ### CIR
 
-dr=kappa(theta-r)dt+sigma sqrt(r)dW. Noncentral chi-square transition nonnegative; Feller2*kappa*theta>=sigma^2 controls boundary attainability, not blanket validity.
+dr=kappa(theta-r)dt+sigma sqrt(r)dW. Noncentral chi-square transition nonnegative; Feller 2*kappa*theta>=sigma^2 controls boundary attainability, not blanket validity.
 
 ### Hull-White
 
@@ -48,11 +48,11 @@ P fits historical dynamics; Q calibrates valuation instruments. Synthetic Q bond
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Stored Phase1 validation38 numerical checks. Hull-White initial-curve error, Q-fit residuals and P-estimation residuals are separate displayed quantities.
+Stored Phase 1 validation 38 numerical checks. Hull-White initial-curve error, Q-fit residuals and P-estimation residuals are separate displayed quantities.
 
 Fresh paths may show negative Vasicek/Hull-White rates; that is model property. CIR states nonnegative, but discount integration convergence still assessed.
 
-Parameter recovery ratio around1 and uncertainty bars assess synthetic identification. Repeated-one-quote control deliberately weak identification flag retain karta hai; optimizer success alone sufficient nahi.
+Parameter recovery ratio around 1 and uncertainty bars assess synthetic identification. Repeated-one-quote control deliberately weak identification flag retain karta hai; optimizer success alone sufficient nahi.
 
 Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.
 
@@ -62,7 +62,7 @@ PDF mein long code/table lines wrap ho sakti hain; indented > is a visual contin
 
 ### Cell 2: Phase 1 — Stochastic interest-rate model laboratory
 
-Cell ka kaam / result ka meaning: Loads saved synthetic calibration/validation and rebuilds model objects. Simulation table prices andSE are archived; nextcell runs fresh smaller path demo.
+Cell ka kaam / result ka meaning: Loads saved synthetic calibration/validation and rebuilds model objects. Simulation table prices and SE are archived; next cell runs fresh smaller path demo.
 
 # Phase 1 — Stochastic interest-rate model laboratory
 
@@ -151,11 +151,11 @@ hull_white   0.83066       0.831104       0.000417  exact_joint_gaussian
 Synthetic data only; stored numerical checks: 38
 ```
 
-> Interpretation / interview mein bolne layak: Loads saved synthetic calibration/validation and rebuilds model objects. Simulation table prices andSE are archived; nextcell runs fresh smaller path demo.
+> Interpretation / interview mein bolne layak: Loads saved synthetic calibration/validation and rebuilds model objects. Simulation table prices and SE are archived; next cell runs fresh smaller path demo.
 
 ### Cell 4: 1. Rates kaise move hote hain?
 
-Cell ka kaam / result ka meaning: 100 paths x128 steps freshly simulated at fixed seed. Dashed conditional mean is expectation; first8paths are illustrative, not enough alone for price calibration inference.
+Cell ka kaam / result ka meaning: 100 paths x 128 steps freshly simulated at fixed seed. Dashed conditional mean is expectation; first 8 paths are illustrative, not enough alone for price calibration inference.
 
 ## 1. Rates kaise move hote hain?
 Seed and parameters explicit hain. Vasicek/Hull–White can be negative; CIR remains nonnegative.
@@ -222,7 +222,7 @@ hull_white 100 paths x 128 steps; elapsed simulation seconds: 0.021503
 
 ![P1 / cell4 / original saved PNG](assets/10_Phase1_Short_Rate_Models_cell04_output05.png)
 
-> Interpretation / interview mein bolne layak: 100 paths x128 steps freshly simulated at fixed seed. Dashed conditional mean is expectation; first8paths are illustrative, not enough alone for price calibration inference.
+> Interpretation / interview mein bolne layak: 100 paths x 128 steps freshly simulated at fixed seed. Dashed conditional mean is expectation; first 8 paths are illustrative, not enough alone for price calibration inference.
 
 ### Cell 6: 2. Model bond prices aur yield curves
 
@@ -270,7 +270,7 @@ Hull–White initial-curve max absolute discount error: 1.1102230246251565e-16
 
 ### Cell 8: 3. Monte Carlo price exact formula ke kitna paas hai?
 
-Cell ka kaam / result ka meaning: MC-minus-analytic errors with1.96SE visualize nominal 95% uncertainty. Individual misses possible; CIR discretisation bias not included in pure sampling SE.
+Cell ka kaam / result ka meaning: MC-minus-analytic errors with 1.96SE visualize nominal 95% uncertainty. Individual misses possible; CIR discretisation bias not included in pure sampling SE.
 
 ## 3. Monte Carlo price exact formula ke kitna paas hai?
 Error bars show 95% sampling intervals for exact Gaussian-integral estimators.
@@ -319,7 +319,7 @@ Every interval need not contain the truth. Fixed seeds are retained; none is rer
 5  hull_white    71  0.831255  0.831104        0.000187        True
 ```
 
-> Interpretation / interview mein bolne layak: MC-minus-analytic errors with1.96SE visualize nominal 95% uncertainty. Individual misses possible; CIR discretisation bias not included in pure sampling SE.
+> Interpretation / interview mein bolne layak: MC-minus-analytic errors with 1.96SE visualize nominal 95% uncertainty. Individual misses possible; CIR discretisation bias not included in pure sampling SE.
 
 ### Cell 10: 4. Calibration: optimizer success se aage
 
@@ -448,7 +448,7 @@ when studying integration bias. The finest grid itself is not asserted to be exa
 
 ### Cell 14: 6. Parameter recovery: noise aur uncertainty
 
-Cell ka kaam / result ka meaning: Recovery estimate/truth near1 is desirable; intervals show finite-sample uncertainty. Near-boundary or weak identification makes naive estimates unreliable; repeated quote control must warn.
+Cell ka kaam / result ka meaning: Recovery estimate/truth near 1 is desirable; intervals show finite-sample uncertainty. Near-boundary or weak identification makes naive estimates unreliable; repeated quote control must warn.
 
 ## 6. Parameter recovery: noise aur uncertainty
 Three fixed synthetic seeds per model provide a diagnostic, not a coverage certification.
@@ -501,7 +501,7 @@ Axis prefixes `vas` and `cir` identify the models; the number is the recorded se
 Repeated-one-quote identification control: True
 ```
 
-> Interpretation / interview mein bolne layak: Recovery estimate/truth near1 is desirable; intervals show finite-sample uncertainty. Near-boundary or weak identification makes naive estimates unreliable; repeated quote control must warn.
+> Interpretation / interview mein bolne layak: Recovery estimate/truth near 1 is desirable; intervals show finite-sample uncertainty. Near-boundary or weak identification makes naive estimates unreliable; repeated quote control must warn.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -651,7 +651,7 @@ Source: [src/fi_platform/short_rates/vasicek.py#L8](https://github.com/abhisheks
 
 ### CIR
 
-> Algorithm ko samjho: Model disallows negative initial state; exact noncentral chi-square transition handles nonattainable/attainable zero boundary. Zero degrees-of-freedom uses Poisson/gamma atom atzero. Affine bond uses stable logA,B; simulation discount integral trapezoid remains biased at finite grid.
+> Algorithm ko samjho: Model disallows negative initial state; exact noncentral chi-square transition handles nonattainable/attainable zero boundary. Zero degrees-of-freedom uses Poisson/gamma atom at zero. Affine bond uses stable logA,B; simulation discount integral trapezoid remains biased at finite grid.
 
 Source: [src/fi_platform/short_rates/cir.py#L7](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/short_rates/cir.py#L7). Exact source lines 7-75.
 
@@ -853,7 +853,7 @@ Source: [src/fi_platform/short_rates/cir.py#L7](https://github.com/abhishekstats
 
 ### HullWhite
 
-> Algorithm ko samjho: Short rate =OU state+deterministic shift fitted to initial curve. Shift integral from log discount ratio and variance correction; exact jointly Gaussian factor integral plus deterministic integral prices bonds/options. Only supported smooth curve andQ measure accepted.
+> Algorithm ko samjho: Short rate =OU state+deterministic shift fitted to initial curve. Shift integral from log discount ratio and variance correction; exact jointly Gaussian factor integral plus deterministic integral prices bonds/options. Only supported smooth curve and Q measure accepted.
 
 Source: [src/fi_platform/short_rates/hull_white.py#L9](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/short_rates/hull_white.py#L9). Exact source lines 9-68.
 
@@ -1078,7 +1078,7 @@ Source: [src/fi_platform/short_rates/contracts.py#L58](https://github.com/abhish
 
 ### estimate
 
-> Algorithm ko samjho: HistoricalP likelihood uses modeltransition density, valid observedstates and bounded parameterisation. Optimisation convergence, residual moments and local uncertainty recorded; historical theta/sigma not silently reused asQ calibration.
+> Algorithm ko samjho: Historical P likelihood uses model transition density, valid observed states and bounded parameterisation. Optimisation convergence, residual moments and local uncertainty recorded; historical theta/sigma not silently reused as Q calibration.
 
 Source: [src/fi_platform/short_rates/estimation.py#L7](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/short_rates/estimation.py#L7). Exact source lines 7-67.
 
@@ -1270,7 +1270,7 @@ Source: [src/fi_platform/short_rates/estimation.py#L7](https://github.com/abhish
 
 ### calibrate
 
-> Algorithm ko samjho: SyntheticQ instrument price targets matched by bounded multistart leastsquares. Best residual, acceptable fits, Jacobian condition and bounds retained. Repeated/insufficient quotes can fit well but not identify parameters.
+> Algorithm ko samjho: Synthetic Q instrument price targets matched by bounded multistart least squares. Best residual, acceptable fits, Jacobian condition and bounds retained. Repeated/insufficient quotes can fit well but not identify parameters.
 
 Source: [src/fi_platform/short_rates/calibration.py#L9](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/short_rates/calibration.py#L9). Exact source lines 9-48.
 
@@ -1435,7 +1435,7 @@ Pehle khud solve karo. Checkpoint: Theta; variance approaches sigma^2/(2*kappa) 
 
 ### Exercise 2: BondT=0 sanity?
 
-Pehle khud solve karo. Checkpoint: Price1 per unit at same date; future discount factor positivity required.
+Pehle khud solve karo. Checkpoint: Price 1 per unit at same date; future discount factor positivity required.
 
 ### Exercise 3: CIR steps double while same randomness?
 

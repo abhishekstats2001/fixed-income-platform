@@ -48,7 +48,7 @@ Hash-linked ledger edits detect karta hai under recorded trusted hashes; adminis
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Notebook thresholds default jump25bp and z4.0; policy sensitivity15/25/40bp compares daily-move flags only, all-rule accuracy nahi.
+Notebook thresholds default jump 25bp and z4.0; policy sensitivity15/25/40bp compares daily-move flags only, all-rule accuracy nahi.
 
 Synthetic demonstration import -> start_review -> comment -> resolve -> reopen -> resolve produces6 events including initial event. Reimport inserted0 proves idempotent case import.
 
@@ -137,7 +137,7 @@ Is cell ka saved visible output nahi; imports/controls/variables later cells ko 
 
 ### Cell 4: Editable controls
 
-Cell ka kaam / result ka meaning: SELECTED_TENOR120 means10Y, not120years. Absolute jump25bp and z4 are policy heuristics, not universal legal data limits.
+Cell ka kaam / result ka meaning: SELECTED_TENOR120 means 10Y, not 120 years. Absolute jump 25bp and z4 are policy heuristics, not universal legal data limits.
 
 ## Editable controls
 Rates are decimal annual yields; changes are basis points. 25 bp is 0.25 percentage
@@ -171,7 +171,7 @@ apply to prior contiguous valid changes; missing/conflicting data restarts them.
 
 Is cell ka saved visible output nahi; imports/controls/variables later cells ko state supply karte hain. No output does not mean no execution.
 
-> Interpretation / interview mein bolne layak: SELECTED_TENOR120 means10Y, not120years. Absolute jump25bp and z4 are policy heuristics, not universal legal data limits.
+> Interpretation / interview mein bolne layak: SELECTED_TENOR120 means 10Y, not 120 years. Absolute jump 25bp and z4 are policy heuristics, not universal legal data limits.
 
 ### Cell 5
 
@@ -479,7 +479,7 @@ these tests is not a measured precision/recall result on real error labels.
 
 ### Cell 15
 
-Cell ka kaam / result ka meaning: All review mutations use disposable sqlite:// and a synthetic case. Six events preserve resolve/reopen history; idempotent reimport addszero duplicates.
+Cell ka kaam / result ka meaning: All review mutations use disposable sqlite:// and a synthetic case. Six events preserve resolve/reopen history; idempotent reimport adds zero duplicates.
 
 ```python
 001 | engine = make_engine('sqlite://')  # disposable in-memory demonstration only
@@ -559,7 +559,7 @@ Cell ka kaam / result ka meaning: All review mutations use disposable sqlite:// 
 
 ![M9 / cell15 / original saved PNG](assets/08_M9_Exception_Monitoring_Walkthrough_cell15_output01.png)
 
-> Interpretation / interview mein bolne layak: All review mutations use disposable sqlite:// and a synthetic case. Six events preserve resolve/reopen history; idempotent reimport addszero duplicates.
+> Interpretation / interview mein bolne layak: All review mutations use disposable sqlite:// and a synthetic case. Six events preserve resolve/reopen history; idempotent reimport adds zero duplicates.
 
 ### Cell 17: Threshold sensitivity
 
@@ -626,7 +626,7 @@ preserved; repeated imports of the same batch do not reset investigations.
 
 ### Cell 18
 
-Cell ka kaam / result ka meaning: Final assertions verify unchanged hashes, synthetic detections, public cases stillopen and valid ledger history. No real unresolved public case was silently closed.
+Cell ka kaam / result ka meaning: Final assertions verify unchanged hashes, synthetic detections, public cases still open and valid ledger history. No real unresolved public case was silently closed.
 
 ```python
 001 | assert before == {p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in INPUTS}
@@ -666,7 +666,7 @@ Persistent study ledger: artifacts/m9_exceptions/study/investigations.db
 Investigation CLI instructions: docs/m9_exception_monitoring.md
 ```
 
-> Interpretation / interview mein bolne layak: Final assertions verify unchanged hashes, synthetic detections, public cases stillopen and valid ledger history. No real unresolved public case was silently closed.
+> Interpretation / interview mein bolne layak: Final assertions verify unchanged hashes, synthetic detections, public cases still open and valid ledger history. No real unresolved public case was silently closed.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -800,7 +800,7 @@ Source: [src/fi_platform/exceptions/ledger.py#L93](https://github.com/abhishekst
 
 ### detect
 
-> Algorithm ko samjho: Expected calendar and unique quote map align observations; compute contiguous changes and lagged standards. Absolutejump,robust z,stale episode,missing/date/slope rules create deterministic evidence cases. One observation can have overlapping flags; unresolved real cases remain candidates.
+> Algorithm ko samjho: Expected calendar and unique quote map align observations; compute contiguous changes and lagged standards. Absolute jump,robust z,stale episode,missing/date/slope rules create deterministic evidence cases. One observation can have overlapping flags; unresolved real cases remain candidates.
 
 Source: [src/fi_platform/exceptions/detector.py#L63](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/exceptions/detector.py#L63). Exact source lines 63-156.
 
@@ -1121,7 +1121,7 @@ Is guide ke assumptions, vintage, validation scope aur unsupported boundaries st
 
 ## 8. Khud implement karo: exercises aur answer checkpoints
 
-### Exercise 1: Threshold25 se40bp badhao.
+### Exercise 1: Threshold25 se 40bp badhao.
 
 Pehle khud solve karo. Checkpoint: Daily absolute-jump flags should not increase for unchanged inputs; other rule categories may remain unchanged.
 

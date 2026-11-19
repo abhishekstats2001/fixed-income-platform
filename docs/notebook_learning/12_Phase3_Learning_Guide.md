@@ -10,7 +10,7 @@ Notebook: [12_Phase3_Portfolio_Risk.ipynb](https://github.com/abhishekstats2001/
 
 ## 1. Is milestone/phase mein kya banaya aur kyun
 
-Phase3 existing bond/swap risk ko option-containing portfolio tak extend karta hai. Q-pricing gives each shocked market-state value, while P-factor history/simulation supplies scenario probabilities. Yeh distinction Q dynamics ko historical risk frequency samajhne se rokta hai.
+Phase 3 existing bond/swap risk ko option-containing portfolio tak extend karta hai. Q-pricing gives each shocked market-state value, while P-factor history/simulation supplies scenario probabilities. Yeh distinction Q dynamics ko historical risk frequency samajhne se rokta hai.
 
 Notebook saved studies dikhata hai plus editable +25bp rates/+5vol-point preview freshly reprice karta hai. Some scenarios synthetic, sparse six-date replay aur CIR restrictions explicitly present hain. Full risk deployment certification claim nahi.
 
@@ -48,11 +48,11 @@ Residual acceptance, optimizer starts, bounds and Jacobian identification separa
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Saved Phase3 has60 numerical checks and six-position synthetic portfolio including caplet, short floorlet and payer swaption.
+Saved Phase 3 has 60 numerical checks and six-position synthetic portfolio including caplet, short floorlet and payer swaption.
 
-+25bp scenario exact P&L1544.264021, linear1490.816597, quadratic1548.035608. Combined stress quadratic error96.712110 shows second order still imperfect.
++25bp scenario exact P&L1544.264021, linear1490.816597, quadratic1548.035608. Combined stress quadratic error 96.712110 shows second order still imperfect.
 
-Historical95% VaR503.420439/ES614.071888; MC95%464.551313/570.925533. Both scenario law and pricing approximation explain differences; no method universally true.
+Historical95% VaR 503.420439/ES614.071888; MC 95%464.551313/570.925533. Both scenario law and pricing approximation explain differences; no method universally true.
 
 Six forecast dates too few for strong backtest conclusions. CIR state-risk example covers cash instruments; CIR option-portfolio VaR remains unsupported.
 
@@ -64,7 +64,7 @@ PDF mein long code/table lines wrap ho sakti hain; indented > is a visual contin
 
 ### Cell 2: Phase 3: portfolio revaluation, risk and validation
 
-Cell ka kaam / result ka meaning: Archived60 checks support bounded synthetic research. Scenario measureP, valuationQ and restricted disposition explicitly shown.
+Cell ka kaam / result ka meaning: Archived 60 checks support bounded synthetic research. Scenario measure P, valuation Q and restricted disposition explicitly shown.
 
 # Phase 3: portfolio revaluation, risk and validation
 
@@ -145,11 +145,11 @@ curve/volatility scenario. Saved benchmark evidence remains unchanged.
 0  research_only_with_restrictions
 ```
 
-> Interpretation / interview mein bolne layak: Archived60 checks support bounded synthetic research. Scenario measureP, valuationQ and restricted disposition explicitly shown.
+> Interpretation / interview mein bolne layak: Archived 60 checks support bounded synthetic research. Scenario measure P, valuation Q and restricted disposition explicitly shown.
 
 ### Cell 3
 
-Cell ka kaam / result ka meaning: Ratebp andvol points are differentunits. Controls affect fresh preview, not saved stress/backtest tables.
+Cell ka kaam / result ka meaning: Rate bp and vol points are different units. Controls affect fresh preview, not saved stress/backtest tables.
 
 ```python
 001 | CURVE_SHOCK_BPS = 25.0
@@ -166,11 +166,11 @@ Cell ka kaam / result ka meaning: Ratebp andvol points are differentunits. Contr
 
 Is cell ka saved visible output nahi; imports/controls/variables later cells ko state supply karte hain. No output does not mean no execution.
 
-> Interpretation / interview mein bolne layak: Ratebp andvol points are differentunits. Controls affect fresh preview, not saved stress/backtest tables.
+> Interpretation / interview mein bolne layak: Rate bp and vol points are different units. Controls affect fresh preview, not saved stress/backtest tables.
 
 ### Cell 5: Signed portfolio and units
 
-Cell ka kaam / result ka meaning: Basevalues signed: shortzero andshortfloorlet negative. Position value signs are ownership, not losses.
+Cell ka kaam / result ka meaning: Base values signed: short zero and short floorlet negative. Position value signs are ownership, not losses.
 
 ## Signed portfolio and units
 
@@ -221,11 +221,11 @@ contains a bond, swap, short zero, caplet, short floorlet and payer swaption.
 
 ![P3 / cell5 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell05_output01.png)
 
-> Interpretation / interview mein bolne layak: Basevalues signed: shortzero andshortfloorlet negative. Position value signs are ownership, not losses.
+> Interpretation / interview mein bolne layak: Base values signed: short zero and short floorlet negative. Position value signs are ownership, not losses.
 
 ### Cell 6
 
-Cell ka kaam / result ka meaning: Key DV01 andquoted vol vega require separate axesunits. A vol point=.01; a rate bp=.0001.
+Cell ka kaam / result ka meaning: Key DV01 and quoted vol vega require separate axes units. A vol point=.01; a rate bp=.0001.
 
 ```python
 001 | risk = report['curve_risk']
@@ -260,11 +260,11 @@ Cell ka kaam / result ka meaning: Key DV01 andquoted vol vega require separate a
 
 ![P3 / cell6 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell06_output00.png)
 
-> Interpretation / interview mein bolne layak: Key DV01 andquoted vol vega require separate axesunits. A vol point=.01; a rate bp=.0001.
+> Interpretation / interview mein bolne layak: Key DV01 and quoted vol vega require separate axes units. A vol point=.01; a rate bp=.0001.
 
 ### Cell 8: Full repricing and approximations
 
-Cell ka kaam / result ka meaning: Exact/linear/quadratic comparisons expose optionnonlinearity. Quadratic helps many smallscenarios yet combinedstress still~96.71 error.
+Cell ka kaam / result ka meaning: Exact/linear/quadratic comparisons expose option nonlinearity. Quadratic helps many small scenarios yet combined stress still~96.71 error.
 
 ## Full repricing and approximations
 
@@ -319,11 +319,11 @@ linear/quadratic approximations can break down for large shocks or payoff kinks.
 
 ![P3 / cell8 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell08_output01.png)
 
-> Interpretation / interview mein bolne layak: Exact/linear/quadratic comparisons expose optionnonlinearity. Quadratic helps many smallscenarios yet combinedstress still~96.71 error.
+> Interpretation / interview mein bolne layak: Exact/linear/quadratic comparisons expose option nonlinearity. Quadratic helps many small scenarios yet combined stress still~96.71 error.
 
 ### Cell 9
 
-Cell ka kaam / result ka meaning: Fresh preview creates factor vector rates*.0001 plusvol*.01 and fully revalues eachposition. It does not rewrite archivedbaseline.
+Cell ka kaam / result ka meaning: Fresh preview creates factor vector rates*.0001 plus vol*.01 and fully revalues each position. It does not rewrite archived baseline.
 
 ```python
 001 | today, discount, projection, cash, options, models = example_market(report['config'])
@@ -380,11 +380,11 @@ Cell ka kaam / result ka meaning: Fresh preview creates factor vector rates*.000
 
 ![P3 / cell9 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell09_output01.png)
 
-> Interpretation / interview mein bolne layak: Fresh preview creates factor vector rates*.0001 plusvol*.01 and fully revalues eachposition. It does not rewrite archivedbaseline.
+> Interpretation / interview mein bolne layak: Fresh preview creates factor vector rates*.0001 plus vol*.01 and fully revalues each position. It does not rewrite archived baseline.
 
 ### Cell 11: Physical scenarios, Q valuation and tail risk
 
-Cell ka kaam / result ka meaning: Compare methodwithin same confidence. Synthetic historical95%VaR503.42 versusMC464.55 reflects scenario/approximationdifferences, not certified truevalue.
+Cell ka kaam / result ka meaning: Compare method within same confidence. Synthetic historical95%VaR 503.42 versusMC464.55 reflects scenario/approximation differences, not certified true value.
 
 ## Physical scenarios, Q valuation and tail risk
 
@@ -439,11 +439,11 @@ tail weights, and can differ from standalone risk. Sparse tails remain flagged.
 
 ![P3 / cell11 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell11_output01.png)
 
-> Interpretation / interview mein bolne layak: Compare methodwithin same confidence. Synthetic historical95%VaR503.42 versusMC464.55 reflects scenario/approximationdifferences, not certified truevalue.
+> Interpretation / interview mein bolne layak: Compare method within same confidence. Synthetic historical95%VaR 503.42 versusMC464.55 reflects scenario/approximation differences, not certified true value.
 
 ### Cell 12
 
-Cell ka kaam / result ka meaning: Position losses sum per scenario before tail calculation. Histogram density not probability at onepoint; sparsehistoricaltail remains limitation.
+Cell ka kaam / result ka meaning: Position losses sum per scenario before tail calculation. Histogram density not probability at one point; sparse historical tail remains limitation.
 
 ```python
 001 | historical = pd.read_csv(OUT / 'study/historical_losses.csv').sum(axis=1)
@@ -475,11 +475,11 @@ Cell ka kaam / result ka meaning: Position losses sum per scenario before tail c
 
 ![P3 / cell12 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell12_output00.png)
 
-> Interpretation / interview mein bolne layak: Position losses sum per scenario before tail calculation. Histogram density not probability at onepoint; sparsehistoricaltail remains limitation.
+> Interpretation / interview mein bolne layak: Position losses sum per scenario before tail calculation. Histogram density not probability at one point; sparse historical tail remains limitation.
 
 ### Cell 14: Strictly lagged factor replay
 
-Cell ka kaam / result ka meaning: Sixdates demonstrate training-before-evaluationmechanics. Two exceptions amongfew observations cannot establish calibrated long-run frequency.
+Cell ka kaam / result ka meaning: Six dates demonstrate training-before-evaluation mechanics. Two exceptions among few observations cannot establish calibrated long-run frequency.
 
 ## Strictly lagged factor replay
 
@@ -545,11 +545,11 @@ certification; stride-separated observations do not form adjacent exception pair
 
 ![P3 / cell14 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell14_output01.png)
 
-> Interpretation / interview mein bolne layak: Sixdates demonstrate training-before-evaluationmechanics. Two exceptions amongfew observations cannot establish calibrated long-run frequency.
+> Interpretation / interview mein bolne layak: Six dates demonstrate training-before-evaluation mechanics. Two exceptions among few observations cannot establish calibrated long-run frequency.
 
 ### Cell 16: Curve risk is not short-rate-state risk
 
-Cell ka kaam / result ka meaning: HW curve refit versusstate-onlyshock changes differentmodel inputs. Same25bp label does not mean sameeconomic scenario.
+Cell ka kaam / result ka meaning: HW curve refit versus state-only shock changes different model inputs. Same 25bp label does not mean same economic scenario.
 
 ## Curve risk is not short-rate-state risk
 
@@ -597,11 +597,11 @@ respectively. Natural cubic curve-node risk also differs from linear-hat risk.
 2  hull_white  -19.935250          6
 ```
 
-> Interpretation / interview mein bolne layak: HW curve refit versusstate-onlyshock changes differentmodel inputs. Same25bp label does not mean sameeconomic scenario.
+> Interpretation / interview mein bolne layak: HW curve refit versus state-only shock changes different model inputs. Same 25bp label does not mean same economic scenario.
 
 ### Cell 17
 
-Cell ka kaam / result ka meaning: Central bump ladder versusquadrature/five-point reference checks numerical derivatives. Logscale displayfloor1e-14 avoids log0; it does not change underlying error.
+Cell ka kaam / result ka meaning: Central bump ladder versus quadrature/five-point reference checks numerical derivatives. Log scale display floor1e-14 avoids log 0; it does not change underlying error.
 
 ```python
 001 | convergence = pd.read_csv(OUT / 'greek_convergence.csv')
@@ -633,11 +633,11 @@ Cell ka kaam / result ka meaning: Central bump ladder versusquadrature/five-poin
 
 ![P3 / cell17 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell17_output00.png)
 
-> Interpretation / interview mein bolne layak: Central bump ladder versusquadrature/five-point reference checks numerical derivatives. Logscale displayfloor1e-14 avoids log0; it does not change underlying error.
+> Interpretation / interview mein bolne layak: Central bump ladder versus quadrature/five-point reference checks numerical derivatives. Log scale display floor1e-14 avoids log 0; it does not change underlying error.
 
 ### Cell 19: CIR option uncertainty and calibration governance
 
-Cell ka kaam / result ka meaning: CIR finite bump sensitivities compare PDE refinement with MC estimate andSE. Parameterunits differ; sampler andgrid budget constraints remain.
+Cell ka kaam / result ka meaning: CIR finite bump sensitivities compare PDE refinement with MC estimate and SE. Parameter units differ; sampler and grid budget constraints remain.
 
 ## CIR option uncertainty and calibration governance
 
@@ -684,11 +684,11 @@ PDE grid errors. The following intervals are sampling-only.
 
 ![P3 / cell19 / original saved PNG](assets/12_Phase3_Portfolio_Risk_cell19_output00.png)
 
-> Interpretation / interview mein bolne layak: CIR finite bump sensitivities compare PDE refinement with MC estimate andSE. Parameterunits differ; sampler andgrid budget constraints remain.
+> Interpretation / interview mein bolne layak: CIR finite bump sensitivities compare PDE refinement with MC estimate and SE. Parameter units differ; sampler and grid budget constraints remain.
 
 ### Cell 20
 
-Cell ka kaam / result ka meaning: Residualfit, identification andmonitoring separate. Flaggedparameter change retained even while synthetic prices fit; numericalacceptance not live approval.
+Cell ka kaam / result ka meaning: Residual fit, identification and monitoring separate. Flagged parameter change retained even while synthetic prices fit; numerical acceptance not live approval.
 
 ```python
 001 | cal = report['validation']['calibration_diagnostics']
@@ -789,7 +789,7 @@ hull_white       False  Residual acceptance and local identification a...
 {'technical_checks': 'passed', 'research_disposition': 'research_only_with_restrictions', 'material_findings': 1, 'live_approved': False, 'organizational_independence': 'not_established', 'reason': 'Separate reference code provides technical challenge. The same project/developer supplies both roles; no external independent validator or human approval is claimed.'}
 ```
 
-> Interpretation / interview mein bolne layak: Residualfit, identification andmonitoring separate. Flaggedparameter change retained even while synthetic prices fit; numericalacceptance not live approval.
+> Interpretation / interview mein bolne layak: Residual fit, identification and monitoring separate. Flagged parameter change retained even while synthetic prices fit; numerical acceptance not live approval.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -797,7 +797,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### revaluation_risk
 
-> Algorithm ko samjho: Scenarioadapter supplies position values under rate/vol factors; finite bump gradient andfull Hessian assembled, signed positions aggregate. Factorunits recorded; exactshock P&L compared withTaylorapproximations.
+> Algorithm ko samjho: Scenario adapter supplies position values under rate/vol factors; finite bump gradient and full Hessian assembled, signed positions aggregate. Factor units recorded; exact shock P&L compared with Taylor approximations.
 
 Source: [src/fi_platform/risk/revaluation.py#L227](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/risk/revaluation.py#L227). Exact source lines 227-257.
 
@@ -899,7 +899,7 @@ Source: [src/fi_platform/risk/revaluation.py#L227](https://github.com/abhishekst
 
 ### forecast_revaluation
 
-> Algorithm ko samjho: Historicalfactor shocks or Gaussian draws go through full repricing; loss=-P&L. Parametric path instead uses localdelta. Sameconfidence/horizon required before comparison.
+> Algorithm ko samjho: Historical factor shocks or Gaussian draws go through full repricing; loss=-P&L. Parametric path instead uses local delta. Same confidence/horizon required before comparison.
 
 Source: [src/fi_platform/market_risk/revaluation.py#L33](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/market_risk/revaluation.py#L33). Exact source lines 33-47.
 
@@ -953,7 +953,7 @@ Source: [src/fi_platform/market_risk/revaluation.py#L33](https://github.com/abhi
 
 ### calibration_diagnostics
 
-> Algorithm ko samjho: Fitresidual summary and threshold acceptance separated from multistart parameter dispersion, Jacobian identification andboundary flags. accepted_research_fit label not production approval.
+> Algorithm ko samjho: Fit residual summary and threshold acceptance separated from multistart parameter dispersion, Jacobian identification and boundary flags. accepted_research_fit label not production approval.
 
 Source: [src/fi_platform/validation/derivatives_risk.py#L23](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/validation/derivatives_risk.py#L23). Exact source lines 23-39.
 
@@ -1013,7 +1013,7 @@ Source: [src/fi_platform/validation/derivatives_risk.py#L23](https://github.com/
 
 ### rolling_revaluation_backtest
 
-> Algorithm ko samjho: For forecast date only prior factor history enterscalibration; nextactual factor shock isoutcome. Frozen portfolio means no aging/carry. Sparseforecasts restrict statistical claims even when chronology assertion passes.
+> Algorithm ko samjho: For forecast date only prior factor history enters calibration; next actual factor shock is outcome. Frozen portfolio means no aging/carry. Sparse forecasts restrict statistical claims even when chronology assertion passes.
 
 Source: [src/fi_platform/market_risk/revaluation.py#L50](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/market_risk/revaluation.py#L50). Exact source lines 50-83.
 
@@ -1132,7 +1132,7 @@ Only if explicit transformation/real-world scenario justification. Here P factor
 
 Taylor local approximation; higher derivatives and payoff shape matter far from base.
 
-### 3. Same25bp gives different HW P&L?
+### 3. Same 25bp gives different HW P&L?
 
 State shock versus refitted initial curve shock are different model transformations.
 
@@ -1154,13 +1154,13 @@ Is guide ke assumptions, vintage, validation scope aur unsupported boundaries st
 
 ## 8. Khud implement karo: exercises aur answer checkpoints
 
-### Exercise 1: Rate25bp and vol5points decimal?
+### Exercise 1: Rate 25bp and vol 5points decimal?
 
 Pehle khud solve karo. Checkpoint: .0025 and.05, respectively.
 
 ### Exercise 2: Double scenario small shock?
 
-Pehle khud solve karo. Checkpoint: Linear term doubles; quadratic term4x. Full payoff higher-order response can differ.
+Pehle khud solve karo. Checkpoint: Linear term doubles; quadratic term 4x. Full payoff higher-order response can differ.
 
 ### Exercise 3: Portfolio sign reverse?
 

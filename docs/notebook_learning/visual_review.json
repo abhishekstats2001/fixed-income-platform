@@ -32,5 +32,10 @@
     ]
   },
   "findings": "Sampled source excerpts, line annotations, tables, headings and charts are visible and fit page bounds. Dense source listings benefit from PDF zoom. Automated layout and extraction checks cover all 403 pages.",
-  "automated_report": "verification.json"
+  "automated_report": "verification.json",
+  "final_editorial_recheck": {
+    "guide": "P4",
+    "page": 12,
+    "result": "Rendered final prose spacing and source/annotation layout inspected; readable, no clipping."
+  }
 }

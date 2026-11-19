@@ -10,7 +10,7 @@ Notebook: [15_Phase6_Interview_and_Evidence.ipynb](https://github.com/abhishekst
 
 ## 1. Is milestone/phase mein kya banaya aur kyun
 
-Phase6 whole upgrade ko traceable release mein consolidate karta hai. Capability registry source, named tests, learning chapters and archived benchmarks connect karti hai. Fail-closed gate requires actual executed evidence; README text ya existing code alone complete proof nahi.
+Phase 6 whole upgrade ko traceable release mein consolidate karta hai. Capability registry source, named tests, learning chapters and archived benchmarks connect karti hai. Fail-closed gate requires actual executed evidence; README text ya existing code alone complete proof nahi.
 
 Notebook independent teaching calculations derive karta hai and archived capability snapshot inspect karta hai. Archived dirty working-tree receipts historical development evidence hain; exact committed SHA ke clean hosted release receipts separate hain. Is documentation edition mein financial results rerun hone ka claim nahi.
 
@@ -28,7 +28,7 @@ Integrate conditional Gaussian mean and diffusion loading variance, then exp(-me
 
 ### Finite difference
 
-Central derivative uses P(r+h)-P(r-h) over2h. h ladder separates truncation and floating cancellation.
+Central derivative uses P(r+h)-P(r-h) over 2h. h ladder separates truncation and floating cancellation.
 
 ### Black expectation
 
@@ -36,7 +36,7 @@ Discounted lognormal payoff can be integrated numerically; parity and analytical
 
 ### CI versus gate
 
-Nominal95% interval is sampling uncertainty display. Declared5SE regression gate has different width/purpose; do not call5SE a95% interval.
+Nominal 95% interval is sampling uncertainty display. Declared 5SE regression gate has different width/purpose; do not call 5SE a 95% interval.
 
 ### Archive integrity
 
@@ -48,11 +48,11 @@ Implemented,tested,technical reference-validated,partial,unsupported and product
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Phase6 release baseline841 tests passed,17 new cases,zero failures/errors/skips; hosted coverage86.1581%. These are2026-11-17 financial release counts, not claimed new tests added for this PDF edition.
+Phase 6 release baseline 841 tests passed,17 new cases,zero failures/errors/skips; hosted coverage 86.1581%. These are2026-11-17 financial release counts, not claimed new tests added for this PDF edition.
 
-20 consolidated acceptance checks and12 interview-demo checks passed. Notebook8 code cells/4 plots; registry23 capability groups, not23 independent models.
+20 consolidated acceptance checks and 12 interview-demo checks passed. Notebook8 code cells/4 plots; registry23 capability groups, not 23 independent models.
 
-OU unit bond examples1y .968065,3y .899634,5y .832493,10y .683159. Black76 call10.960965,put8.092973; difference2.867992 matches discounted forward parity.
+OU unit bond examples1y .968065,3y .899634,5y .832493,10y .683159. Black76 call 10.960965,put 8.092973; difference2.867992 matches discounted forward parity.
 
 MC main budgets1000/5000/20000 have SE.557911/.245479/.122754 in saved demo. Reduced SE expected; no trading-profit inference.
 
@@ -64,7 +64,7 @@ PDF mein long code/table lines wrap ho sakti hain; indented > is a visual contin
 
 ### Cell 2: Phase 6: interview derivations and the evidence trail
 
-Cell ka kaam / result ka meaning: Source-backed snapshot equality and12 demo checks run. Snapshot archivalfamilyreceipts not substitutes for exact commit hostedCI.
+Cell ka kaam / result ka meaning: Source-backed snapshot equality and 12 demo checks run. Snapshot archival family receipts not substitutes for exact commit hosted CI.
 
 # Phase 6: interview derivations and the evidence trail
 
@@ -160,11 +160,11 @@ are not independent organizational approval or proof of personal mastery.
 11    0.000000e+00  0.000000e+00    True
 ```
 
-> Interpretation / interview mein bolne layak: Source-backed snapshot equality and12 demo checks run. Snapshot archivalfamilyreceipts not substitutes for exact commit hostedCI.
+> Interpretation / interview mein bolne layak: Source-backed snapshot equality and 12 demo checks run. Snapshot archival family receipts not substitutes for exact commit hosted CI.
 
 ### Cell 4: Derive an OU bond without calling its formula helper
 
-Cell ka kaam / result ka meaning: OU mean andvariance numericallyintegrated separately; exp(-mean+variance/2) compared with analyticalengine. Overlappingcurves show numerical agreement in this grid.
+Cell ka kaam / result ka meaning: OU mean and variance numerically integrated separately; exp(-mean+variance/2) compared with analytical engine. Overlapping curves show numerical agreement in this grid.
 
 ## Derive an OU bond without calling its formula helper
 
@@ -221,11 +221,11 @@ Historical P estimation and Q pricing are different assumptions.
 
 ![P6 / cell4 / original saved PNG](assets/15_Phase6_Interview_and_Evidence_cell04_output00.png)
 
-> Interpretation / interview mein bolne layak: OU mean andvariance numericallyintegrated separately; exp(-mean+variance/2) compared with analyticalengine. Overlappingcurves show numerical agreement in this grid.
+> Interpretation / interview mein bolne layak: OU mean and variance numerically integrated separately; exp(-mean+variance/2) compared with analytical engine. Overlapping curves show numerical agreement in this grid.
 
 ### Cell 6: Check a derivative, and distinguish numerical errors
 
-Cell ka kaam / result ka meaning: Derivativeerror decreases thenroundofflimits. Verysmall h not automatically mosttrustworthy; central andanalytic formulas independentroutes.
+Cell ka kaam / result ka meaning: Derivative error decreases then roundoff limits. Very small h not automatically most trustworthy; central and analytic formulas independent routes.
 
 ## Check a derivative, and distinguish numerical errors
 
@@ -273,11 +273,11 @@ curve-refit risk is a different object.
 5  1.000000e-07    1.206013e-11
 ```
 
-> Interpretation / interview mein bolne layak: Derivativeerror decreases thenroundofflimits. Verysmall h not automatically mosttrustworthy; central andanalytic formulas independentroutes.
+> Interpretation / interview mein bolne layak: Derivative error decreases then roundoff limits. Very small h not automatically most trustworthy; central and analytic formulas independent routes.
 
 ### Cell 8: Price an option and report sampling uncertainty honestly
 
-Cell ka kaam / result ka meaning: Black76 parity andMC intervals example separatefromBS canonical pricing. Nominal95% intervals and5SE acceptance criterion explicitlydifferent.
+Cell ka kaam / result ka meaning: Black76 parity and MC intervals example separate from BS canonical pricing. Nominal 95% intervals and 5SE acceptance criterion explicitly different.
 
 ## Price an option and report sampling uncertainty honestly
 
@@ -321,11 +321,11 @@ dtype: float64
 
 ![P6 / cell8 / original saved PNG](assets/15_Phase6_Interview_and_Evidence_cell08_output02.png)
 
-> Interpretation / interview mein bolne layak: Black76 parity andMC intervals example separatefromBS canonical pricing. Nominal95% intervals and5SE acceptance criterion explicitlydifferent.
+> Interpretation / interview mein bolne layak: Black76 parity and MC intervals example separate from BS canonical pricing. Nominal 95% intervals and 5SE acceptance criterion explicitly different.
 
 ### Cell 10: Defend a negative forecasting result
 
-Cell ka kaam / result ka meaning: Toypromotion andactual Phase5 selection agree onbaselines, but toy losses are not actual historical lossestimates. test_previously_inspected remainsTrue.
+Cell ka kaam / result ka meaning: Toy promotion and actual Phase 5 selection agree on baselines, but toy losses are not actual historical loss estimates. test_previously_inspected remains True.
 
 ## Defend a negative forecasting result
 
@@ -374,11 +374,11 @@ Treasury observations. Do not confuse the toy losses below with actual results.
 Previously inspected history: retrospective evaluation, not a new untouched holdout.
 ```
 
-> Interpretation / interview mein bolne layak: Toypromotion andactual Phase5 selection agree onbaselines, but toy losses are not actual historical lossestimates. test_previously_inspected remainsTrue.
+> Interpretation / interview mein bolne layak: Toy promotion and actual Phase 5 selection agree on baselines, but toy losses are not actual historical loss estimates. test_previously_inspected remains True.
 
 ### Cell 12: Reproduce the overlap-purge learning exercise
 
-Cell ka kaam / result ka meaning: Five-daytoy label purge removesfour overlappingrows. Train142/calibration30/evaluation40; synthetic daily calendar differs fromTreasury publishing calendar.
+Cell ka kaam / result ka meaning: Five-day toy label purge removes four overlapping rows. Train 142/calibration 30/evaluation 40; synthetic daily calendar differs from Treasury publishing calendar.
 
 ## Reproduce the overlap-purge learning exercise
 
@@ -430,11 +430,11 @@ purged_before_evaluation      4
 dtype: int64
 ```
 
-> Interpretation / interview mein bolne layak: Five-daytoy label purge removesfour overlappingrows. Train142/calibration30/evaluation40; synthetic daily calendar differs fromTreasury publishing calendar.
+> Interpretation / interview mein bolne layak: Five-day toy label purge removes four overlapping rows. Train 142/calibration 30/evaluation 40; synthetic daily calendar differs from Treasury publishing calendar.
 
 ### Cell 14: Follow each claim to evidence
 
-Cell ka kaam / result ka meaning: 23 capability groups count requirementcategories; barheight neither model count norcompletion percentage. production/organizationalapproval flagsFalse.
+Cell ka kaam / result ka meaning: 23 capability groups count requirement categories; bar height neither model count nor completion percentage. production/organizational approval flags False.
 
 ## Follow each claim to evidence
 
@@ -543,11 +543,11 @@ technical numerical evidence. Production and organizational-approval flags remai
 
 ![P6 / cell14 / original saved PNG](assets/15_Phase6_Interview_and_Evidence_cell14_output01.png)
 
-> Interpretation / interview mein bolne layak: 23 capability groups count requirementcategories; barheight neither model count norcompletion percentage. production/organizationalapproval flagsFalse.
+> Interpretation / interview mein bolne layak: 23 capability groups count requirement categories; bar height neither model count nor completion percentage. production/organizational approval flags False.
 
 ### Cell 16: What to show, and what not to claim
 
-Cell ka kaam / result ka meaning: Old local receipts show dirtyTrue at development time; final clean SHA CI receipts separatelyrelease-linked.717 files preserved and12 chapter elements are structural checks, not personal mastery certification.
+Cell ka kaam / result ka meaning: Old local receipts show dirty True at development time; final clean SHA CI receipts separately release-linked.717 files preserved and 12 chapter elements are structural checks, not personal mastery certification.
 
 ## What to show, and what not to claim
 
@@ -632,7 +632,7 @@ Interview route: docs/upgrade_interview_walkthrough.md
 Remaining restrictions: docs/upgrade_limitations.md
 ```
 
-> Interpretation / interview mein bolne layak: Old local receipts show dirtyTrue at development time; final clean SHA CI receipts separatelyrelease-linked.717 files preserved and12 chapter elements are structural checks, not personal mastery certification.
+> Interpretation / interview mein bolne layak: Old local receipts show dirty True at development time; final clean SHA CI receipts separately release-linked.717 files preserved and 12 chapter elements are structural checks, not personal mastery certification.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -640,7 +640,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### check_receipt
 
-> Algorithm ko samjho: Check status,count,boolean pass flags,revision andclean working tree whenrequired. Empty orstale successful-looking receipts rejected. This checks evidence contract, not recomputing finance inside receipt.
+> Algorithm ko samjho: Check status,count,boolean pass flags,revision and clean working tree when required. Empty or stale successful-looking receipts rejected. This checks evidence contract, not recomputing finance inside receipt.
 
 Source: [src/fi_platform/validation/upgrade_acceptance.py#L52](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/validation/upgrade_acceptance.py#L52). Exact source lines 52-60.
 
@@ -676,7 +676,7 @@ Source: [src/fi_platform/validation/upgrade_acceptance.py#L52](https://github.co
 
 ### verify_archives
 
-> Algorithm ko samjho: Read717-file baseline mapping, resolvecontained paths, compare raw bytes SHA. Failure identifies changed/missing historical file; no normalization silently repairs archive.
+> Algorithm ko samjho: Read 717-file baseline mapping, resolve contained paths, compare raw bytes SHA. Failure identifies changed/missing historical file; no normalization silently repairs archive.
 
 Source: [src/fi_platform/validation/upgrade_acceptance.py#L84](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/validation/upgrade_acceptance.py#L84). Exact source lines 84-89.
 
@@ -703,7 +703,7 @@ Source: [src/fi_platform/validation/upgrade_acceptance.py#L84](https://github.co
 
 ### run_demo
 
-> Algorithm ko samjho: IndependentOU Gaussian integral andBlack payoffquadrature/parity,finite-difference derivative,seededMC convergence andtoy baseline promotion run. Twelvechecks numerical teaching evidence; no claimof borrower/tradingoutcome orhuman mastery.
+> Algorithm ko samjho: Independent OU Gaussian integral and Black payoff quadrature/parity,finite-difference derivative,seeded MC convergence and toy baseline promotion run. Twelve checks numerical teaching evidence; no claim of borrower/trading outcome or human mastery.
 
 Source: [scripts/interview_demo.py#L11](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/scripts/interview_demo.py#L11). Exact source lines 11-54.
 
@@ -880,7 +880,7 @@ Pehle khud solve karo. Checkpoint: Gaussian integral mean/variance compute; norm
 
 ### Exercise 2: Claim->source->test->receipt one example trace karo.
 
-Pehle khud solve karo. Checkpoint: A1.1 Vasicek -> short_rates/vasicek.py -> named short-rate test -> Phase1 receipt; current release CI separately check.
+Pehle khud solve karo. Checkpoint: A1.1 Vasicek -> short_rates/vasicek.py -> named short-rate test -> Phase 1 receipt; current release CI separately check.
 
 ### Exercise 3: 10minute demo plan?
 

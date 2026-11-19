@@ -57,7 +57,7 @@ Low in-sample error akela model selection nahi hai. Forward shape, held-out 5Y q
 '2025-12-31 saved fit: NS RMSE 3.772299 bp; NSS 2.823810 bp. LINEAR/CUBIC node RMSE approximately 1.59e-12 bp construction ki wajah se hai, universal superiority nahi.',
 'Same date held-out 5Y errors: linear/cubic +1.5 bp, NS -2.449298 bp, NSS -1.136295 bp. Saved selected research method NS tha; NSS weak parameter identification ke liye review-required tha.',
 'A hypothetical $100 payment in 10 years ka LINEAR PV 65.691015 tha; +25 bp input-par shock/refit ke baad 64.075758, loss 1.615257. Yeh coupon Treasury ka market quote nahi.',
-'65-date saved study mein several models/dates review-required rahe. Closure review ne four problematic dates ka rejection retain kiya. Treasury benchmark clean price 99.781736 per100 aur accrued 0.092720 per1000 matching quote conventions par reconcile hote hain.'],
+'65-date saved study mein several models/dates review-required rahe. Closure review ne four problematic dates ka rejection retain kiya. Treasury benchmark clean price 99.781736 per 100 aur accrued 0.092720 per 1000 matching quote conventions par reconcile hote hain.'],
 [
 ('Zero RMSE wale model ko choose kyun nahi kiya?', 'Node interpolation by construction fit karti hai; held-out prediction, forward roughness aur stability alag quality criteria hain.'),
 ('Forward rate forecast hai?', 'Curve-implied discount-ratio rate hai. Risk premia aur future state uncertainty ki wajah se realised future rate ka guaranteed forecast nahi.'),
@@ -67,7 +67,7 @@ Low in-sample error akela model selection nahi hai. Forward shape, held-out 5Y q
 [
 ('D(2)=exp(-0.04*2) compute karo.', '0.92311635; 100-unit zero payoff ka PV 92.311635, continuous compounding assumption.'),
 ('SHOCK_BPS=-25 karo.', 'Ordinary positive cash flows ka PV usually increase hoga; par-refit response maturity-wise identical zero shift zaroori nahi.'),
-('5Y held-out procedure notebook dekhe bina likho.', 'Mask 5Y; comparison on remaining quotes; model par_yield(5); subtract observed omitted quote; multiply difference by10000.')],
+('5Y held-out procedure notebook dekhe bina likho.', 'Mask 5Y; comparison on remaining quotes; model par_yield(5); subtract observed omitted quote; multiply difference by 10000.')],
 [('src/fi_platform/curves/calibration.py','bootstrap_par'),('src/fi_platform/curves/models.py','loadings'),('src/fi_platform/curves/policy.py','assess')],
 ['docs/m2_yield_curves.md','docs/m1_m2_closure_2026-11-15.md','artifacts/completion/curves/summary.json'],
 [4,6,14,16,18,20,22,24,26,28,30,32,34])
@@ -79,13 +79,13 @@ Notebook synthetic bond/swap example ko freshly calculate karta hai aur saved Tr
 'Instrument + schedule -> coupon/principal cash flows -> settlement entitlement -> curve or yield discounting -> dirty -> accrued subtraction -> clean -> inverse YTM; swaps use projection plus discount curves.',
 [
 ('Settlement discounting', 'PV at settlement = sum(CF_i*D(payment_i)/D(settlement)). Curve reference date ko settlement samajhne se systematic timing error aayega.'),
-('Clean/dirty', 'Dirty buyer ka full value hai. Clean=dirty-accrued. Cash settlement comparison mein quoted per100 aur face-scaled currency distinguish karo.'),
+('Clean/dirty', 'Dirty buyer ka full value hai. Clean=dirty-accrued. Cash settlement comparison mein quoted per 100 aur face-scaled currency distinguish karo.'),
 ('YTM inverse problem', 'YTM root solver woh single yield dhundhta hai jo supplied clean price reproduce kare. Day count, frequency aur compounding fix karke hi round trip meaningful hai.'),
 ('Stub periods', 'Irregular first/last coupon mein actual reference periods matter karte hain. Har coupon ko blindly face*coupon/2 rakhna wrong ho sakta hai.'),
 ('Swap legs', 'Payer NPV=PV(float)-PV(fixed), no principal exchange. Forward simple rate projection discount factors se; payment PV discount curve se.'),
 ('Fixings', 'Already-reset floating coupons explicit historical fixing maangte hain. Missing fixing ko current forward se replace karna hindsight introduce karega.')],
 [
-'Synthetic 1m bond: curve dirty 1,027,712.74; clean 1,019,756.93; accrued 7,955.80 currency. Quoted-YTM clean 101.276066 per100 different discount input se aata hai.',
+'Synthetic 1m bond: curve dirty 1,027,712.74; clean 1,019,756.93; accrued 7,955.80 currency. Quoted-YTM clean 101.276066 per 100 different discount input se aata hai.',
 '4.2% input YTM inverse solver se 4.2% recover hota hai. Yeh numerical inversion check hai, quoted market yield ki independent discovery nahi.',
 'Synthetic payer swap NPV +31,132.552011, fair fixed rate approximately 4.6907%. Fair coupon par repricing NPV approximately zero. Archived M2-linked bond uses NS and keeps live_pricing_approved=False.'],
 [
@@ -97,7 +97,7 @@ Notebook synthetic bond/swap example ko freshly calculate karta hai aur saved Tr
 [
 ('Annual coupon 5, face100, 2y yield4% ka price nikalo.', '5/1.04 +105/1.04^2 =101.88609467. Coupon-boundary settlement, annual compounding, no accrual.'),
 ('Swap fixed rate fair rate se badhao.', 'Payer pays more fixed; projection and discount fixed rakhne par NPV decreases.'),
-('Face double karo.', 'Unchanged conventions/rates par currency price and accrued double, per100 quote unchanged.')],
+('Face double karo.', 'Unchanged conventions/rates par currency price and accrued double, per 100 quote unchanged.')],
 [('src/fi_platform/pricing/bonds.py','price_bond'),('src/fi_platform/pricing/bonds.py','yield_to_maturity'),('src/fi_platform/pricing/swaps.py','price_swap')],
 ['docs/m3_pricing.md','artifacts/m3_pricing/verification.json'])
 
@@ -144,12 +144,12 @@ Portfolio valuation date frozen hai: yeh risk-only replay hai, carry, cash settl
 ('Backtest', 'Calibration uses preceding observations only. Realized next shock se exception indicator banta hai. Kupiec rate, Christoffersen clustering investigate karte hain.'),
 ('Stress', 'Historical endpoint or hypothetical vector ka full repricing, assigned probability ke bina. A crisis-rate proxy full liquidity/credit crisis nahi.')],
 [
-'Saved rolling study: 248 forecast dates; historical 95% model mein 12 exceptions vs12.4 expected, 99% mein1 vs2.48 expected. High p-value especially sparse99% tail mein proof of correctness nahi.',
-'Eight explicit stress scenarios retained hain. Parallel down100bp synthetic portfolio loss16,811.05; parallel up200bp gain28,660.46. Signed hedge composition sign explain karti hai.',
-'Separate exact zero-bond benchmark VaR28,089.10086 and ES32,090.90982 ke against MC seed/sample comparisons hain; individual seed error monotonic decrease zaroori nahi.',
-'Saved verification has207 scenario comparisons,12 MC analytic cases and1488 model/confidence forecast rows. Yeh unit-test total se different evidence counts hain.'],
+'Saved rolling study: 248 forecast dates; historical 95% model mein 12 exceptions vs12.4 expected, 99% mein 1 vs2.48 expected. High p-value especially sparse99% tail mein proof of correctness nahi.',
+'Eight explicit stress scenarios retained hain. Parallel down100bp synthetic portfolio loss16,811.05; parallel up200bp gain 28,660.46. Signed hedge composition sign explain karti hai.',
+'Separate exact zero-bond benchmark VaR 28,089.10086 and ES32,090.90982 ke against MC seed/sample comparisons hain; individual seed error monotonic decrease zaroori nahi.',
+'Saved verification has 207 scenario comparisons,12 MC analytic cases and 1488 model/confidence forecast rows. Yeh unit-test total se different evidence counts hain.'],
 [
-('VaR99% ka meaning?', 'Specified horizon par model ke under roughly1% outcomes VaR se worse ho sakte hain; worst-case bound nahi.'),
+('VaR 99% ka meaning?', 'Specified horizon par model ke under roughly1% outcomes VaR se worse ho sakte hain; worst-case bound nahi.'),
 ('MC zyada paths means correct risk?', 'Sampling noise kam hota hai; wrong Gaussian tail, factor mapping ya parameter assumptions correct nahi hote.'),
 ('ES contributions sum kaise?', 'Same portfolio-tail weights position losses par apply hote hain; un contributions ka sum portfolio ES reproduce karta hai.'),
 ('Zero exceptions good?', 'Sample size aur expected exception count dekhenge. Too-conservative model bhi zero exceptions de sakta hai; small samples weak evidence hain.'),
@@ -157,6 +157,6 @@ Portfolio valuation date frozen hai: yeh risk-only replay hai, carry, cash settl
 [
 ('100 losses, alpha=.975 par ES tail mass?', '2.5 observations equivalent: worst two full +boundary half, ties proportionally shared.'),
 ('VaR se portfolio expected average loss pata chalta hai?', 'Nahi; quantile and unconditional mean different summaries hain.'),
-('Lookback250 se500 karo.', 'Estimate stability/adaptation tradeoff examine karo; larger history automatically most relevant regime nahi.')],
+('Lookback 250 se 500 karo.', 'Estimate stability/adaptation tradeoff examine karo; larger history automatically most relevant regime nahi.')],
 [('src/fi_platform/market_risk/metrics.py','empirical_tail'),('src/fi_platform/market_risk/metrics.py','gaussian_portfolio'),('src/fi_platform/market_risk/backtest.py','coverage_tests')],
 ['docs/m5_market_risk.md','artifacts/m5_market_risk/verification.json'])

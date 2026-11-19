@@ -48,13 +48,13 @@ Historical endpoint or hypothetical vector ka full repricing, assigned probabili
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Saved rolling study: 248 forecast dates; historical 95% model mein 12 exceptions vs12.4 expected, 99% mein1 vs2.48 expected. High p-value especially sparse99% tail mein proof of correctness nahi.
+Saved rolling study: 248 forecast dates; historical 95% model mein 12 exceptions vs12.4 expected, 99% mein 1 vs2.48 expected. High p-value especially sparse99% tail mein proof of correctness nahi.
 
-Eight explicit stress scenarios retained hain. Parallel down100bp synthetic portfolio loss16,811.05; parallel up200bp gain28,660.46. Signed hedge composition sign explain karti hai.
+Eight explicit stress scenarios retained hain. Parallel down100bp synthetic portfolio loss16,811.05; parallel up200bp gain 28,660.46. Signed hedge composition sign explain karti hai.
 
-Separate exact zero-bond benchmark VaR28,089.10086 and ES32,090.90982 ke against MC seed/sample comparisons hain; individual seed error monotonic decrease zaroori nahi.
+Separate exact zero-bond benchmark VaR 28,089.10086 and ES32,090.90982 ke against MC seed/sample comparisons hain; individual seed error monotonic decrease zaroori nahi.
 
-Saved verification has207 scenario comparisons,12 MC analytic cases and1488 model/confidence forecast rows. Yeh unit-test total se different evidence counts hain.
+Saved verification has 207 scenario comparisons,12 MC analytic cases and 1488 model/confidence forecast rows. Yeh unit-test total se different evidence counts hain.
 
 Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.
 
@@ -131,7 +131,7 @@ M5 engine loaded. No network download or database write is needed.
 
 ### Cell 4: Controls and what is being forecast
 
-Cell ka kaam / result ka meaning: Lookback250,confidence95/99%,horizons1/10 and seeds specify experiment. Static calibration and rolling backtests have their own simulation budgets; no hidden horizon convention.
+Cell ka kaam / result ka meaning: Lookback 250,confidence 95/99%,horizons 1/10 and seeds specify experiment. Static calibration and rolling backtests have their own simulation budgets; no hidden horizon convention.
 
 ## Controls and what is being forecast
 
@@ -200,7 +200,7 @@ Static calibration window: {'start': '2024-01-02', 'end': '2025-01-02', 'observa
 Rolling forecast dates: 248
 ```
 
-> Interpretation / interview mein bolne layak: Lookback250,confidence95/99%,horizons1/10 and seeds specify experiment. Static calibration and rolling backtests have their own simulation budgets; no hidden horizon convention.
+> Interpretation / interview mein bolne layak: Lookback 250,confidence 95/99%,horizons 1/10 and seeds specify experiment. Static calibration and rolling backtests have their own simulation budgets; no hidden horizon convention.
 
 ### Cell 5
 
@@ -258,7 +258,7 @@ Historical stresses use dates before the frozen valuation date; static forecasts
 
 ### Cell 7: Three models, with two different approximations
 
-Cell ka kaam / result ka meaning: Compare methods within same confidence/horizon. Historical andMC full reprice; parametric delta-normal adds pricing linearization. A lower VaR does not imply better calibration.
+Cell ka kaam / result ka meaning: Compare methods within same confidence/horizon. Historical and MC full reprice; parametric delta-normal adds pricing linearization. A lower VaR does not imply better calibration.
 
 ## Three models, with two different approximations
 
@@ -323,11 +323,11 @@ Cell ka kaam / result ka meaning: Compare methods within same confidence/horizon
 
 ![M5 / cell7 / original saved PNG](assets/04_M5_Market_Risk_Walkthrough_cell07_output01.png)
 
-> Interpretation / interview mein bolne layak: Compare methods within same confidence/horizon. Historical andMC full reprice; parametric delta-normal adds pricing linearization. A lower VaR does not imply better calibration.
+> Interpretation / interview mein bolne layak: Compare methods within same confidence/horizon. Historical and MC full reprice; parametric delta-normal adds pricing linearization. A lower VaR does not imply better calibration.
 
 ### Cell 8
 
-Cell ka kaam / result ka meaning: Density shows central shape and tail thresholds. Sparse tail count warns that99% historical estimate may rely on very few effective observations.
+Cell ka kaam / result ka meaning: Density shows central shape and tail thresholds. Sparse tail count warns that 99% historical estimate may rely on very few effective observations.
 
 ```python
 001 | losses=pd.DataFrame(distribution)
@@ -386,7 +386,7 @@ Cell ka kaam / result ka meaning: Density shows central shape and tail threshold
 7  monte_carlo        0.99       10             200.00        False
 ```
 
-> Interpretation / interview mein bolne layak: Density shows central shape and tail thresholds. Sparse tail count warns that99% historical estimate may rely on very few effective observations.
+> Interpretation / interview mein bolne layak: Density shows central shape and tail thresholds. Sparse tail count warns that 99% historical estimate may rely on very few effective observations.
 
 ### Cell 10: Portfolio aggregation and ES contribution
 
@@ -619,7 +619,7 @@ The selected archival data vintages can contain revisions published later; chron
 
 ### Cell 15
 
-Cell ka kaam / result ka meaning: 248 dates and low99% expected count limit statistical power. High Kupiec/independence p-values do not certify model; skipped dates list is disclosed rather than silently omitted.
+Cell ka kaam / result ka meaning: 248 dates and low 99% expected count limit statistical power. High Kupiec/independence p-values do not certify model; skipped dates list is disclosed rather than silently omitted.
 
 ```python
 001 | summary=[]
@@ -730,7 +730,7 @@ Cell ka kaam / result ka meaning: 248 dates and low99% expected count limit stat
 Skipped forecast dates: []
 ```
 
-> Interpretation / interview mein bolne layak: 248 dates and low99% expected count limit statistical power. High Kupiec/independence p-values do not certify model; skipped dates list is disclosed rather than silently omitted.
+> Interpretation / interview mein bolne layak: 248 dates and low 99% expected count limit statistical power. High Kupiec/independence p-values do not certify model; skipped dates list is disclosed rather than silently omitted.
 
 ### Cell 18: Monte Carlo sampling error: separate exact-distribution benchmark
 
@@ -814,7 +814,7 @@ The following saved verification study uses a single zero bond under Gaussian ra
 
 ### Cell 19
 
-Cell ka kaam / result ka meaning: Saved207 scenario comparisons and12 analyticMC cases complement fresh report. Limits explain Gaussian tails, frozen exposures, proxy shocks and non-point-in-time vintages.
+Cell ka kaam / result ka meaning: Saved 207 scenario comparisons and 12 analyticMC cases complement fresh report. Limits explain Gaussian tails, frozen exposures, proxy shocks and non-point-in-time vintages.
 
 ```python
 001 | evidence=json.loads((PROJECT_ROOT/'artifacts/m5_market_risk/verification.json').read_text())
@@ -859,7 +859,7 @@ Live risk approved: False
 - VaR exceptions and descriptive ES diagnostics are research evidence, not regulatory compliance or live-model approval.
 ```
 
-> Interpretation / interview mein bolne layak: Saved207 scenario comparisons and12 analyticMC cases complement fresh report. Limits explain Gaussian tails, frozen exposures, proxy shocks and non-point-in-time vintages.
+> Interpretation / interview mein bolne layak: Saved 207 scenario comparisons and 12 analyticMC cases complement fresh report. Limits explain Gaussian tails, frozen exposures, proxy shocks and non-point-in-time vintages.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -867,7 +867,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### empirical_tail
 
-> Algorithm ko samjho: Sorted inverseCDF VaR index ceil(alpha*n)-1. ES requires tail mass n*(1-alpha), so strictly-worse points full and boundary ties fractional weights. Weights sum1; weighted losses and position allocation reconcile. ES not simply losses>=VaR mean when fractional mass/ties present.
+> Algorithm ko samjho: Sorted inverse CDF VaR index ceil(alpha*n)-1. ES requires tail mass n*(1-alpha), so strictly-worse points full and boundary ties fractional weights. Weights sum 1; weighted losses and position allocation reconcile. ES not simply losses>=VaR mean when fractional mass/ties present.
 
 Source: [src/fi_platform/market_risk/metrics.py#L24](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/market_risk/metrics.py#L24). Exact source lines 24-42.
 
@@ -931,7 +931,7 @@ Source: [src/fi_platform/market_risk/metrics.py#L24](https://github.com/abhishek
 
 ### gaussian_portfolio
 
-> Algorithm ko samjho: Loss loading=-PVdelta; factor covariance root multiplies exposures. Horizon mean*h and volatility*sqrt(h) under iid Gaussian increments. VaR=mu+sigma*z_alpha, ES=mu+sigma*phi(z)/(1-alpha). Euler covariance contributions sum to portfolio risk.
+> Algorithm ko samjho: Loss loading=-PV delta; factor covariance root multiplies exposures. Horizon mean*h and volatility*sqrt(h) under iid Gaussian increments. VaR=mu+sigma*z_alpha, ES=mu+sigma*phi(z)/(1-alpha). Euler covariance contributions sum to portfolio risk.
 
 Source: [src/fi_platform/market_risk/metrics.py#L81](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/market_risk/metrics.py#L81). Exact source lines 81-101.
 
@@ -1003,7 +1003,7 @@ Source: [src/fi_platform/market_risk/metrics.py#L81](https://github.com/abhishek
 
 ### coverage_tests
 
-> Algorithm ko samjho: Observed exceptions versus expected1-alpha drives binomial/Kupiec likelihood. Adjacent transition counts drive Christoffersen independence; missing transition classes may make test not estimable. Small sample warnings remain even when p-value high.
+> Algorithm ko samjho: Observed exceptions versus expected 1-alpha drives binomial/Kupiec likelihood. Adjacent transition counts drive Christoffersen independence; missing transition classes may make test not estimable. Small sample warnings remain even when p-value high.
 
 Source: [src/fi_platform/market_risk/backtest.py#L13](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/market_risk/backtest.py#L13). Exact source lines 13-41.
 
@@ -1099,7 +1099,7 @@ Source: [src/fi_platform/market_risk/backtest.py#L13](https://github.com/abhishe
 
 ## 7. Interview questions aur suggested answers
 
-### 1. VaR99% ka meaning?
+### 1. VaR 99% ka meaning?
 
 Specified horizon par model ke under roughly1% outcomes VaR se worse ho sakte hain; worst-case bound nahi.
 
@@ -1137,7 +1137,7 @@ Pehle khud solve karo. Checkpoint: 2.5 observations equivalent: worst two full +
 
 Pehle khud solve karo. Checkpoint: Nahi; quantile and unconditional mean different summaries hain.
 
-### Exercise 3: Lookback250 se500 karo.
+### Exercise 3: Lookback 250 se 500 karo.
 
 Pehle khud solve karo. Checkpoint: Estimate stability/adaptation tradeoff examine karo; larger history automatically most relevant regime nahi.
 

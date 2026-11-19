@@ -28,7 +28,7 @@ PV at settlement = sum(CF_i*D(payment_i)/D(settlement)). Curve reference date ko
 
 ### Clean/dirty
 
-Dirty buyer ka full value hai. Clean=dirty-accrued. Cash settlement comparison mein quoted per100 aur face-scaled currency distinguish karo.
+Dirty buyer ka full value hai. Clean=dirty-accrued. Cash settlement comparison mein quoted per 100 aur face-scaled currency distinguish karo.
 
 ### YTM inverse problem
 
@@ -48,7 +48,7 @@ Already-reset floating coupons explicit historical fixing maangte hain. Missing 
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Synthetic 1m bond: curve dirty 1,027,712.74; clean 1,019,756.93; accrued 7,955.80 currency. Quoted-YTM clean 101.276066 per100 different discount input se aata hai.
+Synthetic 1m bond: curve dirty 1,027,712.74; clean 1,019,756.93; accrued 7,955.80 currency. Quoted-YTM clean 101.276066 per 100 different discount input se aata hai.
 
 4.2% input YTM inverse solver se 4.2% recover hota hai. Yeh numerical inversion check hai, quoted market yield ki independent discovery nahi.
 
@@ -156,7 +156,7 @@ Pricing engine 0.5.0
 
 ### Cell 4: Controls
 
-Cell ka kaam / result ka meaning: FACE1m currency versus prices per 100 distinguish karo. Coupon4.5%,YTM4.2%,flatzero4% are different inputs, so later prices need not match.
+Cell ka kaam / result ka meaning: FACE 1m currency versus prices per 100 distinguish karo. Coupon 4.5%,YTM4.2%,flatzero4% are different inputs, so later prices need not match.
 
 ## Controls
 
@@ -210,11 +210,11 @@ Blank numbered lines above: readability only; no calculation or state change.
 
 Is cell ka saved visible output nahi; imports/controls/variables later cells ko state supply karte hain. No output does not mean no execution.
 
-> Interpretation / interview mein bolne layak: FACE1m currency versus prices per 100 distinguish karo. Coupon4.5%,YTM4.2%,flatzero4% are different inputs, so later prices need not match.
+> Interpretation / interview mein bolne layak: FACE 1m currency versus prices per 100 distinguish karo. Coupon 4.5%,YTM4.2%,flatzero4% are different inputs, so later prices need not match.
 
 ### Cell 6: 1. Contractual cash flows
 
-Cell ka kaam / result ka meaning: Coupon22500 every regular half-year and terminal1m principal separate rows hain. Weekend/holiday adjustment changes payment date without blindly changing contractual accrual interval.
+Cell ka kaam / result ka meaning: Coupon 22500 every regular half-year and terminal 1m principal separate rows hain. Weekend/holiday adjustment changes payment date without blindly changing contractual accrual interval.
 
 ## 1. Contractual cash flows
 
@@ -289,11 +289,11 @@ repayment separately add hota hai.
 
 ![M3 / cell6 / original saved PNG](assets/02_M3_Pricing_Walkthrough_cell06_output01.png)
 
-> Interpretation / interview mein bolne layak: Coupon22500 every regular half-year and terminal1m principal separate rows hain. Weekend/holiday adjustment changes payment date without blindly changing contractual accrual interval.
+> Interpretation / interview mein bolne layak: Coupon 22500 every regular half-year and terminal 1m principal separate rows hain. Weekend/holiday adjustment changes payment date without blindly changing contractual accrual interval.
 
 ### Cell 8: 2. Curve pricing versus a quoted yield
 
-Cell ka kaam / result ka meaning: Curve PV and YTM PV use different discount inputs. Recovered4.2% proves price/yield round trip; it does not independently validate curve calibration. Zero bond has no accrued coupon.
+Cell ka kaam / result ka meaning: Curve PV and YTM PV use different discount inputs. Recovered 4.2% proves price/yield round trip; it does not independently validate curve calibration. Zero bond has no accrued coupon.
 
 ## 2. Curve pricing versus a quoted yield
 
@@ -358,7 +358,7 @@ Zero-coupon bond  2025-03-20  824402.918014      0.0  824402.918014
 Zero-coupon bond      82.440292      82.440292
 ```
 
-> Interpretation / interview mein bolne layak: Curve PV and YTM PV use different discount inputs. Recovered4.2% proves price/yield round trip; it does not independently validate curve calibration. Zero bond has no accrued coupon.
+> Interpretation / interview mein bolne layak: Curve PV and YTM PV use different discount inputs. Recovered 4.2% proves price/yield round trip; it does not independently validate curve calibration. Zero bond has no accrued coupon.
 
 ### Cell 10: 3. Price–yield relationship
 
@@ -403,7 +403,7 @@ demonstration hai; analytical duration, convexity aur DV01 ka full engine M4 hai
 
 ### Cell 12: 4. Stub coupons and leap years
 
-Cell ka kaam / result ka meaning: Short first coupon2.022099 and long first4.5 per 100 reflect different accrual fractions. Regular semiannual coupon formula cannot replace stub convention.
+Cell ka kaam / result ka meaning: Short first coupon 2.022099 and long first 4.5 per 100 reflect different accrual fractions. Regular semiannual coupon formula cannot replace stub convention.
 
 ## 4. Stub coupons and leap years
 
@@ -449,7 +449,7 @@ substitute nahi hota. Neeche examples synthetic hain.
 1          0.750000
 ```
 
-> Interpretation / interview mein bolne layak: Short first coupon2.022099 and long first4.5 per 100 reflect different accrual fractions. Regular semiannual coupon formula cannot replace stub convention.
+> Interpretation / interview mein bolne layak: Short first coupon 2.022099 and long first 4.5 per 100 reflect different accrual fractions. Regular semiannual coupon formula cannot replace stub convention.
 
 ### Cell 14: 5. M2 → M3 integration
 
@@ -504,7 +504,7 @@ Live pricing approved: False
 
 ### Cell 16: 6. Fixed-for-floating swap
 
-Cell ka kaam / result ka meaning: Pay-fixed swap has positiveNPV31132.552011 because projected floating cash flows exceed fixed leg under these curves. Signed chart pays fixed negative and receives float positive.
+Cell ka kaam / result ka meaning: Pay-fixed swap has positiveNPV 31132.552011 because projected floating cash flows exceed fixed leg under these curves. Signed chart pays fixed negative and receives float positive.
 
 ## 6. Fixed-for-floating swap
 
@@ -580,11 +580,11 @@ This is a basic term-rate swap, not compounded-overnight SOFR/OIS pricing.
 
 ![M3 / cell16 / original saved PNG](assets/02_M3_Pricing_Walkthrough_cell16_output02.png)
 
-> Interpretation / interview mein bolne layak: Pay-fixed swap has positiveNPV31132.552011 because projected floating cash flows exceed fixed leg under these curves. Signed chart pays fixed negative and receives float positive.
+> Interpretation / interview mein bolne layak: Pay-fixed swap has positiveNPV 31132.552011 because projected floating cash flows exceed fixed leg under these curves. Signed chart pays fixed negative and receives float positive.
 
 ### Cell 18: 7. Par swap rate
 
-Cell ka kaam / result ka meaning: Fair coupon approximately4.6907% sets NPV to0 under unchanged curves. Increasing paid fixed coupon lowers payer value; no new projection calibration is performed.
+Cell ka kaam / result ka meaning: Fair coupon approximately 4.6907% sets NPV to 0 under unchanged curves. Increasing paid fixed coupon lowers payer value; no new projection calibration is performed.
 
 ## 7. Par swap rate
 
@@ -627,7 +627,7 @@ Given projection/discount curves ko fixed rakh kar rate vary kar rahe hain.
 
 ![M3 / cell18 / original saved PNG](assets/02_M3_Pricing_Walkthrough_cell18_output00.png)
 
-> Interpretation / interview mein bolne layak: Fair coupon approximately4.6907% sets NPV to0 under unchanged curves. Increasing paid fixed coupon lowers payer value; no new projection calibration is performed.
+> Interpretation / interview mein bolne layak: Fair coupon approximately 4.6907% sets NPV to 0 under unchanged curves. Increasing paid fixed coupon lowers payer value; no new projection calibration is performed.
 
 ### Cell 20: 8. Saved independent pricing comparisons
 
@@ -732,7 +732,7 @@ Source: [src/fi_platform/pricing/bonds.py#L106](https://github.com/abhishekstats
 
 ### yield_to_maturity
 
-> Algorithm ko samjho: Quoted clean price ko accrued add karke targetdirty banao. Valid monotonic yield domain bracket find karo; objective price difference/root solve; unsupported range/inversion failure explicitly raise. Finite result returns decimal yield under supplied convention.
+> Algorithm ko samjho: Quoted clean price ko accrued add karke target dirty banao. Valid monotonic yield domain bracket find karo; objective price difference/root solve; unsupported range/inversion failure explicitly raise. Finite result returns decimal yield under supplied convention.
 
 Source: [src/fi_platform/pricing/bonds.py#L144](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/pricing/bonds.py#L144). Exact source lines 144-166.
 
@@ -969,7 +969,7 @@ Source: [src/fi_platform/pricing/swaps.py#L44](https://github.com/abhishekstats2
 
 ### log_price
 
-> Algorithm ko samjho: Periodic discount (1+y/f)^(-f*t), continuous exp(-y*t), simple1/(1+y*t) conventions alag formulas hain. Log1p/log-sum-exp style arithmetic supported yield ranges mein cancellation/overflow manage karti hai.
+> Algorithm ko samjho: Periodic discount (1+y/f)^(-f*t), continuous exp(-y*t), simple 1/(1+y*t) conventions alag formulas hain. Log1p/log-sum-exp style arithmetic supported yield ranges mein cancellation/overflow manage karti hai.
 
 Source: [src/fi_platform/pricing/bonds.py#L123](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/pricing/bonds.py#L123). Exact source lines 123-133.
 
@@ -1078,7 +1078,7 @@ Pehle khud solve karo. Checkpoint: Payer pays more fixed; projection and discoun
 
 ### Exercise 3: Face double karo.
 
-Pehle khud solve karo. Checkpoint: Unchanged conventions/rates par currency price and accrued double, per100 quote unchanged.
+Pehle khud solve karo. Checkpoint: Unchanged conventions/rates par currency price and accrued double, per 100 quote unchanged.
 
 Mastery check: bina notebook dekhe purpose explain karo; inputs/units identify karo; one critical formula derive karo; one line change ka expected effect predict karo; output se one valid conclusion aur one forbidden claim bolo. Suggested answers practice material hain, assessment of your personal readiness nahi.
 

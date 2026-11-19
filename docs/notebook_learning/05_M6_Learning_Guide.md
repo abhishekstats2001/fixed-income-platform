@@ -40,7 +40,7 @@ Features fitting-sample scale par normalize hote hain. Train scaler test par reu
 
 ### GARCH
 
-h_t=omega+alpha*epsilon_(t-1)^2+beta*h_(t-1). Persistence alpha+beta near1 shock decay slow banati hai. Squared return noisy variance proxy hai.
+h_t=omega+alpha*epsilon_(t-1)^2+beta*h_(t-1). Persistence alpha+beta near 1 shock decay slow banati hai. Squared return noisy variance proxy hai.
 
 ### Metrics
 
@@ -48,7 +48,7 @@ Mean RMSE/MAE in bp; direction logloss/Brier probabilities ko score; QLIKE varia
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Saved split:3001 train,250 validation,499 test targets. Level ADF p=.483150 and KPSS p=.014864; change ADF approximately0 and KPSS .092862. Evidence level nonstationarity aur more stable changes se consistent hai, theorem nahi.
+Saved split:3001 train,250 validation,499 test targets. Level ADF p=.483150 and KPSS p=.014864; change ADF approximately 0 and KPSS .092862. Evidence level nonstationarity aur more stable changes se consistent hai, theorem nahi.
 
 Mean selected linear regression test RMSE5.324693bp versus zero-change5.338258bp. Improvement small; HAC loss-difference p=.228359 does not establish reliable advantage.
 
@@ -203,7 +203,7 @@ Fit failures: [] []
 
 ### Cell 5
 
-Cell ka kaam / result ka meaning: Raw yield levels shown inpercent, changes inbp. Shaded windows mark validation/test; level persistence alone not evidence of forecastable changes.
+Cell ka kaam / result ka meaning: Raw yield levels shown in percent, changes in bp. Shaded windows mark validation/test; level persistence alone not evidence of forecastable changes.
 
 ```python
 001 | history=request['history'];base=PROJECT_ROOT/'config/timeseries'
@@ -247,11 +247,11 @@ Cell ka kaam / result ka meaning: Raw yield levels shown inpercent, changes inbp
 
 ![M6 / cell5 / original saved PNG](assets/05_M6_Statistics_Time_Series_Walkthrough_cell05_output00.png)
 
-> Interpretation / interview mein bolne layak: Raw yield levels shown inpercent, changes inbp. Shaded windows mark validation/test; level persistence alone not evidence of forecastable changes.
+> Interpretation / interview mein bolne layak: Raw yield levels shown in percent, changes in bp. Shaded windows mark validation/test; level persistence alone not evidence of forecastable changes.
 
 ### Cell 7: Descriptive statistics, covariance and correlation
 
-Cell ka kaam / result ka meaning: Training-only moments/covariance avoid fitting diagnostics on test distribution. Correlation heatmap and covariance units differ; covariance of bp changes hasbp squared units.
+Cell ka kaam / result ka meaning: Training-only moments/covariance avoid fitting diagnostics on test distribution. Correlation heatmap and covariance units differ; covariance of bp changes has bp squared units.
 
 ## Descriptive statistics, covariance and correlation
 
@@ -362,11 +362,11 @@ The tables and heatmap below use **initial training data only**. Levels are perc
 
 ![M6 / cell7 / original saved PNG](assets/05_M6_Statistics_Time_Series_Walkthrough_cell07_output03.png)
 
-> Interpretation / interview mein bolne layak: Training-only moments/covariance avoid fitting diagnostics on test distribution. Correlation heatmap and covariance units differ; covariance of bp changes hasbp squared units.
+> Interpretation / interview mein bolne layak: Training-only moments/covariance avoid fitting diagnostics on test distribution. Correlation heatmap and covariance units differ; covariance of bp changes has bp squared units.
 
 ### Cell 9: Stationarity, hypotheses and confidence intervals
 
-Cell ka kaam / result ka meaning: ADF andKPSS opposite nulls; level results suggest nonstationarity and change tests greater stability. ARCH-LM andJarque-Bera challenge constant variance/Gaussian assumptions, not automatic model selection.
+Cell ka kaam / result ka meaning: ADF and KPSS opposite nulls; level results suggest nonstationarity and change tests greater stability. ARCH-LM and Jarque-Bera challenge constant variance/Gaussian assumptions, not automatic model selection.
 
 ## Stationarity, hypotheses and confidence intervals
 
@@ -450,7 +450,7 @@ ARCH-LM: {'lags': 5, 'statistic': 307.11886290180064, 'p_value': 2.9512102262765
 Jarque-Bera: {'statistic': 628.6495812549376, 'p_value': 3.093697918334512e-137, 'null': 'normality'}
 ```
 
-> Interpretation / interview mein bolne layak: ADF andKPSS opposite nulls; level results suggest nonstationarity and change tests greater stability. ARCH-LM andJarque-Bera challenge constant variance/Gaussian assumptions, not automatic model selection.
+> Interpretation / interview mein bolne layak: ADF and KPSS opposite nulls; level results suggest nonstationarity and change tests greater stability. ARCH-LM and Jarque-Bera challenge constant variance/Gaussian assumptions, not automatic model selection.
 
 ### Cell 10
 
@@ -496,7 +496,7 @@ Cell ka kaam / result ka meaning: Change ACF and squared-change ACF ask mean ver
 
 ### Cell 12: Linear and logistic regression
 
-Cell ka kaam / result ka meaning: Coefficients standardized by fitting sample SD; HAC intervals crossing0 mean evidence of that conditional linear effect weak under specified inference. Not causal effects.
+Cell ka kaam / result ka meaning: Coefficients standardized by fitting sample SD; HAC intervals crossing 0 mean evidence of that conditional linear effect weak under specified inference. Not causal effects.
 
 ## Linear and logistic regression
 
@@ -577,11 +577,11 @@ The linear coefficient below is bp per one **training standard deviation** of th
 
 ![M6 / cell12 / original saved PNG](assets/05_M6_Statistics_Time_Series_Walkthrough_cell12_output02.png)
 
-> Interpretation / interview mein bolne layak: Coefficients standardized by fitting sample SD; HAC intervals crossing0 mean evidence of that conditional linear effect weak under specified inference. Not causal effects.
+> Interpretation / interview mein bolne layak: Coefficients standardized by fitting sample SD; HAC intervals crossing 0 mean evidence of that conditional linear effect weak under specified inference. Not causal effects.
 
 ### Cell 14: AR, MA and ARIMA versus simple baselines
 
-Cell ka kaam / result ka meaning: Model selection came from validation. Final test RMSE regression5.32469 vszero5.33826 small gain; do not replace chosen model by retrospectively best test row.
+Cell ka kaam / result ka meaning: Model selection came from validation. Final test RMSE regression 5.32469 vs zero5.33826 small gain; do not replace chosen model by retrospectively best test row.
 
 ## AR, MA and ARIMA versus simple baselines
 
@@ -682,11 +682,11 @@ variance   lexicographic model name     2023-12-29
 
 ![M6 / cell14 / original saved PNG](assets/05_M6_Statistics_Time_Series_Walkthrough_cell14_output02.png)
 
-> Interpretation / interview mein bolne layak: Model selection came from validation. Final test RMSE regression5.32469 vszero5.33826 small gain; do not replace chosen model by retrospectively best test row.
+> Interpretation / interview mein bolne layak: Model selection came from validation. Final test RMSE regression 5.32469 vs zero5.33826 small gain; do not replace chosen model by retrospectively best test row.
 
 ### Cell 16: Direction forecasts and calibration
 
-Cell ka kaam / result ka meaning: Logloss/Brier lower isbetter, accuracy threshold-dependent. Logistic test logloss.69420 worse thanbaseline.69036 despite calibration plot looking near diagonal.
+Cell ka kaam / result ka meaning: Logloss/Brier lower is better, accuracy threshold-dependent. Logistic test logloss.69420 worse than baseline.69036 despite calibration plot looking near diagonal.
 
 ## Direction forecasts and calibration
 
@@ -739,7 +739,7 @@ Accuracy alone can mislead when up/down frequencies differ. We also report log l
 
 ![M6 / cell16 / original saved PNG](assets/05_M6_Statistics_Time_Series_Walkthrough_cell16_output01.png)
 
-> Interpretation / interview mein bolne layak: Logloss/Brier lower isbetter, accuracy threshold-dependent. Logistic test logloss.69420 worse thanbaseline.69036 despite calibration plot looking near diagonal.
+> Interpretation / interview mein bolne layak: Logloss/Brier lower is better, accuracy threshold-dependent. Logistic test logloss.69420 worse than baseline.69036 despite calibration plot looking near diagonal.
 
 ### Cell 18: Rolling volatility and GARCH
 
@@ -963,7 +963,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### make_features
 
-> Algorithm ko samjho: Forecast target row i uses lagged prior changes/level/slope/trailing20SD from available origin. Source index continuity checks avoid bridging missing observations. Features and target date metadata separate; label not included among predictors.
+> Algorithm ko samjho: Forecast target row i uses lagged prior changes/level/slope/trailing 20 SD from available origin. Source index continuity checks avoid bridging missing observations. Features and target date metadata separate; label not included among predictors.
 
 Source: [src/fi_platform/timeseries/data.py#L44](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/timeseries/data.py#L44). Exact source lines 44-62.
 
@@ -1295,7 +1295,7 @@ Pehle khud solve karo. Checkpoint: Unit root versus stationarity; p-value compar
 
 Pehle khud solve karo. Checkpoint: Nahi. Forecast-origin information only; source make_features indexing inspect karo.
 
-### Exercise 3: RMSE5.324693 se5.338258 gain percentage?
+### Exercise 3: RMSE5.324693 se 5.338258 gain percentage?
 
 Pehle khud solve karo. Checkpoint: Approximately0.254%; economically/trading significant bolne ke liye costs and prospective evidence missing hain.
 

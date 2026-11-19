@@ -12,7 +12,7 @@ Notebook: [09_M10_Credit_Risk_Walkthrough.ipynb](https://github.com/abhishekstat
 
 M10 deliberately synthetic borrower cohorts use karta hai. Scorecard probability of default estimate karta hai; pooled training LGD and credit conversion factor EAD/expected loss supply karte hain. Discrimination, probability calibration and financial loss separate criteria hain.
 
-Original notebook M10 historical protocol demonstrate karta hai. Phase5 ne candidate selection aur calibration ke liye disjoint cohorts add kiye; current stronger protocol ko Phase5 guide mein padho. Synthetic performance actual bank borrower/lending performance nahi hai.
+Original notebook M10 historical protocol demonstrate karta hai. Phase 5 ne candidate selection aur calibration ke liye disjoint cohorts add kiye; current stronger protocol ko Phase 5 guide mein padho. Synthetic performance actual bank borrower/lending performance nahi hai.
 
 ## 2. Input se output tak flow
 
@@ -44,15 +44,15 @@ Decision threshold validation par fixed; precision/recall depend on prevalence a
 
 ### Migration
 
-One-year rating transition rows sum1. P^3/P^5 time-homogeneous Markov scenario hai; independently validated multi-year PD forecast nahi.
+One-year rating transition rows sum 1. P^3/P^5 time-homogeneous Markov scenario hai; independently validated multi-year PD forecast nahi.
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Notebook test has3840 synthetic borrowers; per-borrower table PD, score, EAD, LGD, EL and realised synthetic loss connects model to economics.
+Notebook test has 3840 synthetic borrowers; per-borrower table PD, score, EAD, LGD, EL and realised synthetic loss connects model to economics.
 
 Calibration/raw/baseline discrimination and Brier/logloss shown separately. Changing bin count reruns the experiment; original saved outcomes remain historical evidence.
 
-Updated Phase5 result: calibrated mean PD6.1143% versus observed default7.6823%; EL2.434m versus realised synthetic3.014m. Underestimation retained, not hidden by passing numerical checks.
+Updated Phase 5 result: calibrated mean PD 6.1143% versus observed default7.6823%; EL2.434m versus realised synthetic3.014m. Underestimation retained, not hidden by passing numerical checks.
 
 Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.
 
@@ -134,7 +134,7 @@ Is cell ka saved visible output nahi; imports/controls/variables later cells ko 
 
 ### Cell 4: Controls and time-aware study
 
-Cell ka kaam / result ka meaning: Test row 42 is positional synthetic borrower selection. Bins6 change fitted scorecard experiment; holdout and maturity-gap counts explicit.
+Cell ka kaam / result ka meaning: Test row 42 is positional synthetic borrower selection. Bins 6 change fitted scorecard experiment; holdout and maturity-gap counts explicit.
 
 ## Controls and time-aware study
 Training origins: 2016-2019, with outcomes matured by 2020-12-31. Validation
@@ -204,7 +204,7 @@ Excluded maturity-gap rows: 3840
 Frozen classification threshold: 0.11
 ```
 
-> Interpretation / interview mein bolne layak: Test row 42 is positional synthetic borrower selection. Bins6 change fitted scorecard experiment; holdout and maturity-gap counts explicit.
+> Interpretation / interview mein bolne layak: Test row 42 is positional synthetic borrower selection. Bins 6 change fitted scorecard experiment; holdout and maturity-gap counts explicit.
 
 ### Cell 5
 
@@ -356,7 +356,7 @@ intervals for observed bin default rates, not confidence intervals for model PD.
 
 ### Cell 10
 
-Cell ka kaam / result ka meaning: Higher score lower fittedPD. Confusion matrix reflects frozen selected threshold; high accuracy with raredefaults alone weak evidence.
+Cell ka kaam / result ka meaning: Higher score lower fitted PD. Confusion matrix reflects frozen selected threshold; high accuracy with rare defaults alone weak evidence.
 
 ```python
 001 | fig,axes=plt.subplots(1,2,figsize=(12,4))
@@ -397,11 +397,11 @@ Cell ka kaam / result ka meaning: Higher score lower fittedPD. Confusion matrix 
 
 ![M10 / cell10 / original saved PNG](assets/09_M10_Credit_Risk_Walkthrough_cell10_output00.png)
 
-> Interpretation / interview mein bolne layak: Higher score lower fittedPD. Confusion matrix reflects frozen selected threshold; high accuracy with raredefaults alone weak evidence.
+> Interpretation / interview mein bolne layak: Higher score lower fitted PD. Confusion matrix reflects frozen selected threshold; high accuracy with rare defaults alone weak evidence.
 
 ### Cell 12: Explain one score and its expected loss
 
-Cell ka kaam / result ka meaning: One borrower ties model tofinance: EAD,LGD andPD multiply toEL; additive points reconstruct score. Realised default/loss shown for evaluation only, never predictor.
+Cell ka kaam / result ka meaning: One borrower ties model to finance: EAD,LGD and PD multiply to EL; additive points reconstruct score. Realised default/loss shown for evaluation only, never predictor.
 
 ## Explain one score and its expected loss
 Score = 600 + (20/ln(2))*ln(good:bad odds / 50). A 20-point increase doubles
@@ -455,11 +455,11 @@ realized_loss                   0.0
 
 ![M10 / cell12 / original saved PNG](assets/09_M10_Credit_Risk_Walkthrough_cell12_output01.png)
 
-> Interpretation / interview mein bolne layak: One borrower ties model tofinance: EAD,LGD andPD multiply toEL; additive points reconstruct score. Realised default/loss shown for evaluation only, never predictor.
+> Interpretation / interview mein bolne layak: One borrower ties model to finance: EAD,LGD and PD multiply to EL; additive points reconstruct score. Realised default/loss shown for evaluation only, never predictor.
 
 ### Cell 13
 
-Cell ka kaam / result ka meaning: PD bands are research categories. AggregateEL vs realisedloss differences can reveal underestimation and sampling variation; ranking good alone insufficient.
+Cell ka kaam / result ka meaning: PD bands are research categories. Aggregate EL vs realised loss differences can reveal underestimation and sampling variation; ranking good alone insufficient.
 
 ```python
 001 | groups=test.groupby('risk_band').agg(borrowers=('borrower_id','size'),mean_pd=('pd','mean'),expected_loss=('expected_loss','sum'),realized_loss=('realized_loss','sum')).reindex(['low','moderate','high','very_high']).dropna()
@@ -503,11 +503,11 @@ very_high        101  0.249302   2.400104e+05   3.168457e+05
 
 ![M10 / cell13 / original saved PNG](assets/09_M10_Credit_Risk_Walkthrough_cell13_output01.png)
 
-> Interpretation / interview mein bolne layak: PD bands are research categories. AggregateEL vs realisedloss differences can reveal underestimation and sampling variation; ranking good alone insufficient.
+> Interpretation / interview mein bolne layak: PD bands are research categories. Aggregate EL vs realised loss differences can reveal underestimation and sampling variation; ranking good alone insufficient.
 
 ### Cell 15: Outcome-matured backtests
 
-Cell ka kaam / result ka meaning: 24monthly cohorts reveal temporal miscalibration hidden in averages. Wilson bands refer realised default rates, not full model-parameter uncertainty.
+Cell ka kaam / result ka meaning: 24 monthly cohorts reveal temporal miscalibration hidden in averages. Wilson bands refer realised default rates, not full model-parameter uncertainty.
 
 ## Outcome-matured backtests
 The model stays frozen across 24 monthly test cohorts. Each dot is evaluated only
@@ -540,7 +540,7 @@ model estimation or shared macroeconomic uncertainty.
 
 ![M10 / cell15 / original saved PNG](assets/09_M10_Credit_Risk_Walkthrough_cell15_output00.png)
 
-> Interpretation / interview mein bolne layak: 24monthly cohorts reveal temporal miscalibration hidden in averages. Wilson bands refer realised default rates, not full model-parameter uncertainty.
+> Interpretation / interview mein bolne layak: 24 monthly cohorts reveal temporal miscalibration hidden in averages. Wilson bands refer realised default rates, not full model-parameter uncertainty.
 
 ### Cell 16
 
@@ -589,7 +589,7 @@ Cell ka kaam / result ka meaning: Loss chart separates expected currency from re
 
 ### Cell 18: Rating migration
 
-Cell ka kaam / result ka meaning: Transition rows must sum1; absorbing default row is imposed assumption. One-year empirical migration test not proof of long-horizon stationarity.
+Cell ka kaam / result ka meaning: Transition rows must sum 1; absorbing default row is imposed assumption. One-year empirical migration test not proof of long-horizon stationarity.
 
 ## Rating migration
 Synthetic origin ratings are generated from latent credit quality. They are not
@@ -633,11 +633,11 @@ is assumed absorbing; no already-defaulted origin cohort supplies empirical data
 0                 0.07756               0.076823
 ```
 
-> Interpretation / interview mein bolne layak: Transition rows must sum1; absorbing default row is imposed assumption. One-year empirical migration test not proof of long-horizon stationarity.
+> Interpretation / interview mein bolne layak: Transition rows must sum 1; absorbing default row is imposed assumption. One-year empirical migration test not proof of long-horizon stationarity.
 
 ### Cell 19
 
-Cell ka kaam / result ka meaning: Matrix powers1/3/5years are stationary Markov scenarios. Do not call them validated lifetimeECL or actual multi-year performance.
+Cell ka kaam / result ka meaning: Matrix powers 1/3/5 years are stationary Markov scenarios. Do not call them validated lifetime ECL or actual multi-year performance.
 
 ```python
 001 | projection=pd.DataFrame(report['migration_projections'])
@@ -669,7 +669,7 @@ Cell ka kaam / result ka meaning: Matrix powers1/3/5years are stationary Markov 
 
 ![M10 / cell19 / original saved PNG](assets/09_M10_Credit_Risk_Walkthrough_cell19_output00.png)
 
-> Interpretation / interview mein bolne layak: Matrix powers1/3/5years are stationary Markov scenarios. Do not call them validated lifetimeECL or actual multi-year performance.
+> Interpretation / interview mein bolne layak: Matrix powers 1/3/5 years are stationary Markov scenarios. Do not call them validated lifetime ECL or actual multi-year performance.
 
 ### Cell 20
 
@@ -783,7 +783,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### loss_components
 
-> Algorithm ko samjho: Use drawn+CCF*undrawn as EAD; LGD andCCF fitted only from designated training outcomes. EL later PD*LGD*EAD. Clipped/bounded economic fractions and observed exposure consistency checked.
+> Algorithm ko samjho: Use drawn+CCF*undrawn as EAD; LGD and CCF fitted only from designated training outcomes. EL later PD*LGD*EAD. Clipped/bounded economic fractions and observed exposure consistency checked.
 
 Source: [src/fi_platform/credit/metrics.py#L71](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/credit/metrics.py#L71). Exact source lines 71-78.
 
@@ -858,7 +858,7 @@ Source: [src/fi_platform/credit/metrics.py#L39](https://github.com/abhishekstats
 
 ### score
 
-> Algorithm ko samjho: Transform features through frozen bins/coefficients; logistic raw PD and sigmoid calibration; score/points map logodds with declared scaling. Higher score lowerPD; outcome labels unnecessary at prediction.
+> Algorithm ko samjho: Transform features through frozen bins/coefficients; logistic raw PD and sigmoid calibration; score/points map log odds with declared scaling. Higher score lower PD; outcome labels unnecessary at prediction.
 
 Source: [src/fi_platform/credit/scorecard.py#L78](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/credit/scorecard.py#L78). Exact source lines 78-94.
 
@@ -945,7 +945,7 @@ Source: [src/fi_platform/credit/migration.py#L24](https://github.com/abhisheksta
 
 ### fit_scorecard
 
-> Algorithm ko samjho: Training-only binning and logistic candidates; original validation cohort selects regularisation and calibration protocol. Phase5 fit_temporal supersedes shared-cohort selection/calibration with disjoint portions. Keep original notebook historical.
+> Algorithm ko samjho: Training-only binning and logistic candidates; original validation cohort selects regularisation and calibration protocol. Phase 5 fit_temporal supersedes shared-cohort selection/calibration with disjoint portions. Keep original notebook historical.
 
 Source: [src/fi_platform/credit/scorecard.py#L97](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/credit/scorecard.py#L97). Exact source lines 97-124.
 

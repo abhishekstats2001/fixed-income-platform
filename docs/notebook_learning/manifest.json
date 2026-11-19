@@ -1837,9 +1837,9 @@
       "html": "notebooks/01_M1_Learning_Guide.html",
       "markdown": "docs/notebook_learning/01_M1_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/01_M1_Learning_Guide.pdf": "fc0f548a72cbe928c6621563283e2fb30e86221215adbeb5124900bc880470fb",
-        "notebooks/01_M1_Learning_Guide.html": "06e38811d2cf8dc079531564da0df83b44b0ad2bee4e20e31940d01310f28e2d",
-        "docs/notebook_learning/01_M1_Learning_Guide.md": "d4b8e5bec252dea666805623c8dc3e44852df7f859ec08db0d24804b83f84d13"
+        "notebooks/01_M1_Learning_Guide.pdf": "1355c3e416e2119428287b1ba8b13845e802e9822856b2d73a54efc2103352d7",
+        "notebooks/01_M1_Learning_Guide.html": "6bd73487598e8cbf129bf461aca72cc07c5f35f42e4acd14038f8b7fea18f3e2",
+        "docs/notebook_learning/01_M1_Learning_Guide.md": "4ac4b5ad38bfb59b6c45b2f6e74c5160d5f201700f5ac29db2b54d9dbe367496"
       }
     },
     {
@@ -4113,9 +4113,9 @@
       "html": "notebooks/01_M2_Learning_Guide.html",
       "markdown": "docs/notebook_learning/01_M2_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/01_M2_Learning_Guide.pdf": "5cddf4f5663fe6a3b3477c75588e02e8ebf1c0ba418dd4ea1887621f3a865bea",
-        "notebooks/01_M2_Learning_Guide.html": "a9fe3d0e2ec19b8f6535f2c695f593379bce71319bfec3761bf26e3229624bcf",
-        "docs/notebook_learning/01_M2_Learning_Guide.md": "17f6f4f01579531a9f9d8cfaeb9558b59ec8b976b03c582bf88f064f36e3ae25"
+        "notebooks/01_M2_Learning_Guide.pdf": "eeeef390bd111ffac4d1ba882b7d760ee67927580de89230a592c92d52995bdf",
+        "notebooks/01_M2_Learning_Guide.html": "cecc56e78cb1ca72ebdd379be8ccdaa2d0c0d0bc28050acd31d16342f9036849",
+        "docs/notebook_learning/01_M2_Learning_Guide.md": "61ff8c1ff6bc9f49c671e5ed60df733074ae83f01fc8eec42ad695443dbd3de8"
       }
     },
     {
@@ -5524,9 +5524,9 @@
       "html": "notebooks/02_M3_Learning_Guide.html",
       "markdown": "docs/notebook_learning/02_M3_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/02_M3_Learning_Guide.pdf": "bd52df658616950c89a10039af34513a12b74b7fe53581bf45822e56235cebb2",
-        "notebooks/02_M3_Learning_Guide.html": "234136f171f1f8ab8fb03dd10d51ddd772fd7941cf514613a8cb64bc1e6cb333",
-        "docs/notebook_learning/02_M3_Learning_Guide.md": "9efc04179cd7adc4de2deb7299f4e696985c8d2ba5b23e1eb074a60de0b7ebcf"
+        "notebooks/02_M3_Learning_Guide.pdf": "a3fb0cd6d96d35aa826f962374384cfd60c314f5bbb174de9e71a980eb439a38",
+        "notebooks/02_M3_Learning_Guide.html": "3975e4ada7837fa2639266b607b59aeb3339c50b2f4e4c4fb037d4c2bf3a988d",
+        "docs/notebook_learning/02_M3_Learning_Guide.md": "4466bbbd6ef8fd9bac1665825b9f987e75e51ee6107fe8555bdd012dba3bbc62"
       }
     },
     {
@@ -6941,9 +6941,9 @@
       "html": "notebooks/03_M4_Learning_Guide.html",
       "markdown": "docs/notebook_learning/03_M4_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/03_M4_Learning_Guide.pdf": "ad94e7fe97b8d2bfe4e720f383bb57e2ad867fa183c47dd1babeb1e605f95dd0",
-        "notebooks/03_M4_Learning_Guide.html": "0b40d249007a66b41ed8b2b226ae687da902347f3ffaf279340477a228677541",
-        "docs/notebook_learning/03_M4_Learning_Guide.md": "6bb4967a4fa432b71054c2b4afca758a5c0c1a459e84ead8e9b2b8c629581614"
+        "notebooks/03_M4_Learning_Guide.pdf": "ba5e77ad9794f959f51243d10fc61fc154e500994ebc3294f22762927c0667a8",
+        "notebooks/03_M4_Learning_Guide.html": "50abd389efdef8545520a212a0ef048f4175badaba9d0e68284cad3e19df496d",
+        "docs/notebook_learning/03_M4_Learning_Guide.md": "7b7369f9d325de90d09f8b85101640f0c4908a591928e513e3448dc4729a0bc3"
       }
     },
     {
@@ -8324,9 +8324,9 @@
       "html": "notebooks/04_M5_Learning_Guide.html",
       "markdown": "docs/notebook_learning/04_M5_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/04_M5_Learning_Guide.pdf": "3644e680de0e344a40b95b676a4c7b4b1c6b3b51394352c9e261700a422848ba",
-        "notebooks/04_M5_Learning_Guide.html": "642c87b5e3a20b14d72256fbea91ea4e8c2786fadf695980a85c802aa1766ac4",
-        "docs/notebook_learning/04_M5_Learning_Guide.md": "45d0c15b663cf405336ccb3e16e5ac4164063b81ab1059754835419bf8b24b2e"
+        "notebooks/04_M5_Learning_Guide.pdf": "795c45d8af871a2a69f29471e3702347b97cbacec5bc9992fe8aae8d826502e3",
+        "notebooks/04_M5_Learning_Guide.html": "98053ca5182253278392bba7652780a1e254db729c4de78b6a5458e75a435142",
+        "docs/notebook_learning/04_M5_Learning_Guide.md": "1d69f51311ed1e0db4069d9654a9d913e59683761c4d417a59c533559ec84a9e"
       }
     },
     {
@@ -9904,9 +9904,9 @@
       "html": "notebooks/05_M6_Learning_Guide.html",
       "markdown": "docs/notebook_learning/05_M6_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/05_M6_Learning_Guide.pdf": "e3cea3e899b82dcd2aa81c81a11c5488a727668e4d7d9c15db7c46726d36ec41",
-        "notebooks/05_M6_Learning_Guide.html": "f441cb16bad3e65fb8f9c7b58037cc28bcf13bf1f57db68748a16a331fa07868",
-        "docs/notebook_learning/05_M6_Learning_Guide.md": "1e0f1a23614043584e91364c7e537a8067165437c4ad4b307314e1902a02ebdb"
+        "notebooks/05_M6_Learning_Guide.pdf": "581bd4d80980f273914182ac2491538024dc7a11bcf49031a1b111bb5d004766",
+        "notebooks/05_M6_Learning_Guide.html": "fb92527833846104de9c46ed9b9f8b8c1ea86bad2cab7b072b07241fa7d7a94e",
+        "docs/notebook_learning/05_M6_Learning_Guide.md": "40f27f7aab99dcb548ef2b7f9737dfb77be3beb018d32d15c0dab3e41e205acf"
       }
     },
     {
@@ -11426,9 +11426,9 @@
       "html": "notebooks/06_M7_Learning_Guide.html",
       "markdown": "docs/notebook_learning/06_M7_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/06_M7_Learning_Guide.pdf": "1972e05c662b61a1e9de0b4c3d9d7b17039130eaa3629bcb6938b561f099bce6",
-        "notebooks/06_M7_Learning_Guide.html": "72fd0c63207c4585b1a38404c31df5a9b2728f791e526cc2f1b91b4cfe80db1b",
-        "docs/notebook_learning/06_M7_Learning_Guide.md": "102d5197ed18c8b159645c75ee96a241898f043311e1a203d1fd45d82268e55a"
+        "notebooks/06_M7_Learning_Guide.pdf": "b8e4cddcd6029773334b13e7f25848dc6722e348d39fcc3bdf5cd2f1ff514bee",
+        "notebooks/06_M7_Learning_Guide.html": "16dd4359cd350ff89ab33a097c739d763ab26d091f56187d1bb5041a1b008bee",
+        "docs/notebook_learning/06_M7_Learning_Guide.md": "883cf76d38dc2bd9c10dd4b2473151794e2883a931cdab792a7cda4481440b48"
       }
     },
     {
@@ -12644,9 +12644,9 @@
       "html": "notebooks/07_M8_Learning_Guide.html",
       "markdown": "docs/notebook_learning/07_M8_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/07_M8_Learning_Guide.pdf": "cd6762f64c86ff63b8f2363ccb7f973ae754bfa8163762079aa5556245c89d1c",
-        "notebooks/07_M8_Learning_Guide.html": "e4a1b74000fbe1b90acc92a4b1b8e40932c50aaae29df7d544d357db29ae1936",
-        "docs/notebook_learning/07_M8_Learning_Guide.md": "97f6408f2d053056510380dc18fcf218ba38d484590d5cc494e4043cf46e532d"
+        "notebooks/07_M8_Learning_Guide.pdf": "210445a2cf2207a274c6fd5088dbedf322c94420e2b1edc5bca05561f1983663",
+        "notebooks/07_M8_Learning_Guide.html": "249340eac0e5d0c0b0238d7e9520faebfe59111125a9f612b38743224d2a7e18",
+        "docs/notebook_learning/07_M8_Learning_Guide.md": "35d3fe443e31a10bb0f1c02d0550c21928687f78b12a6f0257a7eb064c1b4887"
       }
     },
     {
@@ -14306,9 +14306,9 @@
       "html": "notebooks/08_M9_Learning_Guide.html",
       "markdown": "docs/notebook_learning/08_M9_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/08_M9_Learning_Guide.pdf": "07b308b47b37c4a2b085ea69bd09c8be397c09f730ac164bd1b5c51d6c060d60",
-        "notebooks/08_M9_Learning_Guide.html": "e28bcda89c8d26852285455f6d66d3329c0230679e4be839f13148ff0c1de729",
-        "docs/notebook_learning/08_M9_Learning_Guide.md": "3853c5a0bd9adf0aa0c0349a25df8dd665e1629b4ae90883db3b6a41f5a859ee"
+        "notebooks/08_M9_Learning_Guide.pdf": "8dd9e9919d4993b7aad5992210bf1f6199abc78090d45df515bff3f779bd2cdb",
+        "notebooks/08_M9_Learning_Guide.html": "da52817fe40cb247c86d317ed990ccdc2dff47d6a54376e29b682e5295c61995",
+        "docs/notebook_learning/08_M9_Learning_Guide.md": "d07cf13d90c5cb46e7c5ffc5f7b6b494a67afaa814b7f43aef4003f9bb8a8ea8"
       }
     },
     {
@@ -15697,9 +15697,9 @@
       "html": "notebooks/09_M10_Learning_Guide.html",
       "markdown": "docs/notebook_learning/09_M10_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/09_M10_Learning_Guide.pdf": "34cdfac2f63e788e11b8b3087651c23b489b379bce57c81548860183913c32da",
-        "notebooks/09_M10_Learning_Guide.html": "b1e52709f5c8222b6e4050ee8278c9eed9c3f45adee11ba3f3283fdafefbf20b",
-        "docs/notebook_learning/09_M10_Learning_Guide.md": "dc021f260d64843289fffc9c5451a4834560913e42646b8e81929163d54eeece"
+        "notebooks/09_M10_Learning_Guide.pdf": "1f21c6261d97d3fe05abf2201937fd7edd4d7069190a0e14270a6a3265d20015",
+        "notebooks/09_M10_Learning_Guide.html": "edadf918be7ed5150ad6b4e9d2f6278c7b649ba818ede56192572dff99be97f9",
+        "docs/notebook_learning/09_M10_Learning_Guide.md": "3ee9d34c3d93a1deb3455d3fc2d3fb2c3e5ef1075580316c4e67fb61d64708d7"
       }
     },
     {
@@ -15830,9 +15830,9 @@
       "html": "notebooks/00_Phase0_Learning_Guide.html",
       "markdown": "docs/notebook_learning/00_Phase0_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/00_Phase0_Learning_Guide.pdf": "c9c0a5fc075f0b1c25e78662870353948a0ef78a8840666e3fe271ff67b457cf",
-        "notebooks/00_Phase0_Learning_Guide.html": "f016b6b8c8e1d30a5e178f8e68faa74a09ea1ebe129a1132e62c3110eeaf8070",
-        "docs/notebook_learning/00_Phase0_Learning_Guide.md": "3f33b0965d96213846d6783e096e26930c49621149c969922d1b1ec401a18110"
+        "notebooks/00_Phase0_Learning_Guide.pdf": "af7b1757fe89a8efbfc45cd8976283bb4fb192af83de486fd8325e39569ec01c",
+        "notebooks/00_Phase0_Learning_Guide.html": "f1feb3c7092cba225e875c142cb07a7c7b2565d403934a6219d502c0b51da0a2",
+        "docs/notebook_learning/00_Phase0_Learning_Guide.md": "2987c6bd275fea0b29169c21c53d8fb370a729895f00c45e2f94e6bbcde6e595"
       }
     },
     {
@@ -18309,9 +18309,9 @@
       "html": "notebooks/10_Phase1_Learning_Guide.html",
       "markdown": "docs/notebook_learning/10_Phase1_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/10_Phase1_Learning_Guide.pdf": "86fe548f130a6592ddb4526d3a1cfd2783786ca58673a7ac95da88f3dbe70f56",
-        "notebooks/10_Phase1_Learning_Guide.html": "11461cf1ca25111c5851115364d3bd0dda72851052d5ab53da44f73fc87cafc8",
-        "docs/notebook_learning/10_Phase1_Learning_Guide.md": "a4b3f872adb595451045e6fbce912785638ec691283152249e5a3cde4ac1c6c5"
+        "notebooks/10_Phase1_Learning_Guide.pdf": "42039db3236d2d6669c33cfdc5d5e3842ad77817a7706f196589ed1ac4d1eb9b",
+        "notebooks/10_Phase1_Learning_Guide.html": "4c0bf935fa07b7cd0322057f982300e36ba7ced6467a7278b0990279b9ae8cec",
+        "docs/notebook_learning/10_Phase1_Learning_Guide.md": "1756fb8571a1343d864df8a5f4d86acfd909fbc83c3e53456e257bc11c96dfbe"
       }
     },
     {
@@ -20544,9 +20544,9 @@
       "html": "notebooks/11_Phase2_Learning_Guide.html",
       "markdown": "docs/notebook_learning/11_Phase2_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/11_Phase2_Learning_Guide.pdf": "6d1c215757f9a3cab05edc26eef2ffde22db1569c4a9b08397420ce8665bd4aa",
-        "notebooks/11_Phase2_Learning_Guide.html": "bfa619567890d2e7f9b6af86b6ba2a491bc910bcbd1195dc909e996bc5f8e3e4",
-        "docs/notebook_learning/11_Phase2_Learning_Guide.md": "0f73529e597a370ad839d730f0fab9d173b062759dc9767395e9e8669ad74a16"
+        "notebooks/11_Phase2_Learning_Guide.pdf": "38da81f12948f47ce7a1f8d98d4bb18585f44bc6f2cfa7e838e91a9e417adadd",
+        "notebooks/11_Phase2_Learning_Guide.html": "8d5f3f6c56853c4997f454841988b5ec7c373eb2305844f550f0b43198daaa95",
+        "docs/notebook_learning/11_Phase2_Learning_Guide.md": "2807ac0be456c1b230a2925af17ae0f6b9ae569eb39e8c7920c5be7a8f03668a"
       }
     },
     {
@@ -22159,9 +22159,9 @@
       "html": "notebooks/12_Phase3_Learning_Guide.html",
       "markdown": "docs/notebook_learning/12_Phase3_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/12_Phase3_Learning_Guide.pdf": "e558376ae03004ee1947126450460fd79fa45f6455a9ce0f6406d53d2d812d3b",
-        "notebooks/12_Phase3_Learning_Guide.html": "0429cf0dd775180cbd38ae499c0ac11f820a1a922718005d3af0231bd222776d",
-        "docs/notebook_learning/12_Phase3_Learning_Guide.md": "27ad6dcf0937224aece334131e4d8ab52a729b1083160268a51fbc84899cac2e"
+        "notebooks/12_Phase3_Learning_Guide.pdf": "c194560a5e551be4869362de11cd344b02d72b3cb68ff42534b3daa89dd5b166",
+        "notebooks/12_Phase3_Learning_Guide.html": "b1f761f5788a77f061929fc0ad0fa0db575450bfa0ceb147b96a44ca8054d119",
+        "docs/notebook_learning/12_Phase3_Learning_Guide.md": "30180cad59ef0a9c071aa0a1194e1f7a178b624195a851b376e5c096d41b91b5"
       }
     },
     {
@@ -23247,9 +23247,9 @@
       "html": "notebooks/13_Phase4_Learning_Guide.html",
       "markdown": "docs/notebook_learning/13_Phase4_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/13_Phase4_Learning_Guide.pdf": "16853a8351978a5d809b572dd20e1b892793db09c8b41dc1448e8b317b7cfefb",
-        "notebooks/13_Phase4_Learning_Guide.html": "a475b6fa74368b20337fc166e2886181ca592789041fac7955385b4f39f01a98",
-        "docs/notebook_learning/13_Phase4_Learning_Guide.md": "7fffa1a99526515e95e697f816cb189db44e41d3d162efd1195c5b2f52dcbcc5"
+        "notebooks/13_Phase4_Learning_Guide.pdf": "25a543d5a7822285cf7d913deb2c42470559616b96a4520c9b78673a4209c666",
+        "notebooks/13_Phase4_Learning_Guide.html": "8045570f77bd7e0a028f8e8cbdccc773c18a328a5d21a96b7dc2e541fc0e7cf4",
+        "docs/notebook_learning/13_Phase4_Learning_Guide.md": "59c824afe4adf4497f97d363f0bcadcf6c470d78c7795ad0d8c2037bd9fa2884"
       }
     },
     {
@@ -24610,9 +24610,9 @@
       "html": "notebooks/14_Phase5_Learning_Guide.html",
       "markdown": "docs/notebook_learning/14_Phase5_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/14_Phase5_Learning_Guide.pdf": "984b4f0b607e73c3ac97280b5a735be9ad18391df3c7f73b4afec913e87d1ee9",
-        "notebooks/14_Phase5_Learning_Guide.html": "88ba1bc47def7cb85c645f445cce21f84440832b6830c65817aef321eed46fa5",
-        "docs/notebook_learning/14_Phase5_Learning_Guide.md": "491f451a672f48a4080f47e65429abdb8ee61ba57868c1c221a4c4eb8d813298"
+        "notebooks/14_Phase5_Learning_Guide.pdf": "234737422ad5415c6d1618e7562231c8163c052d260fedf7954fd141274c8c71",
+        "notebooks/14_Phase5_Learning_Guide.html": "c156738b557388c33962408b5de36b4a80148b3773220e700eabdbd656880281",
+        "docs/notebook_learning/14_Phase5_Learning_Guide.md": "7a700c4e6ab65524591a6ff3fccc268555d8fec1314fc10e9c79a14f5074fa24"
       }
     },
     {
@@ -25572,9 +25572,9 @@
       "html": "notebooks/15_Phase6_Learning_Guide.html",
       "markdown": "docs/notebook_learning/15_Phase6_Learning_Guide.md",
       "deliverable_sha256": {
-        "notebooks/15_Phase6_Learning_Guide.pdf": "460a522d0a114d37014b21b45ee4ed5a3aed55509397bf05ea6e904000857e6d",
-        "notebooks/15_Phase6_Learning_Guide.html": "4d5ed86ee9084b2e584e982f024bd61a2428731da3e9369edebb391a82bee115",
-        "docs/notebook_learning/15_Phase6_Learning_Guide.md": "38d6dabcb099a417ffeb2fdee5c18305b1f79592b60b9c35fa38bd4658891e75"
+        "notebooks/15_Phase6_Learning_Guide.pdf": "2cb0553eaeac5b9b57da5cfb4e172166c756e4937149e500916afd682d42b6c8",
+        "notebooks/15_Phase6_Learning_Guide.html": "3d2cd2e48239188579f7f3d6bba4b27ce251546e9298d25ae587024852d1627d",
+        "docs/notebook_learning/15_Phase6_Learning_Guide.md": "c0f37d9c9ecf00009f86e6073f0ae17d880ac60f3a52035d96de0b938a6eb414"
       }
     }
   ],

@@ -14,7 +14,7 @@ Notebook: [06_M7_Machine_Learning_Walkthrough.ipynb](https://github.com/abhishek
 
 M7 linear/statistical benchmark ke against tree, forest aur boosting candidates compare karta hai. PCA risk-factor compression, K-Means empirical state grouping aur anomaly detection separate tasks hain. SHAP/importance model behavior explain karte hain, causal economic effects nahi.
 
-IMPORTANT VINTAGE: yeh preserved notebook config/ml/study.json ka legacy raw-v1 study reproduce karta hai. New research ke liye config/ml/study_stable.json aur bp-8dp-v2 contract use hota hai; current repaired evidence artifacts/remediation_v2 mein hai. Phase5 ne multi-fold selection discipline add ki. Old notebook winners ko current deployed/promoted winners mat bolo.
+IMPORTANT VINTAGE: yeh preserved notebook config/ml/study.json ka legacy raw-v1 study reproduce karta hai. New research ke liye config/ml/study_stable.json aur bp-8dp-v2 contract use hota hai; current repaired evidence artifacts/remediation_v2 mein hai. Phase 5 ne multi-fold selection discipline add ki. Old notebook winners ko current deployed/promoted winners mat bolo.
 
 ## 2. Input se output tak flow
 
@@ -50,11 +50,11 @@ TreeSHAP additive attribution raw prediction reconstruct karta hai. Correlated f
 
 ## 4. Actual recorded results: kya conclude kar sakte hain
 
-Legacy notebook selected mean lightgbm_l7 testRMSE5.426542 versus zero-change5.338258; direction linear logloss.694204 versus.690358; variance linearQLIKE4.358670 versus rolling60 4.327104. Teeno legacy selected candidates baseline se worse hain.
+Legacy notebook selected mean lightgbm_l7 test RMSE5.426542 versus zero-change5.338258; direction linear logloss.694204 versus.690358; variance linearQLIKE4.358670 versus rolling60 4.327104. Teeno legacy selected candidates baseline se worse hain.
 
-Legacy PCA first3 components cumulative95.5170% pre-test variance explain karte hain; held-out reconstruction RMSE.923876bp. Compression success ko return prediction success nahi bolna.
+Legacy PCA first 3 components cumulative95.5170% pre-test variance explain karte hain; held-out reconstruction RMSE.923876bp. Compression success ko return prediction success nahi bolna.
 
-Phase5 current policy retained zero_change, training_up_rate and rolling60; complex challengers promote nahi hue. Negative result valid research finding hai.
+Phase 5 current policy retained zero_change, training_up_rate and rolling60; complex challengers promote nahi hue. Negative result valid research finding hai.
 
 Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.
 
@@ -129,7 +129,7 @@ Project: <PROJECT_ROOT>
 
 ### Cell 4: Editable chronological controls
 
-Cell ka kaam / result ka meaning: This cell explicitly uses config/ml/study.json raw-v1. Three frozen legacy winners differ from later stable/Phase5 policy; never present both as one current selection.
+Cell ka kaam / result ka meaning: This cell explicitly uses config/ml/study.json raw-v1. Three frozen legacy winners differ from later stable/Phase 5 policy; never present both as one current selection.
 
 ## Editable chronological controls
 
@@ -211,11 +211,11 @@ test        2024-01-02  2025-12-31     499
 2    4.358670         rolling60             4.327104
 ```
 
-> Interpretation / interview mein bolne layak: This cell explicitly uses config/ml/study.json raw-v1. Three frozen legacy winners differ from later stable/Phase5 policy; never present both as one current selection.
+> Interpretation / interview mein bolne layak: This cell explicitly uses config/ml/study.json raw-v1. Three frozen legacy winners differ from later stable/Phase 5 policy; never present both as one current selection.
 
 ### Cell 6: Mean forecasts: complexity must earn its place
 
-Cell ka kaam / result ka meaning: Legacy selected LightGBM testRMSE5.426542 is worse thanzero5.338258. Orange bar marks prior validation choice, not best test performer; no post-test reselection.
+Cell ka kaam / result ka meaning: Legacy selected LightGBM test RMSE5.426542 is worse thanzero5.338258. Orange bar marks prior validation choice, not best test performer; no post-test reselection.
 
 ## Mean forecasts: complexity must earn its place
 
@@ -282,11 +282,11 @@ The same six causal features are supplied to all supervised candidates.
 47        test  lightgbm_l15  5.505685  4.320856           4.876732
 ```
 
-> Interpretation / interview mein bolne layak: Legacy selected LightGBM testRMSE5.426542 is worse thanzero5.338258. Orange bar marks prior validation choice, not best test performer; no post-test reselection.
+> Interpretation / interview mein bolne layak: Legacy selected LightGBM test RMSE5.426542 is worse thanzero5.338258. Orange bar marks prior validation choice, not best test performer; no post-test reselection.
 
 ### Cell 8: Direction probabilities and classification errors
 
-Cell ka kaam / result ka meaning: Probability logloss and five-bin calibration assess different aspects. Classification precision/recall at fixed threshold can be weak even if accuracy near50%; prevalence matters.
+Cell ka kaam / result ka meaning: Probability logloss and five-bin calibration assess different aspects. Classification precision/recall at fixed threshold can be weak even if accuracy near 50%; prevalence matters.
 
 ## Direction probabilities and classification errors
 
@@ -365,7 +365,7 @@ threshold. These labels are observed directions, not anomaly labels.
 56             0.107807             0.860870
 ```
 
-> Interpretation / interview mein bolne layak: Probability logloss and five-bin calibration assess different aspects. Classification precision/recall at fixed threshold can be weak even if accuracy near50%; prevalence matters.
+> Interpretation / interview mein bolne layak: Probability logloss and five-bin calibration assess different aspects. Classification precision/recall at fixed threshold can be weak even if accuracy near 50%; prevalence matters.
 
 ### Cell 10: Volatility forecasts
 
@@ -481,7 +481,7 @@ predeclared Random Forest settings. Positive relative loss means worse baseline 
 
 ### Cell 14: PCA: empirical risk-factor compression
 
-Cell ka kaam / result ka meaning: PCA95.517% explained variance describes compression of training covariance. Loadings shape can suggest level/slope but labels must follow actual shape, not assumption.
+Cell ka kaam / result ka meaning: PCA 95.517% explained variance describes compression of training covariance. Loadings shape can suggest level/slope but labels must follow actual shape, not assumption.
 
 ## PCA: empirical risk-factor compression
 
@@ -530,7 +530,7 @@ Cumulative explained fraction: 0.9551702891231876
 Held-out reconstruction RMSE, bp: 0.92387606049147
 ```
 
-> Interpretation / interview mein bolne layak: PCA95.517% explained variance describes compression of training covariance. Loadings shape can suggest level/slope but labels must follow actual shape, not assumption.
+> Interpretation / interview mein bolne layak: PCA 95.517% explained variance describes compression of training covariance. Loadings shape can suggest level/slope but labels must follow actual shape, not assumption.
 
 ### Cell 16: K-Means: statistical market states
 
@@ -637,7 +637,7 @@ No real anomaly ground truth. Precision/recall/FPR/FNR apply only to paired unmo
 
 ### Cell 20: Controlled synthetic anomaly benchmark
 
-Cell ka kaam / result ka meaning: Recall heatmap applies paired synthetic spikes/twists and artificial50% prevalence. It cannot estimate real-world anomaly precision.
+Cell ka kaam / result ka meaning: Recall heatmap applies paired synthetic spikes/twists and artificial 50% prevalence. It cannot estimate real-world anomaly precision.
 
 ## Controlled synthetic anomaly benchmark
 
@@ -724,7 +724,7 @@ Results measure this injection design, not real-world anomaly accuracy.
 17  0.724490             0.002004             0.430862
 ```
 
-> Interpretation / interview mein bolne layak: Recall heatmap applies paired synthetic spikes/twists and artificial50% prevalence. It cannot estimate real-world anomaly precision.
+> Interpretation / interview mein bolne layak: Recall heatmap applies paired synthetic spikes/twists and artificial 50% prevalence. It cannot estimate real-world anomaly precision.
 
 ### Cell 22: Explainability: feature importance and SHAP
 
@@ -775,7 +775,7 @@ Maximum SHAP additivity error, bp: 7.152557373046875e-07
 
 ### Cell 24: Partial dependence
 
-Cell ka kaam / result ka meaning: Marginal PDP can move correlated features into unrealistic combinations. Saved findings retain underperformance; current selection policy is inPhase5.
+Cell ka kaam / result ka meaning: Marginal PDP can move correlated features into unrealistic combinations. Saved findings retain underperformance; current selection policy is in Phase 5.
 
 ## Partial dependence
 
@@ -836,7 +836,7 @@ combinations unrealistic. Curves describe model behavior, not intervention effec
 All calculations are research outputs; live approval: False
 ```
 
-> Interpretation / interview mein bolne layak: Marginal PDP can move correlated features into unrealistic combinations. Saved findings retain underperformance; current selection policy is inPhase5.
+> Interpretation / interview mein bolne layak: Marginal PDP can move correlated features into unrealistic combinations. Saved findings retain underperformance; current selection policy is in Phase 5.
 
 ## 6. Important source functions: engine ke andar kya hota hai
 
@@ -844,7 +844,7 @@ Neeche selected complete function/class bodies frozen source revision se copied 
 
 ### canonical_features
 
-> Algorithm ko samjho: raw-v1 retains legacy arithmetic; bp-8dp-v2 rounds bp features explicitly to8decimal places for cross-platform stability. Contract name recorded; changing it changes model inputs and requires consistent reference adapter, not silent archive rewrite.
+> Algorithm ko samjho: raw-v1 retains legacy arithmetic; bp-8dp-v2 rounds bp features explicitly to 8 decimal places for cross-platform stability. Contract name recorded; changing it changes model inputs and requires consistent reference adapter, not silent archive rewrite.
 
 Source: [src/fi_platform/timeseries/data.py#L11](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/timeseries/data.py#L11). Exact source lines 11-23.
 
@@ -941,7 +941,7 @@ Source: [src/fi_platform/ml/models.py#L49](https://github.com/abhishekstats2001/
 
 ### select
 
-> Algorithm ko samjho: Validation candidate loss rows grouped by target; deterministic ranking/tiebreak chooses model. This original single-validation selection differs from stronger Phase5 multi-fold promotion policy.
+> Algorithm ko samjho: Validation candidate loss rows grouped by target; deterministic ranking/tiebreak chooses model. This original single-validation selection differs from stronger Phase 5 multi-fold promotion policy.
 
 Source: [src/fi_platform/ml/study.py#L54](https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/ml/study.py#L54). Exact source lines 54-61.
 
@@ -1160,7 +1160,7 @@ Holdout selection leakage ho jayegi; future separately designed validation requi
 
 Nahi. It explains model response to observed/constructed feature changes; intervention claim unsupported.
 
-### 4. PCA95% means95% accuracy?
+### 4. PCA 95% means 95% accuracy?
 
 No, it is fraction of covariance variance represented, not classification accuracy or forecast skill.
 
