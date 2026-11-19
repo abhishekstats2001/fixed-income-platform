@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>00_Phase0_Learning_Guide</title><style>body{font:16px/1.7 system-ui;max-width:1080px;margin:30px auto;padding:0 24px;color:#163044}h1,h2,h3{line-height:1.3}h2{border-bottom:2px solid #a9c6d5;padding:20px 0 8px}pre{padding:16px;background:#f1f5f9;overflow:auto;font:13px/1.5 Consolas,monospace}code{overflow-wrap:anywhere}img{max-width:100%;height:auto}blockquote{background:#e9f3f6;border-left:4px solid #287a9d;padding:10px 20px;margin:20px 0}a{color:#12628d}table{border-collapse:collapse}td,th{border:1px solid #ccd6df;padding:7px}@media print{pre{white-space:pre-wrap}h2,h3{break-after:avoid}img{max-height:65vh;object-fit:contain}}</style><main><h1>P0 | Existing repository audit aur upgrade design</h1>
+<p>End-to-end learning companion | Hinglish | 2026-11-19</p>
+<p>Reading edition dated 2026-11-19. Scope: notebook ki har physical code line (blank lines labelled), selected important source functions, saved outputs and financial interpretation. Entire repository/test/infrastructure line-by-line coverage is not claimed. Notebook markdown is reproduced as context; its dated future-tense statements describe its original milestone, not today's backlog. These are source-backed teaching explanations, not a fresh model validation run.</p>
+<p>Frozen financial source revision: 586e1a37b34731b63170f885308bdbc9ddf7e885. Original notebook outputs are read directly from this edition's unchanged .ipynb; no values are invented or silently refreshed.</p>
+<h2>1. Is milestone/phase mein kya banaya aur kyun</h2>
+<p>Phase0 mein new model likhne se pehle existing platform samjha gaya. Original M1-M10 aur new upgrade prompt different scopes hain. Audit ka purpose working code reuse karna, duplication avoid karna aur actual missing numerical capabilities identify karna tha.</p>
+<p>Phase0 ka original executable notebook nahi hai. Is guide mein audit evidence, reproducible read-only inventory exercise aur relevant inspection code explained hai. Koi fake historical notebook execution ya new Phase0 model result invent nahi kiya gaya.</p>
+<h2>2. Input se output tak flow</h2>
+<p>Original upgrade prompt -&gt; source/config/test inventory -&gt; executed baseline -&gt; capability-gap register -&gt; existing-to-proposed file mapping -&gt; ordered implementation plan.</p>
+<p>Padhne ka order: pehle objective/units; phir key results; phir ek cell at a time code aur output; uske baad source function deep dive. Last mein answers cover karke exercises solve karo. Notebook fresh run ke liye full project and pinned notebook environment chahiye; PDF/HTML reading ko Python server nahi chahiye.</p>
+<h2>3. Financial intuition, equations aur units</h2>
+<h3>Baseline</h3>
+<p>A working pre-change reference enables regression comparison. Passing old tests does not validate a future unimplemented model.</p>
+<h3>Reuse</h3>
+<p>Existing curves, cash-flow pricers, SQL, API, UI and containers preserve karke short-rate/options layers add hue.</p>
+<h3>Gap versus defect</h3>
+<p>Missing model capability and incorrect existing implementation different findings hain. Audit ne bounded review mein newly confirmed incorrect formula report nahi ki.</p>
+<h3>Evidence states</h3>
+<p>README claim, source presence, executed test, numerical benchmark and production approval progressively different evidence hain.</p>
+<h3>Phase order</h3>
+<p>Stochastic models -&gt; derivatives -&gt; risk/validation -&gt; application -&gt; chronological ML/credit -&gt; documentation/release.</p>
+<h3>Synthetic contract</h3>
+<p>Unavailable market quotes ke liye labelled synthetic calibration permitted; fitted toy parameters live market calibration nahi.</p>
+<h2>4. Actual recorded results: kya conclude kar sakte hain</h2>
+<p>Phase0 audited baseline7bda31c:820 tracked files,72 application Python and23 test files inventoried. Fresh suite550 passed,0 failures/errors/skips; coverage83.7129%. Yeh historical Phase0 count hai, final Phase6 count841 nahi.</p>
+<p>Existing M1-M10 already delivered foundation the; Vasicek/CIR/Hull-White, options/trees/optionMC and research volatility surface new upgrade capabilities identify hue.</p>
+<p>Existing credit metrics were preserved; improvement protocol separation par focused. One train/validation/test split full multi-fold walk-forward nahi tha.</p>
+<p>Neeche saved outputs jahan scientific notation ya rounded0 dikhate hain, original display precision preserve hai. Rounded0 exact mathematical zero ka proof nahi. NaN/None absent/undefined metric ho sakta hai; automatically zero assume nahi karna. Historical output text mein next milestone pending likha ho sakta hai; final Phase6 release separately complete hua tha.</p>
+<h2>5. Notebook: har cell, har code line, saved result aur interpretation</h2>
+<p>PDF mein long code/table lines wrap ho sakti hain; indented &gt; is a visual continuation marker, original Python code ka added operator nahi. Run/copy code from original notebook or full source, not the numbered PDF excerpt. Saved display ellipses are original pandas presentation limits; linked JSON/CSV holds full underlying evidence.</p>
+<p>Phase0 had no original notebook. Audit was source/config/test inspection plus a baseline execution. The audit report and baseline JSON below are its actual evidence. Source deep dive shows current read-only inspection/acceptance helpers for understanding the workflow, not code claimed to have existed during the original Phase0 audit.</p>
+<pre><code class="language-json">{
+  &quot;verified_at_utc&quot;: &quot;2026-11-16T17:00:14.897426+00:00&quot;,
+  &quot;baseline_sha&quot;: &quot;7bda31cd690f3c7341f9b2ec1373400275c4b27a&quot;,
+  &quot;counts&quot;: {
+    &quot;tests&quot;: 550,
+    &quot;failures&quot;: 0,
+    &quot;errors&quot;: 0,
+    &quot;skipped&quot;: 0
+  },
+  &quot;coverage_percent&quot;: 83.71289461284749,
+  &quot;pytest_seconds&quot;: 294.537,
+  &quot;new_tests_added&quot;: 0,
+  &quot;application_source_modified&quot;: false,
+  &quot;benchmark_scope&quot;: &quot;Fresh unchanged pytest suite, including SQL/PostgreSQL and existing financial/reference tests. Full separate numerical scripts/notebooks were previously passed on baseline SHA and are rerun by publication CI, not counted as newly implemented models.&quot;,
+  &quot;baseline_provisioning&quot;: &quot;Existing local PostgreSQL was initially stopped; normal project start script brought it up. No data deletion or reinitialization.&quot;,
+  &quot;audit_helper_note&quot;: &quot;First environment-report serialization encountered a NumPy boolean; converted explicitly in the temporary audit helper. Platform source/tests unaffected.&quot;,
+  &quot;upgrade_prompt_sha256&quot;: &quot;d6556634c94372d8959ed9522e07d0aeed1f573759bfb20084ef66f44355969d&quot;
+}
+</code></pre>
+<h2>6. Important source functions: engine ke andar kya hota hai</h2>
+<p>Neeche selected complete function/class bodies frozen source revision se copied hain. Line numbers real source-file lines hain. Imports/helpers not in the excerpt remain available through the linked full file. Mechanical line explanation ko chapter ke financial equations and original function docstrings ke saath padho; a wrapper call itself independent numerical validation nahi hai.</p>
+<h3>contained</h3>
+<blockquote>
+<p>Algorithm ko samjho: Resolve path against root and reject missing/outside-root targets. Audit helper isread-only. It is modernPhase6 guard usedhere to teachPhase0 inspection discipline.</p>
+</blockquote>
+<p>Source: <a href="https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/validation/upgrade_acceptance.py#L22">src/fi_platform/validation/upgrade_acceptance.py#L22</a>. Exact source lines 22-25.</p>
+<pre><code class="language-python">0022 | def contained(root,name):
+0023 |     root=Path(root).resolve();path=(root/name).resolve()
+0024 |     if not path.is_relative_to(root) or not path.is_file():raise ValueError('Missing or out-of-root evidence: '+str(name))
+0025 |     return path
+</code></pre>
+<p><strong>Source L22:</strong> Function contained(root, name) define karta hai; indented body abhi execute nahi, call par chalegi</p>
+<p><strong>Source L23:</strong> root mein result store karta hai: Path(root).resolve: absolute normalized filesystem location nikalta hai; path mein result store karta hai: (root / name).resolve: absolute normalized filesystem location nikalta hai</p>
+<p><strong>Source L24:</strong> Condition not path.is_relative_to(root) or not path.is_file() true ho toh indented branch execute; otherwise else/next statement; ValueError('Missing or out-of-root evidence: ' + str(name)) raise karke invalid/failed state explicitly signal karta hai; silent successful fallback nahi</p>
+<p><strong>Source L25:</strong> Caller ko return deta hai: existing variable path ki value reuse karta hai; new model fitting imply nahi hoti</p>
+<h3>junit_results</h3>
+<blockquote>
+<p>Algorithm ko samjho: Parse actualJUnit; require nonzero test cases andzero failures/errors/skips withconsistent counts. Collect executed testfile/function identities for requirement mapping.</p>
+</blockquote>
+<p>Source: <a href="https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/src/fi_platform/validation/upgrade_acceptance.py#L63">src/fi_platform/validation/upgrade_acceptance.py#L63</a>. Exact source lines 63-74.</p>
+<pre><code class="language-python">0063 | def junit_results(path):
+0064 |     document=ET.parse(path).getroot();cases=list(document.iter('testcase'))
+0065 |     suites=list(document.iter('testsuite'))
+0066 |     if not cases or not suites:raise ValueError('Executed JUnit cases required')
+0067 |     if any(c.find(k) is not None for c in cases for k in ('failure','error','skipped')):
+0068 |         raise ValueError('Failure, error or skip blocks final acceptance')
+0069 |     if any(int(s.get(k,'0')) for s in suites for k in ('failures','errors','skipped')):
+0070 |         raise ValueError('JUnit summary reports failure/error/skip')
+0071 |     if sum(int(s.get('tests','0')) for s in suites)!=len(cases):raise ValueError('JUnit case count mismatch')
+0072 |     names={(c.get('classname','').split('.')[-1],c.get('name','').split('[')[0]) for c in cases}
+0073 |     return {'tests':len(cases),'failures':0,'errors':0,'skipped':0,
+0074 |             'seconds':sum(float(s.get('time','0')) for s in suites)},names
+</code></pre>
+<p><strong>Source L63:</strong> Function junit_results(path) define karta hai; indented body abhi execute nahi, call par chalegi</p>
+<p><strong>Source L64:</strong> document mein result store karta hai: ET.parse(path).getroot ko supplied positional/keyword arguments deta hai; return value is statement mein use hota hai. Function ki financial role source deep dive/cell context mein dekho; cases mein result store karta hai: list: iterable ko list banata hai</p>
+<p><strong>Source L65:</strong> suites mein result store karta hai: list: iterable ko list banata hai</p>
+<p><strong>Source L66:</strong> Condition not cases or not suites true ho toh indented branch execute; otherwise else/next statement; ValueError('Executed JUnit cases required') raise karke invalid/failed state explicitly signal karta hai; silent successful fallback nahi</p>
+<p><strong>Source L67:</strong> Condition any((c.find(k) is not None for c in cases for k in ('failure', 'error', 'skipped'))) true ho toh indented branch execute; otherwise else/next statement</p>
+<p><strong>Source L68:</strong> ValueError('Failure, error or skip blocks final acceptance') raise karke invalid/failed state explicitly signal karta hai; silent successful fallback nahi</p>
+<p><strong>Source L69:</strong> Condition any((int(s.get(k, '0')) for s in suites for k in ('failures', 'errors', 'skipped'))) true ho toh indented branch execute; otherwise else/next statement</p>
+<p><strong>Source L70:</strong> ValueError('JUnit summary reports failure/error/skip') raise karke invalid/failed state explicitly signal karta hai; silent successful fallback nahi</p>
+<p><strong>Source L71:</strong> Condition sum((int(s.get('tests', '0')) for s in suites)) != len(cases) true ho toh indented branch execute; otherwise else/next statement; ValueError('JUnit case count mismatch') raise karke invalid/failed state explicitly signal karta hai; silent successful fallback nahi</p>
+<p><strong>Source L72:</strong> names mein result store karta hai: Comprehension: c ko cases se iterate; har retained item se (c.get('classname', '').split('.')[-1], c.get('name', '').split('[')[0]) banata hai</p>
+<p><strong>Source L73:</strong> Caller ko return deta hai: Ordered values/grouping ({'tests': len(cases), 'failures': 0, 'errors': 0, 'skipped': 0, 'seconds': sum((float(s.get('time', '0')) for s in suites))}, names) construct karta hai</p>
+<p><strong>Source L74:</strong> sum: terms add karta hai; previous multiline statement ka continued part</p>
+<h2>7. Interview questions aur suggested answers</h2>
+<h3>1. Why no rewrite?</h3>
+<p>Working modules and tests already useful baseline the. Extension reduces regression and preserves financial conventions.</p>
+<h3>2. Audit mein550 pass ka implication?</h3>
+<p>Executed baseline cases pass; missing upgrade models or production readiness not established.</p>
+<h3>3. M5 MC aur optionMC same?</h3>
+<p>M5 distribution of portfolio risk-factor shocks; optionMC risk-neutral process/payoff estimator. Shared Monte Carlo label equal financial purpose nahi.</p>
+<h3>4. Source inventory proof of correctness?</h3>
+<p>No, structure and coverage evidence hai. Formula/numerical validation later required.</p>
+<h3>5. Phase0 notebook kahan?</h3>
+<p>Original Phase0 audit docs/JSON hain. This PDF covers them; read-only teaching example is new illustration, not historical run.</p>
+<h3>Evidence kahan dikhaoge?</h3>
+<p>Notebook cell/output, exact source function and linked benchmark receipt dikhayenge. Current exact-SHA CI versus historical saved receipt distinction explain karenge.</p>
+<h3>Limitations kya hain?</h3>
+<p>Is guide ke assumptions, vintage, validation scope aur unsupported boundaries state karunga. A successful run ko live trading/lending approval nahi bolunga.</p>
+<h2>8. Khud implement karo: exercises aur answer checkpoints</h2>
+<h3>Exercise 1: Ek existing aur ek new capability identify karo.</h3>
+<p>Pehle khud solve karo. Checkpoint: Existing dated bond PV; new Vasicek analytical bond/simulation.</p>
+<h3>Exercise 2: Test pass aur source absent simultaneously possible?</h3>
+<p>Pehle khud solve karo. Checkpoint: Yes, absent feature ke tests baseline mein nahi hote.</p>
+<h3>Exercise 3: Upgrade ke prior dependencies draw karo.</h3>
+<p>Pehle khud solve karo. Checkpoint: Short rates feed rate options; both feed nonlinear risk; engineering exposes validated runs.</p>
+<p>Mastery check: bina notebook dekhe purpose explain karo; inputs/units identify karo; one critical formula derive karo; one line change ka expected effect predict karo; output se one valid conclusion aur one forbidden claim bolo. Suggested answers practice material hain, assessment of your personal readiness nahi.</p>
+<h2>9. Reproduce, navigate aur evidence links</h2>
+<p><a href="https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/docs/upgrade_gap_assessment.md">docs/upgrade_gap_assessment.md</a></p>
+<p><a href="https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/docs/upgrade_implementation_plan.md">docs/upgrade_implementation_plan.md</a></p>
+<p><a href="https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/artifacts/upgrade_phase0_2026-11-16/baseline.json">artifacts/upgrade_phase0_2026-11-16/baseline.json</a></p>
+<p><a href="https://github.com/abhishekstats2001/fixed-income-platform/releases/tag/upgrade-phase6-2026-11-17">Phase6 frozen release</a> | <a href="https://github.com/abhishekstats2001/fixed-income-platform/blob/586e1a37b34731b63170f885308bdbc9ddf7e885/docs/upgrade_limitations.md">Overall limitations</a>. Repository links require access to your private GitHub account. PDF opens as a document; HTML must be downloaded/opened locally if GitHub shows source.</p>
+<p>Personal local project paths in displayed runtime output are replaced with &lt;PROJECT_ROOT&gt;; numerical values, captured warnings and original display ellipses are retained. Original output-object hashes in the companion manifest identify the unchanged notebook output. Reading material uses public/synthetic project data only.</p>
+</main></html>

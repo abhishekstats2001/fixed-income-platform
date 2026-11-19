@@ -1,0 +1,7 @@
+﻿# Isolated documentation-build tools only; app dependencies/lock files unchanged.
+reportlab==4.4.5
+pypdf==6.3.0
+PyMuPDF==1.26.6
+Pillow==13.0.0
+charset-normalizer==3.5.2
+# Markdown renderer and bundled DejaVu fonts come from the pinned notebook environment.

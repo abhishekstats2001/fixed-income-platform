@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "scope": "Documentation integrity/coverage/layout; not a fresh financial validation run",
+  "financial_source_revision": "586e1a37b34731b63170f885308bdbc9ddf7e885",
+  "guides": [
+    {
+      "guide": "M1",
+      "pages": 24,
+      "cells": 6,
+      "source_symbols": 3,
+      "figures": 2,
+      "pdf": "notebooks/01_M1_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M2",
+      "pages": 30,
+      "cells": 13,
+      "source_symbols": 4,
+      "figures": 6,
+      "pdf": "notebooks/01_M2_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M3",
+      "pages": 21,
+      "cells": 10,
+      "source_symbols": 5,
+      "figures": 4,
+      "pdf": "notebooks/02_M3_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M4",
+      "pages": 22,
+      "cells": 10,
+      "source_symbols": 4,
+      "figures": 5,
+      "pdf": "notebooks/03_M4_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M5",
+      "pages": 24,
+      "cells": 11,
+      "source_symbols": 3,
+      "figures": 6,
+      "pdf": "notebooks/04_M5_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M6",
+      "pages": 27,
+      "cells": 12,
+      "source_symbols": 5,
+      "figures": 8,
+      "pdf": "notebooks/05_M6_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M7",
+      "pages": 25,
+      "cells": 12,
+      "source_symbols": 6,
+      "figures": 10,
+      "pdf": "notebooks/06_M7_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M8",
+      "pages": 23,
+      "cells": 11,
+      "source_symbols": 5,
+      "figures": 9,
+      "pdf": "notebooks/07_M8_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M9",
+      "pages": 26,
+      "cells": 12,
+      "source_symbols": 3,
+      "figures": 8,
+      "pdf": "notebooks/08_M9_Learning_Guide.pdf"
+    },
+    {
+      "guide": "M10",
+      "pages": 24,
+      "cells": 14,
+      "source_symbols": 5,
+      "figures": 10,
+      "pdf": "notebooks/09_M10_Learning_Guide.pdf"
+    },
+    {
+      "guide": "P0",
+      "pages": 7,
+      "cells": 0,
+      "source_symbols": 2,
+      "figures": 0,
+      "pdf": "notebooks/00_Phase0_Learning_Guide.pdf"
+    },
+    {
+      "guide": "P1",
+      "pages": 31,
+      "cells": 7,
+      "source_symbols": 6,
+      "figures": 8,
+      "pdf": "notebooks/10_Phase1_Learning_Guide.pdf"
+    },
+    {
+      "guide": "P2",
+      "pages": 33,
+      "cells": 10,
+      "source_symbols": 9,
+      "figures": 9,
+      "pdf": "notebooks/11_Phase2_Learning_Guide.pdf"
+    },
+    {
+      "guide": "P3",
+      "pages": 26,
+      "cells": 13,
+      "source_symbols": 4,
+      "figures": 11,
+      "pdf": "notebooks/12_Phase3_Learning_Guide.pdf"
+    },
+    {
+      "guide": "P4",
+      "pages": 18,
+      "cells": 8,
+      "source_symbols": 4,
+      "figures": 5,
+      "pdf": "notebooks/13_Phase4_Learning_Guide.pdf"
+    },
+    {
+      "guide": "P5",
+      "pages": 23,
+      "cells": 9,
+      "source_symbols": 3,
+      "figures": 8,
+      "pdf": "notebooks/14_Phase5_Learning_Guide.pdf"
+    },
+    {
+      "guide": "P6",
+      "pages": 19,
+      "cells": 8,
+      "source_symbols": 3,
+      "figures": 4,
+      "pdf": "notebooks/15_Phase6_Learning_Guide.pdf"
+    }
+  ],
+  "total_guides": 17,
+  "total_pages": 403,
+  "notebooks": 15,
+  "unique_notebook_code_cells": 163,
+  "unique_notebook_physical_code_lines": 1580,
+  "unique_source_symbols": 74,
+  "unique_source_lines": 1896,
+  "unique_saved_figures": 112,
+  "historical_archives": {
+    "baseline_revision": "7c136934ecaf07a8c355897ac7d3af72848bcefb",
+    "preserved_files": 717
+  },
+  "pdf_layout_out_of_page_items": [],
+  "human_visual_review": "Recorded separately after rendered page inspection"
+}

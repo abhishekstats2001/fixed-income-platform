@@ -1,5 +1,45 @@
 # Fixed Income Quantitative Risk & Model Validation Platform
 
+<!-- LEARNING_GUIDES_START -->
+## Learn the whole project: notebook + detailed PDF
+
+**Start here:** each milestone and upgrade phase now has its own Hinglish learning
+companion. Open a notebook, then its **PDF** in the same row. The guide explains
+every notebook code line, selected important source functions, saved tables/graphs,
+financial interpretation, interview answers and exercises. **17 separate guides**
+cover M1-M10 and Phase 0-6; M1/M2 have separate PDFs for their shared notebook.
+
+| Milestone / phase | Original evidence | Learning PDF | GitHub reading copy |
+|---|---|---|---|
+| **M1** - Public data, quality checks aur SQL lineage | [Notebook](notebooks/01_M1_M2_Interactive_Walkthrough.ipynb) | [PDF](notebooks/01_M1_Learning_Guide.pdf) | [Read online](docs/notebook_learning/01_M1_Learning_Guide.md) |
+| **M2** - Par yields se research yield curves | [Notebook](notebooks/01_M1_M2_Interactive_Walkthrough.ipynb) | [PDF](notebooks/01_M2_Learning_Guide.pdf) | [Read online](docs/notebook_learning/01_M2_Learning_Guide.md) |
+| **M3** - Dated bonds, clean/dirty price, YTM aur swaps | [Notebook](notebooks/02_M3_Pricing_Walkthrough.ipynb) | [PDF](notebooks/02_M3_Learning_Guide.pdf) | [Read online](docs/notebook_learning/02_M3_Learning_Guide.md) |
+| **M4** - Duration, convexity, DV01 aur portfolio shocks | [Notebook](notebooks/03_M4_Interest_Rate_Risk_Walkthrough.ipynb) | [PDF](notebooks/03_M4_Learning_Guide.pdf) | [Read online](docs/notebook_learning/03_M4_Learning_Guide.md) |
+| **M5** - Loss distributions, VaR, Expected Shortfall aur backtesting | [Notebook](notebooks/04_M5_Market_Risk_Walkthrough.ipynb) | [PDF](notebooks/04_M5_Learning_Guide.pdf) | [Read online](docs/notebook_learning/04_M5_Learning_Guide.md) |
+| **M6** - Statistics, chronological forecasts aur conditional volatility | [Notebook](notebooks/05_M6_Statistics_Time_Series_Walkthrough.ipynb) | [PDF](notebooks/05_M6_Learning_Guide.pdf) | [Read online](docs/notebook_learning/05_M6_Learning_Guide.md) |
+| **M7** - Machine learning, baseline discipline aur explainability | [Notebook](notebooks/06_M7_Machine_Learning_Walkthrough.ipynb) | [PDF](notebooks/06_M7_Learning_Guide.pdf) | [Read online](docs/notebook_learning/06_M7_Learning_Guide.md) |
+| **M8** - Model challenge, residuals, drift aur governance | [Notebook](notebooks/07_M8_Model_Validation_Walkthrough.ipynb) | [PDF](notebooks/07_M8_Learning_Guide.pdf) | [Read online](docs/notebook_learning/07_M8_Learning_Guide.md) |
+| **M9** - Market-data exceptions aur investigation history | [Notebook](notebooks/08_M9_Exception_Monitoring_Walkthrough.ipynb) | [PDF](notebooks/08_M9_Learning_Guide.pdf) | [Read online](docs/notebook_learning/08_M9_Learning_Guide.md) |
+| **M10** - Synthetic credit scorecard, PD/LGD/EAD aur migration | [Notebook](notebooks/09_M10_Credit_Risk_Walkthrough.ipynb) | [PDF](notebooks/09_M10_Learning_Guide.pdf) | [Read online](docs/notebook_learning/09_M10_Learning_Guide.md) |
+| **Phase 0** - Existing repository audit aur upgrade design | [Audit](docs/upgrade_gap_assessment.md) | [PDF](notebooks/00_Phase0_Learning_Guide.pdf) | [Read online](docs/notebook_learning/00_Phase0_Learning_Guide.md) |
+| **Phase 1** - Vasicek, CIR aur Hull-White short-rate models | [Notebook](notebooks/10_Phase1_Short_Rate_Models.ipynb) | [PDF](notebooks/10_Phase1_Learning_Guide.pdf) | [Read online](docs/notebook_learning/10_Phase1_Learning_Guide.md) |
+| **Phase 2** - Options, numerical pricing aur volatility surfaces | [Notebook](notebooks/11_Phase2_Derivatives.ipynb) | [PDF](notebooks/11_Phase2_Learning_Guide.pdf) | [Read online](docs/notebook_learning/11_Phase2_Learning_Guide.md) |
+| **Phase 3** - Nonlinear option portfolios, P/Q risk aur model challenge | [Notebook](notebooks/12_Phase3_Portfolio_Risk.ipynb) | [PDF](notebooks/12_Phase3_Learning_Guide.pdf) | [Read online](docs/notebook_learning/12_Phase3_Learning_Guide.md) |
+| **Phase 4** - API, dashboard, persisted runs aur reproducible execution | [Notebook](notebooks/13_Phase4_Model_Application.ipynb) | [PDF](notebooks/13_Phase4_Learning_Guide.pdf) | [Read online](docs/notebook_learning/13_Phase4_Learning_Guide.md) |
+| **Phase 5** - Walk-forward selection aur separated credit calibration | [Notebook](notebooks/14_Phase5_Walk_Forward.ipynb) | [PDF](notebooks/14_Phase5_Learning_Guide.pdf) | [Read online](docs/notebook_learning/14_Phase5_Learning_Guide.md) |
+| **Phase 6** - Final evidence, independent demo aur interview defence | [Notebook](notebooks/15_Phase6_Interview_and_Evidence.ipynb) | [PDF](notebooks/15_Phase6_Learning_Guide.pdf) | [Read online](docs/notebook_learning/15_Phase6_Learning_Guide.md) |
+
+[How to study / complete library](notebooks/00_START_HERE.md) |
+[Existing end-to-end overview](docs/project_walkthrough_hinglish.md) |
+[Interview route](docs/upgrade_interview_walkthrough.md)
+
+The PDFs are static documents and do not need a running dashboard or Codespace.
+Original executed notebooks remain unchanged. M7/M8 legacy results and the later
+stable pipeline/Phase 5 policy are labelled separately. Phase 0 was an audit and
+has no original notebook. Matching HTML companions are in `notebooks/`; download
+them to open in a browser, since GitHub normally displays HTML source.
+<!-- LEARNING_GUIDES_END -->
+
 ## Open the interactive dashboard
 
 ### [Open dashboard workspace](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)
@@ -216,7 +256,7 @@ to see saved tables and seven figures immediately. It imports the tested project
 engine, loads the database read-only and lets you change the date and quote shock.
 The matching [HTML reading copy](notebooks/01_M1_M2_Interactive_Walkthrough.html)
 includes embedded plots and does not need a running kernel (download it to view
-locally; GitHub displays HTML source). See [the notebook guide](notebooks/README.md)
+locally; GitHub displays HTML source). See [the notebook guide](notebooks/00_START_HERE.md)
 for kernel selection, dependencies, rerunning cells and examples.
 
 Notebook execution is additionally checked on GitHub in a fresh kernel.

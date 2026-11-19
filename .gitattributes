@@ -18,3 +18,7 @@ config/options/** -text
 config/model_risk/** -text
 config/walk_forward/** -text
 config/validation/** -text
+
+# Learning guide manifests hash the exact delivered documentation bytes.
+docs/notebook_learning/** -text
+notebooks/*_Learning_Guide.pdf binary
