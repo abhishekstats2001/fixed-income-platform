@@ -40,6 +40,19 @@ has no original notebook. Matching HTML companions are in `notebooks/`; download
 them to open in a browser, since GitHub normally displays HTML source.
 <!-- LEARNING_GUIDES_END -->
 
+## Automatic Treasury research
+
+Daily ingestion now feeds versioned statistical/ML retraining when verified data
+changes. Research validation and holdout gates retain the last successful version
+on failure. In the dashboard open **Walk-forward research -> Latest automatic
+Treasury research -> Refresh automatic research from GitHub**. This downloads
+verified cloud results; it does not train models in your browser.
+
+[How it works, exact dashboard steps and limitations](docs/automatic_treasury_research.md).
+GitHub run history: **Actions -> Automatic Treasury research**. Permanent results:
+**operations-data branch -> research**. Credit and Q option/rate calibration need
+other inputs and are not automatically trained on Treasury yields.
+
 ## Open the interactive dashboard
 
 ### [Open dashboard workspace](https://github.com/codespaces/fixed-income-platform-jj4q7rp7xqpqhq76j)

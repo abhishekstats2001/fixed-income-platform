@@ -102,6 +102,12 @@ class Platform:
         if not path.is_relative_to(self.root): raise ValueError('Path outside project')
         return json.loads(path.read_bytes())
 
+    def automatic_research(self, refresh=False):
+        from .automatic_research import sync, view
+        if refresh:
+            sync(self.root, self.state)
+        return self.envelope(view(self.state), dataset='automatic-treasury-research')
+
     def model_runs(self):
         from .model_service import ModelRuns
         with self._model_lock:

@@ -5,6 +5,9 @@ import streamlit as st
 
 
 def render(client):
+    from .automatic_research_dashboard import render as automatic
+    automatic(client)
+    st.divider()
     response=client.call('/v1/reports/walk-forward');report=response['result']
     st.header('Walk-forward research')
     st.warning('Retrospective research on previously inspected history. Model promotion is not live-trading approval. All credit borrowers are synthetic.')

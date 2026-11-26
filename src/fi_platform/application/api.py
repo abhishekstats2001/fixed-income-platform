@@ -118,6 +118,12 @@ def create_app(platform=None, api_token=None):
     @app.post('/v1/credit/score')
     def credit_score(body:dict):return service.credit_score(body)
 
+    @app.get('/v1/automatic-research', dependencies=[Depends(require_model_auth)])
+    def automatic_research():return service.automatic_research()
+
+    @app.post('/v1/automatic-research/refresh', dependencies=[Depends(require_model_auth)])
+    def refresh_automatic_research():return service.automatic_research(refresh=True)
+
     @app.get('/v1/model-studies', dependencies=[Depends(require_model_auth)])
     def model_studies():return service.model_runs().catalog()
 

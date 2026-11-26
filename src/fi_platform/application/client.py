@@ -21,6 +21,8 @@ class Client:
                 raise ValueError(response.json().get('detail','Application request failed'))
             return response.json()
         path=urlsplit(route);args={k:v[0] for k,v in parse_qs(path.query).items()};p=self.platform
+        if path.path=='/v1/automatic-research':return p.automatic_research()
+        if path.path=='/v1/automatic-research/refresh':return p.automatic_research(refresh=True)
         if path.path=='/v1/catalog':return p.catalog()
         if path.path.startswith(('/v1/model-runs','/v1/model-studies')):
             parts=path.path.strip('/').split('/')
