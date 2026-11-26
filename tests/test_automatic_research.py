@@ -1,4 +1,4 @@
-﻿"""Information boundaries, publication safety and final forecasting adapters."""
+"""Information boundaries, publication safety and final forecasting adapters."""
 from datetime import date,datetime,timedelta,timezone
 from pathlib import Path
 import json
@@ -79,7 +79,7 @@ def install_stub(monkeypatch,*,passed=True):
     panel=HistoryPanel(days,np.array(auto.TENORS)/12,.04+np.cumsum(rng.normal(0,.0001,(1600,10)),axis=0),{})
     def load(root,state,out,now):
         (out/'selected_observations.csv').write_text('public-fixture',encoding='utf-8')
-        return panel,{'snapshot_sha256':'fixture'}
+        return panel,{'snapshot_sha256':'fixture','ingestion_run_url':'https://example.test/'+out.name}
     monkeypatch.setattr(auto,'load_panel',load)
     def study(data,request):
         import pandas as pd

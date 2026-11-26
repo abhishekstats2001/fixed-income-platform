@@ -223,7 +223,9 @@ def run(root,state,output,*,now=None,code_revision='local',run_url=''):
             if (root/rel).exists():sources[rel]=sha((root/rel).read_bytes().replace(b'\r\n',b'\n'))
         dirty=subprocess.run(['git','-C',str(root),'status','--porcelain'],capture_output=True,text=True)
         report.update(source_hashes=sources,working_tree_dirty=bool(dirty.stdout.strip()) if dirty.returncode==0 else None)
-        identity=sha(encode({'provenance':provenance,'protocol':PROTOCOL,'code_revision':code_revision,'source_hashes':sources}))
+        # Receipt URLs change on every ingestion, even if annual data bytes do not.
+        content_provenance={k:v for k,v in provenance.items() if k!='ingestion_run_url'}
+        identity=sha(encode({'provenance':content_provenance,'protocol':PROTOCOL,'code_revision':code_revision,'source_hashes':sources}))
         report.update(run_id=identity,as_of=str(panel.dates[-1]),provenance=provenance)
         previous=read(research/'latest_success.json') if (research/'latest_success.json').exists() else None
         if previous and previous['run_id']==identity:
