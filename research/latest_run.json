@@ -1,8 +1,8 @@
 {
   "status": "skipped_unchanged",
-  "created_at": "2026-11-26T14:20:14.677059+00:00",
+  "created_at": "2026-11-26T17:52:33.576887+00:00",
   "code_revision": "419d69669cac529729f50706e84a0eab950ab465",
-  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/45837734388",
+  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/45871199078",
   "protocol": {
     "version": "treasury-auto-v1",
     "feature_contract": "bp-8dp-v2",
@@ -180,7 +180,7 @@
     },
     "raw_sha256": "08ec09ef54a5ede5dc53af04804e634e7fdfd356e4a75610482cb73f4e4291ea",
     "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
-    "ingestion_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/45837146127",
+    "ingestion_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/45871059463",
     "first_date": "2011-01-03",
     "last_date": "2026-11-25",
     "annual_vintages": {
