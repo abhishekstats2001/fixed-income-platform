@@ -1,12 +1,12 @@
 {
   "status": "fresh",
-  "checked_at": "2026-11-26T17:51:05.521784+00:00",
+  "checked_at": "2026-11-27T17:36:07.566026+00:00",
   "code_revision": "419d69669cac529729f50706e84a0eab950ab465",
-  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/45871059463",
-  "run_id": "43c3ccb7-7095-4d4e-ad9b-9582b4d4ccb0",
+  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/46043012358",
+  "run_id": "3d7eebc7-4861-43fa-8dc4-1a30974fa8ca",
   "ingestion": {
-    "run_id": "85ee7bf4-fc74-439d-a5e4-c637ade0fdb7",
-    "dataset_id": "bc76aeb54d72c5d7dc5efb908a8189f3f037f2a98f848b350c866d3cd7ddb4cc",
+    "run_id": "dea4d777-37ed-4df3-a7d7-e2dfb296e075",
+    "dataset_id": "72eb6bd805c677dc355b5f678dfa66e0d38fef9ca0c0a6cdbc6657bca06cd291",
     "status": "completed",
     "source_rows": 226,
     "observations": 2260,
@@ -25,12 +25,12 @@
   "calendar": "QuantLib-1.44-US-GovernmentBond",
   "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
   "repeated_values_are_not_publication_lateness": true,
-  "finished_at": "2026-11-26T17:51:05.820632+00:00",
-  "snapshot": "snapshots/bc76aeb54d72c5d7dc5efb908a8189f3f037f2a98f848b350c866d3cd7ddb4cc",
+  "finished_at": "2026-11-27T17:36:07.820644+00:00",
+  "snapshot": "snapshots/72eb6bd805c677dc355b5f678dfa66e0d38fef9ca0c0a6cdbc6657bca06cd291",
   "snapshot_sha256": {
-    "observations.csv": "cf1cbba64f9db8135d70f5d9c63a33ad607e86ffa5c4d217352ee26ed0efc4cc",
-    "findings.csv": "85ffc01968e9a066a927caea4d3d0be831fb40d15c2d7997b0735405dcb31c14",
-    "dataset.json": "40d994992c54bbca7fdd626864b1e355df0695333240c482ea3041daf3a052cc"
+    "observations.csv": "34aef44b7cdaa4e7eda806a6dfb233355a418542c1488c52db5e840ee039042e",
+    "findings.csv": "e7ef82330ebbf065e63598a93225da125e3fa2e55e26754a9d67a40e3bcbc31e",
+    "dataset.json": "6ee73a60829ae78760c6fb9664ed879e6915615fcddf305f75b0365bd81fb1bd"
   },
-  "cloud_finished_at": "2026-11-26T17:51:05.851159+00:00"
+  "cloud_finished_at": "2026-11-27T17:36:07.849183+00:00"
 }
