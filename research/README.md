@@ -2,7 +2,7 @@
 
 Latest attempt: **completed**.
 
-Last successful data date: **2026-11-25**. [Report](runs/b0a443037e4a01c89100be927a04c18eca9f875048976f297dd0c497d303f4ca/report.json).
+Last successful data date: **2026-11-27**. [Report](runs/ebe52ec098f52702b5abe2531998c3f35194a315e10bd8845ea1361aaeaec16a/report.json).
 
 [Latest attempt](latest_run.json). Completed reports contain selected mean/direction/variance forecasts, validation/holdout checks and source hashes.
 
