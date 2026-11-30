@@ -1,0 +1,27 @@
+{
+  "run_id": "801bd913-1857-4f63-8100-4897fcc50b45",
+  "checked_at": "2026-11-30T20:27:03.901594+00:00",
+  "status": "fresh",
+  "ingestion": {
+    "run_id": "fa0b9dab-393f-489b-96ad-77f1721ea4e0",
+    "dataset_id": "2a8a71f11e0464d1eaa2c3e35d062840ba0812c1e715fcd22200c59d13ea101a",
+    "status": "completed",
+    "source_rows": 227,
+    "observations": 2270,
+    "valid_observations": 2270,
+    "start_date": "2026-01-02",
+    "end_date": "2026-11-27",
+    "findings": {
+      "stale_candidate": 2
+    },
+    "synthetic": false
+  },
+  "expected_latest_date": "2026-11-27",
+  "latest_complete_date": "2026-11-27",
+  "missing_expected_dates": [],
+  "future_dates": [],
+  "calendar": "QuantLib-1.44-US-GovernmentBond",
+  "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
+  "repeated_values_are_not_publication_lateness": true,
+  "finished_at": "2026-11-30T20:27:04.392097+00:00"
+}

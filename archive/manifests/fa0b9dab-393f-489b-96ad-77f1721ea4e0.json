@@ -1,0 +1,17 @@
+{
+  "run_id": "fa0b9dab-393f-489b-96ad-77f1721ea4e0",
+  "dataset_id": "2a8a71f11e0464d1eaa2c3e35d062840ba0812c1e715fcd22200c59d13ea101a",
+  "raw_sha256": "9721e02ac41d011051aaf61da89671d2290fe3106ca7d1bbc433e77647f576e0",
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "retrieved_or_imported_at": "2026-11-30T20:27:04.195849+00:00",
+  "timestamp_semantics": "pipeline receipt/import time, not historical publication time",
+  "is_synthetic": false,
+  "parser_version": "treasury-xml-core-tenors-v2",
+  "rules": {
+    "min_rate": -0.05,
+    "max_rate": 0.3,
+    "stale_run_length": 5,
+    "jump_bps": 50.0
+  },
+  "raw_path": "raw/9721e02ac41d011051aaf61da89671d2290fe3106ca7d1bbc433e77647f576e0.xml"
+}
