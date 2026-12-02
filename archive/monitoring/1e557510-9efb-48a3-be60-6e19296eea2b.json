@@ -1,0 +1,7 @@
+{
+  "run_id": "1e557510-9efb-48a3-be60-6e19296eea2b",
+  "checked_at": "2026-12-02T04:51:01.889423+00:00",
+  "status": "failed",
+  "error_type": "HTTPError",
+  "finished_at": "2026-12-02T04:51:02.213456+00:00"
+}

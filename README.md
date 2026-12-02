@@ -4,14 +4,14 @@ Schedule: **13:00 IST (07:30 UTC), Monday–Sunday**. GitHub-hosted runner; no l
 
 | Check | Latest run |
 |---|---|
-| Status | **fresh** |
-| Checked at (UTC) | 2026-11-30T20:27:03.901594+00:00 |
-| Expected latest publication | 2026-11-27 |
-| Latest complete publication in this run | 2026-11-27 |
-| Missing due dates | 0 |
+| Status | **failed** |
+| Checked at (UTC) | 2026-12-02T04:51:01.889423+00:00 |
+| Expected latest publication | unavailable |
+| Latest complete publication in this run | unavailable |
+| Missing due dates | unavailable |
 | Code revision | `419d69669cac529729f50706e84a0eab950ab465` |
 
-[Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/46506069180.
+[Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/46812682035.
 
 Last successful snapshot: [snapshots/2a8a71f11e0464d1eaa2c3e35d062840ba0812c1e715fcd22200c59d13ea101a/observations.csv](snapshots/2a8a71f11e0464d1eaa2c3e35d062840ba0812c1e715fcd22200c59d13ea101a/observations.csv)
 

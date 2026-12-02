@@ -1,0 +1,9 @@
+{
+  "attempt_id": "32832763-cab9-4016-9ba9-14b84a02b4f4",
+  "year": 2026,
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "started_at_utc": "2026-12-02T04:51:01.890265+00:00",
+  "status": "failed",
+  "error_type": "HTTPError",
+  "finished_at_utc": "2026-12-02T04:51:02.213034+00:00"
+}
