@@ -1,10 +1,10 @@
 {
   "status": "failed",
-  "checked_at": "2026-12-02T04:51:01.889423+00:00",
+  "checked_at": "2026-12-03T09:18:39.951568+00:00",
   "code_revision": "419d69669cac529729f50706e84a0eab950ab465",
-  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/46812682035",
-  "run_id": "1e557510-9efb-48a3-be60-6e19296eea2b",
+  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/47074602982",
+  "run_id": "8d497c08-18cc-4f19-b121-c3719f3f0515",
   "error_type": "HTTPError",
-  "finished_at": "2026-12-02T04:51:02.213456+00:00",
-  "cloud_finished_at": "2026-12-02T04:51:02.215824+00:00"
+  "finished_at": "2026-12-03T09:18:40.168474+00:00",
+  "cloud_finished_at": "2026-12-03T09:18:40.171181+00:00"
 }
