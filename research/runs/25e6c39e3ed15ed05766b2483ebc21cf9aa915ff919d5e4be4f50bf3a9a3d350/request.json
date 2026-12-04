@@ -1,0 +1,41 @@
+{
+  "horizon_observations": 1,
+  "blocks": [
+    {
+      "name": "validation_1",
+      "stage": "validation",
+      "start": "2025-12-02",
+      "end": "2026-03-04"
+    },
+    {
+      "name": "validation_2",
+      "stage": "validation",
+      "start": "2026-03-05",
+      "end": "2026-06-02"
+    },
+    {
+      "name": "validation_3",
+      "stage": "validation",
+      "start": "2026-06-03",
+      "end": "2026-09-01"
+    },
+    {
+      "name": "holdout",
+      "stage": "test",
+      "start": "2026-09-02",
+      "end": "2026-12-03"
+    }
+  ],
+  "windows": {
+    "window": "expanding",
+    "min_train": 1000,
+    "calibration_size": 126,
+    "min_evaluation": 63
+  },
+  "promotion": {
+    "minimum_relative_gain": 0.01,
+    "minimum_win_fraction": 0.6666666666666666,
+    "maximum_fold_deterioration": 0.1,
+    "near_tie_tolerance": 1e-06
+  }
+}
