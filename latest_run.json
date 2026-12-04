@@ -1,10 +1,36 @@
 {
-  "status": "failed",
-  "checked_at": "2026-12-03T09:18:39.951568+00:00",
+  "status": "fresh",
+  "checked_at": "2026-12-04T16:15:44.047379+00:00",
   "code_revision": "419d69669cac529729f50706e84a0eab950ab465",
-  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/47074602982",
-  "run_id": "8d497c08-18cc-4f19-b121-c3719f3f0515",
-  "error_type": "HTTPError",
-  "finished_at": "2026-12-03T09:18:40.168474+00:00",
-  "cloud_finished_at": "2026-12-03T09:18:40.171181+00:00"
+  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/47373769173",
+  "run_id": "60d3cfc6-3956-417d-9cec-45633545b040",
+  "ingestion": {
+    "run_id": "c8aee1f3-d461-4f7a-8d89-53a827d3d7bf",
+    "dataset_id": "a3769722bef28a9b52b9e2dc8ceae4603187ae069e3ca25a8759894c3d919bee",
+    "status": "completed",
+    "source_rows": 231,
+    "observations": 2310,
+    "valid_observations": 2310,
+    "start_date": "2026-01-02",
+    "end_date": "2026-12-03",
+    "findings": {
+      "stale_candidate": 2
+    },
+    "synthetic": false
+  },
+  "expected_latest_date": "2026-12-03",
+  "latest_complete_date": "2026-12-03",
+  "missing_expected_dates": [],
+  "future_dates": [],
+  "calendar": "QuantLib-1.44-US-GovernmentBond",
+  "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
+  "repeated_values_are_not_publication_lateness": true,
+  "finished_at": "2026-12-04T16:15:44.449319+00:00",
+  "snapshot": "snapshots/a3769722bef28a9b52b9e2dc8ceae4603187ae069e3ca25a8759894c3d919bee",
+  "snapshot_sha256": {
+    "observations.csv": "ce5243ae27da463d191e1727bb7cf38f51216c18ec2ca01fe63c36812ce06c4e",
+    "findings.csv": "9b07fd600586dc4b413fba1adf65582a1a7f91c8c2ff1b409be5f1173c8cbaca",
+    "dataset.json": "b03456efdc110f23ebe8a3e0430e332203ff15271ec24a378f1fdbcdb07329aa"
+  },
+  "cloud_finished_at": "2026-12-04T16:15:44.479068+00:00"
 }
