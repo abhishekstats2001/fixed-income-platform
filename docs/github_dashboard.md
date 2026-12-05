@@ -48,12 +48,14 @@ after creation. A running Codespaces instance and its browser authentication gat
 must be verified before calling this a live deployment. A tested container or a
 launch button alone does not prove the hosted instance is running.
 
-The lifecycle now waits for service health before reporting startup completion.
-Both startup and editor attach call `python scripts/start_platform.py --ensure`.
-Repeated calls reuse healthy owned processes; a partial crash is recovered under
-a launcher lock. POSIX services have detached sessions and closed stdin so that
-the lifecycle shell's hangup does not terminate them. The exact forwarded browser
-hostname is passed to Streamlit while CORS/XSRF checks remain enabled.
+Codespaces waits for dependency installation (`postCreateCommand`) before opening
+the editor. API/dashboard startup runs through `postStartCommand` and is retried
+on editor attach, so a service health failure does not keep the editor inaccessible.
+Both lifecycle hooks call `python scripts/start_platform.py --ensure`. Repeated
+calls reuse healthy owned processes; a partial crash is recovered under a launcher
+lock. POSIX services have detached sessions and closed stdin so that the lifecycle
+shell's hangup does not terminate them. The exact forwarded browser hostname is
+passed to Streamlit while CORS/XSRF checks remain enabled.
 
 The SSH server feature is pinned to its OCI digest. It enables GitHub-authenticated
 CLI diagnostics; it does not make the dashboard port public. Existing codespaces
