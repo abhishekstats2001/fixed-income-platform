@@ -149,7 +149,37 @@ def main():
                 st.session_state['market_risk_result']=client.call('/v1/market-risk',{'confidence':confidence,'horizon':horizon,'lookback':lookback,'simulations':sims})
             response=st.session_state.get('market_risk_result')
             if response:
-                st.json(response['result']['forecasts']);table(response['result']['stresses']);export(response,'market_risk')
+                result=response['result']
+                rows=[
+                    {'Method':model['method'].replace('_',' ').title(),
+                     'Confidence':f"{model['confidence']:.1%}",
+                     'Horizon (observations)':model['horizon_observations'],
+                     'VaR':model['var'],
+                     'Expected Shortfall':model['expected_shortfall']}
+                    for forecast in result.get('forecasts',[])
+                    for model in forecast.get('models',[])
+                ]
+                st.success('Market-risk calculation completed.')
+                st.subheader('Value at Risk and Expected Shortfall')
+                if rows:
+                    frame=pd.DataFrame(rows)
+                    st.caption(f"Valuation date: {result['valuation_date']} · Currency: {result['currency']}")
+                    table(frame)
+                    chart=frame.melt(id_vars=['Method','Horizon (observations)'],
+                                     value_vars=['VaR','Expected Shortfall'],
+                                     var_name='Measure',value_name='Loss')
+                    st.plotly_chart(px.bar(chart,x='Method',y='Loss',color='Measure',barmode='group',
+                        facet_col='Horizon (observations)',title='Portfolio loss by forecast method',
+                        labels={'Loss':f"Loss ({result['currency']})"}),width='stretch')
+                else:
+                    st.warning('The calculation returned no forecast rows.')
+                st.subheader('Stress scenarios')
+                table(result.get('stresses',[]))
+                with st.expander('Calculation assumptions and limitations'):
+                    st.json({'historical_assumption':result.get('forecasts',[{}])[0].get('historical_assumption'),
+                             'pnl_definition':result.get('forecasts',[{}])[0].get('pnl_definition'),
+                             'limitations':result.get('limitations')})
+                export(response,'market_risk')
             if st.checkbox('Show saved rolling backtest'):
                 report=client.call('/v1/reports/market-risk');st.json(report['result']['backtest']);export(report,'market_risk_backtest')
         elif page in ('Statistics','Machine learning'):
