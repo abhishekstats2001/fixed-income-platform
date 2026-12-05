@@ -28,7 +28,7 @@ def source_url(year: int) -> str:
 
 def fetch_year(year: int) -> tuple[bytes, str]:
     url = source_url(year)
-    retry = Retry(total=2, backoff_factor=0.5, status_forcelist=[429, 500, 502, 503, 504])
+    retry = Retry(total=3, backoff_factor=1.0, status_forcelist=[408, 425, 429, 500, 502, 503, 504], respect_retry_after_header=True)
     with requests.Session() as session:
         session.mount("https://", HTTPAdapter(max_retries=retry))
         with session.get(url, timeout=(10, 40), stream=True,

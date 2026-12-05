@@ -54,6 +54,8 @@ def run_cloud(state: Path, output: Path, *, now=None, fetcher=fetch_recorded,
     except Exception as exc:
         # Only exception class: network/database messages can contain credentials.
         report.update(status='failed',error_type=type(exc).__name__)
+        status_code=getattr(getattr(exc,'response',None),'status_code',None)
+        if isinstance(status_code,int) and 100<=status_code<=599:report['http_status_code']=status_code
     finally:
         engine.dispose()
     report['cloud_finished_at']=utc_now().isoformat()

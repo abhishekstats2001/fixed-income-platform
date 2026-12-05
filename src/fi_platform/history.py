@@ -40,6 +40,9 @@ def fetch_recorded(year: int, root: Path,
     except Exception as exc:
         # Arbitrary exception strings may contain connection details; store class only.
         record.update(status="failed", error_type=type(exc).__name__)
+        status_code = getattr(getattr(exc, "response", None), "status_code", None)
+        if isinstance(status_code, int) and 100 <= status_code <= 599:
+            record["http_status_code"] = status_code
         raise
     finally:
         record["finished_at_utc"] = utc_now().isoformat()
