@@ -12,7 +12,7 @@
   "postCreateCommand": "python -m pip install --user --no-build-isolation --no-deps -e .",
   "postStartCommand": "python scripts/start_platform.py --ensure",
   "postAttachCommand": "python scripts/start_platform.py --ensure",
-  "waitFor": "postStartCommand",
+  "waitFor": "postCreateCommand",
   "customizations": {
     "vscode": {
       "settings": {"remote.autoForwardPorts": false}
