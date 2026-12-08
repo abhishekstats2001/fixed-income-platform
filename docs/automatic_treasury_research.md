@@ -1,7 +1,7 @@
 ﻿# Automatic Treasury retraining and research forecasts
 
 Daily public-data ingestion now feeds a separate `Automatic Treasury research`
-workflow. The ingestion schedule remains 13:00 IST daily; GitHub may start late.
+workflow. The ingestion schedule is 23:30 UTC (05:00 IST the next day), after the U.S. 18:00 New York operational cutoff in both standard and daylight time; GitHub may still start late.
 The new workflow starts after successful ingestion, reads the durable annual
 snapshot, and skips retraining when the verified input, code and protocol match
 the last successful research run. A code or annual-vintage revision can therefore
