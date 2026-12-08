@@ -306,7 +306,7 @@ Earlier [M9 evidence](docs/verification_m9_2026-11-16.md) and limitations are pr
 ## Daily cloud ingestion — laptop not required
 
 The [Daily Treasury ingestion workflow](https://github.com/abhishekstats2001/fixed-income-platform/actions/workflows/daily-ingestion.yml)
-is scheduled on GitHub-hosted Ubuntu at **13:00 IST every day** (07:30 UTC).
+is scheduled on GitHub-hosted Ubuntu at **05:00 IST the next day** (23:30 UTC), after the U.S. 18:00 New York operational cutoff.
 Manual runs have passed; the first actual schedule-triggered run remains unobserved
 as of the 16 November 2026 operational investigation.
 Open [the operations-data branch](https://github.com/abhishekstats2001/fixed-income-platform/tree/operations-data)
@@ -358,7 +358,7 @@ data, generated study artifacts and portable project PostgreSQL dumps.
 Earlier delivery ZIPs are attached to the
 [project archive release](https://github.com/abhishekstats2001/fixed-income-platform/releases/tag/project-archive-2026-11-15).
 See [the archive inventory](docs/project_archive_2026-11-15.md) for coverage.
-The daily data workflow now runs in GitHub at 13:00 IST; the old local task is
+The daily data workflow now runs in GitHub at 23:30 UTC (05:00 IST the next day), after Treasury's evening publication window; the old local task is
 disabled. Separate GitHub Actions jobs run tests on pushes and pull requests.
 
 ## Earlier release: 0.3.0 — M2 research yield curves
