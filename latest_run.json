@@ -1,32 +1,36 @@
 {
-  "status": "review_required",
-  "checked_at": "2026-12-07T20:56:39.763193+00:00",
+  "status": "fresh",
+  "checked_at": "2026-12-08T07:57:58.763021+00:00",
   "code_revision": "819cab88c2d5eda6e1ef4fb6de252ce3f6b12ea7",
   "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/47917026383",
-  "run_id": "39790fb1-378f-4983-98b9-0bf5299d9810",
+  "run_id": "60b1c1b9-ee97-4421-b565-ec5d5dbb9d55",
   "ingestion": {
-    "run_id": "f6ac34d6-d0f7-451d-ab49-e85b132242ab",
-    "dataset_id": "a3769722bef28a9b52b9e2dc8ceae4603187ae069e3ca25a8759894c3d919bee",
+    "run_id": "c30878dc-ea9b-4cea-9151-ecf7be28d4c5",
+    "dataset_id": "24ae14eba4e31536c00ff9c2b7b9a44cfdf42f87f916f5625a9e23226cd740be",
     "status": "completed",
-    "source_rows": 231,
-    "observations": 2310,
-    "valid_observations": 2310,
+    "source_rows": 233,
+    "observations": 2330,
+    "valid_observations": 2330,
     "start_date": "2026-01-02",
-    "end_date": "2026-12-03",
+    "end_date": "2026-12-07",
     "findings": {
       "stale_candidate": 2
     },
     "synthetic": false
   },
-  "expected_latest_date": "2026-12-04",
-  "latest_complete_date": "2026-12-03",
-  "missing_expected_dates": [
-    "2026-12-04"
-  ],
+  "expected_latest_date": "2026-12-07",
+  "latest_complete_date": "2026-12-07",
+  "missing_expected_dates": [],
   "future_dates": [],
   "calendar": "QuantLib-1.44-US-GovernmentBond",
   "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
   "repeated_values_are_not_publication_lateness": true,
-  "finished_at": "2026-12-07T20:56:40.008988+00:00",
-  "cloud_finished_at": "2026-12-07T20:56:40.039556+00:00"
+  "finished_at": "2026-12-08T07:57:59.111830+00:00",
+  "snapshot": "snapshots/24ae14eba4e31536c00ff9c2b7b9a44cfdf42f87f916f5625a9e23226cd740be",
+  "snapshot_sha256": {
+    "observations.csv": "304582bc3ac7e4d9ce8e2a3600fa2850d458b99aebd99fd07cac7da70d947cec",
+    "findings.csv": "2f89f336073db658cef653ac2fa5553618268eafaff8d75c0c3fb42b22bc06e9",
+    "dataset.json": "e60454c7ec947e4c11e2ca7db8e7be22ddc4f1544278f72d02ec30905447a6de"
+  },
+  "cloud_finished_at": "2026-12-08T07:57:59.143536+00:00"
 }

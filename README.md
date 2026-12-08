@@ -4,18 +4,18 @@ Schedule: **13:00 IST (07:30 UTC), Monday–Sunday**. GitHub-hosted runner; no l
 
 | Check | Latest run |
 |---|---|
-| Status | **review_required** |
-| Checked at (UTC) | 2026-12-07T20:56:39.763193+00:00 |
-| Expected latest publication | 2026-12-04 |
-| Latest complete publication in this run | 2026-12-03 |
-| Missing due dates | 1 |
+| Status | **fresh** |
+| Checked at (UTC) | 2026-12-08T07:57:58.763021+00:00 |
+| Expected latest publication | 2026-12-07 |
+| Latest complete publication in this run | 2026-12-07 |
+| Missing due dates | 0 |
 | Code revision | `819cab88c2d5eda6e1ef4fb6de252ce3f6b12ea7` |
 
 [Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/47917026383.
 
-Last successful snapshot: [snapshots/a3769722bef28a9b52b9e2dc8ceae4603187ae069e3ca25a8759894c3d919bee/observations.csv](snapshots/a3769722bef28a9b52b9e2dc8ceae4603187ae069e3ca25a8759894c3d919bee/observations.csv)
+Last successful snapshot: [snapshots/24ae14eba4e31536c00ff9c2b7b9a44cfdf42f87f916f5625a9e23226cd740be/observations.csv](snapshots/24ae14eba4e31536c00ff9c2b7b9a44cfdf42f87f916f5625a9e23226cd740be/observations.csv)
 
-Last-success publication date: 2026-12-03.
+Last-success publication date: 2026-12-07.
 If the latest run failed or needs review, this link deliberately remains on the
 last successful snapshot; it is not evidence that the failed run was fresh.
 
