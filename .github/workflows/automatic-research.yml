@@ -5,6 +5,12 @@ on:
     types: [completed]
     branches: [main]
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/automatic-research.yml
+      - scripts/automatic_research.py
+      - src/fi_platform/automatic_research.py
 permissions:
   contents: read
 # Same lock as ingestion: both update operations-data and must not race.
@@ -13,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   research:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'))
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:
