@@ -1,8 +1,8 @@
 name: Daily Treasury ingestion
 on:
   schedule:
-    # GitHub cron defaults to UTC: 07:30 UTC = 13:00 Asia/Kolkata, every day.
-    - cron: '30 7 * * *'
+    # Run after Treasury's evening publication window in every US DST season: 23:30 UTC = 18:30 EST / 19:30 EDT (05:00 IST next day).
+    - cron: '30 23 * * *'
   workflow_dispatch:
 permissions:
   contents: read
