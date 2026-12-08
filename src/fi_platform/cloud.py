@@ -72,7 +72,7 @@ def run_cloud(state: Path, output: Path, *, now=None, fetcher=fetch_recorded,
     latest_link=f"[{previous['snapshot']}/observations.csv]({previous['snapshot']}/observations.csv)" if previous else 'No successful snapshot yet'
     text=f'''# Daily Treasury data — cloud operation
 
-Schedule: **13:00 IST (07:30 UTC), Monday–Sunday**. GitHub-hosted runner; no laptop needed.
+Schedule: **23:30 UTC (05:00 IST the next day), Monday–Sunday**. This is after the 18:00 New York cutoff in both standard and daylight time. GitHub-hosted runner; no laptop needed.
 
 | Check | Latest run |
 |---|---|
