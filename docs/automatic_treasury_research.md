@@ -71,7 +71,10 @@ Until Refresh is clicked, an already open dashboard can show its older cache.
 ## Automation and persistence
 
 `automatic-research.yml` uses `workflow_run` for successful `Daily Treasury
-ingestion` runs on main, plus explicit manual dispatch. Both workflows share the
+ingestion` runs on main, explicit manual dispatch, and scoped main-branch pushes to
+the research workflow/orchestrator. The push trigger lets recovered fresh data be
+researched after a failed ingestion run is rerun; GitHub does not emit a new
+`workflow_run` event for that rerun. Both workflows share the
 `treasury-daily-ingestion` concurrency group, so they cannot write the data branch
 at the same time. GitHub concurrency can coalesce queued work: the surviving run
 uses the latest verified snapshot. This is not a guaranteed execution per event.
