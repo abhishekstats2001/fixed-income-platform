@@ -1,7 +1,7 @@
 # Daily Treasury ingestion on GitHub
 
 The `Daily Treasury ingestion` workflow schedules the public-data check at
-**13:00 IST / 07:30 UTC every Monday–Sunday**, using `30 7 * * *`. It runs on a
+**05:00 IST the next day / 23:30 UTC every Monday–Sunday**, using `30 23 * * *`. This runs after the U.S. 18:00 New York operational cutoff in both standard and daylight time. It runs on a
 GitHub-hosted Ubuntu runner; no laptop login, running browser, local PostgreSQL
 or employer system connection is needed. A manual **Run workflow** button is
 also available on the workflow's Actions page.
