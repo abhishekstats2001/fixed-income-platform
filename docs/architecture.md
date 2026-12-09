@@ -26,7 +26,7 @@ flowchart TD
     API --> UI[Streamlit workstation]
     Service --> Local[In-process workstation option]
     UI --> Export[CSV / JSON exports with scope and provenance]
-    Actions[13:00 IST GitHub schedule] --> Ingest
+    Actions[23:37 UTC primary + 05:37 UTC recovery] --> Ingest
     Actions --> State[operations-data raw / CSV / receipts]
 ```
 
