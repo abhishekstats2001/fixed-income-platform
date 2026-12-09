@@ -1,6 +1,6 @@
 # Daily Treasury data — cloud operation
 
-Schedule: **23:30 UTC (05:00 IST the next day), Monday–Sunday**. After the 18:00 New York cutoff in both standard and daylight time. GitHub-hosted runner; no laptop needed.
+Schedule: primary **23:37 UTC (05:07 IST)**, recovery **05:37 UTC (11:07 IST)**. Both follow the 18:00 New York cutoff. GitHub-hosted runner; no laptop needed.
 
 | Check | Latest run |
 |---|---|
