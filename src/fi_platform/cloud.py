@@ -72,7 +72,7 @@ def run_cloud(state: Path, output: Path, *, now=None, fetcher=fetch_recorded,
     latest_link=f"[{previous['snapshot']}/observations.csv]({previous['snapshot']}/observations.csv)" if previous else 'No successful snapshot yet'
     text=f'''# Daily Treasury data — cloud operation
 
-Schedule: **23:30 UTC (05:00 IST the next day), Monday–Sunday**. This is after the 18:00 New York cutoff in both standard and daylight time. GitHub-hosted runner; no laptop needed.
+Schedule: **23:37 UTC daily (05:07 IST); 05:37 UTC (11:07 IST) is the recovery slot**. Both are after the 18:00 New York cutoff in EST and EDT. The recovery slot skips after a recent fresh success. GitHub-hosted runner; no laptop needed.
 
 | Check | Latest run |
 |---|---|
