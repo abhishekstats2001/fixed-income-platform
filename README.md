@@ -306,7 +306,7 @@ Earlier [M9 evidence](docs/verification_m9_2026-11-16.md) and limitations are pr
 ## Daily cloud ingestion — laptop not required
 
 The [Daily Treasury ingestion workflow](https://github.com/abhishekstats2001/fixed-income-platform/actions/workflows/daily-ingestion.yml)
-is scheduled on GitHub-hosted Ubuntu at **05:00 IST the next day** (23:30 UTC), after the U.S. 18:00 New York operational cutoff.
+is scheduled on GitHub-hosted Ubuntu at **05:07 IST** (23:37 UTC), with a guarded recovery slot at 11:07 IST (05:37 UTC).
 Manual runs have passed; the first actual schedule-triggered run remains unobserved
 as of the 16 November 2026 operational investigation.
 Open [the operations-data branch](https://github.com/abhishekstats2001/fixed-income-platform/tree/operations-data)
