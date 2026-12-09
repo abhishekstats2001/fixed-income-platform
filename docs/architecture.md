@@ -113,7 +113,7 @@ The execution path is authenticated request -> bounded typed config -> store loc
 SQL holds small configuration/calibration/status records; files hold full numeric
 reports. Each shared artifact volume has a stable store ID. Isolation, rollback,
 failure, interruption and size policies are specified in the
-[Phase 4 report](upgrade_phase4_report.md). Existing 13:00 IST data ingestion is
+[Phase 4 report](upgrade_phase4_report.md). Existing scheduled data ingestion is
 independent of these user-triggered studies.
 
 ## Phase 5 chronological research
