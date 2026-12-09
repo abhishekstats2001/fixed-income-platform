@@ -358,7 +358,7 @@ data, generated study artifacts and portable project PostgreSQL dumps.
 Earlier delivery ZIPs are attached to the
 [project archive release](https://github.com/abhishekstats2001/fixed-income-platform/releases/tag/project-archive-2026-11-15).
 See [the archive inventory](docs/project_archive_2026-11-15.md) for coverage.
-The daily data workflow now runs in GitHub at 23:30 UTC (05:00 IST the next day), after Treasury's evening publication window; the old local task is
+The daily data workflow now runs in GitHub at 23:37 UTC (05:07 IST), with a guarded 05:37 UTC recovery slot; the old local task is
 disabled. Separate GitHub Actions jobs run tests on pushes and pull requests.
 
 ## Earlier release: 0.3.0 — M2 research yield curves
