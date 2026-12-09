@@ -30,6 +30,7 @@ jobs:
           ref: operations-data
           path: state
       - name: Skip recovery slot when a recent fresh snapshot exists
+        if: github.event_name == 'schedule' && github.event.schedule == '37 5 * * *'
         id: retry_gate
         run: |
           python3 - <<'PY'
