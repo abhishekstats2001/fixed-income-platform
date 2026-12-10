@@ -1,0 +1,3 @@
+dataset_id,finding_number,category,severity,message,source_row,observed_on,tenor_months
+675fb30a035f9d5e00999a7588f54cf930ad38ab99494f659e4fb1611648e9ed,1,stale_candidate,warning,"Unchanged for 5 consecutive available observations; investigate, not a confirmed error",37,2026-02-25,3
+675fb30a035f9d5e00999a7588f54cf930ad38ab99494f659e4fb1611648e9ed,2,stale_candidate,warning,"Unchanged for 5 consecutive available observations; investigate, not a confirmed error",84,2026-05-01,3

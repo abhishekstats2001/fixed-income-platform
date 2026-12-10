@@ -1,36 +1,36 @@
 {
   "status": "fresh",
-  "checked_at": "2026-12-08T07:57:58.763021+00:00",
-  "code_revision": "819cab88c2d5eda6e1ef4fb6de252ce3f6b12ea7",
-  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/47917026383",
-  "run_id": "60b1c1b9-ee97-4421-b565-ec5d5dbb9d55",
+  "checked_at": "2026-12-10T07:51:36.906395+00:00",
+  "code_revision": "bfff56f5075828d4d10479724863d94ac1c2d822",
+  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/48499182545",
+  "run_id": "15382c26-e254-4a06-ba17-7bbee4518ee4",
   "ingestion": {
-    "run_id": "c30878dc-ea9b-4cea-9151-ecf7be28d4c5",
-    "dataset_id": "24ae14eba4e31536c00ff9c2b7b9a44cfdf42f87f916f5625a9e23226cd740be",
+    "run_id": "5710b8c3-a47c-4e1a-afb0-9d7b73adf378",
+    "dataset_id": "675fb30a035f9d5e00999a7588f54cf930ad38ab99494f659e4fb1611648e9ed",
     "status": "completed",
-    "source_rows": 233,
-    "observations": 2330,
-    "valid_observations": 2330,
+    "source_rows": 235,
+    "observations": 2350,
+    "valid_observations": 2350,
     "start_date": "2026-01-02",
-    "end_date": "2026-12-07",
+    "end_date": "2026-12-09",
     "findings": {
       "stale_candidate": 2
     },
     "synthetic": false
   },
-  "expected_latest_date": "2026-12-07",
-  "latest_complete_date": "2026-12-07",
+  "expected_latest_date": "2026-12-09",
+  "latest_complete_date": "2026-12-09",
   "missing_expected_dates": [],
   "future_dates": [],
   "calendar": "QuantLib-1.44-US-GovernmentBond",
   "cutoff": "18:00 America/New_York; internal operational SLA, not a Treasury guarantee",
   "repeated_values_are_not_publication_lateness": true,
-  "finished_at": "2026-12-08T07:57:59.111830+00:00",
-  "snapshot": "snapshots/24ae14eba4e31536c00ff9c2b7b9a44cfdf42f87f916f5625a9e23226cd740be",
+  "finished_at": "2026-12-10T07:51:37.154144+00:00",
+  "snapshot": "snapshots/675fb30a035f9d5e00999a7588f54cf930ad38ab99494f659e4fb1611648e9ed",
   "snapshot_sha256": {
-    "observations.csv": "304582bc3ac7e4d9ce8e2a3600fa2850d458b99aebd99fd07cac7da70d947cec",
-    "findings.csv": "2f89f336073db658cef653ac2fa5553618268eafaff8d75c0c3fb42b22bc06e9",
-    "dataset.json": "e60454c7ec947e4c11e2ca7db8e7be22ddc4f1544278f72d02ec30905447a6de"
+    "observations.csv": "7e1331c718f2a61bcda200456c5afa9c691ae52ca6711fd810db35e6e721dbe1",
+    "findings.csv": "6a161dc4ff35b1ebd2830510726697641211facb299c445b6f6c0f1e5448ce09",
+    "dataset.json": "b95fab5fcd2b6db008af9ac964aa13d385518bd09bbc2e7236edd2f0011b9053"
   },
-  "cloud_finished_at": "2026-12-08T07:57:59.143536+00:00"
+  "cloud_finished_at": "2026-12-10T07:51:37.185915+00:00"
 }
