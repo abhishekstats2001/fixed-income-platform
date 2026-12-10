@@ -92,7 +92,24 @@ the cron schedule is active, but its next scheduled tick has not yet been observ
 
 ## Scheduling and usage limits
 
-GitHub scheduled runs can be delayed and are not an exact-time execution SLA.
+GitHub scheduled runs can be delayed or dropped and are not an exact-time execution SLA.
+This repository's Actions connection can read/write GitHub files but cannot provision
+an independent scheduler or dispatch workflows manually. To avoid relying on the
+GitHub cron service, configure an external scheduler to POST
+`{"event_type":"treasury-ingestion"}` to:
+
+```text
+https://api.github.com/repos/abhishekstats2001/fixed-income-platform/dispatches
+```
+
+Use a fine-grained token restricted to this repository with **Contents: write**, store
+it as a secret in the scheduler, and send `Accept: application/vnd.github+json`,
+`Authorization: Bearer <secret>` and `Content-Type: application/json` headers.
+The workflow accepts this `repository_dispatch` event and the successful ingestion
+automatically starts research. Do not put the token in this repository. Until an
+external scheduler is configured, the GitHub cron plus recovery slot remains
+best-effort, not guaranteed.
+
 Private-repository compute, artifacts and cache usage count against the account's
 plan. This setup uses standard runners and short artifact retention; it does not
 change billing settings or enable a paid runner. Durable Git history also grows
