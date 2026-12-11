@@ -1,0 +1,10 @@
+{
+  "attempt_id": "64bd1cc3-d09f-4d96-be6f-9a75915645f8",
+  "year": 2026,
+  "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "started_at_utc": "2026-12-11T12:17:15.137595+00:00",
+  "status": "downloaded",
+  "raw_sha256": "d255074e57ce7d285b6434efdc2b84d2259d63dc94d4287be4c187d7dbe29955",
+  "bytes": 365281,
+  "finished_at_utc": "2026-12-11T12:17:15.286793+00:00"
+}
