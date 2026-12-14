@@ -1,8 +1,8 @@
 {
-  "run_id": "76f605e87b09ff2d9229f53f04af0d0bc6e8cd4bc47bab93d72c6f45c9aad092",
-  "as_of": "2026-12-11",
+  "run_id": "0ad806dc77f072f576584d435a88e6d94976f5b66ad5c9d41de6fae51cc0a55d",
+  "as_of": "2026-12-14",
   "status": "completed",
-  "manifest_sha256": "9fefe1dbb3f66ca1a70ce3476c80379c66d0013b69ad7db5df37652eb5527389",
+  "manifest_sha256": "98206e01c731a8c84ae1e2db982a41f90d62ea9112af6c1ef2d4ba8bb0e892da",
   "code_revision": "2b5a9d50d4f47751571c804f8ad152defb96159a",
-  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/48974215945"
+  "workflow_run_url": "https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/49418822851"
 }
