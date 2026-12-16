@@ -1,10 +1,11 @@
 name: Daily Treasury ingestion
 on:
   schedule:
-    # Primary and recovery slots are all after the 18:00 New York cutoff in EST and EDT.
-    # 23:37 UTC = 05:07 IST; 05:37 UTC = 11:07 IST next day.
+    # Primary check plus hourly recovery attempts stay after the 18:00 New York
+    # cutoff in EST and EDT. Retries stop doing work after a post-cutoff success.
+    # 23:37 UTC = 05:07 IST; recovery checks run 00:37–03:37 UTC.
     - cron: '37 23 * * *'
-    - cron: '37 5 * * *'
+    - cron: '37 0-3 * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [treasury-ingestion]
@@ -36,7 +37,7 @@ jobs:
           ref: operations-data
           path: state
       - name: Skip recovery slot when a recent fresh snapshot exists
-        if: github.event_name == 'schedule' && github.event.schedule == '37 5 * * *'
+        if: github.event_name == 'schedule'
         id: retry_gate
         run: |
           python3 - <<'PY'
