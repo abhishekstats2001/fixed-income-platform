@@ -1,10 +1,15 @@
 # Daily Treasury ingestion on GitHub
 
-The `Daily Treasury ingestion` workflow schedules the public-data check at
-**23:37 UTC daily (05:07 IST) with a 05:37 UTC recovery slot (11:07 IST)**. Both are after the U.S. 18:00 New York operational cutoff in standard and daylight time. The recovery slot skips when a fresh successful ingestion completed within the last 12 hours. It runs on a
-GitHub-hosted Ubuntu runner; no laptop login, running browser, local PostgreSQL
-or employer system connection is needed. A manual **Run workflow** button is
-also available on the workflow's Actions page.
+The `Daily Treasury ingestion` workflow starts at **23:37 UTC daily (05:07
+IST)** and retries hourly at **00:37–03:37 UTC (06:07–09:07 IST)**. All slots
+are after the U.S. 18:00 New York operational cutoff in standard and daylight
+time. Recovery checks skip only after a fresh successful snapshot was checked
+after 18:00 New York time on the current New York date; a pre-cutoff snapshot
+cannot suppress that day's fetch. Skipped ingestion events also skip model
+research, so retries do not repeatedly reinstall/retrain models. The workflow
+runs on a GitHub-hosted Ubuntu runner; no laptop login, running browser, local
+PostgreSQL or employer system connection is needed. A manual **Run workflow**
+button is also available on the workflow's Actions page.
 
 ## Data and failure handling
 
