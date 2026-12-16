@@ -44,9 +44,13 @@ jobs:
           from pathlib import Path
 
           event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
-          latest = json.loads(Path("state/latest_run.json").read_text())
           ingestion_url = event["workflow_run"]["html_url"]
-          should_run = latest.get("workflow_run_url") == ingestion_url
+          try:
+              latest = json.loads(Path("state/latest_run.json").read_text())
+              should_run = latest.get("workflow_run_url") == ingestion_url
+          except (OSError, ValueError, KeyError, TypeError):
+              # Missing/corrupt receipts must not suppress a needed research run.
+              should_run = True
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
               out.write(f"run={'true' if should_run else 'false'}\n")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
