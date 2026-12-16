@@ -44,6 +44,7 @@ jobs:
           import os
           from datetime import datetime, timedelta, timezone
           from pathlib import Path
+          from zoneinfo import ZoneInfo
 
           state = Path("state")
           skip = False
@@ -51,11 +52,22 @@ jobs:
               latest = json.loads((state / "latest_run.json").read_text())
               success = json.loads((state / "latest_success.json").read_text())
               checked = datetime.fromisoformat(latest["checked_at"].replace("Z", "+00:00"))
-              age = datetime.now(timezone.utc) - checked.astimezone(timezone.utc)
+              now = datetime.now(timezone.utc)
+              age = now - checked.astimezone(timezone.utc)
+              checked_ny = checked.astimezone(ZoneInfo("America/New_York"))
+              now_ny = now.astimezone(ZoneInfo("America/New_York"))
+              # A pre-cutoff snapshot can be recent but still miss today's
+              # Treasury publication. Only skip recovery after a successful
+              # fetch made after 18:00 ET on the current New York date.
+              after_cutoff_today = (
+                  checked_ny.date() == now_ny.date()
+                  and checked_ny.hour >= 18
+              )
               skip = (
                   latest.get("status") == "fresh"
                   and success.get("status") == "fresh"
                   and latest.get("run_id") == success.get("run_id")
+                  and after_cutoff_today
                   and timedelta(0) <= age <= timedelta(hours=12)
               )
           except (OSError, ValueError, KeyError, TypeError):
@@ -64,8 +76,8 @@ jobs:
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
               out.write(f"skip={'true' if skip else 'false'}\n")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-              summary.write("Recent successful ingestion found; this recovery slot will skip.\n" if skip
-                            else "No recent successful ingestion; this slot will fetch Treasury data.\n")
+              summary.write("Post-cutoff successful ingestion found for today; this recovery slot will skip.\n" if skip
+                            else "No post-cutoff successful ingestion for today; this slot will fetch Treasury data.\n")
           PY
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         if: steps.retry_gate.outputs.skip != 'true'
