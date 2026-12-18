@@ -5,17 +5,17 @@ Schedule: **23:37 UTC daily (05:07 IST); 05:37 UTC (11:07 IST) is the recovery s
 | Check | Latest run |
 |---|---|
 | Status | **fresh** |
-| Checked at (UTC) | 2026-12-17T11:54:41.567993+00:00 |
-| Expected latest publication | 2026-12-16 |
-| Latest complete publication in this run | 2026-12-16 |
+| Checked at (UTC) | 2026-12-18T02:40:20.879317+00:00 |
+| Expected latest publication | 2026-12-17 |
+| Latest complete publication in this run | 2026-12-17 |
 | Missing due dates | 0 |
 | Code revision | `aede18b5f5100129db30c43f498bb27752e74305` |
 
-[Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/50046697677.
+[Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/50211121659.
 
-Last successful snapshot: [snapshots/bea8c89fbee47d14462d1660f7f477b40f3403ce4f6f05d4510636635dadf2db/observations.csv](snapshots/bea8c89fbee47d14462d1660f7f477b40f3403ce4f6f05d4510636635dadf2db/observations.csv)
+Last successful snapshot: [snapshots/bee019ec7d28ef9d2a48c427e8e9cdc0608a3b123d80ca47c324139ee1199adc/observations.csv](snapshots/bee019ec7d28ef9d2a48c427e8e9cdc0608a3b123d80ca47c324139ee1199adc/observations.csv)
 
-Last-success publication date: 2026-12-16.
+Last-success publication date: 2026-12-17.
 If the latest run failed or needs review, this link deliberately remains on the
 last successful snapshot; it is not evidence that the failed run was fresh.
 
