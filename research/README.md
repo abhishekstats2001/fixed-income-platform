@@ -1,8 +1,8 @@
 # Automatic Treasury research
 
-Latest attempt: **skipped_unchanged**.
+Latest attempt: **completed**.
 
-Last successful data date: **2026-12-28**. [Report](runs/d762bbdd612f880ef25817a672ab30565f53186ea88d61b209aad795b3410a1b/report.json).
+Last successful data date: **2026-12-29**. [Report](runs/e27034548a555abfe7cb6424a310d42b66976d9c371496438e32b293db3e3d7e/report.json).
 
 [Latest attempt](latest_run.json). Completed reports contain selected mean/direction/variance forecasts, validation/holdout checks and source hashes.
 
