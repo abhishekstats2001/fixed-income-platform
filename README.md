@@ -5,13 +5,13 @@ Schedule: **23:37 UTC daily (05:07 IST); 05:37 UTC (11:07 IST) is the recovery s
 | Check | Latest run |
 |---|---|
 | Status | **fresh** |
-| Checked at (UTC) | 2026-12-31T03:50:40.910565+00:00 |
+| Checked at (UTC) | 2026-12-31T13:28:37.838695+00:00 |
 | Expected latest publication | 2026-12-30 |
 | Latest complete publication in this run | 2026-12-30 |
 | Missing due dates | 0 |
 | Code revision | `aede18b5f5100129db30c43f498bb27752e74305` |
 
-[Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/52896691213.
+[Latest run details](latest_run.json). Workflow run: https://github.com/abhishekstats2001/fixed-income-platform/actions/runs/52973044217.
 
 Last successful snapshot: [snapshots/b9e499fb77bed34115dcfb528ca677d9b3e028834d7576a4d388e1f98dfa4049/observations.csv](snapshots/b9e499fb77bed34115dcfb528ca677d9b3e028834d7576a4d388e1f98dfa4049/observations.csv)
 
