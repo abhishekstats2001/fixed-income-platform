@@ -1,6 +1,6 @@
 # Automatic Treasury research
 
-Latest attempt: **completed**.
+Latest attempt: **skipped_unchanged**.
 
 Last successful data date: **2026-12-31**. [Report](runs/87769ea9ac072029558f1d2ed9e6de7ab6064c3ab173f585e8c13560c669459e/report.json).
 
